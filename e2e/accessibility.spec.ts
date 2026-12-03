@@ -17,6 +17,7 @@ const screens: [string, (page: Page) => ReturnType<Page["getByRole"]>][] = [
   ["/formulas/one-pot-braise", (page) => page.getByRole("heading", { name: "Ingredients" })],
   ["/ingredients/gremolata", (page) => page.getByRole("heading", { name: "Typically includes" })],
   ["/design", (page) => page.getByRole("heading", { name: "Combination tray" })],
+  ["/style-guide", (page) => page.getByRole("heading", { level: 1, name: "Style guide" })],
   ["/case-study", (page) => page.getByRole("figure").first()],
   ["/cuisines", (page) => page.getByRole("heading", { level: 1, name: "Cuisines" })],
   ["/dishes", (page) => page.getByRole("heading", { level: 1, name: "Dishes" })],

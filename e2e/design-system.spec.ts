@@ -8,6 +8,7 @@ const screens = [
   "/suggestions?with=chicken-thigh,basil",
   "/formulas/pan-sauce?with=chicken-thigh,garlic",
   "/design",
+  "/style-guide",
   "/case-study",
   "/cuisines/southern-italian",
   "/ingredients",

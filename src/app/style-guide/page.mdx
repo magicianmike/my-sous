@@ -1,0 +1,212 @@
+import { Guide, GuideIntro, GuideSection } from "./guide";
+import { Visual } from "./style-guide-parts";
+
+export const metadata = {
+  title: "Style guide",
+  robots: { index: false },
+};
+
+<Guide>
+
+<GuideIntro>
+
+# Style guide
+
+How MySous looks and behaves, so every screen reads as one product. The [voice guide](https://github.com/magicianmike/my-sous/blob/main/docs/voice-guide.md) does the same for words, and the [image style guide](https://github.com/magicianmike/my-sous/blob/main/docs/image-style-guide.md) for pictures. The reference screens are **the basket** (the tray's bar and its open screen) and **[What to make](/suggestions?with=chicken-thigh,garlic,lemon)**. When a choice isn't covered here, do what they do. [Journal 0030](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0030-basket-redesign.md) records how they were chosen.
+
+The values live in `src/design/tokens.ts`, and the components in `src/components`, each with stories in [Storybook](/storybook). The [design system](/design) renders them all from fixture props. This guide says when and why to use them; the code says how.
+
+</GuideIntro>
+
+<GuideSection id="idea" number={1} title="The idea: a kitchen table" lead="Prints on linen, a menu's headings, and photos where there's room." visual={<Visual of="idea" />}>
+
+MySous is a calm sous chef's table: prints laid on linen, a menu's headings, and photos where there's room. Each part has one job:
+
+- **Photos lead where there's room.** Dishes and Ingredients show as photos on prints, banners and thumbnails. An Ingredient's line drawing is its mark at small sizes and wherever it has no photo yet.
+- **Ingredient colour identifies an Ingredient.** Its wash and stroke belong to its drawing and chips. The interface itself stays neutral ink.
+- **Prints are paper.** A print (a polaroid, a starter basket's card) keeps the same paper, ink and tape in both themes, as a photo on a table does. The page around it changes with the theme.
+- **State is said in words.** Counts, readiness and what changed are written out ("2 of 6", "Ready now", "Garlic added to your basket, 2 of 6."), and colour or motion only repeats them.
+
+</GuideSection>
+
+<GuideSection id="type" number={2} title="Type" lead="Fraunces in italics for what things are called; Nunito for everything you read and press." visual={<Visual of="type" />}>
+
+Fraunces at its softest for headings, Nunito for everything else (journal 0002). On the reference screens:
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Role</th>
+      <th scope="col">Set as</th>
+      <th scope="col">Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Eyebrow</td>
+      <td>Nunito, bold, small capitals at <code>--tracking-caps</code>, muted</td>
+      <td>MISE EN PLACE, À LA CARTE</td>
+    </tr>
+    <tr>
+      <td>Heading</td>
+      <td>Fraunces italic 600, with its sign before it</td>
+      <td><em>Your basket</em>, <em>Suggestions</em></td>
+    </tr>
+    <tr>
+      <td>Count</td>
+      <td>Fraunces, lining numerals, beside the heading; the most there can be smaller and muted</td>
+      <td>3/6</td>
+    </tr>
+    <tr>
+      <td>A thing's name on a print</td>
+      <td>Fraunces italic, centred</td>
+      <td><em>Lemon</em>, <em>Pan sauce</em></td>
+    </tr>
+    <tr>
+      <td>Column name</td>
+      <td>Fraunces 600, <code>--text-lg</code>, its hint below in muted Nunito</td>
+      <td>Ready now · Your basket covers every part.</td>
+    </tr>
+    <tr>
+      <td>Body and controls</td>
+      <td>Nunito</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+A section heading is a **SectionHeading**: an eyebrow naming what kind of thing this is, the title with its icon, and a count when there is one. Pick an eyebrow from a kitchen's or a menu's language ("Mise en place", "À la carte"), and give every heading on a page the same treatment. `size="spread"` is for a heading that opens a screen of its own; `section` heads part of a page. A screen has one h1: the PhotoBanner's title, or a plain h1 when there's no photo.
+
+</GuideSection>
+
+<GuideSection id="colour" number={3} title="Colour and surfaces" lead="A neutral page. Colour belongs to Ingredients, and prints stay paper in both themes." visual={<Visual of="colour" />}>
+
+- **The page** is `--bg`. Cards and panels are `--surface`, recessed areas (a board's columns) `--sunk`, and what floats (the bar) `--floating`.
+- **Linen** (`linenClass()`) is the table the basket lies on: the tray's open screen and the basket beside What to make. Use it under prints, and only there.
+- **Paper** is the `prints` tokens: `--paper`, `--paper-ink`, `--paper-ink-muted`, `--paper-sunk`, `--tape`. Anything set on a print takes paper colours. An AddChip on a DishPolaroid reads `--chip-ink` and `--chip-line` for this.
+- **On a photo**, words take `--on-photo`, and the photo takes `--photo-shade` under them. Tags on a photo sit on `--photo-tag`.
+- **Danger** is only for taking something away: Remove, and a print's remove button under the pointer.
+
+A new colour goes into `tokens.ts` with a contrast pair in its test: `textPairings` and `nonTextPairings` for theme colours, `printTextPairings` for paper.
+
+</GuideSection>
+
+<GuideSection id="components" number={4} title="Components" lead="Reach for these before writing a new one." visual={<Visual of="components" />}>
+
+Reach for these before writing a new one. Each takes props alone; containers in `src/app` pass the Kitchen's data, and links come in through `render…` props.
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Need</th>
+      <th scope="col">Component</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>The top of a page with a photo</td>
+      <td><code>PhotoBanner</code> (h1 over a short photo strip, a tag saying what it pictures)</td>
+    </tr>
+    <tr>
+      <td>A section heading</td>
+      <td><code>SectionHeading</code></td>
+    </tr>
+    <tr>
+      <td>A main column with a sidebar beside it</td>
+      <td><code>SidebarLayout</code> (headings share a row and stay in view; the sidebar's body stays beside the main column)</td>
+    </tr>
+    <tr>
+      <td>Things grouped by how close each is</td>
+      <td><code>ReadinessBoard</code></td>
+    </tr>
+    <tr>
+      <td>A dish</td>
+      <td><code>DishPolaroid</code></td>
+    </tr>
+    <tr>
+      <td>A photo, print or thumbnail</td>
+      <td><code>Photo</code>, or <code>IngredientPhoto</code> for an Ingredient (falls back to its drawing)</td>
+    </tr>
+    <tr>
+      <td>Something that says more about itself without leaving</td>
+      <td><code>FlipCard</code> with <code>CardBack</code></td>
+    </tr>
+    <tr>
+      <td>A print</td>
+      <td><code>Polaroid</code> (tilt from <code>tiltOf(id)</code>, so it never reshuffles)</td>
+    </tr>
+    <tr>
+      <td>The basket</td>
+      <td><code>BasketTable</code> (<code>fit="screen"</code> in a <code>BasketSpread</code>, <code>fit="column"</code> in a page)</td>
+    </tr>
+    <tr>
+      <td>Adding an Ingredient in place</td>
+      <td><code>IngredientPicker</code>, <code>AddChip</code>, <code>StarterBaskets</code></td>
+    </tr>
+    <tr>
+      <td>A primary action, or a link styled as one</td>
+      <td><code>Button</code>, <code>buttonClass()</code></td>
+    </tr>
+    <tr>
+      <td>The one action that ends a screen</td>
+      <td>add <code>spreadActionClass()</code></td>
+    </tr>
+  </tbody>
+</table>
+
+A content image that stands on its own, with alt text and a caption (an Ingredient's page, a dish's header), is a `ContentImage`. A photo beside the name that says what it is, a print or a banner, is a `Photo` with an empty alt.
+
+</GuideSection>
+
+<GuideSection id="layout" number={5} title="Layout" lead="Width follows the content, nothing widens its column, and headings stay in view." visual={<Visual of="layout" />}>
+
+- **A screen's width answers to its content.** Text keeps the measure (`--measure`). Boards and sidebars take `--page-width-wide`, by a page-specific `:has()` rule in `globals.css`, as `.suggestions-board` does.
+- **Components answer to their container, not the screen.** Use container queries (`cqw`, `cqh`, `@container`) inside a component, and media queries for page layout.
+- **Nothing can widen its column.** Grid columns are `minmax(0, 1fr)`, and a grid's children get `min-width: 0`. Something that's wider (a board) scrolls across within its own box.
+- **A screen of its own** (the open basket) fits everything at once. `BasketSpread` sizes the places from the height left after its heading and action, so all six show with no scrolling.
+- **Headings that stay in view** stay on the page's colour and reach down over the gap below them. What sticks under them uses `--sticky-top`.
+
+</GuideSection>
+
+<GuideSection id="interaction" number={6} title="Interaction" lead="Stay in place, one tap to act, and one action leads." visual={<Visual of="interaction" />}>
+
+- **Stay in place.** A card turns over to say more, and a place for one more turns over to add one. The basket stays open while it fills, and Escape inside a card turns it back without closing what holds it. A link to another screen is the last thing on a card's back ("Open page →").
+- **One tap to act.** What a dish still needs is a chip that adds it. A starter basket fills the basket in one tap.
+- **One action leads.** A screen of its own ends on a single large action (See what to make). Close is an icon in the corner.
+- **An empty state invites.** An empty basket's bar says "Your basket is empty" and offers Start a basket. Opened, it offers starter baskets and a way to browse.
+- **Names follow one pattern.** "Add X to your basket", "Remove X", and a count as "2 of 6". An opener's name starts with the words it shows, for voice control. A card's face says it turns over, and its state is `aria-expanded`. The face not showing is `inert`.
+- **Targets are `--target` (44px).** Under `@media (pointer: fine)` a dense control may use `--target-dense`. A small visual, such as the round remove button, sits inside a full-size target.
+- **Every change is announced** from a live region, and shown as a toast. A modal has its own live region, its own toast, and Tab contained within it. Focus returns to what opened it.
+
+</GuideSection>
+
+<GuideSection id="motion" number={7} title="Motion" lead="Only on first paint or on the thing that changed, and off under reduced motion." visual={<Visual of="motion" />}>
+
+Motion is on first paint, or on the thing that changed, with durations from tokens so reduced motion turns them off:
+
+- **Deal:** a screen's prints drop onto the table one after another as it opens.
+- **Turn:** a card flips about its vertical axis, its tape peeling off while it's turned over.
+- **Lift:** a print straightens and rises under the pointer or focus, and its shadow deepens.
+- **Arrive:** a newly added Ingredient grows in (`useArrivalClass`); those already there stay still.
+- **Settle:** a banner's photo eases from a slight zoom.
+
+Each animation has a `prefers-reduced-motion` path. Use `animation-fill-mode: backwards`, so the end state stays free for hover and focus to transition.
+
+</GuideSection>
+
+<GuideSection id="images" number={8} title="Images on screen" lead="Every AI-generated photo says so." visual={<Visual of="images" />}>
+
+Every AI-generated photo says so, with the sparkle note. `Photo` takes `noted` for prints and banners. Its note sits in the top corner, or at the foot of a `PhotoBanner`, where the tag holds the top. Thumbnails (a bar's hand, a chip, a picker's list) go without the note. So does a photo inside a button, where the note's tooltip can't be reached.
+
+</GuideSection>
+
+<GuideSection id="ship" number={9} title="Before it ships" lead="Four checks before anything new ships." visual={<Visual of="ship" />}>
+
+- Every value comes from a token. The stylesheet test fails on raw colours and px or rem lengths outside a media or container query.
+- Every new component has stories, which run as component tests with axe.
+- It's checked in both themes, at 320px and 1440px, and at 1000px when it sits beside a sidebar, with no sideways scroll.
+- The [design system](/design) shows any new component.
+
+</GuideSection>
+
+</Guide>

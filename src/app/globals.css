@@ -2035,3 +2035,41 @@ html:has(.case-study),
     transform: translateY(var(--space-3));
   }
 }
+
+/* Style guide */
+
+/* Its sections and their pictures take the page's full width, on a wider page; its words keep the measure (see guide.module.css). */
+main:has(.style-guide) {
+  max-width: none;
+}
+
+@media (min-width: 56rem) {
+  .shell:has(.style-guide),
+  .app:has(.style-guide),
+  body:has(.style-guide) .site-header {
+    max-width: var(--page-width-wide);
+  }
+}
+
+
+
+.style-guide table {
+  width: 100%;
+  max-width: var(--page-width);
+  margin-block: var(--space-4);
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.style-guide :is(th, td) {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: var(--border-hairline) solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.style-guide thead th {
+  color: var(--ink-muted);
+  font-weight: var(--weight-bold);
+}
+

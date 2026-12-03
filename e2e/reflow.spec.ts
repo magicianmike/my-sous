@@ -14,6 +14,7 @@ const viewports = [
 
 const screens = [
   "/",
+  "/style-guide",
   "/ingredients/chicken-thigh?with=chicken-thigh,garlic,lemon,basil",
   "/ingredients/gremolata",
   "/ingredients/lemon",

@@ -1,0 +1,39 @@
+/* Positioned, so its words hidden for a screen reader stay inside it. */
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+  padding: 0 var(--space-3) 0 var(--space-1);
+  border: var(--border-control) dashed var(--chip-line, var(--ink-muted));
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--chip-ink, var(--ink));
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+  transition:
+    background var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out);
+}
+
+.chip:hover {
+  border-style: solid;
+  border-color: var(--chip-ink, var(--ink));
+  background: var(--chip-hover, var(--sunk));
+}
+
+.photo {
+  width: var(--space-5);
+  height: var(--space-5);
+  border-radius: 50%;
+}
+
+/* A precise pointer needs less room. */
+@media (pointer: fine) {
+  .chip {
+    min-height: var(--target-dense);
+  }
+}

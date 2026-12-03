@@ -216,6 +216,48 @@ const scales = {
   "mark-lg-drawing": "8rem",
   // Content images: the most a banner (an Ingredient's, a dish's header) stands.
   "hero-image-height": "24rem",
+  // A photo banner across the top of a page: a strip, not a poster, so the page below stays in view.
+  "banner-height": "clamp(9.5rem, 15vw, 12.5rem)",
+  // Prints (see `prints`): a polaroid's shadow on the table, and higher once it's picked up.
+  "shadow-print": "0 1px 2px rgb(0 0 0 / 0.15), 0 14px 28px -14px rgb(0 0 0 / 0.45)",
+  "shadow-print-lifted": "0 1px 2px rgb(0 0 0 / 0.15), 0 28px 44px -16px rgb(0 0 0 / 0.5)",
+  // A small card in the hand, and a button set on a photo.
+  "shadow-small": "0 2px 6px rgb(0 0 0 / 0.25)",
+  // Darkens a photo under words set on it: from the left, where they start, and from the foot.
+  "photo-shade": "linear-gradient(90deg, rgb(0 0 0 / 0.65), rgb(0 0 0 / 0.15) 70%), linear-gradient(transparent 50%, rgb(0 0 0 / 0.4))",
+  // The strip of tape that holds a print down.
+  "tape-width": "4.5rem",
+  "tape-height": "1.4rem",
+  // The basket bar's hand of cards, fanned.
+  "hand-width": "5.5rem",
+  "hand-height": "3.5rem",
+  "hand-card-width": "2.5rem",
+  "hand-card-height": "3.25rem",
+  // The basket's table: its widest, and the height its heading and action take, so all six places fit the
+  // screen below them (less on a phone, least on a short one, where the cards stay big enough to read).
+  "basket-table-width": "110rem",
+  "basket-chrome": "17.5rem",
+  "basket-chrome-phone": "15.5rem",
+  "basket-chrome-short": "12rem",
+  // The basket's one action, big enough to read as the way on.
+  "cta-hero-height": "4.25rem",
+  "cta-hero-height-short": "3.25rem",
+  "cta-hero-width": "26rem",
+  // A heading set large, as the open basket's is.
+  "text-spread": "clamp(2rem, 5vw, 3.5rem)",
+  // Starter baskets: each a bundle of small prints, as many across as fit at this width.
+  "starter-min": "13rem",
+  "starter-stack-height": "8rem",
+  "starter-card": "6rem",
+  "starter-fan": "2.2rem",
+  // Small prints that add an Ingredient, as many across as fit at this width.
+  "mini-print-min": "7rem",
+  // A sidebar beside a page's main column, as the basket is beside What to make's board.
+  "sidebar-width": "22rem",
+  // A board's columns, side by side; narrower than this and the board scrolls across.
+  "board-column-min": "14rem",
+  // How tall a sidebar layout's headings stand while they stay in view at the top of the window.
+  "sticky-heads": "5.5rem",
   // Focus.
   "focus-width": "3px",
   "focus-offset": "2px",
@@ -226,6 +268,39 @@ const scales = {
   // How small an arriving Ingredient starts before it grows in.
   "scale-arrive": "0.6",
 };
+
+/**
+ * A print's colours: a polaroid's white border and what's written on it, the tape that holds it down, the
+ * table it lies on, and words set over a photo. A print is the same in both themes, as a photo on a table is.
+ */
+export const prints = {
+  paper: "#fffdf8",
+  paperInk: "#1f2620",
+  paperInkMuted: "#5a615a",
+  /** Under the pointer, on paper. */
+  paperSunk: "#efece4",
+  /** A button set on a photo, frosted so the photo shows through. */
+  paperGlass: "rgb(255 255 255 / 0.85)",
+  tape: "rgb(240 230 200 / 0.75)",
+  /** Linen: the page's colour with this thread through it, and a faint weave over it. */
+  linenThread: "#c8b89a",
+  weave: "rgb(0 0 0 / 0.018)",
+  onPhoto: "#ffffff",
+  onPhotoMuted: "rgb(255 255 255 / 0.88)",
+  /** A small label over a photo, such as a banner's eyebrow. */
+  onPhotoAccent: "#e9cf8b",
+  /** A tag on a photo, such as what a banner pictures. */
+  photoTag: "rgb(0 0 0 / 0.45)",
+  photoTagHover: "rgb(0 0 0 / 0.65)",
+};
+
+/** Text on a print that must meet AA, as `textPairings` do; the last colour is what it's on. */
+export const printTextPairings: [keyof typeof prints, keyof typeof prints][] = [
+  ["paperInk", "paper"],
+  ["paperInkMuted", "paper"],
+  ["paperInk", "paperSunk"],
+  ["paperInkMuted", "paperSunk"],
+];
 
 /** Motion durations; all become 0ms when the Cook asks for reduced motion. */
 export const motion = {
@@ -253,7 +328,7 @@ export function themeCss(): string {
   const dark = (root: string) =>
     `${root} { color-scheme: dark; ${declarations(palettes.dark)} --image-filter: brightness(0.85); } ${root} .hue { --wash: var(--wash-dark); --stroke: var(--stroke-dark); }`;
   return [
-    `:root { color-scheme: light; ${declarations(palettes.light)} ${declarations(scales)} ${declarations(motion)} --image-filter: none; }`,
+    `:root { color-scheme: light; ${declarations(palettes.light)} ${declarations(scales)} ${declarations(prints)} ${declarations(motion)} --image-filter: none; }`,
     // An Ingredient's colours arrive as --wash-light, --wash-dark and so on (see hueStyle);
     // .hue picks the pair for the theme, so dark stays a token swap.
     `.hue { --wash: var(--wash-light); --stroke: var(--stroke-light); }`,

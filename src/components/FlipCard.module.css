@@ -1,0 +1,162 @@
+/* Sized by what holds it; what's on it answers to its size. */
+.frame {
+  container-type: size;
+  height: 100%;
+  perspective: 90em;
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 700ms cubic-bezier(0.3, 1.25, 0.4, 1);
+}
+
+.card[data-turned] {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  border: 0;
+  background: var(--paper);
+  color: var(--paper-ink);
+  font: inherit;
+  text-align: start;
+  box-shadow: var(--shadow-print);
+  backface-visibility: hidden;
+  transition: box-shadow var(--motion-slow) var(--ease-out);
+}
+
+:is(:hover, :focus-within) > .frame .face,
+[data-lifted] > .frame .face {
+  box-shadow: var(--shadow-print-lifted);
+}
+
+.front {
+  grid-template-rows: minmax(0, 1fr) auto;
+  padding: 4cqw 4cqw 0;
+  cursor: pointer;
+}
+
+/* The words scroll if they must; what's at the foot always shows. */
+.back {
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  gap: var(--space-1);
+  padding: 7cqw 7cqw 5cqw;
+  transform: rotateY(180deg);
+  cursor: pointer;
+}
+
+/* An empty place: dashed, on the table, until it's turned over. */
+.place {
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: var(--border-control) dashed color-mix(in srgb, var(--ink) 25%, transparent);
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink-muted);
+  text-align: center;
+  cursor: pointer;
+  transition:
+    border-color var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.place:hover {
+  border-color: color-mix(in srgb, var(--ink) 55%, transparent);
+  color: var(--ink);
+}
+
+:is(:hover, :focus-within) > .frame .place {
+  box-shadow: none;
+}
+
+.label {
+  color: var(--paper-ink-muted);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+/* Clear of the remove button in the corner. */
+.title {
+  padding-inline-end: var(--space-6);
+  font-family: var(--font-display);
+  font-size: clamp(var(--text-lg), 10cqw, var(--text-2xl));
+  font-style: italic;
+  font-weight: var(--weight-display);
+  line-height: var(--leading-tight);
+}
+
+.body {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  min-height: 0;
+  overflow-y: auto;
+  font-size: var(--text-sm);
+  mask-image: linear-gradient(black calc(100% - var(--space-4)), transparent);
+}
+
+.body p {
+  margin: 0;
+}
+
+/* After the first, words that a small card has no room for. */
+.body p + p {
+  color: var(--paper-ink-muted);
+}
+
+@container (max-height: 22rem) {
+  .body p + p {
+    display: none;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: var(--space-3);
+}
+
+.action,
+.turnBack {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+}
+
+.action {
+  color: var(--paper-ink);
+  font-weight: var(--weight-bold);
+}
+
+.turnBack {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--paper-ink-muted);
+  font: inherit;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+@container (max-height: 14rem) {
+  .turnBack {
+    display: none;
+  }
+}

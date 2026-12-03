@@ -1,0 +1,48 @@
+.polaroid {
+  position: relative;
+  transform: rotate(var(--tilt));
+  transition:
+    transform var(--motion-slow) var(--ease-overshoot),
+    box-shadow var(--motion-slow) var(--ease-out);
+}
+
+.paper {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-2) var(--space-3);
+  background: var(--paper);
+  color: var(--paper-ink);
+  box-shadow: var(--shadow-print);
+}
+
+/* A strip of tape, holding it down; peeled off while it's picked up. */
+.taped::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--tape-height) * -0.5);
+  left: 50%;
+  z-index: 3;
+  width: var(--tape-width);
+  height: var(--tape-height);
+  background: var(--tape);
+  box-shadow: var(--shadow-raised);
+  transform: translateX(-50%) rotate(calc(var(--tilt) * -1.5));
+  transition: opacity var(--motion-base) var(--ease-out);
+  pointer-events: none;
+}
+
+.taped[data-lifted]::before {
+  opacity: 0;
+}
+
+.polaroid:hover,
+.polaroid:focus-within,
+.polaroid[data-lifted] {
+  z-index: 2;
+  transform: rotate(0) translateY(calc(var(--space-1) * -1)) scale(1.03);
+}
+
+.paper:is(:hover, :focus-within, [data-lifted]) {
+  box-shadow: var(--shadow-print-lifted);
+}

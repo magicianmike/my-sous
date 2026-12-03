@@ -26,7 +26,7 @@ export const BANNER_SIZES = "(min-width: 50rem) 50rem, 100vw";
  * Says what an image is: made by AI, as a sparkle, named for a screen reader and in a tooltip under the pointer;
  * or standing in until one is, in words.
  */
-function Note({ made }: { made: Image["made"] }) {
+export function ImageNote({ made }: { made: Image["made"] }) {
   if (made === "placeholder") return <span className={styles.note}>Placeholder image</span>;
   return (
     <Tooltip label="AI-generated image">
@@ -75,7 +75,7 @@ export function ContentImage({
       </picture>
       <figcaption className={`${styles.caption} ${noteOnImage ? styles.onImage : ""}`}>
         {caption && <span>{caption} </span>}
-        <Note made={image.made} />
+        <ImageNote made={image.made} />
       </figcaption>
     </figure>
   );

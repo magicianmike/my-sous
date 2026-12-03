@@ -12,7 +12,7 @@ Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-
 
 ### Design
 
-Before building or restyling any screen or component, read the style guide, `src/app/style-guide/page.mdx` (served at `/style-guide`): the patterns, components and rules every screen follows, taken from the basket and What to make.
+Before building or restyling any screen or component, read the design system, `src/app/design-system/page.mdx` (served at `/design-system`): what to do and when, taken from the basket and What to make. Values and how to use them in code are in `src/app/design-tokens/page.mdx` (`/design-tokens`); how a component is written is in `src/components/Conventions.mdx` (Storybook).
 
 ### Domain docs
 

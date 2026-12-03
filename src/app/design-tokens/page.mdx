@@ -1,0 +1,170 @@
+import { Docs, DocsIntro, DocsSection } from "@/components/Docs";
+import { seeAlso } from "../see-also";
+import { ContrastPairs, PaletteTokens, PrintTokens, ScaleTokens, Typefaces } from "./token-tables";
+
+export const metadata = {
+  title: "Design tokens",
+  robots: { index: false },
+};
+
+<Docs name="Design tokens" related={seeAlso("/design-tokens")}>
+
+<DocsIntro>
+
+# Design tokens
+
+Every value MySous is drawn with, and how to use them in code. Each table is generated from `src/design/tokens.ts`, its notes from the comments there, so the page and the code can't disagree. `themeCss()` turns the tokens into CSS custom properties in the page's head; dark is a swap of the colour tokens alone.
+
+When to use what is in the [Design system](/design-system). Each component, with its props and every state, is in [Storybook](/storybook).
+
+</DocsIntro>
+
+<DocsSection id="colour" number={1} title="Colour" lead="The theme's colours, each with its light and dark value." wide visual={<PaletteTokens />}>
+
+```css
+.card {
+  background: var(--surface);
+  color: var(--ink);
+  border: var(--border-hairline) solid var(--line);
+}
+```
+
+Dark is the same names with other values, chosen by the device's setting unless the Cook picks a theme, so a stylesheet never says which theme it's in. An Ingredient's own colours come per element as `--wash` and `--stroke`, from its content, and `.hue` picks the pair for the theme.
+
+</DocsSection>
+
+<DocsSection id="print-colour" number={2} title="Print colours" lead="A print's paper, ink and tape, and words on a photo: the same in both themes." wide visual={<PrintTokens />}>
+
+```css
+.label-on-a-print {
+  color: var(--paper-ink-muted);
+}
+
+.words-on-a-photo {
+  color: var(--on-photo);
+}
+```
+
+Anything set on a print takes these, never the theme's ink, so it reads the same on paper in either theme. A component that sits on paper sometimes, such as a chip on a dish's print, takes its colours from custom properties the print sets.
+
+</DocsSection>
+
+<DocsSection id="contrast" number={3} title="Contrast" lead="Every pair the tests hold to: 4.5:1 for text, 3:1 for a control's edge." wide visual={<ContrastPairs />}>
+
+A new colour comes with its pairs: `textPairings` or `nonTextPairings` in `tokens.ts` for the theme's, `printTextPairings` for a print's. The unit tests check every pair in both themes, and every Ingredient's colours against their washes.
+
+</DocsSection>
+
+<DocsSection id="type" number={4} title="Type" lead="Two typefaces, and the sizes, leading, weights and tracking they're set at." wide visual={<><Typefaces /><ScaleTokens group="type" /></>}>
+
+```css
+.eyebrow {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+```
+
+Sizes for text are fixed; a display heading's scales with the window, within limits. A size relative to the text around it (an icon beside a heading, say) is in `em`, the one unit written out.
+
+</DocsSection>
+
+<DocsSection id="spacing" number={5} title="Spacing" lead="One rhythm for every gap and padding." wide visual={<ScaleTokens group="spacing" />}>
+
+```css
+.stack {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+}
+```
+
+</DocsSection>
+
+<DocsSection id="shape" number={6} title="Corners and borders" lead="From a checkbox's corner to a pill's, and two weights of line." wide visual={<ScaleTokens group="shape" />}>
+
+```css
+.chip {
+  border: var(--border-control) solid var(--ink-muted);
+  border-radius: var(--radius-pill);
+}
+```
+
+A hairline decorates; a control's edge is the heavier line, in a colour that contrasts with the page.
+
+</DocsSection>
+
+<DocsSection id="depth" number={7} title="Depth" lead="Shadows, from a card raised a little to what floats, and the shades over a photo or behind a modal." wide visual={<ScaleTokens group="depth" />}>
+
+```css
+.print {
+  box-shadow: var(--shadow-print);
+}
+
+.print:hover {
+  box-shadow: var(--shadow-print-lifted);
+}
+```
+
+</DocsSection>
+
+<DocsSection id="motion" number={8} title="Motion" lead="Durations, easing, and how long a toast stays." wide visual={<ScaleTokens group="motion" />}>
+
+```css
+.print {
+  transition: transform var(--motion-slow) var(--ease-overshoot);
+}
+
+.place {
+  animation: deal var(--motion-slow) var(--ease-out) backwards;
+  animation-delay: calc(var(--i) * var(--motion-stagger));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .place {
+    animation: none;
+  }
+}
+```
+
+Every `--motion-*` duration becomes `0ms` under reduced motion, so a transition built from them needs nothing more. An animation with its own timing needs its own reduced-motion rule, as above. A toast's hold isn't motion: it stays the same, so the words stay long enough to read.
+
+</DocsSection>
+
+<DocsSection id="sizes" number={9} title="Sizes" lead="Widths a layout keeps to, and the sizes of particular things: targets, marks, banners, prints and the basket." wide visual={<ScaleTokens group="sizes" />}>
+
+```css
+main:has(.board) {
+  max-width: none;
+}
+
+.app:has(.board) {
+  max-width: var(--page-width-wide);
+}
+```
+
+A token here is named for what it sizes. A new size goes in with a comment saying what it's for; that comment is what this page shows.
+
+</DocsSection>
+
+<DocsSection id="in-code" number={10} title="In code" lead="How a stylesheet uses the tokens, and the checks that hold it to them.">
+
+- **Every value is a token.** A unit test fails on a raw colour, or a length in `px` or `rem`, anywhere in a stylesheet. Media and container queries are the exception, since they can't read custom properties; `em` is allowed, for sizes relative to the text.
+- **A part answers to its container.** Inside a component, use container queries (`@container`, `cqw`, `cqh`); keep media queries for the page's layout.
+- **Nothing can widen its column.** Grid columns are `minmax(0, 1fr)`, and a grid's children get `min-width: 0`. Something wider scrolls across inside its own box, with `overflow-x: auto`.
+- **A page's width is set from the page.** A page that needs more room says so with a `:has()` rule in `globals.css`, as `main:has(.suggestions-board)` does, rather than each component reaching out.
+- **What stays in view sits below what's already there.** A heading that sticks uses `top: 0`; what sticks under it uses `top: var(--sticky-top)`, which the layout sets.
+- **An animation leaves its end state free.** Use `animation-fill-mode: backwards`, so hover and focus can transition after it.
+- **Linen and buttons are classes, not components.** `linenClass()` puts linen under prints; `buttonClass(variant)` makes a link look like a button.
+
+```tsx
+<div className={linenClass()}>…</div>
+<CombinationLink href="/suggestions" className={buttonClass()}>See what to make</CombinationLink>
+```
+
+How a component is written is on Storybook's [Conventions](/storybook?path=/docs/conventions--docs) page.
+
+</DocsSection>
+
+</Docs>

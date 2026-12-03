@@ -1604,27 +1604,6 @@ main:has(.cuisine-table) {
   font-weight: var(--weight-bold);
 }
 
-/* Design specimen */
-
-.swatch {
-  width: var(--mark-sm-drawing);
-  height: var(--mark-sm-drawing);
-  border: var(--border-hairline) solid var(--ink-muted);
-  border-radius: 50%;
-}
-
-.specimen-tray {
-  max-width: var(--measure);
-}
-
-.specimen-basket {
-  display: grid;
-  gap: var(--space-3);
-  max-width: var(--sidebar-width);
-  padding: var(--space-4);
-  border-radius: var(--radius-lg);
-}
-
 /* Page frame: the skip links */
 
 /* Set on two lines, so it stays a quiet aside beside the switch. */
@@ -2069,7 +2048,7 @@ html:has(.case-study),
   }
 }
 
-/* Documentation pages (the style guide, the design system) */
+/* Documentation pages: the design system and its tokens */
 
 /* Their sections and pictures take the page's full width, on a wider page; their words keep the measure (see Docs). */
 main:has(.docs-page) {
@@ -2084,23 +2063,9 @@ main:has(.docs-page) {
   }
 }
 
-/* A design system specimen, filling the picture beside its words. */
-.specimen-stage {
-  display: grid;
-  gap: var(--space-4);
-  width: 100%;
-  min-width: 0;
-}
 
-.specimen-stage > :is(p, h1, h2, h3) {
-  margin: 0;
-}
-
-/* Style guide */
-
-
-
-.style-guide table {
+/* Their tables and code, set for reading. */
+.docs-page table {
   width: 100%;
   max-width: var(--page-width);
   margin-block: var(--space-4);
@@ -2108,15 +2073,24 @@ main:has(.docs-page) {
   font-size: var(--text-sm);
 }
 
-.style-guide :is(th, td) {
+.docs-page :is(th, td) {
   padding: var(--space-2) var(--space-3);
   border-bottom: var(--border-hairline) solid var(--line);
   text-align: start;
   vertical-align: top;
 }
 
-.style-guide thead th {
+.docs-page thead th {
   color: var(--ink-muted);
   font-weight: var(--weight-bold);
 }
 
+.docs-page pre {
+  margin: var(--space-3) 0;
+  padding: var(--space-3) var(--space-4);
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  background: var(--sunk);
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+}

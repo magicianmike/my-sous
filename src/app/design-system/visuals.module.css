@@ -84,146 +84,6 @@
   font-style: italic;
 }
 
-.specimenFaces {
-  display: flex;
-  justify-content: center;
-  gap: var(--space-6);
-  font-size: var(--text-display);
-  line-height: 1;
-}
-
-.faceDisplay {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: var(--weight-display);
-}
-
-.faceText {
-  font-family: var(--font-text);
-  font-weight: var(--weight-heavy);
-}
-
-.colours {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(7em, 100%), 1fr));
-  gap: var(--space-2);
-  width: 100%;
-}
-
-.swatch {
-  position: relative;
-  display: grid;
-  align-items: end;
-  min-height: 5.5em;
-  padding: var(--space-2);
-  overflow: hidden;
-  border: var(--border-hairline) solid var(--line);
-  border-radius: var(--radius-md);
-}
-
-.swatchWide {
-  grid-column: 1 / -1;
-  grid-template-columns: auto 1fr;
-  align-items: center;
-  gap: var(--space-4);
-  min-height: 7em;
-}
-
-.swatchLabel,
-.onPhotoText,
-.paperSample {
-  position: relative;
-  display: grid;
-  padding: var(--space-1) var(--space-2);
-  border-radius: var(--radius-sm);
-  background: var(--surface);
-  color: var(--ink);
-  font-size: var(--text-xs);
-  font-weight: var(--weight-bold);
-}
-
-.swatchLabel code,
-.onPhotoText code,
-.paperSample code {
-  font-weight: var(--weight-regular);
-  white-space: nowrap;
-}
-
-.paperSample {
-  padding: var(--space-3) var(--space-4) var(--space-5);
-  border-radius: 0;
-  background: var(--paper);
-  color: var(--paper-ink);
-  box-shadow: var(--shadow-print);
-  transform: rotate(-3deg);
-}
-
-.onPhoto > :first-child {
-  position: absolute;
-  inset: 0;
-}
-
-/* Words on a photo sit on its shade, as a banner's do. */
-.onPhoto::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--photo-shade);
-}
-
-.onPhotoText {
-  z-index: 1;
-}
-
-.onPhotoText {
-  background: none;
-  color: var(--on-photo);
-  font-size: var(--text-sm);
-  text-shadow: var(--shadow-small);
-}
-
-/* Two across even in a narrow column, so the gallery stays short enough to show whole; the heading takes a row. */
-.tiles {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-3);
-  width: 100%;
-}
-
-.tile {
-  display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
-  margin: 0;
-  overflow: hidden;
-  border-radius: var(--radius-md);
-  background: var(--surface);
-}
-
-.tile:first-child {
-  grid-column: 1 / -1;
-}
-
-.tileStage {
-  display: grid;
-  place-items: center;
-  min-height: 7em;
-  padding: var(--space-3);
-}
-
-.tile:first-child .tileStage > * {
-  width: 100%;
-}
-
-.tileDish {
-  max-width: 8em;
-}
-
-.tile figcaption {
-  padding: var(--space-2) var(--space-3);
-  border-top: var(--border-hairline) solid var(--line);
-  font-size: var(--text-xs);
-}
-
 .wireframe {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -400,4 +260,113 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+}
+
+.specimenColumn {
+  display: grid;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-display);
+}
+
+.specimenColumn span {
+  color: var(--ink-muted);
+  font-family: var(--font-text);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+}
+
+/* Surfaces, each by its use. */
+.surfaces {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  width: 100%;
+}
+
+/* The page, and what sits on it, a step up or down each. */
+.layers {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.layer {
+  display: grid;
+  align-items: end;
+  min-height: 4.5em;
+  padding: var(--space-2);
+  border: var(--border-hairline) solid var(--line);
+  border-radius: var(--radius-md);
+  color: var(--ink);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+}
+
+.layer:nth-child(3) {
+  box-shadow: var(--shadow-floating);
+}
+
+.linenSample {
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+}
+
+.surfacePrint {
+  width: 100%;
+  max-width: 8em;
+}
+
+.onPhoto {
+  position: relative;
+  display: grid;
+  align-items: end;
+  min-height: 9em;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.onPhoto > :first-child {
+  position: absolute;
+  inset: 0;
+}
+
+.onPhoto::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--photo-shade);
+}
+
+.onPhotoText {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-3);
+  color: var(--on-photo);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--weight-display);
+}
+
+.danger {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+
+.danger span {
+  display: grid;
+  place-items: center;
+  width: var(--target-dense);
+  height: var(--target-dense);
+  border: var(--border-control) solid var(--danger);
+  border-radius: 50%;
 }

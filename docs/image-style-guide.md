@@ -1,6 +1,6 @@
 # Image style guide
 
-How MySous's images look and how they're made, so they read as one set and stay honest (ADR 0005). Images add to the line drawings and never replace them. A drawing is still an Ingredient's mark at every small size. An image appears where there's room: an Ingredient's page, a dish's header, the banner atop What to make, and the prints in the basket and on its board. How they're set on screen is in the style guide (`src/app/style-guide/page.mdx`, at `/style-guide`).
+How MySous's images look and how they're made, so they read as one set and stay honest (ADR 0005). Images add to the line drawings and never replace them. A drawing is still an Ingredient's mark at every small size. An image appears where there's room: an Ingredient's page, a dish's header, the banner atop What to make, and the prints in the basket and on its board. How they're set on screen is in the design system (`src/app/design-system/page.mdx`, at `/design-system`).
 
 ## The look
 

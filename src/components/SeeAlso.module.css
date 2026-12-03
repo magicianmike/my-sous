@@ -1,0 +1,36 @@
+.seeAlso {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-5);
+}
+
+.heading {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.seeAlso ul {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A phone keeps full-size touch targets; a precise pointer sets the links closer. */
+.seeAlso a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+  font-weight: var(--weight-bold);
+}
+
+@media (pointer: fine) {
+  .seeAlso a {
+    min-height: var(--target-dense);
+  }
+}

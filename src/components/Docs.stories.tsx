@@ -5,11 +5,11 @@ import { Docs, DocsIntro, DocsSection } from "./Docs";
 const meta = {
   component: Docs,
   args: {
-    name: "Style guide",
+    name: "Design system",
     children: (
       <>
         <DocsIntro>
-          <h1>Style guide</h1>
+          <h1>Design system</h1>
           <p>How MySous looks and behaves, so every screen reads as one product.</p>
         </DocsIntro>
         <DocsSection id="idea" number={1} title="The idea" lead="Prints on linen, and photos where there's room." visual={<p>A picture of it</p>}>

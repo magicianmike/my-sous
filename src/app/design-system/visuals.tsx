@@ -4,33 +4,30 @@ import { useState } from "react";
 import { AddChip } from "@/components/AddChip";
 import { BasketIcon } from "@/components/BasketIcon";
 import { linenClass } from "@/components/BasketSpread";
-import { DishPolaroid } from "@/components/DishPolaroid";
 import { CardBack, FlipCard } from "@/components/FlipCard";
 import { IngredientPhoto, Photo, type IngredientPhotoLook } from "@/components/Photo";
 import { Polaroid } from "@/components/Polaroid";
-import { SectionHeading } from "@/components/SectionHeading";
 import { tiltOf } from "@/components/tilt";
 import type { Image } from "@/kitchen/kitchen";
-import { PanIcon } from "../combination-tray";
 import styles from "./visuals.module.css";
 
 /*
- * Each section of the style guide shown as it renders: real components with real Ingredients, from props alone.
- * Some can be used (a card turns over, prints deal again), since how a thing behaves is part of the guide.
+ * The design system's rules, shown as they render: real components with real Ingredients, from props alone. Each
+ * picture illustrates a rule; the components themselves, with every state, are in Storybook. Some can be used (a
+ * card turns over, prints deal again), since how a thing behaves is part of the rule.
  */
 
 /** What the pictures show: a few Ingredients, and a dish with its photo. */
 export type VisualData = { ingredients: IngredientPhotoLook[]; dish: { id: string; name: string; image?: Image } };
 
-export type VisualName = "idea" | "type" | "colour" | "components" | "layout" | "interaction" | "motion" | "images" | "ship";
+export type VisualName = "idea" | "type" | "surfaces" | "layout" | "interaction" | "motion" | "images" | "ship";
 
 /** One section's picture. */
 export function ClientVisual({ of, data }: { of: VisualName; data: VisualData }) {
   const [lemon, garlic, basil] = data.ingredients;
   if (of === "idea") return <Prints ingredients={[lemon, garlic, basil]} />;
   if (of === "type") return <TypeVisual />;
-  if (of === "colour") return <ColourVisual dish={data.dish} />;
-  if (of === "components") return <ComponentsVisual lemon={lemon} dish={data.dish} />;
+  if (of === "surfaces") return <SurfacesVisual dish={data.dish} lemon={lemon} />;
   if (of === "layout") return <LayoutVisual />;
   if (of === "interaction") return <InteractionVisual garlic={garlic} lemon={lemon} />;
   if (of === "motion") return <MotionVisual ingredients={[lemon, garlic, basil]} />;
@@ -74,99 +71,53 @@ function TypeVisual() {
         <span className={styles.specimenPrintName}>Pan sauce</span>
       </div>
       <div className={styles.specimenRow}>
+        <span className={styles.specimenLabel}>Column</span>
+        <span className={styles.specimenColumn}>
+          Ready now
+          <span>Your basket covers every part.</span>
+        </span>
+      </div>
+      <div className={styles.specimenRow}>
         <span className={styles.specimenLabel}>Body</span>
         <span>Lemon&rsquo;s sharpness cuts through garlic cooked in oil.</span>
       </div>
-      <div className={styles.specimenFaces} aria-hidden="true">
-        <span className={styles.faceDisplay}>Aa</span>
-        <span className={styles.faceText}>Aa</span>
-      </div>
     </div>
   );
 }
 
-const SWATCHES = [
+const SURFACES = [
   ["bg", "The page"],
   ["surface", "Cards"],
-  ["sunk", "Recessed"],
   ["floating", "Floats"],
-  ["ink", "Ink"],
-  ["danger", "Danger"],
+  ["sunk", "Recessed"],
 ] as const;
 
-function ColourVisual({ dish }: { dish: VisualData["dish"] }) {
+/** Each surface by its use: the page and what sits on it; linen under a print; words on a photo; danger. */
+function SurfacesVisual({ dish, lemon }: { dish: VisualData["dish"]; lemon: IngredientPhotoLook }) {
   return (
-    <div className={styles.colours}>
-      {SWATCHES.map(([token, label]) => (
-        <div key={token} className={styles.swatch} style={{ background: `var(--${token})` }}>
-          <span className={styles.swatchLabel}>
+    <div className={styles.surfaces}>
+      <div className={styles.layers}>
+        {SURFACES.map(([token, label], i) => (
+          <span key={token} className={styles.layer} style={{ background: `var(--${token})`, "--i": i } as React.CSSProperties}>
             {label}
-            <code>--{token}</code>
           </span>
-        </div>
-      ))}
-      <div className={`${styles.swatch} ${styles.swatchWide} ${linenClass()}`}>
-        <span className={styles.paperSample}>
-          Paper
-          <code>--paper</code>
-        </span>
-        <span className={styles.swatchLabel}>
-          Linen
-          <code>linenClass()</code>
-        </span>
+        ))}
       </div>
-      <div className={`${styles.swatch} ${styles.swatchWide} ${styles.onPhoto}`}>
+      <div className={`${styles.linenSample} ${linenClass()}`}>
+        <Polaroid tilt={-3} className={styles.surfacePrint}>
+          <span className={styles.printPhoto}>
+            <IngredientPhoto ingredient={lemon} />
+          </span>
+          <span className={styles.printName}>Paper on linen</span>
+        </Polaroid>
+      </div>
+      <div className={styles.onPhoto}>
         <Photo image={dish.image} width={800} />
-        <span className={styles.onPhotoText}>
-          On a photo
-          <code>--on-photo</code>
-        </span>
+        <span className={styles.onPhotoText}>Words on a photo</span>
       </div>
-    </div>
-  );
-}
-
-function ComponentsVisual({ lemon, dish }: { lemon: IngredientPhotoLook; dish: VisualData["dish"] }) {
-  const tile = (name: string, children: React.ReactNode) => (
-    <figure className={styles.tile}>
-      <div className={styles.tileStage}>{children}</div>
-      <figcaption>
-        <code>{name}</code>
-      </figcaption>
-    </figure>
-  );
-  return (
-    <div className={styles.tiles}>
-      {tile(
-        "SectionHeading",
-        <SectionHeading id={`tile-heading-${dish.id}`} eyebrow="À la carte" title="Suggestions" Icon={PanIcon} count={5} level={3} />,
-      )}
-      {tile(
-        "DishPolaroid",
-        <div className={styles.tileDish}>
-          <DishPolaroid
-            id={dish.id}
-            photo={<Photo image={dish.image} width={480} noted />}
-            renderName={(className) => (
-              <a href="#components" className={className}>
-                {dish.name}
-              </a>
-            )}
-          />
-        </div>,
-      )}
-      {tile("AddChip", <AddChip ingredient={lemon} onAdd={() => {}} />)}
-      {tile(
-        "Polaroid",
-        <div className={styles.tileDish}>
-          <Polaroid tilt={-3}>
-            <span className={styles.printPhoto}>
-              <IngredientPhoto ingredient={lemon} />
-            </span>
-            <span className={styles.printName}>{lemon.name}</span>
-          </Polaroid>
-        </div>,
-      )}
+      <p className={styles.danger}>
+        <span aria-hidden="true">×</span> Danger only takes something away
+      </p>
     </div>
   );
 }
@@ -174,9 +125,9 @@ function ComponentsVisual({ lemon, dish }: { lemon: IngredientPhotoLook; dish: V
 function LayoutVisual() {
   return (
     <div className={styles.wireframe} aria-hidden="true">
-      <div className={styles.wireBanner}>PhotoBanner</div>
-      <div className={styles.wireHead}>SectionHeading · stays in view</div>
-      <div className={styles.wireHead}>SectionHeading · stays in view</div>
+      <div className={styles.wireBanner}>Photo banner</div>
+      <div className={styles.wireHead}>Heading · stays in view</div>
+      <div className={styles.wireHead}>Heading · stays in view</div>
       <div className={styles.wireSide}>Sidebar · stays beside</div>
       <div className={styles.wireBoard}>
         <span>Ready now</span>
@@ -279,7 +230,7 @@ function ImagesVisual({ dish, lemon }: { dish: VisualData["dish"]; lemon: Ingred
   );
 }
 
-const CHECKS = ["Tokens, not raw values", "Stories, tested with axe", "Both themes, 320 to 1440", "On the design system page"];
+const CHECKS = ["Both themes", "Every width, no sideways scroll", "Reduced motion", "Big enough to tap", "AI photos say so"];
 
 function ShipVisual() {
   return (

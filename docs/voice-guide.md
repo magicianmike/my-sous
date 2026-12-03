@@ -1,6 +1,6 @@
 # Voice guide
 
-How MySous sounds, so every batch of content reads as one voice. The image style guide (`docs/image-style-guide.md`) does the same for pictures, and the style guide (`src/app/style-guide/page.mdx`, at `/style-guide`) for the screens. The build checks the rules it can; the rest is for whoever writes and reviews the content.
+How MySous sounds, so every batch of content reads as one voice. The image style guide (`docs/image-style-guide.md`) does the same for pictures, and the design system (`src/app/design-system/page.mdx`, at `/design-system`) for the screens. The build checks the rules it can; the rest is for whoever writes and reviews the content.
 
 ## Who's speaking
 

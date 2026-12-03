@@ -1,7 +1,7 @@
 import { getKitchen } from "../kitchen";
 import { ClientVisual, type VisualData, type VisualName } from "./visuals";
 
-/** A section of the guide shown as it renders: real components with real Ingredients, from props alone. */
+/** A rule of the design system, shown as it renders: real components with real Ingredients, from props alone. */
 export async function Visual({ of }: { of: VisualName }) {
   const kitchen = await getKitchen();
   const ingredients = ["lemon", "garlic", "basil"].flatMap((id) => {

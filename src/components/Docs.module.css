@@ -23,30 +23,18 @@
   }
 }
 
-.nav ol,
-.contents ol {
+.contents > nav {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.contents > nav ol {
   display: grid;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-/* The section being read is marked by the bar beside it, as the Case Study's chapter is. */
-.nav a {
-  display: flex;
-  align-items: center;
-  min-height: var(--target-dense);
-  padding-inline-start: var(--space-3);
-  border-inline-start: var(--border-control) solid var(--line);
-  color: var(--ink-muted);
-  font-weight: var(--weight-bold);
-  text-decoration: none;
-}
-
-.nav a[aria-current] {
-  border-color: var(--current);
-  color: var(--current);
-}
 
 .flow {
   display: grid;
@@ -76,11 +64,11 @@
   background: var(--sunk);
 }
 
-.contents ol {
+.contents > nav ol {
   grid-template-columns: repeat(auto-fill, minmax(min(14em, 100%), 1fr));
 }
 
-.contents a {
+.contents > nav a {
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -105,8 +93,10 @@
 }
 
 /* The picture, then the words; side by side on a wide screen, the words given more of the row. */
+/* One column, as wide as it's given, so a long line of code scrolls in its own box rather than widening it. */
 .section {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-width: 0;
   scroll-margin-top: var(--space-6);
@@ -126,11 +116,15 @@
   }
 }
 
-/* A wide picture takes the row, above its words. */
+/* A wide picture takes the row, under its words, so a section's title always comes first. */
 @media (min-width: 64rem) {
   .wide {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.wide .words {
+  order: -1;
 }
 
 /* The picture stays beside its words only where the window is wide enough to give it room and tall enough to show it whole, clear of the basket bar. */
@@ -160,6 +154,7 @@
 
 .words {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: var(--space-2);
   min-width: 0;

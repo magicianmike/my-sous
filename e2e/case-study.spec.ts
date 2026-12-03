@@ -298,18 +298,21 @@ test("the link to Storybook opens in a new tab and says so, since Storybook has 
   await expect(storybook.locator("svg.new-tab-icon")).toHaveAttribute("aria-hidden", "true");
 });
 
-test("the style guide, the design system and Storybook are linked under the title, while reading too", async ({ page }) => {
+test("See also, under the chapters, leads to the design system, its tokens, Storybook and the code", async ({ page }) => {
   await page.goto("/case-study");
-  const references = page.locator(".case-study-title").getByRole("navigation", { name: "Design references" });
-  await expect(references.getByRole("link")).toHaveText(["Style guide", "Design system", /^Storybook/]);
-  await expect(references.getByRole("link", { name: "Style guide" })).toHaveAttribute("href", "/style-guide");
-  await expect(references.getByRole("link", { name: "Design system" })).toHaveAttribute("href", "/design");
-  const storybook = references.getByRole("link", { name: "Storybook (opens in a new tab)" });
-  await expect(storybook).toHaveAttribute("href", "/storybook");
-  await expect(storybook).toHaveAttribute("target", "_blank");
-
-  await chapters(page).getByRole("link", { name: "Testing approach" }).click();
-  await expect(references).toBeInViewport();
+  const seeAlso = page.getByRole("navigation", { name: "See also" });
+  await expect(seeAlso.getByRole("link")).toHaveText(["Design system", "Design tokens", /^Storybook/, /^GitHub/]);
+  await expect(seeAlso.getByRole("link", { name: "Design system" })).toHaveAttribute("href", "/design-system");
+  await expect(seeAlso.getByRole("link", { name: "Design tokens" })).toHaveAttribute("href", "/design-tokens");
+  for (const [name, href] of [
+    ["Storybook (opens in a new tab)", "/storybook"],
+    ["GitHub (opens in a new tab)", "https://github.com/magicianmike/my-sous"],
+  ]) {
+    await expect(seeAlso.getByRole("link", { name })).toHaveAttribute("href", href);
+    await expect(seeAlso.getByRole("link", { name })).toHaveAttribute("target", "_blank");
+  }
+  // Nothing about the design sits in the title's band any more.
+  await expect(page.locator(".case-study-title").getByRole("link")).toHaveText([/^View the code on GitHub/]);
 });
 
 test("the site serves Storybook where the Case Study links to it", async ({ request }) => {

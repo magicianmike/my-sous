@@ -181,9 +181,6 @@ export const scales = {
   // A list of sections beside documentation or the Case Study's text, on a wide screen.
   "chapter-nav-width": "14rem",
 
-  // The bar beside the Case Study chapter being read.
-  "chapter-marker-width": "0.3125rem",
-
   // The Case Study's top row, where Back to MySous and the theme switch sit in the window's corners.
   "case-study-top-row": "3.5rem",
 

@@ -1648,43 +1648,24 @@ main:has(.cuisine-table) {
   gap: var(--space-6);
 }
 
-.chapter-nav ol {
-  display: grid;
-  gap: var(--space-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
+/* See also: after the text on a phone, under the chapters on a wide screen. */
+.see-also-beside {
+  display: none;
 }
 
-/* A phone keeps full-size touch targets; wider screens set the chapters closer to their text. */
-.chapter-nav a {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: var(--target);
-  padding-inline-start: calc(var(--chapter-marker-width) + var(--space-3));
-  font-weight: var(--weight-bold);
+/* At the end of the page, with room to scroll clear of Back to top, fixed in the window's corner. */
+.see-also-after {
+  padding-bottom: calc(var(--target) + var(--space-6));
 }
 
-/* The chapter being read has a bar at its edge, which grows in: marked by shape, never by colour alone. */
-.chapter-nav a::before {
-  content: "";
-  position: absolute;
-  inset-block: 0;
-  inset-inline-start: 0;
-  width: var(--chapter-marker-width);
-  border-radius: var(--radius-pill);
-  background: var(--current);
-  transform: scaleY(0);
-  transition: transform var(--motion-base) var(--ease-out);
-}
+@media (min-width: 56rem) {
+  .see-also-beside {
+    display: block;
+  }
 
-.chapter-nav a[aria-current="location"] {
-  color: var(--current);
-}
-
-.chapter-nav a[aria-current="location"]::before {
-  transform: scaleY(1);
+  .see-also-after {
+    display: none;
+  }
 }
 
 .case-study-content {
@@ -1717,39 +1698,6 @@ main:has(.cuisine-table) {
   width: 1em;
   height: 1em;
   margin-inline-start: 0;
-}
-
-/* Under the title, a quiet row of links to where the design is set down. */
-.design-references {
-  flex-basis: 100%;
-}
-
-.case-study-content .design-references li {
-  display: flex;
-  margin: 0;
-  list-style: none;
-}
-
-.case-study-content .design-references li::before {
-  content: none;
-}
-
-.case-study-content .design-references ul {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: var(--space-5);
-  margin: calc(var(--space-2) * -1) 0 calc(var(--space-3) * -1);
-  padding: 0;
-  list-style: none;
-}
-
-.design-references a {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-  min-height: var(--target);
-  font-size: var(--text-sm);
-  font-weight: var(--weight-bold);
 }
 
 /* The Case Study keeps a top row for the corner links, which on a narrow screen sit on the title's band. */
@@ -1986,11 +1934,6 @@ body:has(.case-study) .site-header {
   .case-study-aside {
     position: sticky;
     top: var(--case-study-top-row);
-  }
-
-  .chapter-nav a {
-    min-height: auto;
-    padding-block: var(--space-1);
   }
 }
 

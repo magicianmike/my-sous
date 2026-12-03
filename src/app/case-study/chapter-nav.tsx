@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import { PageNav } from "@/components/PageNav";
 import { CHAPTERS, type ChapterId } from "./chapters";
 import { pageScroller, useOnScroll } from "./reading";
 
@@ -22,22 +23,19 @@ function chapterInView(): ChapterId {
   return current;
 }
 
-/** The Case Study's chapters, with the one being read marked as the current location. */
+/** The Case Study's chapters, with the one being read marked as the current location, as a docs page marks its sections. */
 export function ChapterNav() {
   const [current, setCurrent] = useState<ChapterId | null>(null);
   useOnScroll(useCallback(() => setCurrent(chapterInView()), []));
 
   return (
-    <nav id="chapters" className="chapter-nav" aria-label="Chapters" tabIndex={-1}>
-      <ol>
-        {CHAPTERS.map(({ id, title }) => (
-          <li key={id}>
-            <a href={`#${id}`} aria-current={id === current ? "location" : undefined}>
-              {title}
-            </a>
-          </li>
-        ))}
-      </ol>
-    </nav>
+    <PageNav
+      id="chapters"
+      tabIndex={-1}
+      label="Chapters"
+      heading="Chapters"
+      items={CHAPTERS.map(({ id, title }) => ({ href: `#${id}`, title }))}
+      current={current && `#${current}`}
+    />
   );
 }

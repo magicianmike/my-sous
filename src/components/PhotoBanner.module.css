@@ -72,21 +72,33 @@
   font-weight: var(--weight-bold);
 }
 
+/* A small pill, in a target big enough to tap. */
 .tag {
   position: absolute;
-  top: var(--space-3);
+  top: var(--space-1);
   right: var(--space-3);
   z-index: 1;
-  padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-pill);
-  background: var(--photo-tag);
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 var(--space-3);
   color: var(--on-photo);
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   text-decoration: none;
+}
+
+.tag::before {
+  content: "";
+  position: absolute;
+  inset: var(--space-2) 0;
+  z-index: -1;
+  border-radius: var(--radius-pill);
+  background: var(--photo-tag);
   backdrop-filter: blur(var(--scrim-blur));
 }
 
-.tag:hover {
+.tag:hover::before {
   background: var(--photo-tag-hover);
 }

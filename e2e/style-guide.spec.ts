@@ -15,7 +15,7 @@ const SECTIONS = [
 test("each section of the style guide has its number, its gist and a picture of it as it renders", async ({ page }) => {
   await page.goto("/style-guide");
   await expect(page.getByRole("heading", { level: 1, name: "Style guide" })).toBeVisible();
-  const sections = page.locator("[data-guide-section]");
+  const sections = page.locator("[data-docs-section]");
   await expect(sections.getByRole("heading", { level: 2 })).toHaveText(SECTIONS);
   for (const section of await sections.all()) {
     await expect(section.locator(":scope > :first-child > *").first()).toBeAttached();
@@ -56,7 +56,7 @@ test("a picture stays beside its rules only where the window can show it whole",
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/style-guide");
   expect(await stickiness()).toBe("sticky");
-  const fits = await page.locator("[data-guide-section] > :first-child").evaluateAll((pictures) => {
+  const fits = await page.locator("[data-docs-section] > :first-child").evaluateAll((pictures) => {
     const dock = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--tray-dock-height")) || 0;
     return pictures.every((el) => el.getBoundingClientRect().height <= innerHeight - dock);
   });

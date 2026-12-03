@@ -2069,20 +2069,22 @@ html:has(.case-study),
   }
 }
 
-/* Style guide */
+/* Documentation pages (the style guide, the design system) */
 
-/* Its sections and their pictures take the page's full width, on a wider page; its words keep the measure (see guide.module.css). */
-main:has(.style-guide) {
+/* Their sections and pictures take the page's full width, on a wider page; their words keep the measure (see Docs). */
+main:has(.docs-page) {
   max-width: none;
 }
 
 @media (min-width: 56rem) {
-  .shell:has(.style-guide),
-  .app:has(.style-guide),
-  body:has(.style-guide) .site-header {
+  .shell:has(.docs-page),
+  .app:has(.docs-page),
+  body:has(.docs-page) .site-header {
     max-width: var(--page-width-wide);
   }
 }
+
+/* Style guide */
 
 
 

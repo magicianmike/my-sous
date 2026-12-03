@@ -10,12 +10,16 @@ colour:
   washDark: "#2e2836"
   stroke: "#5b4675"
   strokeDark: "#d2c3e6"
-# A placeholder until the reviewed image arrives.
 image:
   file: garlic.png
-  alt: A placeholder, the drawing of a bulb of garlic on its pale lilac.
+  alt: Two heads of garlic and a few cloves, one peeled.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of two whole heads of garlic with papery skins and a few separated cloves, one clove peeled, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-11-16"
+    review:
+      date: "2026-11-16"
+      matches: true
 ---
 Raw garlic is sharp and pungent; cooking makes it sweet and mellow. How you cut it changes its strength: the more you chop or crush it, the more pungent it gets, so a whole clove is mildest and a paste is strongest.

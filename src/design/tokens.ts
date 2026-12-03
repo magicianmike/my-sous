@@ -153,7 +153,6 @@ const scales = {
   // The Ingredient page's two columns: the Ingredient and its Pairings.
   "page-width-wide": "78rem",
   "ingredient-column": "24rem",
-  "tray-width": "20rem",
   // The Case Study's chapter list, beside its text on wide screens.
   "chapter-nav-width": "14rem",
   // The bar beside the Case Study chapter being read.
@@ -172,8 +171,6 @@ const scales = {
   "dish-card-min": "18rem",
   // The Ingredients page's sidebar: the search and the kinds, beside the drawings.
   "ingredient-sidebar-width": "16rem",
-  // The open tray sheet's Close and See what to make share a row only when each is this wide.
-  "sheet-action-min": "12rem",
   // Borders: hairlines for decoration, a heavier line for controls.
   "border-hairline": "1px",
   "border-control": "2px",
@@ -189,12 +186,8 @@ const scales = {
   "shadow-floating": "0 10px 40px -8px rgb(0 0 0 / 0.35)",
   // Cast upward, by what's docked to the foot of the screen.
   "shadow-docked": "0 -8px 28px -4px rgb(0 0 0 / 0.4), 0 -1px 2px rgb(0 0 0 / 0.16)",
-  // A sheet leaves some of the page in view above it, so it reads as on top of the page.
-  "sheet-max-height": "85dvh",
   // The docked tray bar's height; the tray measures and sets it while the bar shows.
   "tray-dock-height": "0px",
-  // The open tray sheet's height, measured the same way, so its toast sits just above it.
-  "tray-sheet-height": "0px",
   // How long a toast stays before it fades; not motion, so reduced motion keeps it.
   "toast-hold": "5s",
   // Dims and blurs the page behind a modal sheet.

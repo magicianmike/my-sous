@@ -2,14 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { Button, buttonClass } from "@/components/Button";
+import { BasketIcon } from "@/components/BasketIcon";
+import { BasketSpread, linenClass, spreadActionClass } from "@/components/BasketSpread";
+import { buttonClass } from "@/components/Button";
+import { SectionHeading } from "@/components/SectionHeading";
 import { Toast } from "@/components/Toast";
 import { TrayBar } from "@/components/TrayBar";
-import { TrayView } from "@/components/TrayView";
 import { COMBINATION_LIMIT, type Ingredient } from "@/kitchen/kitchen";
+import { KitchenBasketTable, KitchenStarterBaskets } from "./basket";
 import { CombinationLink, useCombination, useKitchen, withSearchParams } from "./combination";
 import { useIsCaseStudy } from "./site-chrome";
-import { IngredientLink, IngredientMarkLink } from "./ingredient-link";
 
 /**
  * The tray, fed from the Combination in the URL: a bar docked at the foot of the screen, at every
@@ -37,13 +39,12 @@ export const CombinationTray = withSearchParams(function CombinationTray() {
 });
 
 /**
- * The bar and its sheet. The open sheet has its own live region, since a modal makes the page
- * behind it, and its live region, inert.
+ * The bar and its sheet: the basket on a screen of its own, as polaroids on linen. The open sheet has its own
+ * live region, since a modal makes the page behind it, and its live region, inert.
  */
 function TrayDock() {
   const { status, statusKey } = useKitchen();
-  // The page's toast would sit behind the modal sheet, so the sheet shows its own, just above it,
-  // for changes made since it opened.
+  // The page's toast would sit behind the modal sheet, so the sheet shows its own for changes made since it opened.
   const [openedAt, setOpenedAt] = useState(Infinity);
   const { combination, remove } = useCombination();
   const pathname = usePathname();
@@ -51,6 +52,7 @@ function TrayDock() {
   const sheet = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLButtonElement>(null);
   const dock = useRef<HTMLDivElement>(null);
+  const empty = combination.ingredients.length === 0;
 
   const close = () => sheet.current?.close();
   // Focus is in the sheet, or was until the sheet hid and the browser dropped it to the page.
@@ -59,21 +61,16 @@ function TrayDock() {
 
   // A link followed from the sheet leads to a new screen.
   useEffect(close, [pathname]);
-  // Toasts sit just above the docked bar, or the open sheet.
+  // Toasts, and the page's foot, sit clear of the docked bar.
   useEffect(() => {
     const root = document.documentElement;
-    const observer = new ResizeObserver((entries) => {
-      for (const { target, borderBoxSize } of entries) {
-        const property = target === sheet.current ? "--tray-sheet-height" : "--tray-dock-height";
-        root.style.setProperty(property, `${Math.ceil(borderBoxSize[0].blockSize)}px`);
-      }
-    });
+    const observer = new ResizeObserver(([entry]) =>
+      root.style.setProperty("--tray-dock-height", `${Math.ceil(entry.borderBoxSize[0].blockSize)}px`),
+    );
     observer.observe(dock.current!);
-    observer.observe(sheet.current!);
     return () => {
       observer.disconnect();
       root.style.removeProperty("--tray-dock-height");
-      root.style.removeProperty("--tray-sheet-height");
     };
   }, []);
   return (
@@ -88,13 +85,12 @@ function TrayDock() {
             sheet.current?.showModal();
             sheetHeading.current?.focus();
           }}
-          action={seeWhatToMake}
-          renderMark={(ingredient) => <IngredientMarkLink ingredient={ingredient} alone />}
+          action={seeWhatToMake()}
         />
       </div>
       <dialog
         ref={sheet}
-        className="tray-sheet"
+        className={`tray-sheet ${linenClass()}`}
         aria-labelledby={SHEET_HEADING}
         onClose={() => {
           // Back to the bar, unless closing moved focus on already, as following a link does.
@@ -102,29 +98,42 @@ function TrayDock() {
             opener.current?.focus();
           }
         }}
-        // A tap on the backdrop lands on the dialog itself, outside its content.
-        onClick={(event) => event.target === sheet.current && close()}
         onKeyDown={containTab}
       >
-        <TrayView
-          status={status}
-          ingredients={combination.ingredients}
-          titleId={SHEET_HEADING}
-          limit={COMBINATION_LIMIT}
-          unknown={combination.unknown}
-          overLimit={combination.overLimit}
-          titleRef={sheetHeading}
-          onRemove={(ingredient: Ingredient) => {
-            remove(ingredient);
-            sheetHeading.current?.focus();
-          }}
-          renderName={(ingredient) => <IngredientLink ingredient={ingredient} />}
-          renderMark={(ingredient) => <IngredientMarkLink ingredient={ingredient} />}
-        />
-        <div className="tray-sheet-actions">
-          <Button onClick={close}>Close</Button>
-          {combination.ingredients.length > 0 && seeWhatToMake}
-        </div>
+        <BasketSpread
+          heading={
+            <SectionHeading
+              id={SHEET_HEADING}
+              eyebrow="Mise en place"
+              title="Your basket"
+              Icon={BasketIcon}
+              count={combination.ingredients.length}
+              limit={COMBINATION_LIMIT}
+              size="spread"
+              titleRef={sheetHeading}
+            />
+          }
+          action={!empty && seeWhatToMake(`${buttonClass()} ${spreadActionClass()}`)}
+        >
+          {empty ? (
+            <KitchenStarterBaskets />
+          ) : (
+            <KitchenBasketTable
+              fit="screen"
+              onRemove={(ingredient: Ingredient) => {
+                remove(ingredient);
+                sheetHeading.current?.focus();
+              }}
+            />
+          )}
+        </BasketSpread>
+        <button type="button" className="tray-sheet-close" onClick={close}>
+          <CloseIcon />
+          <span className="visually-hidden">Close</span>
+        </button>
+        <p role="status" className="visually-hidden">
+          {status && statusKey > openedAt ? status : ""}
+        </p>
         {status && statusKey > openedAt && (
           <div className="toast-spot toast-spot-sheet">
             <Toast key={statusKey} message={status} />
@@ -132,6 +141,14 @@ function TrayDock() {
         )}
       </dialog>
     </div>
+  );
+}
+
+function CloseIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
   );
 }
 
@@ -162,18 +179,18 @@ function containTab(event: React.KeyboardEvent<HTMLElement>) {
   }
 }
 
-const seeWhatToMake = (
-  <CombinationLink href="/suggestions" className={buttonClass()}>
+const seeWhatToMake = (className = buttonClass()) => (
+  <CombinationLink href="/suggestions" className={className}>
     <PanIcon />
     See what to make
   </CombinationLink>
 );
 
 /** A pan with a wisp of steam: something to cook. The words beside it carry the meaning. */
-function PanIcon() {
+export function PanIcon({ className = "button-icon" }: { className?: string }) {
   return (
     <svg
-      className="button-icon"
+      className={className}
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"

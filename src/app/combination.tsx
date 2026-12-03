@@ -103,6 +103,12 @@ export function useCombination() {
       navigateTo(next);
       announce(changed(ingredient, "removed from", next.length));
     },
+    /** Puts these in the basket in place of what's there, as a starter basket does. */
+    fill(ingredients: Ingredient[]) {
+      const next = kitchen.combination(ingredients.map(({ id }) => id)).ingredients;
+      navigateTo(next);
+      announce(`${next.map(({ name }) => name).join(", ")} in your basket, ${next.length} of ${COMBINATION_LIMIT}.`);
+    },
   };
 }
 

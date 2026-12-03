@@ -1,0 +1,123 @@
+"use client";
+
+import { useState } from "react";
+import { BasketTable } from "@/components/BasketTable";
+import { cardActionClass, CardBack } from "@/components/FlipCard";
+import { IngredientPicker } from "@/components/IngredientPicker";
+import { StarterBaskets } from "@/components/StarterBaskets";
+import { INGREDIENT_CATEGORY_HEADINGS } from "@/kitchen/categories";
+import { COMBINATION_LIMIT, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
+import { CombinationLink, useCombination, useKitchen } from "./combination";
+import { IngredientLink } from "./ingredient-link";
+import { notInMySous } from "./ingredient-search";
+
+/** Ready-made baskets an empty one can start from, by Ingredient id. */
+export const STARTER_BASKETS = [
+  ["chicken-thigh", "garlic", "lemon"],
+  ["ginger", "soy-sauce", "scallion", "garlic"],
+  ["tomato", "basil", "garlic", "chile"],
+  ["lamb", "mint", "yogurt", "cumin"],
+];
+
+/** The Ingredients with the most Pairings, most first: where an empty basket might start. */
+export function mostPaired(kitchen: Kitchen, count: number): Ingredient[] {
+  return kitchen
+    .ingredients()
+    .map((ingredient) => ({ ingredient, pairings: kitchen.pairingsFor(ingredient.id).length }))
+    .sort((a, b) => b.pairings - a.pairings)
+    .slice(0, count)
+    .map(({ ingredient }) => ingredient);
+}
+
+/**
+ * The basket, from the URL, as polaroids on a table: each turns over to say more, and the place for one more
+ * turns over to add one, so the Cook never leaves the basket to fill it.
+ */
+export function KitchenBasketTable({ fit, onRemove }: { fit: "screen" | "column"; onRemove: (ingredient: Ingredient) => void }) {
+  const { combination, add } = useCombination();
+  const [turned, setTurned] = useState<string | null>(null);
+  return (
+    <BasketTable
+      ingredients={combination.ingredients}
+      limit={COMBINATION_LIMIT}
+      fit={fit}
+      turned={turned}
+      onTurn={setTurned}
+      onRemove={onRemove}
+      renderBack={(ingredient) => (
+        <CardBack
+          label={INGREDIENT_CATEGORY_HEADINGS[ingredient.category]}
+          title={ingredient.name}
+          onTurnBack={() => setTurned(null)}
+          action={
+            <IngredientLink ingredient={ingredient} className={cardActionClass()}>
+              Open page →
+            </IngredientLink>
+          }
+        >
+          <p>{ingredient.tip}</p>
+          {ingredient.culturalContext && <p>{ingredient.culturalContext}</p>}
+        </CardBack>
+      )}
+      renderAdd={() => (
+        <AddPicker
+          basket={combination.ingredients}
+          onAdd={(ingredient) => {
+            add(ingredient);
+            setTurned(null);
+          }}
+          onCancel={() => setTurned(null)}
+        />
+      )}
+    />
+  );
+}
+
+/** What pairs with the basket, or, once something's typed, what matches; with nothing in, what pairs most. */
+function AddPicker({ basket, onAdd, onCancel }: { basket: Ingredient[]; onAdd: (ingredient: Ingredient) => void; onCancel: () => void }) {
+  const { kitchen } = useKitchen();
+  const [query, setQuery] = useState("");
+  const inBasket = new Set(basket.map(({ id }) => id));
+  const typed = query.trim();
+  const choices = (
+    typed ? kitchen.search(typed) : basket.length === 0 ? mostPaired(kitchen, 8) : kitchen.couldAdd(basket).map(({ ingredient }) => ingredient)
+  )
+    .filter(({ id }) => !inBasket.has(id))
+    .slice(0, 8);
+  return (
+    <IngredientPicker
+      query={query}
+      onQuery={setQuery}
+      choices={choices}
+      label={typed ? "Matches" : basket.length > 0 ? "Pairs well" : "Pairs with the most"}
+      none={typed ? notInMySous(typed) : "Type to find one."}
+      onPick={onAdd}
+      onCancel={onCancel}
+      renderBrowse={(className) => (
+        <CombinationLink href="/ingredients" className={className}>
+          Browse all →
+        </CombinationLink>
+      )}
+    />
+  );
+}
+
+/** An empty basket's starters, each filling the basket in one tap, which stays open. */
+export function KitchenStarterBaskets() {
+  const { kitchen } = useKitchen();
+  const { fill } = useCombination();
+  const baskets = STARTER_BASKETS.map((ids) => kitchen.combination(ids).ingredients)
+    .filter((ingredients) => ingredients.length > 0)
+    .map((ingredients) => ({ ingredients, dishes: kitchen.suggest(ingredients).length }));
+  return (
+    <StarterBaskets
+      baskets={baskets}
+      onPick={fill}
+      renderBrowse={(className) => (
+        <CombinationLink href="/ingredients" className={className}>
+          Or start from scratch: browse every Ingredient →
+        </CombinationLink>
+      )}
+    />
+  );
+}

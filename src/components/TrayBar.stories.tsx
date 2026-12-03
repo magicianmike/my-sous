@@ -3,46 +3,46 @@ import { expect, fn } from "storybook/test";
 import { COMBINATION_LIMIT } from "@/kitchen/kitchen";
 import { garlic, lemon } from "../../.storybook/fixtures";
 import { buttonClass } from "./Button";
-import type { IngredientLook } from "./IngredientMark";
+import type { IngredientPhotoLook } from "./Photo";
 import { TrayBar } from "./TrayBar";
 
 const meta = {
-  component: TrayBar<IngredientLook>,
+  component: TrayBar<IngredientPhotoLook>,
   args: {
     ingredients: [lemon, garlic],
     limit: COMBINATION_LIMIT,
     onOpen: fn(),
     action: (
-      <a href="#suggestions" className={buttonClass("primary")}>
+      <a href="#suggestions" className={buttonClass()}>
         See what to make
       </a>
     ),
   },
-} satisfies Meta<typeof TrayBar<IngredientLook>>;
+} satisfies Meta<typeof TrayBar<IngredientPhotoLook>>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-/** Its name starts with the words on screen, for voice control, then names what's in it. */
+/** A hand of its Ingredients, fanned. Its name starts with the words on screen, for voice control, then names what's in it. */
 export const Glance: Story = {
   play: async ({ canvas, canvasElement, userEvent, args }) => {
     const opener = canvas.getByRole("button", { name: `Your basket 2 of ${COMBINATION_LIMIT}: Lemon, Garlic` });
     await expect(opener).toHaveAttribute("aria-haspopup", "dialog");
-    // Two drawings, and an empty circle for each place still free.
-    await expect(canvasElement.querySelectorAll(".ingredient-mark")).toHaveLength(2);
-    await expect(canvasElement.querySelectorAll("[class*=free]")).toHaveLength(COMBINATION_LIMIT - 2);
+    await expect(canvasElement.querySelectorAll("[class*=card]")).toHaveLength(2);
+    await expect(canvas.getByRole("link", { name: "See what to make" })).toBeVisible();
 
     await userEvent.click(opener);
     await expect(args.onOpen).toHaveBeenCalledOnce();
   },
 };
 
-/** Nothing to glance at yet: no drawings, no empty circles, no action. */
+/** Empty, it's an invitation: either part opens the tray, where starter baskets wait. */
 export const Empty: Story = {
   args: { ingredients: [] },
-  play: async ({ canvas, canvasElement }) => {
-    await expect(canvas.getByRole("button", { name: `Your basket 0 of ${COMBINATION_LIMIT}` })).toBeVisible();
-    await expect(canvasElement.querySelectorAll("[class*=free]")).toHaveLength(0);
+  play: async ({ canvas, userEvent, args }) => {
+    await expect(canvas.getByRole("button", { name: /^Your basket is empty/ })).toBeVisible();
     await expect(canvas.queryByRole("link", { name: "See what to make" })).toBeNull();
+    await userEvent.click(canvas.getByRole("button", { name: "Start a basket" }));
+    await expect(args.onOpen).toHaveBeenCalledOnce();
   },
 };

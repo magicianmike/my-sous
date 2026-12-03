@@ -258,9 +258,9 @@ body:has(.case-study) .site-theme {
   pointer-events: auto;
 }
 
-/* With the sheet open, its own toast sits just above the sheet, in the dimmed space. */
+/* With the sheet open, its own toast sits at the foot of the screen, over the sheet. */
 .toast-spot-sheet {
-  bottom: calc(var(--tray-sheet-height) + var(--space-3));
+  bottom: var(--space-3);
 }
 
 /* The page's toast keeps its timing behind the sheet, so closing doesn't replay an old message. */
@@ -268,21 +268,33 @@ html:has(.tray-sheet:modal) .toast-spot:not(.toast-spot-sheet) {
   visibility: hidden;
 }
 
+/* The open basket: a screen of its own, unfolding from the bar at the foot of the screen. */
 .tray-sheet {
   width: 100%;
   max-width: none;
-  max-height: var(--sheet-max-height);
-  margin: auto 0 0;
-  padding: 0 0 var(--space-4);
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
   border: 0;
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-  background: var(--surface);
   color: var(--ink);
-  box-shadow: var(--shadow-floating);
+  clip-path: inset(0 round 0);
+  transition:
+    clip-path var(--motion-slow) var(--ease-out),
+    overlay var(--motion-slow) allow-discrete,
+    display var(--motion-slow) allow-discrete;
 }
 
-.tray-sheet[open] {
-  animation: sheet-in var(--motion-slow) var(--ease-out);
+.tray-sheet:not([open]) {
+  display: none;
+  clip-path: inset(100% 20% 0 20% round var(--radius-lg));
+}
+
+@starting-style {
+  .tray-sheet[open] {
+    clip-path: inset(100% 20% 0 20% round var(--radius-lg));
+  }
 }
 
 .tray-sheet::backdrop {
@@ -290,33 +302,34 @@ html:has(.tray-sheet:modal) .toast-spot:not(.toast-spot-sheet) {
   backdrop-filter: blur(var(--scrim-blur));
 }
 
-.tray-sheet > aside {
+/* Fixed in the corner, clear of the heading. */
+.tray-sheet-close {
+  position: fixed;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: var(--target);
+  height: var(--target);
   border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  color: var(--ink-muted);
+  cursor: pointer;
+  backdrop-filter: blur(var(--scrim-blur));
+  transition:
+    background var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
 }
 
-/*
- * Close, then See what to make, on one row where both fit at their least width. Where they don't, See what
- * to make wraps above Close, nearer the basket it acts on.
- */
-.tray-sheet-actions {
-  display: flex;
-  flex-wrap: wrap-reverse;
-  gap: var(--space-2);
-  padding-inline: var(--space-4);
-}
-
-.tray-sheet-actions > * {
-  flex: 1 1 var(--sheet-action-min);
+.tray-sheet-close:hover {
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  color: var(--ink);
 }
 
 html:has(.tray-sheet:modal) .page {
   overflow: hidden;
-}
-
-@keyframes sheet-in {
-  from {
-    transform: translateY(100%);
-  }
 }
 
 @media (min-width: 56rem) {
@@ -340,11 +353,6 @@ html:has(.tray-sheet:modal) .page {
     justify-content: center;
     grid-template-columns: minmax(0, var(--measure));
     padding-inline: var(--space-4);
-  }
-
-  .tray-sheet {
-    max-width: var(--measure);
-    margin-inline: auto;
   }
 }
 
@@ -1593,7 +1601,15 @@ main:has(.cuisine-table) {
 }
 
 .specimen-tray {
-  max-width: var(--tray-width);
+  max-width: var(--measure);
+}
+
+.specimen-basket {
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--sidebar-width);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
 }
 
 /* Page frame: the skip links */

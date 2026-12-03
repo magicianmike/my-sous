@@ -123,12 +123,12 @@ test.describe("motion", () => {
 
 test("the specimen renders components from props alone, without the URL", async ({ page }) => {
   await open(page, "/design");
-  const tray = page.getByRole("main").getByRole("complementary", { name: /Your basket/ });
-  await expect(tray).toContainText("2 of 6");
+  const tray = page.getByRole("main").getByRole("region", { name: /Your basket/ });
+  await expect(tray.getByLabel("2 of 6", { exact: true })).toBeVisible();
   const remove = tray.getByRole("button", { name: /^Remove / }).first();
   const name = (await remove.innerText()).trim().replace(/^Remove /, "");
   await remove.click();
-  await expect(tray).toContainText("1 of 6");
+  await expect(tray.getByLabel("1 of 6", { exact: true })).toBeVisible();
   await expect(tray.getByRole("button", { name: `Remove ${name}` })).toHaveCount(0);
   await expect(page).toHaveURL(/\/design$/);
 });

@@ -10,8 +10,8 @@ function animation(locator: Locator) {
 
 /** Where the Combination's Ingredients show at a glance: the bar's drawings. */
 function trayItems(page: Page) {
-  // Each drawing's wrapper, which carries the animation; empty slots have no drawing.
-  return page.locator(".tray-bar [class*=marks] > :has(svg)");
+  // Each card's slot in the bar's hand, which carries the animation.
+  return page.locator(".tray-bar [class*=hand] > *");
 }
 
 for (const reduced of [false, true]) {

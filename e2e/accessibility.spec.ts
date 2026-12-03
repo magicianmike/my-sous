@@ -64,7 +64,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expect(page.getByRole("listbox")).toBeVisible();
       await expectNoViolations(page);
       await search.fill("mango");
-      await expect(page.getByText("browse every ingredient")).toBeVisible();
+      await expect(page.getByText("browse every ingredient", { exact: true })).toBeVisible();
       await expectNoViolations(page);
 
       await page.goto("/ingredients/lemon");

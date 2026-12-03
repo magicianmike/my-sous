@@ -1,23 +1,31 @@
 "use client";
 
 import { useState } from "react";
+import { AddChip } from "@/components/AddChip";
 import { AddToBasketButton } from "@/components/AddToBasketButton";
+import { BasketIcon } from "@/components/BasketIcon";
+import { linenClass } from "@/components/BasketSpread";
+import { BasketTable } from "@/components/BasketTable";
 import { Button, buttonClass } from "@/components/Button";
 import { Chip } from "@/components/Chip";
 import { Combobox } from "@/components/Combobox";
 import { Disclosure } from "@/components/Disclosure";
+import { DishPolaroid } from "@/components/DishPolaroid";
 import { EmptyMark } from "@/components/EmptyMark";
+import { cardActionClass, CardBack } from "@/components/FlipCard";
 import { IngredientMark, type IngredientLook } from "@/components/IngredientMark";
 import { ListRow } from "@/components/ListRow";
 import { MarkGroup } from "@/components/MarkGroup";
 import { Panel } from "@/components/Panel";
+import { Photo } from "@/components/Photo";
 import { Readiness } from "@/components/Readiness";
+import { ReadinessBoard } from "@/components/ReadinessBoard";
+import { SectionHeading } from "@/components/SectionHeading";
 import { SegmentedControl } from "@/components/SegmentedControl";
 import { MoonIcon, SunIcon } from "@/components/ThemeIcons";
 import { Tooltip } from "@/components/Tooltip";
 import { Toast } from "@/components/Toast";
 import { TrayBar } from "@/components/TrayBar";
-import { TrayView } from "@/components/TrayView";
 import { palettes } from "@/design/tokens";
 import { COMBINATION_LIMIT } from "@/kitchen/kitchen";
 
@@ -28,6 +36,7 @@ export function Specimen({ ingredients }: { ingredients: SpecimenIngredient[] })
   // Only shown here; choosing a theme for the page is the header's job.
   const [look, setLook] = useState<"light" | "dark">("light");
   const [tray, setTray] = useState(ingredients.slice(0, 2));
+  const [turned, setTurned] = useState<string | null>(null);
   const [status, setStatus] = useState("");
   const [chosen, setChosen] = useState("");
   const [segment, setSegment] = useState("all");
@@ -139,31 +148,88 @@ export function Specimen({ ingredients }: { ingredients: SpecimenIngredient[] })
       </Panel>
 
       <h2>Basket (Combination tray)</h2>
-      <div className="specimen-tray">
-        <TrayView
-          ingredients={tray}
-          titleId="specimen-tray-heading"
+      <p className="muted">Polaroids on linen: each turns over to say more, and the place for one more turns over to add one.</p>
+      <section className={`specimen-basket ${linenClass()}`} aria-labelledby="specimen-basket-heading">
+        <SectionHeading
+          id="specimen-basket-heading"
+          eyebrow="Mise en place"
+          title="Your basket"
+          Icon={BasketIcon}
+          count={tray.length}
           limit={COMBINATION_LIMIT}
-          status={status}
+        />
+        <BasketTable
+          ingredients={tray}
+          limit={COMBINATION_LIMIT}
+          fit="column"
+          turned={turned}
+          onTurn={setTurned}
           onRemove={(removed) => {
             setTray(tray.filter(({ id }) => id !== removed.id));
             setStatus(`${removed.name} removed from your basket, ${tray.length - 1} of ${COMBINATION_LIMIT}.`);
           }}
-          renderName={({ id, name }) => <a href={`/ingredients/${id}`}>{name}</a>}
-          action={seeWhatToMake}
+          renderBack={({ id, name }) => (
+            <CardBack
+              label="Ingredient"
+              title={name}
+              onTurnBack={() => setTurned(null)}
+              action={
+                <a href={`/ingredients/${id}`} className={cardActionClass()}>
+                  Open page →
+                </a>
+              }
+            >
+              <p>The back of a card says more about its Ingredient.</p>
+            </CardBack>
+          )}
+          renderAdd={() => (
+            <CardBack label="Room for one more" onTurnBack={() => setTurned(null)}>
+              <p>The container puts a way to add an Ingredient here.</p>
+            </CardBack>
+          )}
         />
-      </div>
+        <p role="status" className="visually-hidden">
+          {status}
+        </p>
+      </section>
 
       <h2>Tray bar</h2>
-      <p className="muted">The tray docks as this bar at the foot of the screen and opens as a sheet.</p>
+      <p className="muted">The tray docks as this bar at the foot of the screen and opens as a screen of its own.</p>
       <div className="specimen-tray">
         <TrayBar
           ingredients={tray}
           limit={COMBINATION_LIMIT}
-          onOpen={() => setStatus("The bar opens the tray as a sheet.")}
+          onOpen={() => setStatus("The bar opens the tray.")}
           action={seeWhatToMake}
         />
       </div>
+      <p className="muted">Empty, it invites the Cook to start one.</p>
+      <div className="specimen-tray">
+        <TrayBar ingredients={[]} limit={COMBINATION_LIMIT} onOpen={() => setStatus("The bar opens the tray.")} />
+      </div>
+
+      <h2>Board</h2>
+      <p className="muted">Dishes as polaroids, in columns by how close each is; each chip adds what a dish needs.</p>
+      <ReadinessBoard
+        columns={[
+          { id: "specimen-ready", title: "Ready now", hint: "Your basket covers every part.", items: ["Pan sauce"] },
+          { id: "specimen-one", title: "One away", hint: "Add one Ingredient.", items: ["Gremolata"] },
+        ]}
+        itemKey={(name) => name}
+        renderItem={(name) => (
+          <DishPolaroid
+            id={name}
+            photo={<Photo width={480} />}
+            renderName={(className) => (
+              <a href="#specimen-board" className={className}>
+                {name}
+              </a>
+            )}
+          >
+            {name === "Gremolata" && <AddChip ingredient={lemon} onAdd={() => setStatus("Lemon added to your basket.")} />}
+          </DishPolaroid>
+        )}
+      />
 
       <h2>Toast</h2>
       <p className="muted">Shows each Combination change for a few seconds, then fades.</p>

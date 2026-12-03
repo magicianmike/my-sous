@@ -192,7 +192,7 @@ export const scales = {
   "sticky-heads": "5.5rem",
 
   // The least a card in a grid takes before the grid drops a column: Case Study screenshots, Ingredient tiles,
-  // Home's browse cards, the Dishes page's cards.
+  // Home's browse cards, and the Dishes page's prints on their table.
   "shot-min-width": "18rem",
   "tile-min": "11rem",
   "door-min": "16rem",

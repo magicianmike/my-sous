@@ -23,8 +23,9 @@ const rawSvg: Plugin = {
 };
 
 const config: StorybookConfig = {
-  stories: ["../src/**/*.stories.tsx"],
-  addons: ["@storybook/addon-vitest", "@storybook/addon-a11y"],
+  // Every component's stories, and the Conventions page: how a component is written here.
+  stories: ["../src/components/**/*.mdx", "../src/**/*.stories.tsx"],
+  addons: ["@storybook/addon-docs", "@storybook/addon-vitest", "@storybook/addon-a11y"],
   framework: "@storybook/nextjs-vite",
   viteFinal: (config, { configType }) => ({
     ...config,

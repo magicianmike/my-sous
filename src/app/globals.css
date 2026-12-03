@@ -1740,6 +1740,39 @@ main:has(.cuisine-table) {
   margin-inline-start: 0;
 }
 
+/* Under the title, a quiet row of links to where the design is set down. */
+.design-references {
+  flex-basis: 100%;
+}
+
+.case-study-content .design-references li {
+  display: flex;
+  margin: 0;
+  list-style: none;
+}
+
+.case-study-content .design-references li::before {
+  content: none;
+}
+
+.case-study-content .design-references ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-5);
+  margin: calc(var(--space-2) * -1) 0 calc(var(--space-3) * -1);
+  padding: 0;
+  list-style: none;
+}
+
+.design-references a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+
 /* The Case Study keeps a top row for the corner links, which on a narrow screen sit on the title's band. */
 body:has(.case-study) .site-header {
   min-height: var(--case-study-top-row);

@@ -298,6 +298,29 @@ test("the link to Storybook opens in a new tab and says so, since Storybook has 
   await expect(storybook.locator("svg.new-tab-icon")).toHaveAttribute("aria-hidden", "true");
 });
 
+test("the style guide, the design system and Storybook are linked under the title, while reading too", async ({ page }) => {
+  await page.goto("/case-study");
+  const references = page.locator(".case-study-title").getByRole("navigation", { name: "Design references" });
+  await expect(references.getByRole("link")).toHaveText(["Style guide", "Design system", /^Storybook/]);
+  await expect(references.getByRole("link", { name: "Style guide" })).toHaveAttribute("href", "/style-guide");
+  await expect(references.getByRole("link", { name: "Design system" })).toHaveAttribute("href", "/design");
+  const storybook = references.getByRole("link", { name: "Storybook (opens in a new tab)" });
+  await expect(storybook).toHaveAttribute("href", "/storybook");
+  await expect(storybook).toHaveAttribute("target", "_blank");
+
+  await chapters(page).getByRole("link", { name: "Testing approach" }).click();
+  await expect(references).toBeInViewport();
+});
+
+test("the site serves Storybook where the Case Study links to it", async ({ request }) => {
+  // The build makes it into public/storybook, so every deploy carries it.
+  for (const page of ["/storybook/index.html", "/storybook/iframe.html"]) {
+    const response = await request.get(page);
+    expect(response.status(), page).toBe(200);
+    expect(await response.text(), page).toContain('<base href="/storybook/" />');
+  }
+});
+
 test("a link to the code sits beside the title, on the first screen and while reading", async ({ page }) => {
   await page.goto("/case-study");
   const code = page.locator(".case-study-title").getByRole("link", { name: "View the code on GitHub (opens in a new tab)" });

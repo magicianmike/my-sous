@@ -8,6 +8,16 @@ import { NewTabIcon } from "@/components/NewTabIcon";
 const REPOSITORY = "https://github.com/magicianmike/my-sous";
 
 /**
+ * Where MySous's design is set down: the rules (the style guide), the components rendered live (the design
+ * system), and each component's states on its own (Storybook). Storybook has no way back, so it opens in a new tab.
+ */
+const DESIGN_REFERENCES = [
+  { label: "Style guide", href: "/style-guide", newTab: false },
+  { label: "Design system", href: "/design", newTab: false },
+  { label: "Storybook", href: "/storybook", newTab: true },
+];
+
+/**
  * The Case Study's title, which stays at the top while reading, with the way to the code beside it, so a
  * reader scanning for it finds it at once. It shares its height, so a chapter scrolled to lands below it.
  */
@@ -35,6 +45,23 @@ export function CaseStudyTitle() {
         <NewTabIcon />
         <span className="visually-hidden"> (opens in a new tab)</span>
       </a>
+      <nav className="design-references" aria-label="Design references">
+        <ul>
+          {DESIGN_REFERENCES.map(({ label, href, newTab }) => (
+            <li key={label}>
+              <a href={href} {...(newTab && { target: "_blank", rel: "noopener noreferrer" })}>
+                {label}
+                {newTab && (
+                  <>
+                    <NewTabIcon />
+                    <span className="visually-hidden"> (opens in a new tab)</span>
+                  </>
+                )}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
     </div>
   );
 }

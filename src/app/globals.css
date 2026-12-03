@@ -2084,6 +2084,18 @@ main:has(.docs-page) {
   }
 }
 
+/* A design system specimen, filling the picture beside its words. */
+.specimen-stage {
+  display: grid;
+  gap: var(--space-4);
+  width: 100%;
+  min-width: 0;
+}
+
+.specimen-stage > :is(p, h1, h2, h3) {
+  margin: 0;
+}
+
 /* Style guide */
 
 

@@ -33,7 +33,29 @@
   color: var(--ink);
 }
 
+/* Around a sparkle alone, the ground is a circle. */
+.onImage:has(.sparkle) {
+  display: grid;
+  padding: var(--space-1);
+}
+
 .note {
   font-size: var(--text-xs);
   font-weight: var(--weight-bold);
+}
+
+/* The sparkle sits on the text's line, at the size of a small icon. */
+.sparkle {
+  display: inline-grid;
+  place-items: center;
+}
+
+/* After a caption, on the text's line: its tooltip's anchor would otherwise sit it on the baseline, above. */
+.caption > :has(.sparkle) {
+  vertical-align: text-bottom;
+}
+
+.sparkle svg {
+  width: calc(var(--space-4) * 1.25);
+  height: calc(var(--space-4) * 1.25);
 }

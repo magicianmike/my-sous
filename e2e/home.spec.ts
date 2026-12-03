@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Locator } from "@playwright/test";
 
 test("Home teaches the basket in three steps, the search in the first, then offers three ways to browse", async ({
   page,
@@ -36,6 +36,18 @@ test("on a wide screen, Home's three steps sit side by side, and the browse head
   expect(heading.y + heading.height).toBeGreaterThan(section.y);
 });
 
+test("in Home's basket step, each drawing sits in the middle of its circle", async ({ page }) => {
+  await page.goto("/");
+  const marks = page.locator(".step-basket > .ingredient-mark");
+  await expect(marks).toHaveCount(3);
+  for (const mark of await marks.all()) {
+    const circle = (await mark.boundingBox())!;
+    const drawing = (await mark.locator("svg").boundingBox())!;
+    expect(Math.abs(drawing.x + drawing.width / 2 - (circle.x + circle.width / 2))).toBeLessThan(1);
+    expect(Math.abs(drawing.y + drawing.height / 2 - (circle.y + circle.height / 2))).toBeLessThan(1);
+  }
+});
+
 test("from Home, a Cook browses ingredients, fills the basket and sees what to make", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("link", { name: /^Ingredients.*Browse ingredients/ }).click();
@@ -44,6 +56,7 @@ test("from Home, a Cook browses ingredients, fills the basket and sees what to m
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
 
   await page.getByRole("button", { name: "Add Lemon to your basket" }).click();
+  await expect(page).toHaveURL(/with=lemon$/);
   await page.getByRole("button", { name: "Add Garlic to your basket" }).first().click();
   await page.getByRole("link", { name: "See what to make" }).first().click();
 
@@ -83,17 +96,18 @@ test("the top nav reaches Ingredients, Cuisines and Dishes on app screens, marks
 test("the header starts where the page's content does, with room before it", async ({ page }) => {
   for (const path of ["/", "/suggestions?with=garlic", "/ingredients/lemon?with=garlic", "/formulas/pan-sauce"]) {
     await page.goto(path);
-    // Measured only once each is on screen: a bounding box doesn't wait for the page as expect does.
-    const wordmarkLink = page.getByRole("link", { name: "MySous", exact: true });
-    const title = page.getByRole("main").getByRole("heading", { level: 1 });
-    await expect(wordmarkLink).toBeVisible();
-    await expect(title).toBeVisible();
-    const wordmark = (await wordmarkLink.boundingBox())!;
-    const heading = (await title.boundingBox())!;
-    const content = (await page.getByRole("main").boundingBox())!;
+    // Polled: a bounding box doesn't wait for the page as expect does, and is null while the page goes live.
+    const box = async (locator: Locator) => {
+      let found: Awaited<ReturnType<Locator["boundingBox"]>> = null;
+      await expect.poll(async () => (found = await locator.boundingBox())).not.toBeNull();
+      return found!;
+    };
+    const wordmark = await box(page.getByRole("link", { name: "MySous", exact: true }));
+    const heading = await box(page.getByRole("main").getByRole("heading", { level: 1 }));
+    const content = await box(page.getByRole("main"));
     // The ingredient page's first column holds its drawing; elsewhere the title leads the content.
     expect(Math.abs(wordmark.x - content.x)).toBeLessThan(2);
-    const header = (await page.locator(".site-header").boundingBox())!;
+    const header = await box(page.locator(".site-header"));
     const first = Math.min(heading.y, content.y);
     expect(first - (header.y + header.height)).toBeGreaterThanOrEqual(24);
   }

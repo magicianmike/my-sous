@@ -179,6 +179,10 @@ const chapters = (page: Page) => page.getByRole("navigation", { name: "Chapters"
 
 test("the title stays at the top while reading, without covering a chapter's heading", async ({ page }) => {
   await page.goto("/case-study");
+  // Once the page is live, the title has measured itself; before then a chapter lands below a guess.
+  await expect
+    .poll(() => page.evaluate(() => document.documentElement.style.getPropertyValue("--case-study-title-height")))
+    .not.toBe("");
   await chapters(page).getByRole("link", { name: "The module" }).click();
   const heading = page.getByRole("heading", { level: 2, name: "The module" });
   await expect(heading).toBeInViewport();

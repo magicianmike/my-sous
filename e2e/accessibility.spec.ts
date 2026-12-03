@@ -9,7 +9,7 @@ const screens: [string, (page: Page) => ReturnType<Page["getByRole"]>][] = [
   ["/", trayShown],
   ["/ingredients/lemon", (page) => page.getByRole("button", { name: "Add Lemon to your basket" })],
   [`/ingredients/lemon${combination}`, (page) => page.getByRole("button", { name: "Remove Garlic from your basket" })],
-  [`/suggestions${combination}`, (page) => page.getByRole("link", { name: "Pan sauce" })],
+  [`/suggestions${combination}`, (page) => page.getByRole("link", { name: "Pan sauce", exact: true })],
   [`/formulas/pan-sauce${combination}`, (page) => page.getByRole("heading", { name: "Method" })],
   ["/formulas/pan-sauce", (page) => page.getByRole("heading", { name: "Ingredients" })],
   ["/formulas/fried-rice", (page) => page.getByRole("heading", { name: "Ingredients" })],

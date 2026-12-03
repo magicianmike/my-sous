@@ -61,7 +61,7 @@ test("from Home, a Cook browses ingredients, fills the basket and sees what to m
   await page.getByRole("link", { name: "See what to make" }).first().click();
 
   await expect(page).toHaveURL(/\/suggestions\?with=lemon,garlic$/);
-  await expect(page.getByRole("list", { name: "Suggestions" }).getByRole("listitem").first()).toBeVisible();
+  await expect(page.getByRole("main").getByRole("article").first()).toBeVisible();
 });
 
 test("the Ingredients page lists every Ingredient by kind", async ({ page }) => {

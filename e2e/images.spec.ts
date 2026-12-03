@@ -128,28 +128,23 @@ test.describe("a dish's page", () => {
 
 test.describe("a Suggestion card", () => {
   const card = (page: Page, name: string) =>
-    page
-      .getByRole("list", { name: "Suggestions" })
-      .getByRole("listitem")
-      .filter({ has: page.getByRole("heading", { name }) });
+    page.getByRole("main").getByRole("article").filter({ has: page.getByRole("link", { name, exact: true }) });
 
-  test("shows its dish's image, hidden from screen readers since the heading names it, and lazily", async ({ page }) => {
+  test("shows its dish's image, hidden from screen readers since the name beside it says it, and lazily", async ({ page }) => {
     await page.goto("/suggestions?with=chicken-thigh,garlic");
     const panSauce = card(page, "Pan sauce");
-    const image = panSauce.locator("picture img");
+    const image = panSauce.locator("img").first();
 
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute("alt", "");
     await expect(image).toHaveAttribute("loading", "lazy");
-    await expect(panSauce.getByText("AI-generated image", { exact: true })).toBeVisible();
-    // The card's drawings stay.
-    await expect(panSauce.getByRole("link", { name: "Garlic" }).first()).toBeVisible();
+    await expect(panSauce.getByText("AI-generated image", { exact: true })).toBeAttached();
   });
 
   test("keeps its image's space before the file arrives", async ({ page }) => {
     const release = await holdImages(page);
     await page.goto("/suggestions?with=chicken-thigh,garlic", { waitUntil: "domcontentloaded" });
-    const image = card(page, "Pan sauce").locator("picture img");
+    const image = card(page, "Pan sauce").locator("img").first();
     await image.scrollIntoViewIfNeeded();
     const before = await image.boundingBox();
     const sheetPan = await card(page, "Sheet-pan roast").boundingBox();

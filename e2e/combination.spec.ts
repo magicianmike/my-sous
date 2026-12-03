@@ -26,8 +26,9 @@ function slot(page: Page, role: string) {
   return slotItem(page, role).locator(".slot-fill");
 }
 
-function suggestionList(page: Page) {
-  return page.getByRole("list", { name: "Suggestions" });
+/** What to make's dishes, column by column: Ready now, One away, A few away; each column best first. */
+function dishes(page: Page) {
+  return page.getByRole("main").getByRole("article");
 }
 
 /** Checks the Combination without moving focus: from the bar's name, or on What to make, its basket. */
@@ -40,14 +41,14 @@ async function expectCombination(page: Page, names: string[]) {
   }
   const shown = await tray(page);
   await expect(shown.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText(names.map((name) => new RegExp(`^${name}`)));
-  await expect(shown.getByRole("heading", { name: /^Your basket/ })).toContainText(`${names.length} of 6`);
+  await expect(shown.getByLabel(`${names.length} of 6`, { exact: true })).toBeVisible();
 }
 
-/** The names of the first few Suggestions, once they're drawn: the best-paired come first. */
+/** The names of the first few dishes, once they're drawn: the closest, and within each column the best-paired, first. */
 async function topSuggestions(page: Page, count: number) {
-  const headings = suggestionList(page).getByRole("heading");
-  await expect(headings.nth(count - 1)).toBeVisible();
-  return (await headings.allTextContents()).slice(0, count);
+  const names = dishes(page).getByRole("link");
+  await expect(names.nth(count - 1)).toBeVisible();
+  return (await names.allTextContents()).slice(0, count);
 }
 
 test("a Cook builds a Combination, sees Suggestions and opens a Formula", async ({
@@ -65,7 +66,7 @@ test("a Cook builds a Combination, sees Suggestions and opens a Formula", async 
   await expect(page.getByRole("heading", { level: 1, name: "What to make" })).toBeVisible();
   expect(await topSuggestions(page, 2)).toEqual(["Pan sauce", "Sheet-pan roast"]);
 
-  await page.getByRole("link", { name: "Pan sauce" }).click();
+  await page.getByRole("link", { name: "Pan sauce", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Pan sauce" })).toBeVisible();
   await expect(slot(page, "something to sear")).toHaveText("Chicken thigh");
   await expect(slot(page, "an aromatic")).toHaveText("Garlic");
@@ -90,26 +91,15 @@ test("a Cook builds a Combination, sees Suggestions and opens a Formula", async 
   await expectCombination(reopened, ["Chicken thigh", "Garlic"]);
 });
 
-test("Suggestions are ranked by how well their Ingredients pair, with a reason", async ({
-  page,
-}) => {
+test("Suggestions are ranked by how well their Ingredients pair", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic,tomato");
-
-  const suggestions = suggestionList(page).getByRole("listitem");
   // The best-paired come first; the rest follow.
   expect(await topSuggestions(page, 3)).toEqual(["Sheet-pan roast", "One-pot braise", "Fried rice"]);
-  await expect(suggestions.nth(0)).toContainText("Every Ingredient here pairs with every other.");
-  await expect(suggestions.nth(4)).toContainText("Chicken thigh and garlic pair well.");
 });
 
-test("a Combination where not everything pairs still gets the dishes it fits, each saying what doesn't pair", async ({
-  page,
-}) => {
+test("a Combination where not everything pairs still gets the dishes it fits", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,basil,ginger");
   expect(await topSuggestions(page, 3)).toEqual(["Pan sauce", "Sheet-pan roast", "Fried rice"]);
-  await expect(suggestionList(page).getByRole("listitem").first()).toContainText(
-    "Chicken thigh and ginger pair well, but basil doesn't pair with the rest.",
-  );
   await expect(page.getByRole("heading", { name: "Not everything pairs yet" })).toHaveCount(0);
 });
 
@@ -238,7 +228,7 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   await expectCombination(page, ["Chicken thigh", "Garlic"]);
   await tabTo(page, page.getByRole("link", { name: "See what to make" }));
   await page.keyboard.press("Enter");
-  await tabTo(page, page.getByRole("link", { name: "Pan sauce" }));
+  await tabTo(page, page.getByRole("link", { name: "Pan sauce", exact: true }));
   await page.keyboard.press("Enter");
   await expect(page.getByRole("heading", { level: 1, name: "Pan sauce" })).toBeVisible();
   await expect(slot(page, "an aromatic")).toHaveText("Garlic");
@@ -254,7 +244,7 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   await expect(slot(page, "an acid")).toHaveText("Lemon");
 });
 
-test("What to make shows the Combination under its heading, in place of the tray", async ({ page }) => {
+test("What to make shows the Combination beside the Suggestions, in place of the tray", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic,lemon");
   const shown = page.getByRole("main").getByRole("complementary", { name: /Your basket/ });
   await expect(shown.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText([/^Chicken thigh/, /^Garlic/, /^Lemon/]);
@@ -264,7 +254,7 @@ test("What to make shows the Combination under its heading, in place of the tray
   await shown.getByRole("button", { name: "Remove Lemon" }).click();
   await expect(page.getByRole("status")).toHaveText("Lemon removed from your basket, 2 of 6.");
   await expect(shown.getByRole("heading", { name: /Your basket/ })).toBeFocused();
-  await expect(suggestionList(page)).toBeVisible();
+  await expect(dishes(page).first()).toBeVisible();
 });
 
 test("a change shows as a toast, which fades after a few seconds", async ({ page }) => {
@@ -280,7 +270,10 @@ test("a change shows as a toast, which fades after a few seconds", async ({ page
 
 test("a Cook opens an Ingredient from the tray and keeps the Combination", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic");
-  await (await tray(page)).getByRole("link", { name: "Garlic" }).click();
+  // Its card turns over, and its back leads to its page.
+  const garlic = (await tray(page)).getByRole("listitem").filter({ hasText: /^Garlic/ });
+  await garlic.getByRole("button", { name: /^Garlic/ }).click();
+  await garlic.getByRole("link", { name: "Open page →" }).click();
 
   await expect(page.getByRole("heading", { level: 1, name: "Garlic" })).toBeVisible();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?with=chicken-thigh,garlic$/);

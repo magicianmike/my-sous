@@ -237,10 +237,23 @@ body:has(.case-study) .site-theme {
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* What to make shows the Combination under its heading, no wider than a line of text. */
-.suggestions-combination {
-  max-width: var(--measure);
-  margin-bottom: var(--space-4);
+/* What to make, with the basket beside the board, takes a wider screen's room. */
+main:has(.suggestions-board) {
+  max-width: none;
+}
+
+/* The basket's table beside the board, on linen, as the open tray shows it. */
+.suggestions-basket {
+  padding: var(--space-2) var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+}
+
+@media (min-width: 56rem) {
+  .shell:has(.suggestions-board),
+  .app:has(.suggestions-board),
+  body:has(.suggestions-board) .site-header {
+    max-width: var(--page-width-wide);
+  }
 }
 
 /* Toasts sit centred above the docked bar, or near the foot of the screen when there's none. */

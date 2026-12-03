@@ -151,10 +151,9 @@ test("every live dish card opens the same card in the app", async ({ page }) => 
     const promised = await embed.locator(":scope > :first-child").innerText();
     await embed.getByRole("link", { name: "Open this basket in MySous" }).click();
     await expect(page.getByRole("heading", { level: 1, name: "What to make" })).toBeVisible();
-    const inApp = page
-      .locator(".stack > li")
-      .filter({ has: page.getByRole("heading", { level: 3, name: dish, exact: true }) });
-    expect(await inApp.innerText()).toBe(promised);
+    // The app shows the dish on its board now, as a polaroid; the card above is how it looked then.
+    expect(promised).toContain(dish);
+    await expect(page.getByRole("main").getByRole("article").getByRole("link", { name: dish, exact: true })).toBeVisible();
   }
 });
 

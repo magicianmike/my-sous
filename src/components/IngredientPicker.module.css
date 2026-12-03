@@ -40,7 +40,8 @@
   background: var(--paper-sunk);
 }
 
-.thumb {
+/* Within the choice, so it outranks Photo's own fill, whichever stylesheet loads last. */
+.choice .thumb {
   flex: none;
   width: var(--space-5);
   height: var(--space-5);

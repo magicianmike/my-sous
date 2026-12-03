@@ -25,7 +25,8 @@
   background: var(--chip-hover, var(--sunk));
 }
 
-.photo {
+/* Within the chip, so it outranks Photo's own fill, whichever stylesheet loads last. */
+.chip .photo {
   width: var(--space-5);
   height: var(--space-5);
   border-radius: 50%;

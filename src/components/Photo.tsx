@@ -22,7 +22,9 @@ type Props = {
 
 /**
  * A photo that fills its box, for a print, a thumbnail or a banner. Decorative: the name it shows is always
- * beside it, so it has no alt text. A content image that stands alone is a ContentImage.
+ * beside it, so it has no alt text. A content image that stands alone is a ContentImage. To size it with
+ * `className`, qualify the selector by its container (`.chip .photo`), so it outranks this fill whatever order the
+ * stylesheets load in.
  */
 export function Photo({ image, width, fallback, priority = false, noted = false, className = "" }: Props) {
   if (!image) return <span className={`${styles.photo} ${styles.none} ${className}`}>{fallback}</span>;

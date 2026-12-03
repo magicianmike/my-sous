@@ -4,6 +4,7 @@ import { parse } from "yaml";
 import type { IngredientLook } from "@/components/IngredientMark";
 import type { Image } from "@/kitchen/kitchen";
 import panSauceMarkdown from "../content/recipes/pan-sauce.md?raw";
+import whiteWineVinegarMarkdown from "../content/ingredients/white-wine-vinegar.md?raw";
 import basilDrawing from "../content/ingredients/basil.svg?raw";
 import basilMarkdown from "../content/ingredients/basil.md?raw";
 import chickenThighDrawing from "../content/ingredients/chicken-thigh.svg?raw";
@@ -29,7 +30,7 @@ export const garlic = ingredient("garlic", garlicMarkdown, garlicDrawing);
 export const chickenThigh = ingredient("chicken-thigh", chickenThighMarkdown, chickenThighDrawing);
 export const basil = ingredient("basil", basilMarkdown, basilDrawing);
 
-/** A placeholder, rendered from the drawings until a reviewed image arrives. */
-export const garlicImage = image(garlicMarkdown, 1600, 1067);
+/** A placeholder, rendered from the drawings until a reviewed image arrives. The last Ingredient in the image loop, so it stays one longest. */
+export const whiteWineVinegarImage = image(whiteWineVinegarMarkdown, 1600, 1067);
 /** A reviewed, AI-generated image. */
 export const panSauceImage = image(panSauceMarkdown, 1536, 1024);

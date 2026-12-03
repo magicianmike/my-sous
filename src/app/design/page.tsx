@@ -12,6 +12,6 @@ export default async function DesignPage() {
   const kitchen = await getKitchen();
   const ingredients: SpecimenIngredient[] = kitchen
     .ingredients()
-    .map(({ id, name, colour, drawing }) => ({ id, name, colour, drawing }));
+    .map(({ id, name, colour, drawing, image }) => ({ id, name, colour, drawing, image }));
   return <Specimen ingredients={ingredients} />;
 }

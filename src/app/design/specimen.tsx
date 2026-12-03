@@ -12,24 +12,29 @@ import { Combobox } from "@/components/Combobox";
 import { Disclosure } from "@/components/Disclosure";
 import { DishPolaroid } from "@/components/DishPolaroid";
 import { EmptyMark } from "@/components/EmptyMark";
-import { cardActionClass, CardBack } from "@/components/FlipCard";
-import { IngredientMark, type IngredientLook } from "@/components/IngredientMark";
+import { cardActionClass, CardBack, FlipCard } from "@/components/FlipCard";
+import { IngredientMark } from "@/components/IngredientMark";
 import { ListRow } from "@/components/ListRow";
 import { MarkGroup } from "@/components/MarkGroup";
 import { Panel } from "@/components/Panel";
-import { Photo } from "@/components/Photo";
+import { IngredientPhoto, Photo, type IngredientPhotoLook } from "@/components/Photo";
+import { PhotoBanner } from "@/components/PhotoBanner";
+import { Polaroid } from "@/components/Polaroid";
 import { Readiness } from "@/components/Readiness";
 import { ReadinessBoard } from "@/components/ReadinessBoard";
 import { SectionHeading } from "@/components/SectionHeading";
+import { StarterBaskets } from "@/components/StarterBaskets";
 import { SegmentedControl } from "@/components/SegmentedControl";
 import { MoonIcon, SunIcon } from "@/components/ThemeIcons";
 import { Tooltip } from "@/components/Tooltip";
 import { Toast } from "@/components/Toast";
 import { TrayBar } from "@/components/TrayBar";
-import { palettes } from "@/design/tokens";
+import { tiltOf } from "@/components/tilt";
+import { palettes, prints } from "@/design/tokens";
 import { COMBINATION_LIMIT } from "@/kitchen/kitchen";
+import { PanIcon } from "../combination-tray";
 
-export type SpecimenIngredient = IngredientLook;
+export type SpecimenIngredient = IngredientPhotoLook;
 
 /** The design system's specimen. Components get fixture props here, never the URL or the Kitchen. */
 export function Specimen({ ingredients }: { ingredients: SpecimenIngredient[] }) {
@@ -37,6 +42,7 @@ export function Specimen({ ingredients }: { ingredients: SpecimenIngredient[] })
   const [look, setLook] = useState<"light" | "dark">("light");
   const [tray, setTray] = useState(ingredients.slice(0, 2));
   const [turned, setTurned] = useState<string | null>(null);
+  const [print, setPrint] = useState(false);
   const [status, setStatus] = useState("");
   const [chosen, setChosen] = useState("");
   const [segment, setSegment] = useState("all");
@@ -47,12 +53,28 @@ export function Specimen({ ingredients }: { ingredients: SpecimenIngredient[] })
       <h1>Design system</h1>
       <p className="muted">
         Every component below gets fixture props, so it renders the same here, in the app and in
-        the Case Study.
+        the Case Study. The <a href="/style-guide">style guide</a> says when to use each.
       </p>
 
       <h2>Colour</h2>
       <ul className="chips" aria-label="Colour tokens in the current theme">
         {Object.keys(palettes.light).map((token) => {
+          const name = token.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
+          return (
+            <li key={token}>
+              <Chip
+                leading={<span aria-hidden="true" className="swatch" style={{ background: `var(--${name})` }} />}
+              >
+                {name}
+              </Chip>
+            </li>
+          );
+        })}
+      </ul>
+
+      <p className="muted">Print colours, the same in both themes: a photo on a table doesn&rsquo;t change with the room.</p>
+      <ul className="chips" aria-label="Print colour tokens">
+        {Object.keys(prints).map((token) => {
           const name = token.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
           return (
             <li key={token}>
@@ -76,6 +98,91 @@ export function Specimen({ ingredients }: { ingredients: SpecimenIngredient[] })
       <p className="muted" style={{ fontSize: "var(--text-sm)" }}>
         Common in Southern Italian cooking.
       </p>
+
+      <h2>Section headings</h2>
+      <p className="muted">An eyebrow from a kitchen&rsquo;s or a menu&rsquo;s language, the title in italics with its sign, and a count.</p>
+      <div style={{ display: "grid", gap: "var(--space-6)" }}>
+        <SectionHeading
+          id="specimen-heading-section"
+          eyebrow="À la carte"
+          title="Suggestions"
+          Icon={PanIcon}
+          count={5}
+          countLabel="5 dishes"
+          level={3}
+        />
+        <SectionHeading
+          id="specimen-heading-spread"
+          eyebrow="Mise en place"
+          title="Your basket"
+          Icon={BasketIcon}
+          count={2}
+          limit={COMBINATION_LIMIT}
+          size="spread"
+          level={3}
+        />
+      </div>
+
+      <h2>Photo banner</h2>
+      <p className="muted">A page&rsquo;s top as a short strip of photo, its heading over it. In the app its title is the page&rsquo;s h1.</p>
+      <PhotoBanner
+        level={2}
+        photo={<Photo image={lemon.image} width={1600} noted />}
+        eyebrow="From 3 ingredients"
+        title="Lemon"
+        deck="A banner says what it pictures"
+        renderTag={(className) => (
+          <a href="#specimen-banner" className={className}>
+            Pictured: Lemon →
+          </a>
+        )}
+      />
+
+      <h2>Prints</h2>
+      <p className="muted">A polaroid, tilted and taped; it straightens under the pointer. One that turns over says more.</p>
+      <div className="actions" style={{ alignItems: "start", gap: "var(--space-6)", padding: "var(--space-5) 0" }}>
+        <Polaroid tilt={tiltOf("lemon")} style={{ width: "var(--starter-min)" }}>
+          <span style={{ display: "block", aspectRatio: "4 / 3" }}>
+            <IngredientPhoto ingredient={lemon} />
+          </span>
+          <span style={{ textAlign: "center", fontFamily: "var(--font-display)", fontStyle: "italic" }}>Lemon</span>
+        </Polaroid>
+        <Polaroid paper={false} tilt={tiltOf("garlic")} lifted={print} style={{ width: "var(--starter-min)", aspectRatio: "5 / 6" }}>
+          <FlipCard
+            turned={print}
+            onTurn={setPrint}
+            front={
+              <>
+                <IngredientPhoto ingredient={garlic} />
+                <span style={{ textAlign: "center", padding: "var(--space-2)", fontFamily: "var(--font-display)", fontStyle: "italic" }}>
+                  Garlic
+                </span>
+                <span className="visually-hidden">, turn over for more</span>
+              </>
+            }
+            back={
+              <CardBack label="Alliums" title="Garlic" onTurnBack={() => setPrint(false)}>
+                <p>A card&rsquo;s back says more, without leaving the screen.</p>
+              </CardBack>
+            }
+          />
+        </Polaroid>
+      </div>
+
+      <h2>Starter baskets</h2>
+      <p className="muted">An empty basket starts from one of these, one tap to fill it.</p>
+      <StarterBaskets
+        baskets={[
+          { ingredients: [lemon, garlic], dishes: 3 },
+          { ingredients: ingredients.slice(0, 3), dishes: 1 },
+        ]}
+        onPick={(picked) => setStatus(`${picked.map(({ name }) => name).join(", ")} in your basket.`)}
+        renderBrowse={(className) => (
+          <a href="#starter-baskets" className={className}>
+            Or start from scratch: browse every Ingredient →
+          </a>
+        )}
+      />
 
       <h2>Buttons</h2>
       <div className="actions">

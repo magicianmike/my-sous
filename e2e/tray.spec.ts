@@ -244,20 +244,31 @@ test.describe("when the screen changes size", () => {
   }
 });
 
-test("where the cards are too small to hold it, the place for one more opens its picker on a sheet below them", async ({ page }) => {
+test("where the cards are too small to hold it, the place for one more opens a popover of prints to pick from", async ({ page }) => {
   await page.goto("/formulas/sheet-pan-roast?with=chicken-thigh,garlic");
   const basket = page.getByRole("main").getByRole("region", { name: /Your basket/ });
   const place = basket.getByRole("button", { name: /Room for one more/ });
   await place.click();
   await expect(place).toHaveAttribute("aria-expanded", "true");
-  const sheet = page.locator(`#${await place.getAttribute("aria-controls")}`);
-  await expect(sheet.getByRole("searchbox", { name: "Find an ingredient" })).toBeFocused();
+  const popover = page.locator(`#${await place.getAttribute("aria-controls")}`);
+  const prints = popover.getByRole("list", { name: "Pairs well" }).getByRole("button");
+  await expect(prints.first()).toBeFocused();
+  // Hung just below the place, over the page rather than pushing it down.
+  const [at, hung] = [await place.boundingBox(), await popover.boundingBox()];
+  expect(hung!.y).toBeGreaterThan(at!.y + at!.height);
+  expect(hung!.y).toBeLessThan(at!.y + at!.height + 24);
 
-  await sheet.getByRole("button", { name: "Close" }).click();
-  await expect(sheet).toHaveCount(0);
+  await page.keyboard.press("Escape");
+  await expect(popover).toBeHidden();
+  await expect(place).toHaveAttribute("aria-expanded", "false");
   await expect(place).toBeFocused();
 
   await place.click();
-  await sheet.getByRole("button", { name: "Add Potato to your basket" }).click();
+  await popover.getByRole("button", { name: "Find an ingredient" }).click();
+  const search = popover.getByRole("searchbox", { name: "Find an ingredient" });
+  await expect(search).toBeFocused();
+  await search.fill("pota");
+  await popover.getByRole("button", { name: "Add Potato to your basket" }).click();
+  await expect(popover).toBeHidden();
   await expect(basket.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText([/^Chicken thigh/, /^Garlic/, /^Potato/]);
 });

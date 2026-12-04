@@ -91,16 +91,16 @@ test("when no dish fits a full basket, What to make says to remove an Ingredient
   await expect(page.getByText("Your basket is full, so remove an Ingredient before you add one.")).toBeVisible();
 });
 
-test("the basket's place for one more turns over to offer what pairs with it, one tap to add, and the dishes follow", async ({
+test("the basket's place for one more offers what pairs with it, one tap to add, and the dishes follow", async ({
   page,
 }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic");
   await expect(card(page, "Grain bowl")).toHaveCount(0);
   await basket(page).getByRole("button", { name: /Room for one more/ }).click();
   const pairsWell = basket(page).getByRole("list", { name: "Pairs well" });
-  // Each pairs with both; those that bring in the most dishes come first.
+  // Each pairs with both; those that bring in the most dishes come first, and focus starts there.
   await expect(pairsWell.getByRole("button").first()).toHaveText(/Potato/);
-  await expect(basket(page).getByRole("searchbox", { name: "Find an ingredient" })).toBeFocused();
+  await expect(pairsWell.getByRole("button").first()).toBeFocused();
 
   await pairsWell.getByRole("button", { name: "Add Yogurt to your basket" }).click();
   await expect(page).toHaveURL(/with=chicken-thigh,garlic,yogurt$/);
@@ -108,17 +108,22 @@ test("the basket's place for one more turns over to offer what pairs with it, on
   await expect(card(page, "Grain bowl")).toBeVisible();
 });
 
-test("the place for one more finds any Ingredient by name, and Escape turns it back", async ({ page }) => {
+test("the place for one more finds any Ingredient by name, and Escape steps back out", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic");
   const place = basket(page).getByRole("button", { name: /Room for one more/ });
   await place.click();
+  // The basket's column is too narrow for a card to hold the search, so it opens in a popover, behind its button.
+  await basket(page).getByRole("button", { name: "Find an ingredient" }).click();
   const search = basket(page).getByRole("searchbox", { name: "Find an ingredient" });
   await search.fill("lem");
   await expect(basket(page).getByRole("list", { name: "Matches" }).getByRole("button").first()).toHaveText(/Lemon/);
   await search.press("Escape");
   await expect(search).toHaveValue("");
   await search.press("Escape");
+  await expect(basket(page).getByRole("list", { name: "Pairs well" })).toBeVisible();
+  await page.keyboard.press("Escape");
   await expect(place).toHaveAttribute("aria-expanded", "false");
+  await expect(place).toBeFocused();
 });
 
 test("the basket offers what pairs with it when no dish fits too", async ({ page }) => {

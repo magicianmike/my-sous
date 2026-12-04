@@ -163,15 +163,41 @@
 }
 
 /*
- * The place for one more's back, below the cards when they're too small to hold it: across the table, and, in a
- * row that scrolls sideways, staying in view however far it's scrolled.
+ * The place for one more's back, where the cards are too small to hold it: a popover of the same paper, hung from
+ * the place, over the page, its arrow pointing at it (see useAddPopover, which places it).
  */
-.sheet {
-  position: sticky;
-  inset-inline-start: 0;
-  width: 100cqw;
-  margin-top: var(--space-4);
-  padding-inline: var(--space-3);
+.popover {
+  position: fixed;
+  inset: auto;
+  width: min(calc(100vw - var(--space-6)), calc(var(--space-8) * 5));
+  margin: 0;
+  padding: var(--space-3);
+  overflow: visible;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--paper);
+  color: var(--paper-ink);
+  box-shadow: var(--shadow-raised);
+}
+
+/* The arrow: a triangle of the same paper, on the side facing the place. */
+.popover::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--arrow) - var(--space-3));
+  width: var(--space-5);
+  height: var(--space-3);
+  background: var(--paper);
+}
+
+.popover[data-side="below"]::before {
+  bottom: calc(100% - var(--border-hairline));
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.popover[data-side="above"]::before {
+  top: calc(100% - var(--border-hairline));
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
 .free {

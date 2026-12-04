@@ -4,6 +4,7 @@ import { useState } from "react";
 import { BasketTable } from "@/components/BasketTable";
 import { cardActionClass, CardBack } from "@/components/FlipCard";
 import { IngredientPicker } from "@/components/IngredientPicker";
+import { IngredientPrintPicker } from "@/components/IngredientPrintPicker";
 import { StarterBaskets } from "@/components/StarterBaskets";
 import { INGREDIENT_CATEGORY_HEADINGS } from "@/kitchen/categories";
 import { COMBINATION_LIMIT, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
@@ -59,8 +60,9 @@ export function KitchenBasketTable({ fit, onRemove }: { fit: React.ComponentProp
           {ingredient.culturalContext && <p>{ingredient.culturalContext}</p>}
         </CardBack>
       )}
-      renderAdd={() => (
+      renderAdd={(layout) => (
         <AddPicker
+          layout={layout}
           basket={combination.ingredients}
           onAdd={(ingredient) => {
             add(ingredient);
@@ -74,7 +76,18 @@ export function KitchenBasketTable({ fit, onRemove }: { fit: React.ComponentProp
 }
 
 /** What pairs with the basket, or, once something's typed, what matches; with nothing in, what pairs most. */
-function AddPicker({ basket, onAdd, onCancel }: { basket: Ingredient[]; onAdd: (ingredient: Ingredient) => void; onCancel: () => void }) {
+function AddPicker({
+  layout,
+  basket,
+  onAdd,
+  onCancel,
+}: {
+  /** On the back of the place for one more, or, where that's too small, in a popover hung from it, as a grid of prints. */
+  layout: "card" | "popover";
+  basket: Ingredient[];
+  onAdd: (ingredient: Ingredient) => void;
+  onCancel: () => void;
+}) {
   const { kitchen } = useKitchen();
   const [query, setQuery] = useState("");
   const inBasket = new Set(basket.map(({ id }) => id));
@@ -84,20 +97,28 @@ function AddPicker({ basket, onAdd, onCancel }: { basket: Ingredient[]; onAdd: (
   )
     .filter(({ id }) => !inBasket.has(id))
     .slice(0, 8);
+  const label = typed ? "Matches" : basket.length > 0 ? "Pairs well" : "Pairs with the most";
+  const none = typed ? notInMySous(typed) : "Type to find one.";
+  const renderBrowse = (className: string) => (
+    <CombinationLink href="/ingredients" className={className}>
+      Browse all →
+    </CombinationLink>
+  );
+  if (layout === "popover") {
+    return (
+      <IngredientPrintPicker query={query} onQuery={setQuery} choices={choices} label={label} none={none} onPick={onAdd} renderBrowse={renderBrowse} />
+    );
+  }
   return (
     <IngredientPicker
       query={query}
       onQuery={setQuery}
       choices={choices}
-      label={typed ? "Matches" : basket.length > 0 ? "Pairs well" : "Pairs with the most"}
-      none={typed ? notInMySous(typed) : "Type to find one."}
+      label={label}
+      none={none}
       onPick={onAdd}
       onCancel={onCancel}
-      renderBrowse={(className) => (
-        <CombinationLink href="/ingredients" className={className}>
-          Browse all →
-        </CombinationLink>
-      )}
+      renderBrowse={renderBrowse}
     />
   );
 }

@@ -1410,12 +1410,13 @@ main:has(.cuisine-index) {
   font-style: normal;
 }
 
+/* Clear of the heading's rule, so the partners read as under it, not on it. */
 .cuisine-group ul {
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 4), 1fr));
   gap: var(--space-2) var(--space-5);
-  margin: 0;
+  margin: var(--space-4) 0 0;
   padding: 0;
   list-style: none;
 }

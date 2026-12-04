@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
 test("from Home, a Cook explores a Cuisine, opens an Ingredient and filters its Pairings to it", async ({
   page,
@@ -50,37 +50,51 @@ test("an Ingredient's Cuisines lead to their pages", async ({ page }) => {
   await expect(page).toHaveURL(/\/cuisines\/southern-italian$/);
 });
 
-test("the Cuisines index gives each Cuisine a row: where it is, its counts, and the drawings of what it leans on", async ({
-  page,
-}) => {
+/** A Cuisine's row in the index, found by its name's link. */
+const row = (page: Page, name: string) =>
+  page
+    .getByRole("list", { name: "Cuisines" })
+    .getByRole("listitem")
+    .filter({ has: page.getByRole("link", { name, exact: true }) });
+
+test("the Cuisines index gives each Cuisine a row: where it is, what it leans on, and its counts", async ({ page }) => {
   await page.setViewportSize({ width: 1024, height: 768 });
   await page.goto("/cuisines");
-  const table = page.getByRole("table", { name: "Cuisines" });
-  await expect(table.getByRole("columnheader")).toHaveText(["Cuisine", "Where", "Ingredients", "Pairings", "Leans on"]);
-  const sichuan = table.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Sichuan" }) });
-  await expect(sichuan.getByRole("cell")).toHaveText([/^The cooking of Sichuan province/, "19", /^\d+$/, ""]);
-  await expect(sichuan.getByRole("img")).toHaveAccessibleName(
-    "Sichuan pepper, Black vinegar, Doubanjiang, Chicken breast and Dried chile",
-  );
-  await expect(sichuan.locator(".ingredient-mark")).toHaveCount(5);
+  await expect(page.getByRole("list", { name: "Cuisines" }).getByRole("listitem")).toHaveCount(8);
+  const sichuan = row(page, "Sichuan");
+  await expect(sichuan).toContainText(/The cooking of Sichuan province/);
+  await expect(sichuan).toContainText("Leans on sichuan pepper, black vinegar and doubanjiang");
+  await expect(sichuan).toContainText("19 ingredients");
+  await expect(sichuan).toContainText(/\d+ pairings/);
+  // A fan of three prints, decorative: the row names what it leans on in words.
+  await expect(sichuan.locator(".cuisine-fan img, .cuisine-fan .ingredient-mark")).toHaveCount(3);
+  await expect(sichuan.locator(".cuisine-fan")).toHaveAttribute("aria-hidden", "true");
   await sichuan.getByRole("link", { name: "Sichuan" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Sichuan" })).toBeVisible();
 });
 
-test("a Cuisine with fewer than five Ingredients shows them all", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 768 });
+test("a Cuisine with one Pairing says so in the singular", async ({ page }) => {
   await page.goto("/cuisines");
-  const ligurian = page.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Ligurian" }) });
-  await expect(ligurian.locator(".ingredient-mark")).toHaveCount(3);
-  await expect(ligurian.getByRole("cell").nth(1)).toHaveText("3");
+  const ligurian = row(page, "Ligurian");
+  await expect(ligurian.locator(".cuisine-counts > *")).toHaveText(["3 ingredients", "1 pairing"]);
 });
 
-test("on a narrow screen, the Cuisines index keeps each name and its counts", async ({ page }) => {
+test("no two Cuisines in the index lead with the same photo", async ({ page }) => {
+  await page.goto("/cuisines");
+  // The lead print is the last in each fan, lying on top.
+  const leads = await page
+    .locator(".cuisine-fan > :last-child img")
+    .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).src));
+  expect(leads).toHaveLength(8);
+  expect(new Set(leads).size).toBe(8);
+});
+
+test("on a narrow screen, the Cuisines index keeps each name, where it is and its counts", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await page.goto("/cuisines");
-  const table = page.getByRole("table", { name: "Cuisines" });
-  await expect(table.getByRole("columnheader")).toHaveText(["Cuisine", "Ingredients", "Pairings"]);
-  const sichuan = table.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Sichuan" }) });
-  await expect(sichuan.getByRole("cell")).toHaveText(["19", /^\d+$/]);
-  await expect(sichuan.getByRole("img")).toBeHidden();
+  const sichuan = row(page, "Sichuan");
+  await expect(sichuan.getByRole("link", { name: "Sichuan" })).toBeVisible();
+  await expect(sichuan.getByText(/The cooking of Sichuan province/)).toBeVisible();
+  await expect(sichuan.getByText("ingredients")).toBeVisible();
+  await expect(sichuan.locator(".cuisine-number")).toBeHidden();
 });

@@ -12,8 +12,10 @@ type Props<T extends IngredientPhotoLook> = {
   onQuery: (query: string) => void;
   /** What to pick from: what pairs with the basket, or, once something's typed, what matches. */
   choices: T[];
-  /** What the choices are, as the heading and the list's name: "Pairs well", "Matches". */
+  /** What the choices are, as the label and the list's name: "Pairs well", "Matches". */
   label: string;
+  /** A label in the kitchen's own words to show in place of `label`, as "Crème de la crème" for what pairs best; the list keeps `label`. */
+  eyebrow?: string;
   /** Said when there are no choices, such as that nothing by that name is in MySous. */
   none: string;
   onPick: (ingredient: T) => void;
@@ -31,6 +33,7 @@ export function IngredientPrintPicker<T extends IngredientPhotoLook>({
   onQuery,
   choices,
   label,
+  eyebrow,
   none,
   onPick,
   renderBrowse,
@@ -77,7 +80,7 @@ export function IngredientPrintPicker<T extends IngredientPhotoLook>({
             }}
           />
         ) : (
-          <p className={styles.label}>{label}</p>
+          <p className={styles.label}>{eyebrow ?? label}</p>
         )}
         <button
           ref={toggle}

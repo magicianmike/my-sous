@@ -14,6 +14,7 @@ const meta = {
     onQuery: fn(),
     choices: all,
     label: "Pairs well",
+    eyebrow: "Crème de la crème",
     none: "Nothing by that name in MySous yet.",
     onPick: fn(),
     renderBrowse: (className) => (
@@ -64,6 +65,6 @@ export const Search: Story = {
     await userEvent.type(search, "gar{Enter}");
     await expect(args.onPick).toHaveBeenCalledWith(garlic);
     await userEvent.keyboard("{Escape}{Escape}");
-    await expect(canvas.getByText("Pairs well")).toBeVisible();
+    await expect(canvas.getByText("Crème de la crème")).toBeVisible();
   },
 };

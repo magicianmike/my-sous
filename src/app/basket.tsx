@@ -98,6 +98,8 @@ function AddPicker({
     .filter(({ id }) => !inBasket.has(id))
     .slice(0, 8);
   const label = typed ? "Matches" : basket.length > 0 ? "Pairs well" : "Pairs with the most";
+  // Said in French, as "Mise en place" and "À la carte" are, and in words an American kitchen knows: the best of what pairs.
+  const eyebrow = label === "Pairs well" ? "Crème de la crème" : undefined;
   const none = typed ? notInMySous(typed) : "Type to find one.";
   const renderBrowse = (className: string) => (
     <CombinationLink href="/ingredients" className={className}>
@@ -106,7 +108,7 @@ function AddPicker({
   );
   if (layout === "popover") {
     return (
-      <IngredientPrintPicker query={query} onQuery={setQuery} choices={choices} label={label} none={none} onPick={onAdd} renderBrowse={renderBrowse} />
+      <IngredientPrintPicker query={query} onQuery={setQuery} choices={choices} label={label} eyebrow={eyebrow} none={none} onPick={onAdd} renderBrowse={renderBrowse} />
     );
   }
   return (
@@ -115,6 +117,7 @@ function AddPicker({
       onQuery={setQuery}
       choices={choices}
       label={label}
+      eyebrow={eyebrow}
       none={none}
       onPick={onAdd}
       onCancel={onCancel}

@@ -21,14 +21,12 @@ No ticket. The author asked for five layouts of a dish's page (`/formulas/[id]`)
 - **What goes in reads as a cookbook's ingredient list.** Each part is one line: the drawing of what's in it, its name in italics, a dotted leader, its role, and where each Ingredient came from (Yours, Suggested, Added). A part with nothing in it reads "Choose one", or "None yet" if it's optional.
 - **A line opens below itself, one at a time.** It shows why each Ingredient is there, a chip to add a suggested one to the basket, the checklist of what could go in, and "Open Lemon →" last, as on a card's back. Undo stays under the line after the latest change, open or not.
 - **The line is the part's heading,** so focus returns to it after an undo or an add, as it did to the old card's heading. Its name follows what it shows: "Lemon, an acid, Suggested".
+- **What it still needs is one tap away.** Under readiness, as round 3's H4 had it, a dashed box reads "To make it, add", with a chip per Ingredient: what's suggested in a part the basket leaves wanting, or what pairs best in an empty one. A tap adds it to the basket, and focus goes to its part. The box goes once the basket makes the dish. The author asked for it after the first build, where adding took two taps: open the part's line, then its chip.
 - **The photo and name come first.** They don't change with the basket, so they're drawn before the address is read, and nothing above What goes in moves when the rest arrives.
 
 ## Found along the way
 
 - **The prototype lost its variant on every add.** Adding an Ingredient to the basket rewrote the address without `?variant=`, so the page jumped back to the first layout. That happened in every round until round 3 fixed it. It affected only the prototype.
 - **The test runner's hover is synthetic,** so a story can't see `:hover`. The still print's test is a Playwright test, which hovers with a real pointer. It goes red if the print loses `still`.
+- **The tests' wait for animations could hang.** It awaited each running animation's `finished`, but an animation restarted midway gets a new one, and the old one never settles. With four tests at once, the dish page's toasts sometimes restarted that way. The wait now looks again every quarter second.
 - **A line's name keeps its own words.** Hidden commas give a screen reader the pauses the layout gives the eye, and Chromium pads them with spaces ("Lemon , an acid"), which reads the same aloud. An `aria-label` with tidy commas broke axe's rule that a name contain the words shown.
-
-## Waiting for the author
-
-- One tap to act: on this page, a suggested Ingredient's add chip sits inside its line, so adding it takes two taps. Readiness above names what's missing but doesn't add it. Round 3's H4 did add it in one tap.

@@ -1533,6 +1533,35 @@ main:has(.cuisine-table) {
   font-size: var(--text-lg);
 }
 
+/* What the dish still needs, one tap each, in a dashed box: not in the basket yet. */
+.still-needed {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-control) dashed var(--line);
+  border-radius: var(--radius-md);
+}
+
+.still-needed p {
+  margin: 0;
+  font-weight: var(--weight-bold);
+}
+
+.still-needed ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.still-needed li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
 /* What goes in, as a cookbook's ingredient list. */
 .part-list {
   display: grid;

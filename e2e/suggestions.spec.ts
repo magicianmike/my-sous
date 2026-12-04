@@ -266,3 +266,26 @@ test("a suggested Ingredient on a dish can be added to the basket, and its part 
   await expect(acid.getByRole("heading", { name: "an acid" })).toBeFocused();
 });
 
+test("what a dish still needs is one tap away, under whether the basket makes it", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  const needed = page.getByRole("list", { name: "To make it, add" });
+  await expect(needed.getByRole("listitem")).toHaveText([/^\+Add Lemon to your basket\s*for an acid$/]);
+  await needed.getByRole("button", { name: "Add Lemon to your basket" }).click();
+
+  await expect(page).toHaveURL(/with=chicken-thigh,garlic,lemon$/);
+  await expect(page.locator(".formula-readiness")).toContainText("Ready with your basket.");
+  await expect(needed).toHaveCount(0);
+  await expect(slotItem(page, "an acid").getByRole("heading", { name: "an acid" })).toBeFocused();
+});
+
+test("an emptied part offers what pairs best back, one tap away", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  const aromatic = slotItem(page, "an aromatic");
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
+  await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
+  // Garlic still pairs best, so it's offered back.
+  await expect(page.getByRole("list", { name: "To make it, add" }).getByRole("listitem")).toHaveText([
+    /^\+Add Garlic to your basket\s*for an aromatic$/,
+    /^\+Add Lemon to your basket\s*for an acid$/,
+  ]);
+});

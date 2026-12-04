@@ -54,12 +54,24 @@ export function Photo({ image, width, fallback, priority = false, noted = false,
 export type IngredientPhotoLook = IngredientLook & { image?: Image };
 
 /** An Ingredient's photo, or its drawing until it has one. */
-export function IngredientPhoto({ ingredient, width = 480, className }: { ingredient: IngredientPhotoLook; width?: number; className?: string }) {
+export function IngredientPhoto({
+  ingredient,
+  width = 480,
+  noted = false,
+  className,
+}: {
+  ingredient: IngredientPhotoLook;
+  width?: number;
+  /** Says what the photo is, in its corner, as Photo's `noted` does: for a print, not a thumbnail. */
+  noted?: boolean;
+  className?: string;
+}) {
   return (
     <Photo
       image={ingredient.image}
       width={width}
       priority
+      noted={noted}
       className={className}
       fallback={<IngredientMark ingredient={ingredient} size="md" />}
     />

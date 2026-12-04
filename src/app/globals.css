@@ -650,226 +650,56 @@ main:has(.home) {
   border-color: var(--ink);
 }
 
-.ingredient-group h2 {
-  margin-top: var(--space-6);
-  /* A kind jumped to from the index lands with room above its heading. */
-  scroll-margin-top: var(--space-4);
-}
-
 /*
- * The Ingredients page: the search and an index of the kinds above the drawings on a phone, and in a
- * sidebar that stays in view beside them once there's room. The page takes its full width, out of the measure.
+ * The Ingredients page: a shelf for each kind, a row of prints on linen that scrolls sideways within the page.
+ * The page takes its full width, out of the measure, and widens as What to make's does.
  */
-main:has(.ingredient-finder) {
+main:has(.ingredient-shelves) {
   max-width: none;
 }
 
-.ingredient-finder {
+@media (min-width: 56rem) {
+  .shell:has(.ingredient-shelves),
+  .app:has(.ingredient-shelves),
+  body:has(.ingredient-shelves) .site-header {
+    max-width: var(--page-width-wide);
+  }
+}
+
+/* No wider than the page, however long a shelf: it scrolls, not the page. */
+.ingredient-shelves {
   display: grid;
-  /* No wider than the screen, however long the row of kinds, which scrolls within it. */
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-4);
+  gap: var(--space-7);
+  margin-top: var(--space-5);
 }
 
-/* On a phone, the kinds are one row of links that scrolls sideways, so the drawings start on the first screen. */
-.kind-index {
-  display: flex;
-  gap: var(--space-2);
+/* Closer to the shelves it narrows than they are to each other. */
+.ingredient-shelves-field {
+  max-width: calc(var(--space-8) * 6);
+  margin-bottom: calc(var(--space-5) * -1);
+}
+
+/* A print is paper in both themes, so its Add and Remove take paper's ink rather than the page's. */
+.shelf-add {
+  --ink: var(--paper-ink);
+  --ink-muted: var(--paper-ink-muted);
+  --sunk: var(--paper-sunk);
+  --danger: var(--paper-danger);
+}
+
+/* Room above the prints for their tape, and below for their shadow, as the basket's own row has. */
+.ingredient-shelf {
+  display: grid;
+  grid-auto-columns: calc(var(--space-8) * 2 + var(--space-4));
+  grid-auto-flow: column;
+  justify-content: start;
+  gap: var(--space-5);
   margin: var(--space-3) 0 0;
-  padding-bottom: var(--space-1);
+  padding: var(--space-5) var(--space-5) var(--space-4);
   overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.kind-index li {
-  flex: none;
-}
-
-.kind-index a {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: var(--target);
-  padding-inline: var(--space-3);
-  border-radius: var(--radius-pill);
-  background: var(--surface);
-  font-weight: var(--weight-bold);
-}
-
-.kind-count {
-  color: var(--ink-muted);
-  font-size: var(--text-sm);
-}
-
-@media (min-width: 48rem) {
-  .ingredient-finder {
-    grid-template-columns: var(--ingredient-sidebar-width) minmax(0, 1fr);
-    gap: var(--space-6);
-    align-items: start;
-  }
-
-  /*
-   * In view as the drawings scroll, no taller than the window above the basket bar. The search stays put and the
-   * kinds take the room that's left, scrolling on their own when there are more than fit.
-   */
-  .ingredient-sidebar {
-    position: sticky;
-    top: var(--space-4);
-    display: flex;
-    flex-direction: column;
-    max-height: calc(100dvh - var(--space-4) * 2 - var(--tray-dock-height));
-  }
-
-  .ingredient-sidebar nav {
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-
-  /* Beside the drawings, the kinds are a column, each count at the row's end. */
-  .kind-index {
-    position: relative;
-    display: block;
-    min-height: 0;
-    padding-bottom: 0;
-    overflow: hidden auto;
-    scrollbar-width: thin;
-  }
-
-  /* Faded at an edge where more kinds are hidden, so it's plain the list goes on. */
-  .kind-index[data-more-below] {
-    mask-image: linear-gradient(to bottom, black calc(100% - var(--space-7)), transparent);
-  }
-
-  .kind-index[data-more-above] {
-    mask-image: linear-gradient(to top, black calc(100% - var(--space-7)), transparent);
-  }
-
-  .kind-index[data-more-above][data-more-below] {
-    mask-image: linear-gradient(
-      to bottom,
-      transparent,
-      black var(--space-7),
-      black calc(100% - var(--space-7)),
-      transparent
-    );
-  }
-
-  .kind-index a {
-    display: flex;
-    justify-content: space-between;
-    padding-inline: var(--space-2);
-    border-radius: var(--radius-sm);
-    background: none;
-  }
-
-  .kind-index a:hover {
-    background: var(--sunk);
-  }
-
-  /* The kind being read, as the drawings scroll. */
-  .kind-index a[aria-current] {
-    background: var(--surface);
-  }
-
-  /* With a precise pointer, the rows need less height, so more kinds fit before the list scrolls. */
-  @media (pointer: fine) {
-    .kind-index a {
-      min-height: var(--target-dense);
-    }
-  }
-
-  /* The first kind's heading lines up with the top of the search. */
-  .ingredient-finder .ingredient-group:first-child h2 {
-    margin-top: 0;
-  }
-}
-
-/* Each Ingredient a tile, its drawing large over its name, and Add to the basket at its foot. */
-.ingredient-gallery {
-  display: grid;
-  /* At least two across, even on a phone. */
-  grid-template-columns: repeat(auto-fill, minmax(min(var(--tile-min), calc(50% - var(--space-3) / 2)), 1fr));
-  gap: var(--space-3);
-  margin: 0;
-}
-
-.ingredient-gallery li {
-  position: relative;
-  /* The foot of each tile, where the add button sits. */
-  --tile-foot: calc(var(--target) + var(--space-3) * 2);
-}
-
-/*
- * Every tile is one shape, its drawing and name at the foot, so they line up across a row. Above them is the
- * Ingredient's photo (see .tile-photo) or, until it has one, its own wash; either gives way to the tile's
- * ground, where the name and the add button sit, so they read whatever is behind them.
- */
-.ingredient-gallery a {
-  display: grid;
-  justify-items: center;
-  align-content: end;
-  gap: var(--space-2);
-  aspect-ratio: 1;
-  /* Room at the foot for the add button, which sits over the link rather than in it. */
-  padding: var(--space-4) var(--space-3) var(--tile-foot);
-  /* Every tile keeps the border's room, so nothing moves when one is added to the basket. */
-  border: var(--border-control) solid transparent;
   border-radius: var(--radius-lg);
-  /* The Ingredient's colour falls from the top and clears before the drawing, so its circle stands out. */
-  background:
-    linear-gradient(to bottom, var(--wash), transparent 55%) border-box,
-    var(--surface);
-  font-weight: var(--weight-bold);
-  text-align: center;
-}
-
-/* In the basket: a solid edge in ink. Its button says Remove, for those who don't see the edge. */
-.ingredient-gallery .in-basket a {
-  border-color: var(--ink);
-}
-
-/* It stops above the add button, so the photo shows near its own shape and the subject stays whole. */
-.ingredient-gallery .tile-photo {
-  position: absolute;
-  inset: 0 0 var(--tile-foot);
-}
-
-.tile-photo picture,
-.tile-photo img {
-  height: 100%;
-}
-
-.tile-photo img {
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-}
-
-/* The sparkle sits over the link, so the pointer can reach it for its tooltip. */
-.tile-photo figcaption {
-  z-index: 1;
-}
-
-/*
- * Over a photo, the Ingredient's own colour, translucent, falls from the top and clears to nothing; the
- * tile's ground rises behind the name, so it reads whatever the photo shows.
- */
-.ingredient-gallery .has-photo a {
-  position: relative;
-  background:
-    linear-gradient(
-        to top,
-        var(--surface) calc(var(--tile-foot) + var(--space-4)),
-        transparent calc(var(--tile-foot) + var(--space-7))
-      )
-      border-box,
-    linear-gradient(to bottom, color-mix(in srgb, var(--wash) 85%, transparent), transparent 70%) border-box;
-}
-
-.tile-add {
-  position: absolute;
-  bottom: var(--space-3);
-  left: 50%;
-  transform: translateX(-50%);
+  list-style: none;
 }
 
 /* Dishes */
@@ -2528,16 +2358,10 @@ body:has(.case-study) .site-header {
 
 /* Motion: only on first paint, or on the thing that changed. Durations are 0ms under reduced motion. */
 
-/*
- * The Case Study's chapter links glide to their chapter, and the Ingredients page's kinds to their kind, wherever
- * the page scrolls; the kinds list glides too, keeping the one being read in view. Under reduced motion they jump.
- */
+/* The Case Study's chapter links glide to their chapter, wherever the page scrolls. Under reduced motion they jump. */
 @media (prefers-reduced-motion: no-preference) {
   html:has(.case-study),
-  .page:has(.case-study),
-  html:has(.ingredient-finder),
-  .page:has(.ingredient-finder),
-  .kind-index {
+  .page:has(.case-study) {
     scroll-behavior: smooth;
   }
 }

@@ -13,7 +13,10 @@ type Props = {
   children?: React.ReactNode;
 };
 
-/** A dish as a polaroid, taped down askew: its photo, its name in italics, and what it still needs. */
+/**
+ * A dish as a polaroid, taped down askew: its photo, its name in italics, and what it still needs. An Ingredient,
+ * on the Ingredients page's shelves, takes the same print, with Add under its name.
+ */
 export function DishPolaroid({ id, photo, renderName, children }: Props) {
   return (
     <Polaroid as="article" tilt={tiltOf(id, 3)} className={styles.card}>

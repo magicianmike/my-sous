@@ -175,9 +175,6 @@ export const scales = {
   // A sidebar beside a page's main column, as the basket is beside What to make's board.
   "sidebar-width": "22rem",
 
-  // The Ingredients page's sidebar: the search and the kinds, beside the drawings.
-  "ingredient-sidebar-width": "16rem",
-
   // A list of sections beside documentation or the Case Study's text, on a wide screen.
   "chapter-nav-width": "14rem",
 
@@ -319,6 +316,8 @@ export const prints = {
   paperInkMuted: "#5a615a",
   /** Under the pointer, on paper. */
   paperSunk: "#efece4",
+  /** Taking something away, on paper, such as Remove on a print: the light theme's danger, since paper stays light. */
+  paperDanger: "#b3261e",
   /** A button set on a photo, frosted so the photo shows through. */
   paperGlass: "rgb(255 255 255 / 0.85)",
   /** The strip of tape that holds a print down. */
@@ -345,6 +344,8 @@ export const printTextPairings: [keyof typeof prints, keyof typeof prints][] = [
   ["paperInkMuted", "paper"],
   ["paperInk", "paperSunk"],
   ["paperInkMuted", "paperSunk"],
+  ["paperDanger", "paper"],
+  ["paperDanger", "paperSunk"],
 ];
 
 /** Motion durations; all become 0ms when the Cook asks for reduced motion. */

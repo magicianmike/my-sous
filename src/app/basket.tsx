@@ -97,7 +97,7 @@ function AddPicker({
   )
     .filter(({ id }) => !inBasket.has(id))
     .slice(0, 8);
-  const label = typed ? "Matches" : basket.length > 0 ? "Pairs well" : "Pairs with the most";
+  const label = typed ? "Matches" : basket.length > 0 ? "Pairs well with your basket" : "Pairs with the most";
   const none = typed ? notInMySous(typed) : "Type to find one.";
   const renderBrowse = (className: string) => (
     <CombinationLink href="/ingredients" className={className}>

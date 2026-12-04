@@ -97,7 +97,7 @@ test("the basket's place for one more offers what pairs with it, one tap to add,
   await page.goto("/suggestions?with=chicken-thigh,garlic");
   await expect(card(page, "Grain bowl")).toHaveCount(0);
   await basket(page).getByRole("button", { name: /Room for one more/ }).click();
-  const pairsWell = basket(page).getByRole("list", { name: "Pairs well" });
+  const pairsWell = basket(page).getByRole("list", { name: "Pairs well with your basket" });
   // Each pairs with both; those that bring in the most dishes come first, and focus starts there.
   await expect(pairsWell.getByRole("button").first()).toHaveText(/Potato/);
   await expect(pairsWell.getByRole("button").first()).toBeFocused();
@@ -120,7 +120,7 @@ test("the place for one more finds any Ingredient by name, and Escape steps back
   await search.press("Escape");
   await expect(search).toHaveValue("");
   await search.press("Escape");
-  await expect(basket(page).getByRole("list", { name: "Pairs well" })).toBeVisible();
+  await expect(basket(page).getByRole("list", { name: "Pairs well with your basket" })).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(place).toHaveAttribute("aria-expanded", "false");
   await expect(place).toBeFocused();
@@ -130,7 +130,7 @@ test("the basket offers what pairs with it when no dish fits too", async ({ page
   await page.goto("/suggestions?with=lamb,mint");
   await expect(page.getByRole("list", { name: "Closest dishes" })).toBeVisible();
   await basket(page).getByRole("button", { name: /Room for one more/ }).click();
-  await expect(basket(page).getByRole("list", { name: "Pairs well" }).getByRole("button").first()).toBeVisible();
+  await expect(basket(page).getByRole("list", { name: "Pairs well with your basket" }).getByRole("button").first()).toBeVisible();
 });
 
 test("a full basket has no place for one more", async ({ page }) => {

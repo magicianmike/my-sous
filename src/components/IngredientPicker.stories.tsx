@@ -13,7 +13,7 @@ const meta = {
     query: "",
     onQuery: fn(),
     choices: all,
-    label: "Pairs well",
+    label: "Pairs well with your basket",
     none: "Nothing by that name in MySous yet.",
     onPick: fn(),
     onCancel: fn(),

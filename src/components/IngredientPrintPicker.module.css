@@ -15,7 +15,7 @@
 /* Trimmed to its capitals, so they sit level with the middle of the search button rather than above it. */
 .label {
   margin: 0;
-  line-height: 1;
+  line-height: var(--leading-tight);
   text-box: trim-both cap alphabetic;
   color: var(--paper-ink-muted);
   font-size: var(--text-xs);

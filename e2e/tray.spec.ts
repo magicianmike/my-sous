@@ -251,7 +251,7 @@ test("where the cards are too small to hold it, the place for one more opens a p
   await place.click();
   await expect(place).toHaveAttribute("aria-expanded", "true");
   const popover = page.locator(`#${await place.getAttribute("aria-controls")}`);
-  const prints = popover.getByRole("list", { name: "Pairs well" }).getByRole("button");
+  const prints = popover.getByRole("list", { name: "Pairs well with your basket" }).getByRole("button");
   await expect(prints.first()).toBeFocused();
   // Hung just below the place, over the page rather than pushing it down.
   const [at, hung] = [await place.boundingBox(), await popover.boundingBox()];

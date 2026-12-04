@@ -12,7 +12,7 @@ type Props<T extends IngredientPhotoLook> = {
   onQuery: (query: string) => void;
   /** What to pick from: what pairs with the basket, or, once something's typed, what matches. */
   choices: T[];
-  /** What the choices are, as the heading and the list's name: "Pairs well", "Matches". */
+  /** What the choices are, as the label and the list's name: "Pairs well with your basket", "Matches". */
   label: string;
   /** Said when there are no choices, such as that nothing by that name is in MySous. */
   none: string;

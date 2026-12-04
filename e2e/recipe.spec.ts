@@ -179,7 +179,7 @@ test("the next dish is the one after it on What to make, and after the last come
   expect(hrefs.length).toBeGreaterThan(1);
 
   await page.goto(hrefs[0]);
-  const next = page.getByRole("navigation", { name: "Dishes" }).getByRole("link", { name: /^Next: / });
+  const next = page.getByRole("main").getByRole("link", { name: /^Next / });
   await next.click();
   await expect(page).toHaveURL(hrefs[1]);
 
@@ -188,8 +188,55 @@ test("the next dish is the one after it on What to make, and after the last come
   await expect(page).toHaveURL(hrefs[0]);
 });
 
-test("with nothing in the basket, there's no next dish", async ({ page }) => {
+test("the previous dish is the one before it on What to make, and before the first comes the last", async ({ page }) => {
+  await page.goto("/suggestions?with=chicken-thigh,garlic");
+  await expect(page.getByRole("main").locator("a[href^='/formulas/']").first()).toBeAttached();
+  const hrefs = await page
+    .getByRole("main")
+    .locator("a[href^='/formulas/']")
+    .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute("href")!))]);
+  expect(hrefs.length).toBeGreaterThan(2);
+
+  await page.goto(hrefs[1]);
+  const previous = page.getByRole("main").getByRole("link", { name: /^Previous / });
+  await previous.click();
+  await expect(page).toHaveURL(hrefs[0]);
+
+  await previous.click();
+  await expect(page).toHaveURL(hrefs.at(-1)!);
+});
+
+test("with nothing in the basket, there's no dish either side", async ({ page }) => {
   await page.goto("/formulas/pan-sauce");
   await expect(page.getByRole("link", { name: "Back to what to make", exact: true })).toBeVisible();
-  await expect(page.getByRole("link", { name: /^Next: / })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /^(Next|Previous) / })).toHaveCount(0);
+});
+
+test("the next dish turns the page forward, the previous turns it back, and What to make doesn't turn it", async ({ page }) => {
+  // The transition types each view transition starts with, as React hands them to the browser.
+  await page.addInitScript(() => {
+    const start = document.startViewTransition?.bind(document);
+    if (!start) return;
+    (window as unknown as { turns: string[][] }).turns = [];
+    document.startViewTransition = ((options: StartViewTransitionOptions) => {
+      (window as unknown as { turns: string[][] }).turns.push([...(options?.types ?? [])]);
+      return start(options);
+    }) as typeof document.startViewTransition;
+  });
+  const turns = () => page.evaluate(() => (window as unknown as { turns: string[][] }).turns.flat());
+
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  await page.getByRole("link", { name: /^Next / }).click();
+  await expect(page).not.toHaveURL(/pan-sauce/);
+  await expect.poll(turns).toContain("page-turn-forward");
+
+  await page.evaluate(() => ((window as unknown as { turns: string[][] }).turns = []));
+  await page.getByRole("link", { name: /^Previous / }).click();
+  await expect(page).toHaveURL(/pan-sauce/);
+  await expect.poll(turns).toContain("page-turn-back");
+
+  await page.evaluate(() => ((window as unknown as { turns: string[][] }).turns = []));
+  await page.getByRole("link", { name: "Back to what to make", exact: true }).click();
+  await expect(page).toHaveURL(/\/suggestions/);
+  expect((await turns()).filter((type) => type.startsWith("page-turn"))).toEqual([]);
 });

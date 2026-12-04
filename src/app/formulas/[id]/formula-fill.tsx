@@ -17,24 +17,27 @@ import {
 } from "@/kitchen/kitchen";
 import { useCombination, useKitchen, withSearchParams } from "../../combination";
 import { IngredientLink } from "../../ingredient-link";
+import { Leaf } from "../../page-turn";
 import { ReadinessSentence } from "../../readiness";
+import { DishPager } from "./dish-pager";
 import { DishPrint, RecipeBody, RecipeFacts } from "./recipe";
 
 /**
- * The dish as an open cookbook, filled from the current Combination: on the left page its photo, its name
- * (`title`, drawn by the page), how long it takes and whether the basket makes it, then its parts; on the
- * right, the recipe. The photo and name don't change with the basket, so they're drawn before the URL is
- * read, and stay put once it is.
+ * The dish as an open cookbook, filled from the current Combination: on the left page its name (`title`,
+ * drawn by the page) above its photo, how long it takes and whether the basket makes it, then its parts;
+ * on the right, the recipe. The name and photo don't change with the basket, so they're drawn before the
+ * URL is read, and stay put once it is.
  */
 export function FormulaFill({ formulaId, title }: { formulaId: string; title: React.ReactNode }) {
   const { kitchen } = useKitchen();
   const asWritten = kitchen.suggestion(formulaId, [])!;
   return (
     <article className="dish-spread">
-      <div className="dish-spread-lead">
-        <DishPrint suggestion={asWritten} recipe={kitchen.recipe(asWritten)} />
+      <Leaf side="verso" name="lead" className="dish-spread-lead">
+        <DishPager formulaId={formulaId} turn="back" />
         {title}
-      </div>
+        <DishPrint suggestion={asWritten} recipe={kitchen.recipe(asWritten)} />
+      </Leaf>
       <FormulaParts formulaId={formulaId} />
     </article>
   );
@@ -147,10 +150,10 @@ function SlotEditor({
     },
   };
 
-  // The rest of the left page, under the photo and name, and the right page.
+  // The rest of the left page, under the name and photo, and the right page.
   return (
     <>
-      <div className="dish-spread-parts">
+      <Leaf side="verso" name="parts" className="dish-spread-parts">
         {recipe && <RecipeFacts recipe={recipe} />}
         <div className="formula-readiness">
           <Readiness missing={current.suggestion.needs.length} />
@@ -175,8 +178,9 @@ function SlotEditor({
             />
           ))}
         </ul>
-      </div>
-      <div className="dish-spread-recipe">
+      </Leaf>
+      <Leaf side="recto" name="recipe" className="dish-spread-recipe">
+        <DishPager formulaId={current.suggestion.formula.id} turn="forward" />
         {recipe ? (
           <RecipeBody recipe={recipe} />
         ) : (
@@ -190,7 +194,7 @@ function SlotEditor({
             </ol>
           </>
         )}
-      </div>
+      </Leaf>
     </>
   );
 }

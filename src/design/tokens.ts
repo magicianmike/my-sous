@@ -358,6 +358,9 @@ export const motion = {
   // Something moving across the screen, such as a print lifting or a sheet unfolding.
   "motion-slow": "400ms",
 
+  // A page turning over, as onto the next dish: half lifting, half coming down.
+  "motion-turn": "700ms",
+
   // A drawing drawing itself in, on an Ingredient's page.
   "motion-draw": "1400ms",
 

@@ -1421,21 +1421,13 @@ main:has(.cuisine-table) {
   gap: var(--space-6);
 }
 
-/* The way back on the left; the next dish the basket matches across from it, on the right. */
-.dish-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-3);
-}
-
-.dish-nav > .next-link {
-  margin-inline-start: auto;
+.dish-page > .back-link {
+  justify-self: start;
 }
 
 /*
- * An open cookbook: the dish's photo and name, then its parts, on the left page; the recipe on the right, a
- * spine between. The photo and name are drawn before the rest, so the left page is two blocks.
+ * An open cookbook: the dish's name and photo, then its parts, on the left page; the recipe on the right, a
+ * spine between. The name and photo are drawn before the rest, so the left page is two blocks.
  */
 .dish-spread {
   display: grid;
@@ -1458,6 +1450,23 @@ main:has(.cuisine-table) {
   padding-top: var(--space-7);
 }
 
+/* Each block is on paper of its own, with the spread's corners, so a page that turns is paper, not just words. */
+.dish-spread-lead,
+.dish-spread-parts,
+.dish-spread-recipe {
+  background: var(--surface);
+}
+
+.dish-spread-lead {
+  border-start-start-radius: var(--radius-lg);
+  border-start-end-radius: var(--radius-lg);
+}
+
+.dish-spread-recipe {
+  border-end-start-radius: var(--radius-lg);
+  border-end-end-radius: var(--radius-lg);
+}
+
 .dish-spread-parts {
   padding-block: var(--space-4) var(--space-7);
 }
@@ -1470,7 +1479,8 @@ main:has(.cuisine-table) {
   margin: var(--space-4) 0 0;
 }
 
-.dish-spread-recipe > h2:first-child {
+.dish-spread-recipe > h2:first-child,
+.dish-spread-recipe > .pager-link + h2 {
   margin-top: 0;
 }
 
@@ -1491,12 +1501,23 @@ main:has(.cuisine-table) {
     grid-column: 2;
     grid-row: 1 / span 2;
     padding-top: var(--space-7);
+    border-start-end-radius: var(--radius-lg);
+    border-end-start-radius: 0;
+  }
+
+  .dish-spread-lead {
+    border-start-end-radius: 0;
+  }
+
+  .dish-spread-parts {
+    border-end-start-radius: var(--radius-lg);
   }
 }
 
 /* The dish's photo, landscape across the page; low on a phone, so the dish isn't all photo. */
+/* Under the name, with room for its tape. */
 .dish-print {
-  margin-bottom: var(--space-3);
+  margin-block: var(--space-3);
 }
 
 .dish-print img {
@@ -1774,9 +1795,13 @@ main:has(.cuisine-table) {
   font-weight: var(--weight-bold);
 }
 
-/* Back to the screen before: a tab of paper with an arrow, quieter than a button, that nudges back under the pointer. */
+/*
+ * Back to the screen before: a tab of paper with an arrow, quieter than a button, that nudges back under
+ * the pointer. A dish either side is a card of the same paper, squarer, with its photo and a word on
+ * which side it's on, so it doesn't read as the way back.
+ */
 .back-link,
-.next-link {
+.pager-link {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
@@ -1793,8 +1818,53 @@ main:has(.cuisine-table) {
     box-shadow var(--motion-fast) var(--ease-out);
 }
 
+/* In the page's top corner, on its paper rather than raised off it: the outer one of each page. */
+.pager-link {
+  gap: var(--space-3);
+  margin-top: calc(var(--space-7) * -1 + var(--space-3));
+  padding-block: var(--space-2);
+  border-radius: var(--radius-md);
+  background: none;
+  box-shadow: none;
+  transition: none;
+}
+
+.pager-back {
+  justify-self: start;
+  margin-inline-start: calc(var(--space-6) * -1 + var(--space-3));
+}
+
+.pager-forward {
+  justify-self: end;
+  margin-inline-end: calc(var(--space-6) * -1 + var(--space-3));
+  padding-inline: var(--space-4) var(--space-3);
+  text-align: end;
+}
+
+/* Within the pager, so it outranks Photo's own fill, whichever stylesheet loads last. */
+.pager-link .pager-thumb {
+  flex: none;
+  width: var(--space-6);
+  height: var(--space-6);
+  border-radius: 50%;
+}
+
+.pager-words {
+  display: grid;
+  line-height: var(--leading-tight);
+}
+
+.pager-label {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
 /* The arrow is for the eye; the words say where it goes. */
-.back-link::before {
+.back-link::before,
+.pager-back::before,
+.pager-forward::after {
   content: "←" / "";
   color: var(--ink-muted);
   transition:
@@ -1802,36 +1872,246 @@ main:has(.cuisine-table) {
     color var(--motion-fast) var(--ease-out);
 }
 
-.next-link {
-  padding: 0 var(--space-3) 0 var(--space-4);
-}
-
-.next-link::after {
+.pager-forward::after {
   content: "→" / "";
-  color: var(--ink-muted);
-  transition:
-    translate var(--motion-fast) var(--ease-out),
-    color var(--motion-fast) var(--ease-out);
 }
 
-.back-link:hover,
-.next-link:hover {
+/* Under the pointer the way back sinks into the page; a dish either side has only its arrow move. */
+.back-link:hover {
   background: var(--sunk);
   box-shadow: none;
 }
 
 .back-link:hover::before,
-.next-link:hover::after {
+.pager-back:hover::before,
+.pager-forward:hover::after {
   color: var(--ink);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .back-link:hover::before {
+  .back-link:hover::before,
+  .pager-back:hover::before {
     translate: calc(var(--space-1) * -1) 0;
   }
 
-  .next-link:hover::after {
+  .pager-forward:hover::after {
     translate: var(--space-1) 0;
+  }
+}
+
+/*
+ * Page turn (see page-turn.tsx). A page turns over about its left edge, onto the next beneath, which
+ * comes out of the shade. An open book turns about its spine: the right page lifts until it's edge
+ * on, then the next left page, on its back, comes down over the left; back, the other way. Where a
+ * book's pages stack, it turns as one page. The duration is a motion token, so under reduced motion
+ * the page just swaps.
+ */
+::view-transition {
+  /* So a press during the turn reaches the page. */
+  pointer-events: none;
+}
+
+:root {
+  /* How far the eye is from the page: far enough that a turning page doesn't loom, even on a phone. */
+  --page-turn-depth: max(200vw, 120em);
+}
+
+/* The basket's bar stays put above the turning pages, as it does on the page. */
+.tray-bar {
+  view-transition-name: tray-bar;
+}
+
+::view-transition-group(tray-bar) {
+  z-index: 2;
+  animation: none;
+}
+
+::view-transition-old(tray-bar) {
+  display: none;
+}
+
+::view-transition-new(tray-bar) {
+  animation: none;
+}
+
+/* A page: the leaving page turns over the arriving one, or back, the arriving one over the leaving. */
+::view-transition-group(.page-turn-forward-page-old),
+::view-transition-group(.page-turn-back-page-new) {
+  z-index: 1;
+}
+
+::view-transition-old(.page-turn-forward-page-old) {
+  transform-origin: left center;
+  animation: page-turn-over var(--motion-turn) var(--ease-out) both;
+}
+
+::view-transition-new(.page-turn-back-page-new) {
+  transform-origin: left center;
+  animation: page-turn-over var(--motion-turn) var(--ease-out) both reverse;
+}
+
+::view-transition-new(.page-turn-forward-page-new) {
+  animation: page-turn-shade var(--motion-turn) var(--ease-out) both;
+}
+
+::view-transition-old(.page-turn-back-page-old) {
+  animation: page-turn-shade var(--motion-turn) var(--ease-out) both reverse;
+}
+
+/* A book whose pages stack turns as a page. */
+@media (max-width: 55.99rem) {
+  ::view-transition-group(.page-turn-forward-spread-old),
+  ::view-transition-group(.page-turn-back-spread-new) {
+    z-index: 1;
+  }
+
+  ::view-transition-old(.page-turn-forward-spread-old) {
+    transform-origin: left center;
+    animation: page-turn-over var(--motion-turn) var(--ease-out) both;
+  }
+
+  ::view-transition-new(.page-turn-back-spread-new) {
+    transform-origin: left center;
+    animation: page-turn-over var(--motion-turn) var(--ease-out) both reverse;
+  }
+
+  ::view-transition-new(.page-turn-forward-spread-new) {
+    animation: page-turn-shade var(--motion-turn) var(--ease-out) both;
+  }
+
+  ::view-transition-old(.page-turn-back-spread-old) {
+    animation: page-turn-shade var(--motion-turn) var(--ease-out) both reverse;
+  }
+}
+
+/*
+ * An open book. Only while a page turns does each leaf (each block of a page) take a name, so it's
+ * paired with the leaf of that name on the next page: the leaving one and the arriving one in one
+ * group, one above the other. Around the leaves, the book's cover and what's above it swap at once.
+ */
+@media (min-width: 56rem) {
+  :root:active-view-transition-type(page-turn-forward, page-turn-back) [data-leaf] {
+    view-transition-name: var(--page-turn-leaf);
+  }
+
+  [data-leaf="verso"] {
+    view-transition-class: page-turn-verso;
+  }
+
+  [data-leaf="recto"] {
+    view-transition-class: page-turn-recto;
+  }
+
+  ::view-transition-old(.page-turn-forward-spread-old),
+  ::view-transition-old(.page-turn-back-spread-old) {
+    display: none;
+  }
+
+  ::view-transition-new(.page-turn-forward-spread-new),
+  ::view-transition-new(.page-turn-back-spread-new) {
+    animation: none;
+  }
+
+  /* Where the leaf was while the first page turns, then where it lands for the second. */
+  ::view-transition-group(.page-turn-verso),
+  ::view-transition-group(.page-turn-recto) {
+    z-index: 1;
+    animation-duration: var(--motion-turn);
+    animation-timing-function: steps(2, jump-none);
+  }
+
+  ::view-transition-old(.page-turn-verso),
+  ::view-transition-new(.page-turn-verso),
+  ::view-transition-old(.page-turn-recto),
+  ::view-transition-new(.page-turn-recto) {
+    mix-blend-mode: normal;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-old(.page-turn-recto),
+  :root:active-view-transition-type(page-turn-back)::view-transition-old(.page-turn-verso) {
+    z-index: 1;
+    animation: page-turn-lift var(--motion-turn) ease-in both;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-new(.page-turn-verso),
+  :root:active-view-transition-type(page-turn-back)::view-transition-new(.page-turn-recto) {
+    animation: page-turn-land var(--motion-turn) var(--ease-out) both;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-new(.page-turn-recto),
+  :root:active-view-transition-type(page-turn-back)::view-transition-new(.page-turn-verso) {
+    animation: page-turn-uncover var(--motion-turn) var(--ease-out) both;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-old(.page-turn-verso),
+  :root:active-view-transition-type(page-turn-back)::view-transition-old(.page-turn-recto) {
+    animation: page-turn-cover var(--motion-turn) var(--ease-out) both;
+  }
+
+  /* Each turns about the spine: a right page about its left edge, a left page about its right. */
+  ::view-transition-old(.page-turn-recto),
+  ::view-transition-new(.page-turn-recto) {
+    --page-turn-angle: -90deg;
+    transform-origin: left center;
+  }
+
+  ::view-transition-old(.page-turn-verso),
+  ::view-transition-new(.page-turn-verso) {
+    --page-turn-angle: 90deg;
+    transform-origin: right center;
+  }
+}
+
+/* Edge on, a page is out of sight without fading: paper doesn't. */
+@keyframes page-turn-over {
+  to {
+    transform: perspective(var(--page-turn-depth)) rotateY(-90deg);
+  }
+}
+
+@keyframes page-turn-shade {
+  from {
+    filter: brightness(0.85);
+  }
+}
+
+@keyframes page-turn-lift {
+  50%,
+  to {
+    transform: perspective(var(--page-turn-depth)) rotateY(var(--page-turn-angle));
+  }
+}
+
+@keyframes page-turn-land {
+  from,
+  50% {
+    transform: perspective(var(--page-turn-depth)) rotateY(var(--page-turn-angle));
+  }
+
+  to {
+    transform: perspective(var(--page-turn-depth)) rotateY(0deg);
+  }
+}
+
+@keyframes page-turn-uncover {
+  from {
+    filter: brightness(0.85);
+  }
+
+  50%,
+  to {
+    filter: none;
+  }
+}
+
+@keyframes page-turn-cover {
+  from,
+  50% {
+    filter: none;
+  }
+
+  to {
+    filter: brightness(0.85);
   }
 }
 

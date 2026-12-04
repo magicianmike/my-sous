@@ -135,7 +135,7 @@ export function withSearchParams<P extends object>(
   };
 }
 
-type LinkProps = Omit<React.AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & { href: string };
+type LinkProps = Omit<React.ComponentProps<typeof Link>, "href"> & { href: string };
 
 /** A link to another app screen that keeps the current Combination. */
 export const CombinationLink = withSearchParams(

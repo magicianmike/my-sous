@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { CombinationLink } from "../../combination";
 import { getKitchen } from "../../kitchen";
 import { FormulaFill } from "./formula-fill";
+import { NextDish } from "./next-dish";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -24,9 +25,12 @@ export default async function FormulaPage({ params }: Props) {
 
   return (
     <div className="dish-page">
-      <CombinationLink href="/suggestions" className="back-link">
-        Back to what to make
-      </CombinationLink>
+      <nav className="dish-nav" aria-label="Dishes">
+        <CombinationLink href="/suggestions" className="back-link">
+          Back to what to make
+        </CombinationLink>
+        <NextDish formulaId={formula.id} />
+      </nav>
       <FormulaFill
         formulaId={formula.id}
         title={

@@ -1421,8 +1421,16 @@ main:has(.cuisine-table) {
   gap: var(--space-6);
 }
 
-.dish-page > .back-link {
-  justify-self: start;
+/* The way back on the left; the next dish the basket matches across from it, on the right. */
+.dish-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.dish-nav > .next-link {
+  margin-inline-start: auto;
 }
 
 /*
@@ -1767,7 +1775,8 @@ main:has(.cuisine-table) {
 }
 
 /* Back to the screen before: a tab of paper with an arrow, quieter than a button, that nudges back under the pointer. */
-.back-link {
+.back-link,
+.next-link {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
@@ -1793,18 +1802,36 @@ main:has(.cuisine-table) {
     color var(--motion-fast) var(--ease-out);
 }
 
-.back-link:hover {
+.next-link {
+  padding: 0 var(--space-3) 0 var(--space-4);
+}
+
+.next-link::after {
+  content: "→" / "";
+  color: var(--ink-muted);
+  transition:
+    translate var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.back-link:hover,
+.next-link:hover {
   background: var(--sunk);
   box-shadow: none;
 }
 
-.back-link:hover::before {
+.back-link:hover::before,
+.next-link:hover::after {
   color: var(--ink);
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .back-link:hover::before {
     translate: calc(var(--space-1) * -1) 0;
+  }
+
+  .next-link:hover::after {
+    translate: var(--space-1) 0;
   }
 }
 

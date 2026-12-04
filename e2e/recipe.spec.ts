@@ -168,3 +168,28 @@ test("the way back is named in words alone; its arrow is for the eye", async ({ 
   await page.getByRole("link", { name: "Back to what to make", exact: true }).click();
   await expect(page).toHaveURL(/\/suggestions\?with=chicken-thigh,garlic$/);
 });
+
+test("the next dish is the one after it on What to make, and after the last comes the first", async ({ page }) => {
+  await page.goto("/suggestions?with=chicken-thigh,garlic");
+  await expect(page.getByRole("main").locator("a[href^='/formulas/']").first()).toBeAttached();
+  const hrefs = await page
+    .getByRole("main")
+    .locator("a[href^='/formulas/']")
+    .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute("href")!))]);
+  expect(hrefs.length).toBeGreaterThan(1);
+
+  await page.goto(hrefs[0]);
+  const next = page.getByRole("navigation", { name: "Dishes" }).getByRole("link", { name: /^Next: / });
+  await next.click();
+  await expect(page).toHaveURL(hrefs[1]);
+
+  await page.goto(hrefs.at(-1)!);
+  await next.click();
+  await expect(page).toHaveURL(hrefs[0]);
+});
+
+test("with nothing in the basket, there's no next dish", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce");
+  await expect(page.getByRole("link", { name: "Back to what to make", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: /^Next: / })).toHaveCount(0);
+});

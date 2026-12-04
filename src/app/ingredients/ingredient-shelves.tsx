@@ -19,10 +19,10 @@ import { FIND_AN_INGREDIENT, notInMySous } from "../ingredient-search";
 const IDEAS = 8;
 
 /**
- * Every Ingredient, a shelf for each kind, headed by what that kind does in a dish: a row of prints on linen that
- * scrolls sideways, so every kind is a glance down the page. Above them, on linen, a search that narrows the
- * shelves in place (Enter opens the one Ingredient that matches) beside a few to add in a tap; under it, the
- * kinds, which stay at the top of the screen to jump between shelves, marking the one in view.
+ * Every Ingredient, a shelf for each kind, headed by what that kind does in a dish: its prints on linen, in as
+ * many rows as they take. Above them, on linen, a search that narrows the shelves in place (Enter opens the one
+ * Ingredient that matches) beside a few to add in a tap; under it, the kinds, which stay at the top of the screen
+ * to jump between shelves, marking the one in view.
  */
 export const IngredientShelves = withSearchParams(
   function IngredientShelves() {

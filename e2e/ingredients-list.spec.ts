@@ -38,16 +38,18 @@ test("the page opens with a banner that says how many Ingredients there are", as
   await expect(banner.getByRole("link", { name: "Pictured: Basil →" })).toHaveAttribute("href", "/ingredients/basil");
 });
 
-test("each kind is a shelf that scrolls sideways, while the page doesn't", async ({ page }) => {
+test("each kind's prints wrap to rows, two to a row on a phone, and nothing scrolls sideways", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/ingredients");
   const herbs = page.getByRole("region", { name: "Herbs" }).getByRole("list");
   await expect(herbs.getByRole("listitem")).toHaveCount(6);
+  const tops = await herbs.getByRole("listitem").evaluateAll((prints) => prints.map((print) => print.getBoundingClientRect().top));
+  expect(new Set(tops.map(Math.round)).size).toBe(3);
   const [scrolls, page_] = await Promise.all([
     herbs.evaluate((list) => list.scrollWidth > list.clientWidth),
     page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
   ]);
-  expect(scrolls).toBe(true);
+  expect(scrolls).toBe(false);
   expect(page_).toBe(true);
 });
 

@@ -652,7 +652,7 @@ main:has(.home) {
 }
 
 /*
- * The Ingredients page: a shelf for each kind, a row of prints on linen that scrolls sideways within the page.
+ * The Ingredients page: a shelf for each kind, its prints on linen in as many rows as they take.
  * The page takes its full width, out of the measure, and widens as What to make's does.
  */
 main:has(.ingredient-shelves) {
@@ -667,10 +667,14 @@ main:has(.ingredient-shelves) {
   }
 }
 
-/* No wider than the page, however long a shelf: it scrolls, not the page. */
+/*
+ * No wider than the page, however many prints a shelf holds; a tilted print's corner clipped at its edge rather
+ * than widening the page. Clipped, not scrolled, so the kinds still stick.
+ */
 .ingredient-shelves {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
+  overflow-x: clip;
   gap: var(--space-7);
   margin-top: var(--space-4);
 }
@@ -796,18 +800,26 @@ main:has(.ingredient-shelves) {
   --danger: var(--paper-danger);
 }
 
-/* Room above the prints for their tape, and below for their shadow, as the basket's own row has. */
+/*
+ * As many prints to a row as fit, wrapping to the next; room above each row for the tape, and below for the
+ * shadow, as the basket's own row has. Two to a row on a phone.
+ */
 .ingredient-shelf {
   display: grid;
-  grid-auto-columns: calc(var(--space-8) * 2 + var(--space-4));
-  grid-auto-flow: column;
-  justify-content: start;
-  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 2), 1fr));
+  gap: var(--space-6) var(--space-5);
   margin: var(--space-3) 0 0;
   padding: var(--space-5) var(--space-5) var(--space-4);
-  overflow-x: auto;
   border-radius: var(--radius-lg);
   list-style: none;
+}
+
+@media (max-width: 40rem) {
+  .ingredient-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-4);
+    padding-inline: var(--space-4);
+  }
 }
 
 /* Dishes */

@@ -48,7 +48,7 @@ test.describe("on desktop", () => {
     await page.goto("/ingredients/chicken-thigh");
     const name = (await page.getByRole("heading", { level: 1 }).boundingBox())!;
     const pairings = (await page.getByRole("heading", { level: 2, name: "Pairs well with" }).boundingBox())!;
-    const firstPairing = (await page.getByRole("main").getByRole("listitem").first().boundingBox())!;
+    const firstPairing = (await page.locator(".pairing-group li").first().boundingBox())!;
     expect(pairings.x).toBeGreaterThan(name.x + name.width);
     expect(firstPairing.y + firstPairing.height).toBeLessThan(page.viewportSize()!.height);
   });

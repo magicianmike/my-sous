@@ -29,7 +29,7 @@ async function holdImages(page: Page) {
 test.describe("an Ingredient's page", () => {
   test("shows its image above its drawing, with alt text and a note saying what it is", async ({ page }) => {
     await page.goto("/ingredients/lemon");
-    const hero = page.getByRole("region", { name: "Lemon" });
+    const hero = page.getByRole("region", { name: "Lemon", exact: true });
     const image = hero.getByRole("img", { name: "Two whole lemons and a halved one, cut side up, on a linen cloth." });
 
     await expect(image).toBeVisible();
@@ -51,7 +51,7 @@ test.describe("an Ingredient's page", () => {
   test("its image's sparkle says in a tooltip that the image is AI-generated", async ({ page, isMobile }) => {
     test.skip(isMobile, "hover is for a pointer");
     await page.goto("/ingredients/lemon");
-    const sparkle = page.getByRole("region", { name: "Lemon" }).locator("figcaption svg");
+    const sparkle = page.getByRole("region", { name: "Lemon", exact: true }).locator("figcaption svg");
     const tooltip = page.getByText("AI-generated image", { exact: true }).and(page.locator("[aria-hidden=true]"));
     await expect(tooltip).toHaveCount(0);
     await sparkle.hover();
@@ -64,7 +64,7 @@ test.describe("an Ingredient's page", () => {
     // Not waiting for the page's load, which waits for the images.
     await page.goto("/ingredients/lemon", { waitUntil: "domcontentloaded" });
     await expect(page.getByRole("button", { name: "Add Lemon to your basket" })).toBeVisible();
-    const image = page.getByRole("region", { name: "Lemon" }).locator("picture img");
+    const image = page.getByRole("region", { name: "Lemon", exact: true }).locator("picture img");
     const before = await image.boundingBox();
     const add = await page.getByRole("button", { name: "Add Lemon to your basket" }).boundingBox();
 

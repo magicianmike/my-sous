@@ -169,9 +169,6 @@ export const scales = {
   "page-width": "66rem",
   "page-width-wide": "78rem",
 
-  // The Ingredient page's Ingredient column, beside its Pairings.
-  "ingredient-column": "24rem",
-
   // A sidebar beside a page's main column, as the basket is beside What to make's board.
   "sidebar-width": "22rem",
 

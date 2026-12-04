@@ -13,9 +13,14 @@
     toast-out var(--motion-slow) var(--ease-out) var(--toast-hold) forwards;
 }
 
-/* Pointing at it keeps it, for a Cook still reading. */
-.toast:hover {
-  animation-play-state: paused;
+/*
+ * Pointing at it keeps it, for a Cook still reading. Only with a pointer that hovers: a tap leaves touch "hovering"
+ * where it was, so a toast that rose under a finger would never go.
+ */
+@media (hover: hover) {
+  .toast:hover {
+    animation-play-state: paused;
+  }
 }
 
 @keyframes toast-in {

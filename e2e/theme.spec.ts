@@ -24,7 +24,7 @@ test.describe("with the device set to light", () => {
 
     expect(await background(page)).toBe(DARK);
     // An Ingredient's own colours follow, as they do under the device's setting.
-    const hero = page.getByRole("region", { name: "Lemon" });
+    const hero = page.getByRole("region", { name: "Lemon", exact: true });
     await expect(hero.locator(".hero-mark > *")).toHaveCSS("background-color", "rgb(54, 49, 26)");
 
     await page.getByRole("banner").getByRole("link", { name: "Cuisines" }).click();
@@ -38,7 +38,7 @@ test.describe("with the device set to light", () => {
 
   test("a chosen Dark dims images, as the device's dark setting does", async ({ page }) => {
     await page.goto("/ingredients/lemon");
-    const image = page.getByRole("region", { name: "Lemon" }).locator("picture img");
+    const image = page.getByRole("region", { name: "Lemon", exact: true }).locator("picture img");
     await expect(image).toHaveCSS("filter", "none");
 
     await theme(page).getByRole("radio", { name: "Dark" }).check();

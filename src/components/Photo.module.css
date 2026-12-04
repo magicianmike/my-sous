@@ -19,11 +19,13 @@
   border-radius: 0;
 }
 
+/* A container, so the note can tell a print from a banner and say a placeholder in a sign rather than words. */
 .noted {
   position: relative;
   display: block;
   width: 100%;
   height: 100%;
+  container: photo / inline-size;
 }
 
 /* In the photo's corner, on the page's colour so it reads on any photo; top right unless what holds it says. */

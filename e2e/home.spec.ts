@@ -67,7 +67,7 @@ test("from Home, a Cook browses ingredients, fills the basket and sees what to m
 test("the Ingredients page lists every Ingredient by kind", async ({ page }) => {
   await page.goto("/ingredients");
   const main = page.getByRole("main");
-  await expect(main.getByRole("heading", { level: 2 }).first()).toHaveText("Herbs");
+  await expect(main.locator(".ingredient-shelf-section h2").first()).toHaveText("Herbs");
   const herbs = main.getByRole("region", { name: "Herbs" });
   await expect(herbs.getByRole("link")).toHaveText(["Basil", "Cilantro", "Epazote", "Mint", "Parsley", "Shiso"]);
 });

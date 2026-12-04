@@ -672,13 +672,120 @@ main:has(.ingredient-shelves) {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-7);
-  margin-top: var(--space-5);
+  margin-top: var(--space-4);
 }
 
-/* Closer to the shelves it narrows than they are to each other. */
-.ingredient-shelves-field {
-  max-width: calc(var(--space-8) * 6);
-  margin-bottom: calc(var(--space-5) * -1);
+/*
+ * The finder, on linen as the basket is: the search, and beside it on a wide screen a few to add in a tap. The
+ * kinds join its foot, so the two read as one thing until the kinds stick to the top of the screen.
+ */
+.ingredient-finder {
+  display: grid;
+  gap: var(--space-2) var(--space-6);
+  padding: var(--space-4) var(--space-5) var(--space-3);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+@media (min-width: 56rem) {
+  .ingredient-finder {
+    grid-template-columns: minmax(calc(var(--space-8) * 4), calc(var(--space-8) * 6)) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.ingredient-finder-field > * {
+  margin-bottom: 0;
+}
+
+/* The status takes no room until there's something to say, so the linen holds no empty line. */
+.ingredient-finder-field [aria-live]:empty {
+  min-height: 0;
+}
+
+.ingredient-finder-ideas {
+  display: grid;
+  gap: var(--space-1);
+}
+
+/* As the field's label, so the two sides of the finder sit level. */
+.ingredient-finder-ideas h2 {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: var(--weight-bold);
+  line-height: inherit;
+}
+
+/* One row that scrolls sideways on a phone; on a wide screen, as many rows as fill the linen beside the search. */
+.ingredient-finder-ideas ul {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0 calc(var(--space-5) * -1);
+  padding: 0 var(--space-5) var(--space-1);
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.ingredient-finder-ideas li {
+  flex: none;
+}
+
+@media (min-width: 56rem) {
+  .ingredient-finder-ideas ul {
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+}
+
+/* Stuck to the top of the screen, on the page's colour, as the shelves scroll under it. */
+.ingredient-kinds {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  margin-top: calc(var(--space-7) * -1);
+  border: var(--border-hairline) solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--bg);
+}
+
+.ingredient-kinds ul {
+  display: flex;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0 var(--space-3);
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.ingredient-kinds a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding-inline: var(--space-2);
+  border-bottom: var(--border-control) solid transparent;
+  color: var(--ink-muted);
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ingredient-kinds a:hover {
+  color: var(--ink);
+}
+
+.ingredient-kinds a[aria-current] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+}
+
+/* A shelf jumped to lands below the kinds stuck at the top. */
+.ingredient-shelf-section {
+  scroll-margin-top: calc(var(--target) + var(--space-5));
 }
 
 /* A print is paper in both themes, so its Add and Remove take paper's ink rather than the page's. */
@@ -2359,10 +2466,13 @@ body:has(.case-study) .site-header {
 
 /* Motion: only on first paint, or on the thing that changed. Durations are 0ms under reduced motion. */
 
-/* The Case Study's chapter links glide to their chapter, wherever the page scrolls. Under reduced motion they jump. */
+/* The Case Study's chapter links glide to their chapter, and the Ingredients page's kinds to their shelf, wherever the
+ * page scrolls. Under reduced motion they jump. */
 @media (prefers-reduced-motion: no-preference) {
   html:has(.case-study),
-  .page:has(.case-study) {
+  .page:has(.case-study),
+  html:has(.ingredient-kinds),
+  .page:has(.ingredient-kinds) {
     scroll-behavior: smooth;
   }
 }

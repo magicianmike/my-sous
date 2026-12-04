@@ -86,7 +86,8 @@ test("typing in the Ingredients page's search narrows the list below it, with a 
   await filter(page).fill("ba");
   const main = page.getByRole("main");
   await expect(page.getByRole("listbox")).toHaveCount(0);
-  await expect(main.getByRole("heading", { level: 2 })).toHaveText(["Herbs", "Condiments"]);
+  await expect(main.locator(".ingredient-shelf-section h2")).toHaveText(["Herbs", "Condiments"]);
+  await expect(main.getByRole("navigation", { name: "Kinds" }).getByRole("link")).toHaveText(["Herbs", "Condiments"]);
   await expect(main.locator(".ingredient-shelf").getByRole("link")).toHaveText(["Basil", "Doubanjiang"]);
   await expect(page.getByText("2 ingredients match.")).toBeVisible();
 });
@@ -116,4 +117,39 @@ test("in the dark theme, a print's Add and Remove are written in paper's ink, as
   // Paper's ink, and the light theme's danger, which paper keeps.
   await expect(print(page, "Mint").getByRole("button", { name: "Add Mint to your basket" })).toHaveCSS("color", "rgb(31, 38, 32)");
   await expect(print(page, "Basil").getByRole("button", { name: "Remove Basil from your basket" })).toHaveCSS("color", "rgb(179, 38, 30)");
+});
+
+test("the kinds under the search jump to their shelf, stay at the top as the shelves scroll by, and mark the one in view", async ({
+  page,
+}) => {
+  await page.goto("/ingredients");
+  const kinds = page.getByRole("navigation", { name: "Kinds" });
+  await kinds.getByRole("link", { name: "Condiments", exact: true }).click();
+  await expect(page).toHaveURL(/#shelf-condiment$/);
+  await expect(kinds.getByRole("link", { name: "Condiments", exact: true })).toHaveAttribute("aria-current", "location");
+  await expect(kinds.locator("[aria-current]")).toHaveCount(1);
+  // Stuck to the top, and the shelf jumped to just below it, its heading in sight.
+  const [bar, heading] = [await kinds.boundingBox(), await page.getByRole("heading", { level: 2, name: "Condiments" }).boundingBox()];
+  expect(bar!.y).toBeLessThanOrEqual(1);
+  expect(heading!.y).toBeGreaterThan(bar!.y + bar!.height);
+  expect(heading!.y).toBeLessThan(bar!.y + bar!.height + 100);
+});
+
+test("beside the search, a few to add in a tap: those that pair with the most, then those that pair well with the basket", async ({
+  page,
+}) => {
+  await page.goto("/ingredients");
+  const ideas = page.getByRole("region", { name: "Pairs with the most" });
+  await expect(ideas.getByRole("button")).toHaveCount(8);
+  await ideas.getByRole("button", { name: "Add Garlic to your basket" }).click();
+  await expect(page).toHaveURL(/\?with=garlic$/);
+  const pairs = page.getByRole("region", { name: "Pairs well with your basket" });
+  await expect(pairs.getByRole("button").first()).toBeVisible();
+  await expect(pairs.getByRole("button", { name: "Add Garlic to your basket" })).toHaveCount(0);
+});
+
+test("with a full basket, the finder offers none to add", async ({ page }) => {
+  await page.goto("/ingredients?with=lemon,garlic,basil,tomato,onion,rice");
+  await expect(filter(page)).toBeEnabled();
+  await expect(page.getByRole("region", { name: /^Pairs/ })).toHaveCount(0);
 });

@@ -169,7 +169,7 @@
 .popover {
   position: fixed;
   inset: auto;
-  width: min(calc(100vw - var(--space-6)), calc(var(--space-8) * 5));
+  width: min(calc(100vw - var(--space-6)), calc(var(--space-8) * 5 + var(--space-6)));
   margin: 0;
   padding: var(--space-3);
   overflow: visible;

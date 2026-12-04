@@ -185,10 +185,9 @@ export const scales = {
   // How tall a sidebar layout's headings stand while they stay in view at the top of the window.
   "sticky-heads": "5.5rem",
 
-  // The least a card in a grid takes before the grid drops a column: Case Study screenshots, Ingredient tiles,
-  // Home's browse cards, and the Dishes page's prints on their table.
+  // The least a card in a grid takes before the grid drops a column: Case Study screenshots, Home's browse cards,
+  // and the Dishes page's prints on their table.
   "shot-min-width": "18rem",
-  "tile-min": "11rem",
   "door-min": "16rem",
   "dish-card-min": "18rem",
 

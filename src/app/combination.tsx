@@ -18,8 +18,11 @@ import {
 /** The Combination lives in the URL, as `?with=lemon,garlic`: the source of truth for it. */
 const PARAM = "with";
 
+/** A path with the Combination in its query, first, before any query the path has of its own (`?cuisine=…`). */
 export function hrefWith(path: string, ids: string[]): string {
-  return ids.length > 0 ? `${path}?${PARAM}=${ids.join(",")}` : path;
+  if (ids.length === 0) return path;
+  const [base, query] = path.split("?");
+  return `${base}?${PARAM}=${ids.join(",")}${query ? `&${query}` : ""}`;
 }
 
 /**

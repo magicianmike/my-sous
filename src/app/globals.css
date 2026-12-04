@@ -621,36 +621,6 @@ main:has(.home) {
   font-weight: var(--weight-heavy);
 }
 
-.ingredient-links {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(var(--tile-min), 1fr));
-  gap: var(--space-2);
-}
-
-.ingredient-links li {
-  position: relative;
-}
-
-.ingredient-links a {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: var(--target);
-  /* Room at the end for the add button, so a long name never runs under it. */
-  padding: var(--space-2) var(--target) var(--space-2) var(--space-2);
-  /* Every pill keeps the border's room, so nothing moves when one is added to the basket. */
-  border: var(--border-control) solid transparent;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  font-weight: var(--weight-bold);
-  text-decoration: none;
-}
-
-/* In the basket: a solid edge in ink. Its button says Remove, for those who don't see the edge. */
-.ingredient-links .in-basket a {
-  border-color: var(--ink);
-}
-
 /*
  * The Ingredients page: a shelf for each kind, its prints on linen in as many rows as they take.
  * The page takes its full width, out of the measure, and widens as What to make's does.
@@ -1074,34 +1044,6 @@ main:has(.cuisine-index) {
   }
 }
 
-.cuisine-pairings p {
-  margin: var(--space-1) 0 0;
-}
-
-.cuisine-pairing {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: var(--target);
-  font-weight: var(--weight-bold);
-}
-
-.cuisine-pairing a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--target);
-}
-
-.cuisine-chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--target);
-  padding-inline: var(--space-4);
-  border-radius: var(--radius-pill);
-  background: var(--sunk);
-  font-weight: var(--weight-bold);
-}
-
 /* "Common in" and the Cuisines an Ingredient is common in, each a link. */
 .common-in {
   display: flex;
@@ -1127,26 +1069,27 @@ main:has(.cuisine-index) {
   margin: 0;
 }
 
-/* Ingredient */
+/* Ingredient and Cuisine */
 
 /*
- * An open book, as a dish's page is: the Ingredient on the left page (its name, its photo as a print, what it is,
+ * An open book, as a dish's page is: the Ingredient (or Cuisine) on the left page (its name, its photo as a print, what it is,
  * a tip taped down), what pairs with it on the right, the spine between. One page above the other on a phone.
  */
 
 @media (min-width: 56rem) {
-  .shell:has(.ingredient),
-  .app:has(.ingredient),
-  body:has(.ingredient) .site-header {
+  .shell:has(.ingredient, .cuisine),
+  .app:has(.ingredient, .cuisine),
+  body:has(.ingredient, .cuisine) .site-header {
     max-width: var(--page-width-wide);
   }
 
-  main:has(.ingredient) {
+  main:has(.ingredient, .cuisine) {
     max-width: none;
   }
 }
 
-.ingredient {
+.ingredient,
+.cuisine {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   border-radius: var(--radius-lg);
@@ -1155,38 +1098,42 @@ main:has(.cuisine-index) {
 }
 
 .ingredient-lead,
-.ingredient-pairings {
+.ingredient-pairings,
+.cuisine-lead,
+.cuisine-pairings {
   display: grid;
   align-content: start;
   gap: var(--space-4);
   padding: var(--space-7) var(--space-6);
 }
 
-.ingredient-pairings {
+.ingredient-pairings,
+.cuisine-pairings {
   padding-top: var(--space-4);
 }
 
 @media (min-width: 56rem) {
-  .ingredient {
+  .ingredient,
+  .cuisine {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   }
 
-  .ingredient-lead {
+  .ingredient-lead,
+  .cuisine-lead {
     padding-inline-end: var(--space-7);
     border-inline-end: var(--border-hairline) solid var(--line);
     box-shadow: inset calc(var(--space-4) * -1) 0 var(--space-5) calc(var(--space-4) * -1) color-mix(in srgb, var(--ink) 14%, transparent);
   }
 
-  .ingredient-pairings {
+  .ingredient-pairings,
+  .cuisine-pairings {
     padding-inline-start: var(--space-7);
-  }
-
-  .ingredient-pairings {
     padding-top: var(--space-7);
   }
 
   /* The right page's heading at the top of its page, as the left page's eyebrow is, so the first Pairings show. */
-  .ingredient-pairings > h2:first-child {
+  .ingredient-pairings > h2:first-child,
+  .cuisine-pairings > h2:first-child {
     margin: 0;
   }
 }
@@ -1353,14 +1300,197 @@ main:has(.cuisine-index) {
   overflow-x: clip;
 }
 
-/* Suggestions and Formula */
-
-/* A Pairing's two drawings, side by side. */
-.pair-marks {
-  display: flex;
-  flex: none;
-  gap: var(--space-1);
+/* A Cuisine's own page: the left page's back link, its fan large, every Ingredient common in it. */
+.cuisine-lead > .back-link {
+  justify-self: start;
 }
+
+.cuisine-lead h2,
+.cuisine-pairings > h2:first-child {
+  margin: var(--space-3) 0 0;
+}
+
+.cuisine-lead .lede {
+  margin: 0;
+}
+
+.cuisine-fan-large {
+  justify-self: center;
+  width: calc(var(--space-8) * 4);
+  height: calc(var(--space-8) * 3);
+  margin-block: var(--space-3);
+}
+
+.cuisine-fan-large > * {
+  align-self: end;
+  width: calc(var(--space-8) * 2 + var(--space-5));
+  padding: var(--space-2);
+}
+
+.cuisine-lead .cuisine-counts > * {
+  justify-items: start;
+}
+
+.cuisine-pantry {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 2 + var(--space-3)), 1fr));
+  gap: 0 var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cuisine-pantry li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target);
+  font-weight: var(--weight-bold);
+}
+
+.cuisine-pantry li > a:last-child,
+.cuisine-partner {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+}
+
+/* Each lead: a small print beside its heading, ruled; its partners in as many columns as fit beneath. */
+.cuisine-group {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: end;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.cuisine-group-print {
+  width: calc(var(--space-8) + var(--space-3));
+  padding: var(--space-1);
+}
+
+.cuisine-group-print > span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--paper-sunk);
+}
+
+.cuisine-group h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: 0;
+  padding-bottom: var(--space-1);
+  border-bottom: var(--border-control) solid var(--ink);
+  font-size: var(--text-xl);
+  font-style: italic;
+}
+
+.cuisine-group h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  text-decoration: none;
+}
+
+.cuisine-group-count {
+  color: var(--ink-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: normal;
+}
+
+.cuisine-group ul {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 4), 1fr));
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cuisine-group li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-2);
+}
+
+.cuisine-group li .muted {
+  display: block;
+  font-size: var(--text-sm);
+}
+
+.cuisine-partner {
+  min-height: auto;
+  font-weight: var(--weight-bold);
+}
+
+/* The other Cuisines, below the book: each a small photo and its name, the whole card its link. */
+.cuisine-others {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+}
+
+.cuisine-others h2 {
+  margin: 0;
+}
+
+.cuisine-others ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 2 + var(--space-4)), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cuisine-others li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
+}
+
+.cuisine-other-photo {
+  display: block;
+  width: var(--target);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+
+.cuisine-other-name {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-style: italic;
+  text-decoration: none;
+}
+
+.cuisine-other-name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.cuisine-others li:hover .cuisine-other-name {
+  text-decoration: underline;
+}
+
+/* Suggestions and Formula */
 
 /* What to make before there's a Combination: six open Slots and one way forward. */
 .nothing-yet {

@@ -162,3 +162,9 @@ test("fried rice shows the rice's own guidance on cooling and on reheating", asy
     "reheat rice only once",
   );
 });
+
+test("the way back is named in words alone; its arrow is for the eye", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  await page.getByRole("link", { name: "Back to what to make", exact: true }).click();
+  await expect(page).toHaveURL(/\/suggestions\?with=chicken-thigh,garlic$/);
+});

@@ -1766,11 +1766,46 @@ main:has(.cuisine-table) {
   font-weight: var(--weight-bold);
 }
 
+/* Back to the screen before: a tab of paper with an arrow, quieter than a button, that nudges back under the pointer. */
 .back-link {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-2);
   min-height: var(--target);
+  padding: 0 var(--space-4) 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  box-shadow: var(--shadow-small);
+  color: var(--ink);
   font-weight: var(--weight-bold);
+  text-decoration: none;
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out);
+}
+
+/* The arrow is for the eye; the words say where it goes. */
+.back-link::before {
+  content: "←" / "";
+  color: var(--ink-muted);
+  transition:
+    translate var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.back-link:hover {
+  background: var(--sunk);
+  box-shadow: none;
+}
+
+.back-link:hover::before {
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .back-link:hover::before {
+    translate: calc(var(--space-1) * -1) 0;
+  }
 }
 
 /* Page frame: the skip links */

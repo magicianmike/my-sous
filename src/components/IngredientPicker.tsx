@@ -10,8 +10,6 @@ type Props<T extends IngredientPhotoLook> = {
   choices: T[];
   /** What the choices are, as the card's label and the list's name: "Pairs well", "Matches". */
   label: string;
-  /** A label in the kitchen's own words to show in place of `label`, as "Crème de la crème" for what pairs best; the list keeps `label`. */
-  eyebrow?: string;
   /** Said when there are no choices, such as that nothing by that name is in MySous. */
   none: string;
   onPick: (ingredient: T) => void;
@@ -31,7 +29,6 @@ export function IngredientPicker<T extends IngredientPhotoLook>({
   onQuery,
   choices,
   label,
-  eyebrow,
   none,
   onPick,
   onCancel,
@@ -44,7 +41,7 @@ export function IngredientPicker<T extends IngredientPhotoLook>({
     return () => clearTimeout(timer);
   }, []);
   return (
-    <CardBack label={eyebrow ?? label} onTurnBack={onCancel} action={renderBrowse(cardActionClass())}>
+    <CardBack label={label} onTurnBack={onCancel} action={renderBrowse(cardActionClass())}>
       <input
         ref={input}
         className={styles.search}

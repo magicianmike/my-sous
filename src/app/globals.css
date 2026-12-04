@@ -231,8 +231,9 @@ body:has(.case-study) .site-theme {
  * a row of its own; on wider screens it's fixed over the window's foot, the width of a line of text.
  */
 
+/* Above a print that's picked up (2), which would otherwise rise over the bar. */
 .tray-dock {
-  z-index: 1;
+  z-index: 3;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 }

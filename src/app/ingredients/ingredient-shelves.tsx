@@ -7,14 +7,15 @@ import { DishPolaroid } from "@/components/DishPolaroid";
 import { FilterField } from "@/components/FilterField";
 import { IngredientPhoto } from "@/components/Photo";
 import { SectionHeading } from "@/components/SectionHeading";
+import { INGREDIENT_CATEGORY_ROLES } from "@/kitchen/categories";
 import type { Ingredient } from "@/kitchen/kitchen";
 import { AddToCombination, useCombination, useKitchen, withSearchParams } from "../combination";
 import { IngredientLink } from "../ingredient-link";
 import { FIND_AN_INGREDIENT, notInMySous } from "../ingredient-search";
 
 /**
- * Every Ingredient, a shelf for each kind: a row of prints on linen that scrolls sideways, so every kind is a
- * glance down the page. A search above narrows the shelves in place, leaving out kinds with nothing that
+ * Every Ingredient, a shelf for each kind, headed by what that kind does in a dish: a row of prints on linen that
+ * scrolls sideways, so every kind is a glance down the page. A search above narrows the shelves in place, leaving out kinds with nothing that
  * matches; Enter opens the one Ingredient that matches.
  */
 export const IngredientShelves = withSearchParams(
@@ -65,7 +66,12 @@ function Shelves({ field, matching }: { field: React.ReactNode; matching?: Ingre
       <div className="ingredient-shelves-field">{field}</div>
       {groups.map(({ category, heading, ingredients }) => (
         <section key={category} aria-labelledby={`category-${category}`}>
-          <SectionHeading id={`category-${category}`} eyebrow="Garde-manger" title={heading} count={ingredients.length} />
+          <SectionHeading
+            id={`category-${category}`}
+            eyebrow={INGREDIENT_CATEGORY_ROLES[category]}
+            title={heading}
+            count={ingredients.length}
+          />
           <ul className={`ingredient-shelf ${linenClass()}`}>
             {ingredients.map((ingredient) => (
               <li key={ingredient.id}>

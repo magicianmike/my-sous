@@ -46,3 +46,20 @@ export const INGREDIENT_CATEGORY_HEADINGS: Record<IngredientCategory, string> = 
   condiment: "Condiments",
   blend: "Blends",
 };
+
+/** What each kind does in a dish, in a few words, for the eyebrow over its shelf. */
+export const INGREDIENT_CATEGORY_ROLES: Record<IngredientCategory, string> = {
+  herb: "Fresh and green, to finish",
+  allium: "The savoury base",
+  aromatic: "Warmth and perfume",
+  spice: "Heat and depth",
+  citrus: "Brightness and lift",
+  produce: "Body and colour",
+  meat: "The heart of the plate",
+  seafood: "Light and briny",
+  egg: "Richness that binds",
+  dairy: "Cream and tang",
+  grain: "Something to soak it up",
+  condiment: "Salt, sour and sweet",
+  blend: "Many flavours at once",
+};

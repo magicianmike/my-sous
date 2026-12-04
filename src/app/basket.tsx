@@ -33,7 +33,7 @@ export function mostPaired(kitchen: Kitchen, count: number): Ingredient[] {
  * The basket, from the URL, as polaroids on a table: each turns over to say more, and the place for one more
  * turns over to add one, so the Cook never leaves the basket to fill it.
  */
-export function KitchenBasketTable({ fit, onRemove }: { fit: "screen" | "column"; onRemove: (ingredient: Ingredient) => void }) {
+export function KitchenBasketTable({ fit, onRemove }: { fit: React.ComponentProps<typeof BasketTable>["fit"]; onRemove: (ingredient: Ingredient) => void }) {
   const { combination, add } = useCombination();
   const [turned, setTurned] = useState<string | null>(null);
   return (

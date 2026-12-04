@@ -1421,8 +1421,25 @@ main:has(.cuisine-table) {
   gap: var(--space-6);
 }
 
-.dish-page > .back-link {
-  justify-self: start;
+/* The basket across the top, in place of the tray: on linen, its heading and the way back, then its row. */
+.dish-basket {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5) var(--space-2);
+  border-radius: var(--radius-lg);
+}
+
+.dish-basket-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+}
+
+/* The count a little way from the title, rather than across the panel. */
+.dish-basket-head > .dish-basket-heading {
+  column-gap: var(--space-5);
 }
 
 /*
@@ -1480,7 +1497,7 @@ main:has(.cuisine-table) {
 }
 
 .dish-spread-recipe > h2:first-child,
-.dish-spread-recipe > .pager-link + h2 {
+.dish-spread-recipe > :is(.pager-link, .pager-slot) + h2 {
   margin-top: 0;
 }
 
@@ -1495,6 +1512,13 @@ main:has(.cuisine-table) {
     grid-column: 1;
     border-inline-end: var(--border-hairline) solid var(--line);
     box-shadow: inset calc(var(--space-4) * -1) 0 var(--space-5) calc(var(--space-4) * -1) var(--scrim);
+  }
+
+  /* The right page's first heading, level with the middle of the dish's name across the spine. */
+  .dish-spread-recipe > :is(.pager-link, .pager-slot) + h2 {
+    display: flex;
+    align-items: center;
+    min-block-size: calc(var(--text-display) * var(--leading-tight));
   }
 
   .dish-spread-recipe {
@@ -1818,10 +1842,18 @@ main:has(.cuisine-table) {
     box-shadow var(--motion-fast) var(--ease-out);
 }
 
-/* In the page's top corner, on its paper rather than raised off it: the outer one of each page. */
+/*
+ * In the page's top corner, on its paper rather than raised off it: the outer one of each page. The same
+ * height on both pages, with a dish there or not, so the pages' headings start level.
+ */
+.pager-link,
+.pager-slot {
+  block-size: calc(var(--target) + var(--space-2));
+  margin-top: calc(var(--space-7) * -1 + var(--space-3));
+}
+
 .pager-link {
   gap: var(--space-3);
-  margin-top: calc(var(--space-7) * -1 + var(--space-3));
   padding-block: var(--space-2);
   border-radius: var(--radius-md);
   background: none;
@@ -1888,8 +1920,28 @@ main:has(.cuisine-table) {
   color: var(--ink);
 }
 
+/* The way back to What to make, from a dish's basket, carries its pan in place of the arrow, as See what to make does. */
+.back-link-pan::before {
+  content: none;
+}
+
+.back-link-icon {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  color: var(--ink-muted);
+  transition:
+    translate var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.back-link:hover .back-link-icon {
+  color: var(--ink);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .back-link:hover::before,
+  .back-link:hover .back-link-icon,
   .pager-back:hover::before {
     translate: calc(var(--space-1) * -1) 0;
   }
@@ -1916,21 +1968,28 @@ main:has(.cuisine-table) {
   --page-turn-depth: max(200vw, 120em);
 }
 
-/* The basket's bar stays put above the turning pages, as it does on the page. */
+/* The basket, in the tray's bar or across a dish's page, stays put above the turning pages. */
 .tray-bar {
   view-transition-name: tray-bar;
 }
 
-::view-transition-group(tray-bar) {
+.dish-basket {
+  view-transition-name: dish-basket;
+}
+
+::view-transition-group(tray-bar),
+::view-transition-group(dish-basket) {
   z-index: 2;
   animation: none;
 }
 
-::view-transition-old(tray-bar) {
+::view-transition-old(tray-bar),
+::view-transition-old(dish-basket) {
   display: none;
 }
 
-::view-transition-new(tray-bar) {
+::view-transition-new(tray-bar),
+::view-transition-new(dish-basket) {
   animation: none;
 }
 

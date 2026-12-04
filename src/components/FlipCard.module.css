@@ -73,13 +73,35 @@
     color var(--motion-fast) var(--ease-out);
 }
 
-.place:hover {
+/* Open, with its back on a sheet of its own: drawn in ink, as under the pointer. */
+.place:hover,
+.place[data-open] {
   border-color: color-mix(in srgb, var(--ink) 55%, transparent);
   color: var(--ink);
 }
 
 :is(:hover, :focus-within) > .frame .place {
   box-shadow: none;
+}
+
+/*
+ * A card's back on a sheet of its own, as wide as what holds it: a sheet of the same paper, lifted, with the
+ * same parts in the same order, and no need to scroll its words.
+ */
+.sheet {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-4) var(--space-2);
+  border-radius: var(--radius-xs);
+  background: var(--paper);
+  color: var(--paper-ink);
+  box-shadow: var(--shadow-print-lifted);
+}
+
+.sheet .body {
+  overflow: visible;
+  mask-image: none;
 }
 
 .label {

@@ -1,5 +1,8 @@
+"use client";
+
+import { useEffect, useId, useRef, useState } from "react";
 import styles from "./BasketTable.module.css";
-import { FlipCard } from "./FlipCard";
+import { CardSheet, FlipCard } from "./FlipCard";
 import { IngredientPhoto, type IngredientPhotoLook } from "./Photo";
 import { Polaroid } from "./Polaroid";
 import { tiltOf } from "./tilt";
@@ -12,9 +15,10 @@ type Props<T extends IngredientPhotoLook> = {
   limit: number;
   /**
    * "screen": every place in view at once, inside a BasketSpread, which says how much of the screen is left;
-   * "column": sized by the column's width alone, for a page that scrolls.
+   * "column": sized by the column's width alone, for a page that scrolls;
+   * "row": in one row of small prints across the page, scrolling sideways where they don't fit.
    */
-  fit: "screen" | "column";
+  fit: "screen" | "column" | "row";
   /** The id of the card turned over, ADD_PLACE for the place to add one, or null. */
   turned: string | null;
   onTurn: (id: string | null) => void;
@@ -41,9 +45,21 @@ export function BasketTable<T extends IngredientPhotoLook>({
 }: Props<T>) {
   const free = Math.max(limit - ingredients.length, 0);
   const place = (i: number) => ({ "--i": i }) as React.CSSProperties;
+  const places = useRef<HTMLDivElement>(null);
+  const roomy = useRoomyPlaces(places, fit);
+  const sheet = useId();
+  const adding = turned === ADD_PLACE;
+  const sheetRef = useRef<HTMLDivElement>(null);
+  const sheetOpen = !roomy && adding;
+  // A sheet below a column of cards can open out of sight: it comes into view, gliding unless the Cook asks for less motion.
+  useEffect(() => {
+    if (!sheetOpen) return;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    sheetRef.current?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
+  }, [sheetOpen]);
   return (
     <div className={`${styles.table} ${styles[fit]}`}>
-      <div className={styles.places}>
+      <div ref={places} className={styles.places}>
         <ul className={styles.prints} aria-label="In your basket">
           {ingredients.map((ingredient, i) => (
             <Polaroid
@@ -84,15 +100,16 @@ export function BasketTable<T extends IngredientPhotoLook>({
           >
             <FlipCard
               place
-              turned={turned === ADD_PLACE}
+              turned={adding}
               onTurn={(over) => onTurn(over ? ADD_PLACE : null)}
+              opens={roomy ? undefined : sheet}
               frontClassName={styles.add}
               front={
                 <>
                   <span aria-hidden="true">+</span> Room for one more
                 </>
               }
-              back={turned === ADD_PLACE && renderAdd()}
+              back={roomy && adding && renderAdd()}
             />
           </Polaroid>
         )}
@@ -100,8 +117,36 @@ export function BasketTable<T extends IngredientPhotoLook>({
           <span key={i} className={`${styles.place} ${styles.free}`} style={place(ingredients.length + 1 + i)} />
         ))}
       </div>
+      {!roomy && adding && free > 0 && (
+        <div ref={sheetRef} className={styles.sheet}>
+          <CardSheet id={sheet}>{renderAdd()}</CardSheet>
+        </div>
+      )}
     </div>
   );
+}
+
+/** How wide a card must be to hold the place for one more's back: a search and a list of names to pick from. */
+const ADD_BACK_WIDTH = 12;
+
+/**
+ * Whether the cards are wide enough to turn the place for one more over in place; if not, what's on its back opens
+ * on a sheet below them. On a screen of its own the table must fit the screen, so its cards always turn over.
+ */
+function useRoomyPlaces(places: React.RefObject<HTMLDivElement | null>, fit: Props<IngredientPhotoLook>["fit"]) {
+  const [roomy, setRoomy] = useState(true);
+  useEffect(() => {
+    if (fit === "screen") return;
+    const grid = places.current!;
+    const observer = new ResizeObserver(() => {
+      const card = parseFloat(getComputedStyle(grid).gridTemplateColumns);
+      const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+      setRoomy(card >= ADD_BACK_WIDTH * rem);
+    });
+    observer.observe(grid);
+    return () => observer.disconnect();
+  }, [places, fit]);
+  return roomy;
 }
 
 function CloseIcon() {

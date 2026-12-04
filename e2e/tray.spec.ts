@@ -162,7 +162,7 @@ test.describe("on a phone, the tray is a bar that opens a sheet", () => {
 test.describe("on desktop, the tray is the same bar, docked at the foot", () => {
   test.skip(({ isMobile }) => isMobile, "the desktop layout");
 
-  for (const path of ["/ingredients/lemon", "/cuisines", "/formulas/pan-sauce", "/"]) {
+  for (const path of ["/ingredients/lemon", "/cuisines", "/"]) {
     test(`on ${path}, the bar opens the sheet, with no side panel`, async ({ page }) => {
       await page.goto(`${path}?with=lemon,garlic`);
       await expect(opener(page)).toHaveAccessibleName("Your basket 2 of 6: Lemon, Garlic");
@@ -175,6 +175,14 @@ test.describe("on desktop, the tray is the same bar, docked at the foot", () => 
       await expect(sheet(page).getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText([/^Lemon/, /^Garlic/]);
     });
   }
+
+  test("a dish's page has no bar: its basket is across the top of the page, with the way back to What to make", async ({ page }) => {
+    await page.goto("/formulas/pan-sauce?with=lemon,garlic");
+    const basket = page.getByRole("main").getByRole("region", { name: /Your basket/ });
+    await expect(basket.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText([/^Lemon/, /^Garlic/]);
+    await expect(basket.getByRole("link", { name: "Back to what to make", exact: true })).toBeVisible();
+    await expect(opener(page)).toHaveCount(0);
+  });
 
   test("the open sheet is a screen of its own: all six places in one row, the action below, Close in the corner", async ({ page }) => {
     await page.goto("/ingredients/lemon?with=lemon,garlic");
@@ -234,4 +242,22 @@ test.describe("when the screen changes size", () => {
       await expect(sheet(page)).toBeHidden();
     });
   }
+});
+
+test("where the cards are too small to hold it, the place for one more opens its picker on a sheet below them", async ({ page }) => {
+  await page.goto("/formulas/sheet-pan-roast?with=chicken-thigh,garlic");
+  const basket = page.getByRole("main").getByRole("region", { name: /Your basket/ });
+  const place = basket.getByRole("button", { name: /Room for one more/ });
+  await place.click();
+  await expect(place).toHaveAttribute("aria-expanded", "true");
+  const sheet = page.locator(`#${await place.getAttribute("aria-controls")}`);
+  await expect(sheet.getByRole("searchbox", { name: "Find an ingredient" })).toBeFocused();
+
+  await sheet.getByRole("button", { name: "Close" }).click();
+  await expect(sheet).toHaveCount(0);
+  await expect(place).toBeFocused();
+
+  await place.click();
+  await sheet.getByRole("button", { name: "Add Potato to your basket" }).click();
+  await expect(basket.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText([/^Chicken thigh/, /^Garlic/, /^Potato/]);
 });

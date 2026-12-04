@@ -15,14 +15,15 @@ import { useIsCaseStudy } from "./site-chrome";
 
 /**
  * The tray, fed from the Combination in the URL: a bar docked at the foot of the screen, at every
- * width, that opens the tray as a modal sheet. What to make shows the Combination itself, so it
- * has no tray. Every change is announced from a live region outside the tray, and shown as a toast.
+ * width, that opens the tray as a modal sheet. What to make and a dish's page show the Combination
+ * themselves, so they have no tray. Every change is announced from a live region outside the tray, and shown as a toast.
  */
 export const CombinationTray = withSearchParams(function CombinationTray() {
   const { status, statusKey } = useKitchen();
   const pathname = usePathname();
   // The Case Study is a document about MySous, not a place to cook, so it has no tray either.
-  const showDock = pathname !== "/suggestions" && !useIsCaseStudy();
+  const showsBasket = pathname === "/suggestions" || pathname.startsWith("/formulas/");
+  const showDock = !showsBasket && !useIsCaseStudy();
   return (
     <>
       {showDock && <TrayDock />}

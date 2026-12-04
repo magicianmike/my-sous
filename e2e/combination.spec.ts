@@ -1,12 +1,14 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
 
-/** The Combination sits in a sheet opened from the bar, except on What to make, which shows it in the page. */
+/** The Combination sits in a sheet opened from the bar, except on What to make and a dish's page, which show it in the page. */
 function inSheet(page: Page) {
-  return !new URL(page.url()).pathname.startsWith("/suggestions");
+  const { pathname } = new URL(page.url());
+  return !pathname.startsWith("/suggestions") && !pathname.startsWith("/formulas/");
 }
 
-/** The tray: on What to make, the basket in the page; elsewhere the sheet, opened from its bar. */
+/** The tray: on What to make, the basket beside the board; on a dish's page, across its top; elsewhere the sheet, opened from its bar. */
 async function tray(page: Page) {
+  if (new URL(page.url()).pathname.startsWith("/formulas/")) return page.getByRole("main").getByRole("region", { name: /Your basket/ });
   if (!inSheet(page)) return page.getByRole("main").getByRole("complementary", { name: /Your basket/ });
   const sheet = page.getByRole("dialog", { name: /Your basket/ });
   if (!(await sheet.isVisible())) await page.getByRole("button", { name: /^Your basket/ }).click();

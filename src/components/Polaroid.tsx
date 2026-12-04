@@ -11,14 +11,16 @@ type Props = {
   paper?: boolean;
   /** Picked up: straight, raised, and the tape peeled off, as while it's turned over. */
   lifted?: boolean;
+  /** Nothing to do with it, such as a photo that only shows: it keeps its tilt under the pointer and focus. */
+  still?: boolean;
   className?: string;
   style?: React.CSSProperties;
   children: React.ReactNode;
 } & Omit<React.HTMLAttributes<HTMLElement>, "style" | "className" | "children">;
 
 /**
- * A print, as a polaroid: on a table, askew and taped down; it straightens and lifts under the pointer or
- * focus. What it holds sets its shape: a photo above a caption, usually.
+ * A print, as a polaroid: on a table, askew and taped down; one that does something straightens and lifts
+ * under the pointer or focus. What it holds sets its shape: a photo above a caption, usually.
  */
 export function Polaroid({
   as: Element = "div",
@@ -26,6 +28,7 @@ export function Polaroid({
   taped = true,
   paper = true,
   lifted = false,
+  still = false,
   className = "",
   style,
   children,
@@ -34,7 +37,7 @@ export function Polaroid({
   return (
     <Element
       {...rest}
-      className={[styles.polaroid, taped && styles.taped, paper && styles.paper, className].filter(Boolean).join(" ")}
+      className={[styles.polaroid, taped && styles.taped, paper && styles.paper, still && styles.still, className].filter(Boolean).join(" ")}
       data-lifted={lifted || undefined}
       style={{ "--tilt": `${tilt}deg`, ...style } as React.CSSProperties}
     >

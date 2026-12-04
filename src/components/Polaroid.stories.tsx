@@ -33,6 +33,15 @@ export const Print: Story = {
   },
 };
 
+/** A photo that only shows, with nothing on its back: it keeps its tilt under the pointer (see e2e/recipe.spec.ts). */
+export const Still: Story = {
+  args: { still: true },
+  play: async ({ canvasElement }) => {
+    const print = canvasElement.querySelector<HTMLElement>("[class*=polaroid]")!;
+    await expect(print.className).toMatch(/still/);
+  },
+};
+
 /** Picked up: straight, and the tape peeled off. */
 export const Lifted: Story = { args: { lifted: true } };
 

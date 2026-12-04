@@ -36,13 +36,14 @@
   opacity: 0;
 }
 
-.polaroid:hover,
-.polaroid:focus-within,
+/* A still print, one that only shows, stays as it lies. */
+.polaroid:not(.still):is(:hover, :focus-within),
 .polaroid[data-lifted] {
   z-index: 2;
   transform: rotate(0) translateY(calc(var(--space-1) * -1)) scale(1.03);
 }
 
-.paper:is(:hover, :focus-within, [data-lifted]) {
+.paper:not(.still):is(:hover, :focus-within),
+.paper[data-lifted] {
   box-shadow: var(--shadow-print-lifted);
 }

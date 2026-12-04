@@ -39,7 +39,7 @@ function Prints({ ingredients }: { ingredients: IngredientPhotoLook[] }) {
   return (
     <div className={styles.prints}>
       {ingredients.map((ingredient) => (
-        <Polaroid key={ingredient.id} tilt={tiltOf(ingredient.id)}>
+        <Polaroid key={ingredient.id} tilt={tiltOf(ingredient.id)} still>
           <span className={styles.printPhoto}>
             <IngredientPhoto ingredient={ingredient} />
           </span>
@@ -104,7 +104,7 @@ function SurfacesVisual({ dish, lemon }: { dish: VisualData["dish"]; lemon: Ingr
         ))}
       </div>
       <div className={`${styles.linenSample} ${linenClass()}`}>
-        <Polaroid tilt={-3} className={styles.surfacePrint}>
+        <Polaroid tilt={-3} still className={styles.surfacePrint}>
           <span className={styles.printPhoto}>
             <IngredientPhoto ingredient={lemon} />
           </span>
@@ -214,7 +214,7 @@ function MotionVisual({ ingredients }: { ingredients: IngredientPhotoLook[] }) {
 function ImagesVisual({ dish, lemon }: { dish: VisualData["dish"]; lemon: IngredientPhotoLook }) {
   return (
     <div className={styles.images}>
-      <Polaroid tilt={-2} className={styles.imagePrint}>
+      <Polaroid tilt={-2} still className={styles.imagePrint}>
         <span className={styles.printPhoto}>
           <Photo image={dish.image} width={480} noted />
         </span>

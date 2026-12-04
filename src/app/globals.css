@@ -1355,13 +1355,20 @@ main:has(.cuisine-index) {
   min-height: var(--target);
 }
 
-/* Each lead: a small print beside its heading, ruled; its partners in as many columns as fit beneath. */
+/*
+ * Each lead: a small print beside its heading, centred on it, ruled; its partners in as many columns as fit
+ * beneath. Well apart from the next lead, so each reads as its own.
+ */
 .cuisine-group {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  align-items: end;
-  gap: var(--space-2) var(--space-4);
-  margin-top: var(--space-4);
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  margin-top: var(--space-7);
+}
+
+.cuisine-pairings > p + .cuisine-group {
+  margin-top: var(--space-5);
 }
 
 .cuisine-group-print {

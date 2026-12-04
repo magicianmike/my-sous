@@ -113,10 +113,10 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
     "Pairs with chicken thigh: Lemon juice goes into the tandoori marinade for chicken thighs",
   );
   await expect(acid.locator(".tag")).toHaveText(["Suggested"]);
-  await expect(slotItem(page, "a soft herb")).toContainText("Optional");
+  await expect(slotItem(page, "a soft herb")).toContainText("a soft herb, optional");
   await expect(page.locator(".formula-readiness")).toContainText("Also needs an acid (lemon pairs best).");
 
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   const choices = await acid.getByRole("checkbox").count();
   await acid.getByRole("checkbox", { name: "Lime" }).check();
   await expect(page.getByRole("status")).toHaveText("Lime is now also an acid. Undo takes it out.");
@@ -148,11 +148,12 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
 test("a Cook can take out a part's only Ingredient, and the part says it needs one", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = slotItem(page, "an aromatic");
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
   await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
 
-  await expect(slot(page, "an aromatic")).toHaveText("Needs an aromatic");
-  await expect(aromatic).toContainText("Empty for now. Garlic pairs best with the rest of the dish. Choose one in Options.");
+  await expect(slot(page, "an aromatic")).toHaveCount(0);
+  await expect(aromatic.getByRole("heading", { level: 3 })).toHaveAccessibleName(/^Choose one ?, an aromatic$/);
+  await expect(aromatic).toContainText("Empty for now. Garlic pairs best with the rest of the dish.");
   await expect(page.getByRole("status")).toHaveText("Garlic taken out of an aromatic. Undo puts it back.");
   await expect(page.locator(".formula-readiness")).toContainText("Also needs an aromatic (garlic pairs best) and an acid");
   await expect(aromatic.getByRole("checkbox", { name: "Garlic" })).toBeFocused();
@@ -165,10 +166,12 @@ test("a Cook can take out a part's only Ingredient, and the part says it needs o
 test("only the latest change offers Undo, and undoing it moves Undo to the change before", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const acid = slotItem(page, "an acid");
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   await acid.getByRole("checkbox", { name: "Lime" }).check();
   const aromatic = slotItem(page, "an aromatic");
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  // One line is open at a time: opening the aromatic's closes the acid's.
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
+  await expect(acid.getByRole("checkbox", { name: "Lime" })).toBeHidden();
   await aromatic.getByRole("checkbox", { checked: false }).first().check();
 
   await expect(page.getByRole("button", { name: /^Undo change/ })).toHaveCount(1);
@@ -233,8 +236,8 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1, name: "Pan sauce" })).toBeVisible();
   await expect(slot(page, "an aromatic")).toHaveText("Garlic");
 
-  // Options and undo, still by keyboard.
-  await tabTo(page, page.getByText("Options for an acid"));
+  // A part's line and undo, still by keyboard.
+  await tabTo(page, slotItem(page, "an acid").getByRole("heading", { level: 3 }).getByRole("button"));
   await page.keyboard.press("Enter");
   await tabTo(page, page.getByRole("checkbox", { name: "Lime" }));
   await page.keyboard.press("Space");

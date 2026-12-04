@@ -157,14 +157,22 @@ test("a basket card turns over to say more, and leads to its Ingredient's page",
   await expect(page).toHaveURL(/\/ingredients\/garlic\?with=chicken-thigh,garlic$/);
 });
 
-test("an Ingredient's drawing and its name both open its page", async ({ page }) => {
+test("a part's line opens below itself, and ends on its Ingredient's page", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const acid = slotItem(page, "an acid");
-  await acid.getByRole("link", { name: "Lemon" }).click();
-  await expect(page).toHaveURL(/\/ingredients\/lemon\?with=chicken-thigh,garlic$/);
+  const line = acid.getByRole("heading", { level: 3 }).getByRole("button");
+  // Hidden commas pause a screen reader where the line's layout pauses the eye.
+  await expect(line).toHaveAccessibleName(/^Lemon ?, an acid ?, Suggested$/);
+  await expect(line).toHaveAttribute("aria-expanded", "false");
+  const choices = acid.getByRole("group", { name: "Ingredients for an acid" });
+  await expect(choices).toBeHidden();
 
-  await page.goBack();
-  await slotItem(page, "an acid").locator("a.mark-link").click();
+  await line.click();
+  await expect(line).toHaveAttribute("aria-expanded", "true");
+  const [opened, list] = await Promise.all([line.boundingBox(), choices.boundingBox()]);
+  expect(list!.y).toBeGreaterThan(opened!.y + opened!.height - 1);
+
+  await acid.getByRole("link", { name: "Open Lemon →" }).click();
   await expect(page).toHaveURL(/\/ingredients\/lemon\?with=chicken-thigh,garlic$/);
 });
 
@@ -205,8 +213,8 @@ test("a drawing shown beside its name doesn't ring under the pointer", async ({ 
   test.skip(isMobile, "hover is for a pointer");
   const ring = (target: ReturnType<Page["locator"]>) =>
     target.locator(".ingredient-mark").evaluate((el) => getComputedStyle(el).boxShadow);
-  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
-  const target = () => slotItem(page, "an acid").locator("a.mark-link");
+  await page.goto("/cuisines/southern-italian");
+  const target = () => page.getByRole("main").locator("a.mark-link").first();
   // Polled: read while the page is still going live, the element can be replaced and read as "".
   await expect.poll(() => ring(target())).toBe("none");
   await target().hover();
@@ -249,6 +257,7 @@ test("a suggested Ingredient on a dish can be added to the basket, and its part 
   // The Cook's own parts have nothing to add.
   await expect(slotItem(page, "an aromatic").getByRole("button", { name: /^Add / })).toHaveCount(0);
 
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   await acid.getByRole("button", { name: "Add Lemon to your basket" }).click();
   await expect(page).toHaveURL(/with=chicken-thigh,garlic,lemon$/);
   await expect(page.getByRole("status")).toHaveText("Lemon added to your basket, 3 of 6.");
@@ -257,39 +266,3 @@ test("a suggested Ingredient on a dish can be added to the basket, and its part 
   await expect(acid.getByRole("heading", { name: "an acid" })).toBeFocused();
 });
 
-test("a part's Options sit at the end of its top row, and open above what's in it", async ({ page }) => {
-  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
-  const acid = slotItem(page, "an acid");
-  const options = acid.getByRole("button", { name: "Options for an acid" });
-  await expect(options).toHaveAttribute("aria-expanded", "false");
-  await options.click();
-  await expect(options).toHaveAttribute("aria-expanded", "true");
-
-  const [toggle, role, card, list, fill] = await Promise.all([
-    options.boundingBox(),
-    acid.getByRole("heading", { name: "an acid" }).boundingBox(),
-    acid.boundingBox(),
-    acid.getByRole("group", { name: "Ingredients for an acid" }).boundingBox(),
-    acid.locator(".part-fill").boundingBox(),
-  ]);
-  // Level with the part's name, at the right of the card.
-  expect(Math.abs(toggle!.y + toggle!.height / 2 - (role!.y + role!.height / 2))).toBeLessThan(4);
-  expect(toggle!.x + toggle!.width).toBeGreaterThan(card!.x + card!.width * 0.85);
-  // The list opens between the top row and the Ingredients.
-  expect(list!.y).toBeGreaterThan(toggle!.y + toggle!.height);
-  expect(list!.y + list!.height).toBeLessThanOrEqual(fill!.y);
-
-  await options.click();
-  await expect(acid.getByRole("group", { name: "Ingredients for an acid" })).toBeHidden();
-});
-
-test("a part's Add sits in its Ingredient's bottom corner", async ({ page }) => {
-  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
-  const acid = slotItem(page, "an acid");
-  const [add, row] = await Promise.all([
-    acid.getByRole("button", { name: "Add Lemon to your basket" }).boundingBox(),
-    acid.locator(".part-fill").boundingBox(),
-  ]);
-  expect(add!.y + add!.height).toBeGreaterThan(row!.y + row!.height * 0.6);
-  expect(add!.x + add!.width).toBeGreaterThan(row!.x + row!.width * 0.75);
-});

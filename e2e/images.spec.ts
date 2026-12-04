@@ -112,6 +112,17 @@ test.describe("a dish's page", () => {
     expect(image!.height).toBeLessThanOrEqual(page.viewportSize()!.height * 0.28 + 1);
   });
 
+  test("lies still under the pointer, since nothing is on its back", async ({ page, isMobile }) => {
+    test.skip(isMobile, "hover is for a pointer");
+    await page.goto("/formulas/pan-sauce?with=chicken-thigh,lime");
+    const print = page.locator(".dish-print");
+    await expect(print).toBeVisible();
+    const lying = await print.evaluate((el) => getComputedStyle(el).transform);
+    await print.hover();
+    await page.waitForTimeout(600);
+    expect(await print.evaluate((el) => getComputedStyle(el).transform)).toBe(lying);
+  });
+
   test("keeps its image's space before the file arrives", async ({ page }) => {
     const release = await holdImages(page);
     await page.goto("/formulas/pan-sauce", { waitUntil: "domcontentloaded" });

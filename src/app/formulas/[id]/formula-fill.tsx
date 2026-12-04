@@ -1,9 +1,8 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
-import { AddToBasketButton } from "@/components/AddToBasketButton";
+import { Fragment, useEffect, useId, useRef, useState } from "react";
+import { AddChip } from "@/components/AddChip";
 import { Button } from "@/components/Button";
-import { DisclosureToggle } from "@/components/Disclosure";
 import { EmptyMark } from "@/components/EmptyMark";
 import { IngredientMark } from "@/components/IngredientMark";
 import { Readiness } from "@/components/Readiness";
@@ -17,16 +16,31 @@ import {
   type Suggestion,
 } from "@/kitchen/kitchen";
 import { useCombination, useKitchen, withSearchParams } from "../../combination";
-import { IngredientLink, IngredientMarkLink } from "../../ingredient-link";
+import { IngredientLink } from "../../ingredient-link";
 import { ReadinessSentence } from "../../readiness";
-import { DishImage, RecipeBody, RecipeHeader } from "./recipe";
+import { DishPrint, RecipeBody, RecipeFacts } from "./recipe";
 
-/** The Formula's Slots and method, filled from the current Combination. */
-export const FormulaFill = withSearchParams(function FormulaFill({
-  formulaId,
-}: {
-  formulaId: string;
-}) {
+/**
+ * The dish as an open cookbook, filled from the current Combination: on the left page its photo, its name
+ * (`title`, drawn by the page), how long it takes and whether the basket makes it, then its parts; on the
+ * right, the recipe. The photo and name don't change with the basket, so they're drawn before the URL is
+ * read, and stay put once it is.
+ */
+export function FormulaFill({ formulaId, title }: { formulaId: string; title: React.ReactNode }) {
+  const { kitchen } = useKitchen();
+  const asWritten = kitchen.suggestion(formulaId, [])!;
+  return (
+    <article className="dish-spread">
+      <div className="dish-spread-lead">
+        <DishPrint suggestion={asWritten} recipe={kitchen.recipe(asWritten)} />
+        {title}
+      </div>
+      <FormulaParts formulaId={formulaId} />
+    </article>
+  );
+}
+
+const FormulaParts = withSearchParams(function FormulaParts({ formulaId }: { formulaId: string }) {
   const { kitchen } = useKitchen();
   const { combination, add } = useCombination();
   // The part whose Ingredient was just added to the basket, so focus can return to it after the reset.
@@ -85,6 +99,9 @@ function SlotEditor({
   const [focus, setFocus] = useState<FocusTarget | undefined>(initialFocus ? { slot: initialFocus } : undefined);
   const undoButton = useRef<HTMLButtonElement>(null);
   const headings = useRef(new Map<string, HTMLHeadingElement>());
+  // The part whose line is open, one at a time.
+  const [open, setOpen] = useState<string | null>(null);
+  const partsHeading = useId();
   const current = history.at(-1)!;
   const recipe = kitchen.recipe(current.suggestion);
   // Only the latest change can be undone, so only its part offers Undo.
@@ -130,44 +147,49 @@ function SlotEditor({
     },
   };
 
+  // The rest of the left page, under the photo and name, and the right page.
   return (
     <>
-      <DishImage suggestion={current.suggestion} recipe={recipe} />
-      {recipe && <RecipeHeader recipe={recipe} />}
-      <div className="formula-readiness">
-        <Readiness missing={current.suggestion.needs.length} />
-        <p>
-          <ReadinessSentence suggestion={current.suggestion} />
-        </p>
-      </div>
-      <h2>What goes in</h2>
-      <ul className="slots stack">
-        {current.suggestion.slots.map((filled) => (
-          <li key={filled.slot.id} className="part">
-            <PartCard
+      <div className="dish-spread-parts">
+        {recipe && <RecipeFacts recipe={recipe} />}
+        <div className="formula-readiness">
+          <Readiness missing={current.suggestion.needs.length} />
+          <p>
+            <ReadinessSentence suggestion={current.suggestion} />
+          </p>
+        </div>
+        <h2 id={partsHeading}>What goes in</h2>
+        <ul className="part-list" aria-labelledby={partsHeading}>
+          {current.suggestion.slots.map((filled) => (
+            <PartLine
+              key={filled.slot.id}
               filled={filled}
               actions={actions}
+              open={open === filled.slot.id}
+              onToggle={() => setOpen(open === filled.slot.id ? null : filled.slot.id)}
               headingRef={(heading) => {
                 if (heading) headings.current.set(filled.slot.id, heading);
               }}
               undoRef={undoable === filled.slot.id ? undoButton : undefined}
             />
-          </li>
-        ))}
-      </ul>
-      {recipe ? (
-        <RecipeBody recipe={recipe} />
-      ) : (
-        <>
-          <h2>Method</h2>
-          <ol className="method">
-            {current.suggestion.method.map((step, i) => (
-              // Steps can repeat once filled in, and their order never changes.
-              <li key={i}>{step}</li>
-            ))}
-          </ol>
-        </>
-      )}
+          ))}
+        </ul>
+      </div>
+      <div className="dish-spread-recipe">
+        {recipe ? (
+          <RecipeBody recipe={recipe} />
+        ) : (
+          <>
+            <h2>Method</h2>
+            <ol className="method">
+              {current.suggestion.method.map((step, i) => (
+                // Steps can repeat once filled in, and their order never changes.
+                <li key={i}>{step}</li>
+              ))}
+            </ol>
+          </>
+        )}
+      </div>
     </>
   );
 }
@@ -213,95 +235,96 @@ function Checklist({ filled, actions }: { filled: FilledSlot; actions: PartActio
 }
 
 /**
- * One part of the dish: its role as a label across the top, with Options at the end to tick what's in
- * it, opening just below; then each Ingredient in it, with why it's there and Add to the basket; then
- * Undo after the Cook's latest change here.
+ * One part of the dish as a line of a cookbook's ingredient list: what's in it, a dotted leader, its role,
+ * and where each Ingredient came from. The line opens below itself to say why each is there, add a suggested
+ * one to the basket, tick what's in it, and open an Ingredient's page; Undo follows the Cook's latest change here.
  */
-function PartCard({
+function PartLine({
   filled,
   actions,
+  open,
+  onToggle,
   headingRef,
   undoRef,
 }: {
   filled: FilledSlot;
   actions: PartActions;
+  open: boolean;
+  onToggle: () => void;
   headingRef: (heading: HTMLHeadingElement | null) => void;
   /** Set on the part whose change can be undone. */
   undoRef?: React.Ref<HTMLButtonElement>;
 }) {
-  const { slot, fills, choices, emptyReason } = filled;
-  const [open, setOpen] = useState(false);
-  const optionsId = useId();
+  const { slot, fills, emptyReason } = filled;
+  const panel = useId();
+  const tags = [...new Set(fills.map(({ source }) => SOURCE_TAG[source]))];
+  const toAdd = fills.filter(({ source }) => !isCooksOwn(source));
   return (
-    <>
-      <div className="part-head">
-        <h3 className="slot-role" tabIndex={-1} ref={headingRef}>
-          {slot.role}
-        </h3>
-        {!slot.required && (
-          <p className="tags">
-            <span className="tag">Optional</span>
+    <li className="part-line">
+      {/* The heading is the line, so focus can come back to it, and its button opens it. */}
+      <h3 className="part-line-heading" tabIndex={-1} ref={headingRef}>
+        <button type="button" className="part-line-toggle" aria-expanded={open} aria-controls={panel} onClick={onToggle}>
+          {fills.length > 0 ? <IngredientMark ingredient={fills[0].ingredient} size="sm" /> : <EmptyMark size="sm" />}
+          <span className="part-line-name">
+            {fills.length === 0 ? (
+              <span className="part-line-empty">{slot.required ? "Choose one" : "None yet"}</span>
+            ) : (
+              fills.map(({ ingredient }, i) => (
+                <Fragment key={ingredient.id}>
+                  {i > 0 && (i === fills.length - 1 ? " and " : ", ")}
+                  <span className="slot-fill">{ingredient.name}</span>
+                </Fragment>
+              ))
+            )}
+            {/* Pauses for a screen reader where the layout gives the eye one. */}
+            <span className="visually-hidden">,</span>
+          </span>
+          <span className="part-line-leader" aria-hidden="true" />
+          <span className="part-line-role">
+            {slot.role}
+            {!slot.required && ", optional"}
+            {tags.length > 0 && <span className="visually-hidden">,</span>}
+          </span>
+          {tags.length > 0 && (
+            <span className="part-line-tags">
+              {tags.map((tag, i) => (
+                <Fragment key={tag}>
+                  {i > 0 && <span className="visually-hidden">,</span>}
+                  <span className="tag">{tag}</span>
+                </Fragment>
+              ))}
+            </span>
+          )}
+          <span className="part-line-chevron" aria-hidden="true" />
+        </button>
+      </h3>
+      <div id={panel} className="part-line-panel" hidden={!open}>
+        {fills.length === 0 ? <p>{emptyReason}</p> : fills.map(({ ingredient, reason }) => <p key={ingredient.id}>{reason}</p>)}
+        {toAdd.length > 0 && (
+          <div className="part-line-adds">
+            {toAdd.map(({ ingredient }) => (
+              <AddChip key={ingredient.id} ingredient={ingredient} onAdd={() => actions.addToBasket(slot.id, ingredient)} />
+            ))}
+          </div>
+        )}
+        <Checklist filled={filled} actions={actions} />
+        {fills.length > 0 && (
+          <p className="part-line-links">
+            {fills.map(({ ingredient }) => (
+              <IngredientLink key={ingredient.id} ingredient={ingredient}>
+                Open {ingredient.name} →
+              </IngredientLink>
+            ))}
           </p>
         )}
-        {choices.length > 0 && (
-          <DisclosureToggle
-            summary="Options"
-            hiddenSummary={`for ${slot.role}`}
-            open={open}
-            controls={optionsId}
-            onToggle={() => setOpen(!open)}
-          />
-        )}
       </div>
-      {choices.length > 0 && (
-        <div id={optionsId} className="part-options" hidden={!open}>
-          <Checklist filled={filled} actions={actions} />
-        </div>
-      )}
-      {fills.length === 0 ? (
-        <div className="part-fill">
-          <EmptyMark size="md" />
-          <div className="part-detail">
-            <p className="slot-fill">{slot.required ? `Needs ${slot.role}` : "Nothing yet"}</p>
-            <p className="muted">
-              {emptyReason}
-              {choices.length > 0 && " Choose one in Options."}
-            </p>
-          </div>
-        </div>
-      ) : (
-        <ul className="part-fills">
-          {fills.map(({ ingredient, source, reason }) => (
-            <li key={ingredient.id} className="part-fill">
-              <IngredientMarkLink ingredient={ingredient} size="md" />
-              <div className="part-detail">
-                <div className="part-fill-title">
-                  <p className="slot-fill">
-                    <IngredientLink ingredient={ingredient} />
-                  </p>
-                  <span className="tag">{SOURCE_TAG[source]}</span>
-                </div>
-                <p className="muted">{reason}</p>
-                {!isCooksOwn(source) && (
-                  <div className="slot-actions">
-                    <AddToBasketButton
-                      name={ingredient.name}
-                      onClick={() => actions.addToBasket(slot.id, ingredient)}
-                    />
-                  </div>
-                )}
-              </div>
-            </li>
-          ))}
-        </ul>
-      )}
       {undoRef && (
-        <div className="part-foot">
+        <div className="part-line-undo">
           <Button ref={undoRef} onClick={actions.undo}>
             Undo<span className="visually-hidden"> change to {slot.role}</span>
           </Button>
         </div>
       )}
-    </>
+    </li>
   );
 }

@@ -874,15 +874,15 @@ main:has(.ingredient-finder) {
 
 /* Dishes */
 
-/* The table of dishes takes the page's full width, and the page widens as What to make's does. */
-main:has(.dishes-page) {
+/* The table of dishes, and a dish's open book, take the page's full width; the page widens as What to make's does. */
+main:has(.dishes-page, .dish-page) {
   max-width: none;
 }
 
 @media (min-width: 56rem) {
-  .shell:has(.dishes-page),
-  .app:has(.dishes-page),
-  body:has(.dishes-page) .site-header {
+  .shell:has(.dishes-page, .dish-page),
+  .app:has(.dishes-page, .dish-page),
+  body:has(.dishes-page, .dish-page) .site-header {
     max-width: var(--page-width-wide);
   }
 }
@@ -1122,10 +1122,6 @@ main:has(.cuisine-table) {
 }
 
 .hero-image img,
-.dish-image img {
-  max-height: min(var(--hero-image-height), 28svh);
-}
-
 .hero-mark {
   display: grid;
 }
@@ -1311,22 +1307,6 @@ main:has(.cuisine-table) {
   margin-bottom: var(--space-3);
 }
 
-.slots {
-  display: grid;
-  gap: var(--space-2);
-}
-
-/* A name standing alone, not in a sentence, so no underline. */
-.slot-fill {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-}
-
-.slot-fill a {
-  text-decoration: none;
-}
-
 .formula-readiness {
   display: flex;
   flex-wrap: wrap;
@@ -1338,27 +1318,12 @@ main:has(.cuisine-table) {
   margin: 0;
 }
 
-/* Where a part's Ingredient came from, or that the part is optional: quiet notes in the row's top corner. */
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: var(--space-1);
-  margin: 0;
-}
-
 .tag {
   padding: 0 var(--space-2);
   border-radius: var(--radius-pill);
   background: var(--sunk);
   color: var(--ink-muted);
   font-size: var(--text-xs);
-}
-
-/* Add to the basket, in the bottom corner of its Ingredient's row. */
-.slot-actions {
-  display: flex;
-  justify-content: flex-end;
 }
 
 /* What could be in a part, each ticked while it's in it; a row is a full-size target. */
@@ -1444,89 +1409,252 @@ main:has(.cuisine-table) {
   font-size: var(--text-sm);
 }
 
-/* A part of a dish: its role as a label across the top, then what fills it and why, then its actions. */
-.part {
-  display: grid;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4) var(--space-4);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
+.method li {
+  margin-bottom: var(--space-2);
 }
 
-/* The role, then its tags, then Options at the far end. */
-.part-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2);
-  padding-bottom: var(--space-2);
+/* A dish */
+
+.dish-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.dish-page > .back-link {
+  justify-self: start;
+}
+
+/*
+ * An open cookbook: the dish's photo and name, then its parts, on the left page; the recipe on the right, a
+ * spine between. The photo and name are drawn before the rest, so the left page is two blocks.
+ */
+.dish-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
+}
+
+.dish-spread-lead,
+.dish-spread-parts,
+.dish-spread-recipe {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  padding-inline: var(--space-6);
+}
+
+.dish-spread-lead {
+  padding-top: var(--space-7);
+}
+
+.dish-spread-parts {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.dish-spread-recipe {
+  padding-bottom: var(--space-7);
+}
+
+.dish-spread-parts h2 {
+  margin: var(--space-4) 0 0;
+}
+
+.dish-spread-recipe > h2:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 56rem) {
+  .dish-spread {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .dish-spread-lead,
+  .dish-spread-parts {
+    grid-column: 1;
+    border-inline-end: var(--border-hairline) solid var(--line);
+    box-shadow: inset calc(var(--space-4) * -1) 0 var(--space-5) calc(var(--space-4) * -1) var(--scrim);
+  }
+
+  .dish-spread-recipe {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    padding-top: var(--space-7);
+  }
+}
+
+/* The dish's photo, landscape across the page; low on a phone, so the dish isn't all photo. */
+.dish-print {
+  margin-bottom: var(--space-3);
+}
+
+.dish-print img {
+  aspect-ratio: 3 / 2;
+  max-height: min(var(--hero-image-height), 28svh);
+  border-radius: var(--radius-xs);
+}
+
+@media (min-width: 56rem) {
+  .dish-print img {
+    max-height: none;
+  }
+}
+
+/* The caption is written on the print's paper, light in both themes. */
+.dish-print figcaption {
+  color: var(--paper-ink-muted);
+  text-align: center;
+}
+
+.dish-title {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.dish-title h1 {
+  margin: 0;
+  font-style: italic;
+}
+
+.dish-eyebrow {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.dish-deck {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+/* What goes in, as a cookbook's ingredient list. */
+.part-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.part-line {
   border-bottom: var(--border-hairline) solid var(--line);
 }
 
-.slot-role {
+.part-line-heading {
   margin: 0;
-  font-family: var(--font-text);
-  font-size: var(--text-sm);
-  font-weight: var(--weight-heavy);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--ink);
+  font: inherit;
 }
 
-.part-fills {
-  display: grid;
-  gap: var(--space-4);
-  margin: 0;
-}
-
-/* One Ingredient in the part: its drawing beside its name, why it's there, and its actions. */
-.part-fill {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
-  gap: var(--space-3);
-}
-
-.part-fill-title {
+/* The whole line is the button that opens it. */
+.part-line-toggle {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--target);
+  padding: var(--space-2) 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
 }
 
-/* Undo, below the part's Ingredients. */
-.part-foot {
+.part-line-name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: italic;
+  font-weight: var(--weight-display);
+}
+
+.part-line-empty {
+  color: var(--ink-muted);
+}
+
+/* The dotted leader between the name and its role. */
+.part-line-leader {
+  flex: 1;
+  min-width: var(--space-4);
+  border-bottom: var(--border-control) dotted var(--line);
+}
+
+.part-line-role {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.part-line-tags {
   display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: var(--space-2);
-  padding-top: var(--space-2);
-  border-top: var(--border-hairline) solid var(--line);
+  gap: var(--space-1);
 }
 
-.part-head > button {
+/* At the line's end, even when the line wraps. */
+.part-line-chevron {
+  flex: none;
   margin-inline-start: auto;
+  width: var(--space-2);
+  height: var(--space-2);
+  border-right: var(--border-control) solid var(--ink-muted);
+  border-bottom: var(--border-control) solid var(--ink-muted);
+  transform: rotate(45deg);
+  transition: transform var(--motion-fast) var(--ease-out);
 }
 
-/* The Options list, opened between the top row and what's in the part. */
-.part-options {
-  padding: 0 var(--space-3) var(--space-2);
+[aria-expanded="true"] > .part-line-chevron {
+  transform: rotate(-135deg);
+}
+
+/* On a narrow page the role and tags wrap under the name, with no leader. */
+@media (max-width: 40rem) {
+  .part-line-toggle {
+    flex-wrap: wrap;
+  }
+
+  .part-line-leader {
+    display: none;
+  }
+}
+
+/* Why it's there, what to add, and what could go in, opened under the line. */
+.part-line-panel {
+  display: grid;
+  gap: var(--space-3);
+  margin-block-end: var(--space-3);
+  padding: var(--space-3);
   border-radius: var(--radius-md);
   background: var(--sunk);
 }
 
-.part-detail {
-  display: grid;
-  gap: var(--space-1);
+.part-line-panel[hidden] {
+  display: none;
 }
 
-.part-detail > p {
+.part-line-panel > p {
   margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
 }
 
-.method li {
-  margin-bottom: var(--space-2);
+.part-line-adds,
+.part-line-panel > .part-line-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.part-line-panel > .part-line-links {
+  font-weight: var(--weight-bold);
+}
+
+.part-line-undo {
+  padding-block-end: var(--space-3);
 }
 
 /* Recipe */
@@ -1544,10 +1672,20 @@ main:has(.cuisine-table) {
   background: var(--sunk);
 }
 
+/* Whom it serves and how long it takes, in one line between rules. */
 .recipe-facts {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3) var(--space-6);
+  gap: var(--space-1) var(--space-5);
+  margin: 0;
+  padding-block: var(--space-3);
+  border-block: var(--border-hairline) solid var(--line);
+}
+
+.recipe-facts div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
 }
 
 .recipe-facts dt {
@@ -1557,8 +1695,7 @@ main:has(.cuisine-table) {
 
 .recipe-facts dd {
   margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
 }
 
 /* Amount, then what: two columns, so the names line up down the list. */

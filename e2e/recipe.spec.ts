@@ -19,9 +19,9 @@ test("with an empty basket, a dish with a recipe fills its parts from the recipe
 
   await expect(page.getByRole("main").getByRole("definition")).toHaveText([
     "2",
-    "10 minutes",
-    "30 minutes",
-    "40 minutes",
+    "10 min",
+    "30 min",
+    "40 min",
   ]);
   await expect(ingredientLines(page).first()).toContainText("4 chicken thighs");
 
@@ -85,7 +85,7 @@ test("the recipe follows the basket and every change, amounts included", async (
   await expect(acidLine).toHaveText(/^2 limes, juiced/);
 
   const acid = part(page, "an acid");
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   await acid.getByRole("checkbox", { name: "Lemon" }).check();
   await acid.getByRole("checkbox", { name: "Lime" }).uncheck();
 
@@ -103,7 +103,7 @@ test("a part can hold two Ingredients from the basket, each with its full amount
   await expect(ingredientLines(page).filter({ hasText: /^a thumb-sized piece ginger/ })).toHaveCount(1);
   await expect(page.getByRole("main").getByRole("list", { name: "Method" })).toContainText("add garlic and ginger");
 
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
   await aromatic.getByRole("checkbox", { name: "Ginger" }).uncheck();
   await expect(aromatic.locator(".slot-fill")).toHaveText(["Garlic"]);
   await expect(page.getByRole("status")).toHaveText("Ginger taken out of an aromatic. Undo puts it back.");
@@ -114,7 +114,7 @@ test("a part can hold two Ingredients from the basket, each with its full amount
 test("the Cook can keep adding Ingredients to a part, with no limit", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = part(page, "an aromatic");
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
   await aromatic.getByRole("checkbox", { name: "Ginger" }).check();
 
   await expect(aromatic.locator(".slot-fill")).toHaveText(["Garlic", "Ginger"]);
@@ -140,7 +140,7 @@ test("a dish with a staple fills it from its list, and a step can carry its own 
   // The vinegar part lists the vinegars a pickle can be made with, rather than every acid.
   const acid = part(page, "a vinegar of at least 5% acidity");
   await expect(acid).toContainText("Cider vinegar");
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   const vinegars = acid.getByRole("checkbox");
   await expect(vinegars).toHaveCount(2);
   await expect(vinegars.nth(0)).toHaveAccessibleName("Cider vinegar");

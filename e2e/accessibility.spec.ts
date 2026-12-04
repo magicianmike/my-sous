@@ -80,12 +80,15 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expectNoViolations(page);
     });
 
-    test("a Formula with an empty Slot, an open Options list and a change made has no axe violations", async ({
+    test("a Formula with an empty Slot, an open part and a change made has no axe violations", async ({
       page,
     }) => {
       await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
-      const aromatic = page.getByRole("main").getByRole("listitem").filter({ hasText: /^an aromatic/ });
-      await aromatic.getByRole("button", { name: /^Options/ }).click();
+      const aromatic = page
+        .getByRole("main")
+        .getByRole("listitem")
+        .filter({ has: page.getByRole("heading", { level: 3, name: "an aromatic" }) });
+      await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
       // Taking out its only Ingredient leaves the part empty.
       await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
       await expect(aromatic).toContainText("Empty for now.");

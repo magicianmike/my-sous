@@ -57,9 +57,8 @@ function Dishes({ basket }: { basket: Ingredient[] }) {
   });
 
   return (
-    <>
+    <div className={`dish-table ${linenClass()}`}>
       <div className="dish-table-bar">
-        <p className="lede">Turn a dish over to see its parts, and which ones your basket fills.</p>
         <div className="dish-table-sort">
           <span className="dish-table-sort-label" aria-hidden="true">
             Sort
@@ -75,17 +74,15 @@ function Dishes({ basket }: { basket: Ingredient[] }) {
           />
         </div>
       </div>
-      <div className={`dish-table ${linenClass()}`}>
-        <DishTable
-          label="Dishes"
-          dishes={sortDishes(dishes, sort)}
-          turned={turned}
-          onTurn={setTurned}
-          emphasis={sort === "time" ? "time" : sort === "parts" ? "parts" : undefined}
-          renderBack={(dish) => <DishBack dish={dish} onTurnBack={() => setTurned(null)} />}
-        />
-      </div>
-    </>
+      <DishTable
+        label="Dishes"
+        dishes={sortDishes(dishes, sort)}
+        turned={turned}
+        onTurn={setTurned}
+        emphasis={sort === "time" ? "time" : sort === "parts" ? "parts" : undefined}
+        renderBack={(dish) => <DishBack dish={dish} onTurnBack={() => setTurned(null)} />}
+      />
+    </div>
   );
 }
 

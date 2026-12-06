@@ -31,11 +31,17 @@ test("every print shows its photo, saying what it is, above its name, which link
   expect(photoBox!.y).toBeLessThan(linkBox!.y);
 });
 
-test("the page opens with a banner that says how many Ingredients there are", async ({ page }) => {
-  await page.goto("/ingredients");
-  const banner = page.getByRole("main").locator("header").filter({ has: page.getByRole("heading", { level: 1, name: "Ingredients" }) });
-  await expect(banner).toContainText(/\d+ ingredients · \d+ kinds/);
-  await expect(banner.getByRole("link", { name: "Pictured: Basil →" })).toHaveAttribute("href", "/ingredients/basil");
+test("each index page opens with the Dishes page's heading: its title, a label under it, and what it holds", async ({ page }) => {
+  for (const [path, title, eyebrow] of [
+    ["/dishes", "Dishes", "À la carte"],
+    ["/ingredients", "Ingredients", "Garde-manger"],
+    ["/cuisines", "Cuisines", "Cuisine du monde"],
+  ]) {
+    await page.goto(path);
+    const heading = page.getByRole("main").locator("header").filter({ has: page.getByRole("heading", { level: 1, name: title }) });
+    await expect(heading.getByRole("heading", { level: 1 })).toHaveText(title);
+    await expect(heading).toContainText(eyebrow);
+  }
 });
 
 test("each kind's prints wrap to rows, two to a row on a phone, and nothing scrolls sideways", async ({ page }) => {
@@ -123,6 +129,7 @@ test("in the dark theme, a print's Add and Remove are written in paper's ink, as
 
 test("the kinds under the search jump to their shelf, stay at the top as the shelves scroll by, and mark the one in view", async ({
   page,
+  isMobile,
 }) => {
   await page.goto("/ingredients");
   const kinds = page.getByRole("navigation", { name: "Kinds" });
@@ -130,9 +137,17 @@ test("the kinds under the search jump to their shelf, stay at the top as the she
   await expect(page).toHaveURL(/#shelf-condiment$/);
   await expect(kinds.getByRole("link", { name: "Condiments", exact: true })).toHaveAttribute("aria-current", "location");
   await expect(kinds.locator("[aria-current]")).toHaveCount(1);
-  // Stuck to the top, and the shelf jumped to just below it, its heading in sight.
-  const [bar, heading] = [await kinds.boundingBox(), await page.getByRole("heading", { level: 2, name: "Condiments" }).boundingBox()];
-  expect(bar!.y).toBeLessThanOrEqual(1);
+  // Stuck to the top (with the search above them, but on a phone, alone), and the shelf jumped to just below them,
+  // its heading in sight.
+  const stuck = isMobile ? kinds : page.locator(".ingredient-finder-bar");
+  if (isMobile) await expect(filter(page)).not.toBeInViewport();
+  else await expect(filter(page)).toBeInViewport();
+  const [top, bar, heading] = [
+    await stuck.boundingBox(),
+    await kinds.boundingBox(),
+    await page.getByRole("heading", { level: 2, name: "Condiments" }).boundingBox(),
+  ];
+  expect(top!.y).toBeLessThanOrEqual(1);
   expect(heading!.y).toBeGreaterThan(bar!.y + bar!.height);
   expect(heading!.y).toBeLessThan(bar!.y + bar!.height + 100);
 });

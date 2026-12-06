@@ -57,3 +57,75 @@
 .section :is(.title, .count) {
   font-size: var(--text-2xl);
 }
+
+/* A page's own heading: its sign in a ring, the title, the label under it in line with its words, the count opposite. */
+.page {
+  container-type: inline-size;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--space-4);
+  row-gap: var(--space-2);
+}
+
+.page .ring {
+  grid-row: 1 / 3;
+  display: grid;
+  place-items: center;
+  width: 1.5em;
+  height: 1.5em;
+  border: var(--border-control) solid var(--ink);
+  border-radius: 50%;
+  font-size: var(--text-spread);
+}
+
+.page .icon {
+  width: 0.8em;
+  height: 0.8em;
+  margin: 0;
+}
+
+.page .title {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+
+.page .eyebrow {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+}
+
+.page .count {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+
+.page :is(.title, .count) {
+  font-size: var(--text-spread);
+}
+
+/*
+ * What the page holds, opposite the title, on one line; under the title, in line with the ring, when the heading is
+ * too narrow to have it beside on one line.
+ */
+.aside {
+  grid-column: 3;
+  grid-row: 1 / 3;
+  justify-self: end;
+  margin: 0;
+  color: var(--ink-muted);
+  text-align: end;
+  white-space: nowrap;
+}
+
+@container (max-width: 62rem) {
+  .aside {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: start;
+    margin-top: var(--space-3);
+    text-align: start;
+    white-space: normal;
+  }
+}

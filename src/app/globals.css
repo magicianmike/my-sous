@@ -646,7 +646,6 @@ main:has(.ingredient-shelves) {
   grid-template-columns: minmax(0, 1fr);
   overflow-x: clip;
   gap: var(--space-7);
-  margin-top: var(--space-4);
 }
 
 /*
@@ -762,6 +761,33 @@ main:has(.ingredient-shelves) {
   scroll-margin-top: calc(var(--target) + var(--space-5));
 }
 
+/*
+ * On a phone, the finder and the kinds are each their own part of the page, and the kinds stick alone. Wider, they
+ * stick together, on the page's colour, and a shelf jumped to lands below them both.
+ */
+.ingredient-finder-bar {
+  display: contents;
+}
+
+@media (min-width: 40rem) {
+  .ingredient-finder-bar {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: block;
+    background: var(--bg);
+  }
+
+  .ingredient-finder-bar .ingredient-kinds {
+    position: static;
+    margin-top: 0;
+  }
+
+  .ingredient-shelf-section {
+    scroll-margin-top: calc(var(--finder-bar-height, var(--target)) + var(--space-5));
+  }
+}
+
 /* A print is paper in both themes, so its Add and Remove take paper's ink rather than the page's. */
 .shelf-add {
   --ink: var(--paper-ink);
@@ -807,23 +833,21 @@ main:has(.dishes-page, .dish-page) {
   }
 }
 
-.dishes-page {
+/* An index page (Dishes, Ingredients, Cuisines): the Dishes page's heading, then what it lists. */
+.index-page {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
 }
 
-/* The lede, and the sort beside it on a wide screen, under it on a narrow one. */
+/* The sort, at the right, on the linen over the prints it sorts. */
 .dish-table-bar {
+  padding: var(--space-5) var(--space-6) 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: var(--space-3) var(--space-6);
-}
-
-.dish-table-bar .lede {
-  margin: 0;
 }
 
 .dish-table-sort {
@@ -845,8 +869,15 @@ main:has(.dishes-page, .dish-page) {
   border-radius: var(--radius-lg);
 }
 
-/* On the narrowest phones, the three sorts still fit in a row. */
-@media (max-width: 24rem) {
+/* On a phone, the linen gives the sort more of its width, so the three sorts fit in a row. */
+@media (max-width: 40rem) {
+  .dish-table-bar {
+    padding-inline: var(--space-2);
+  }
+}
+
+/* On a phone, the sorts draw in too. */
+@media (max-width: 26rem) {
   .dish-table-sort label {
     padding-inline: var(--space-2);
   }
@@ -875,18 +906,8 @@ main:has(.cuisine-index) {
   }
 }
 
-.cuisines-title {
-  display: grid;
-  gap: var(--space-2);
-}
-
-.cuisines-title h1,
-.cuisines-title .lede {
-  margin: 0;
-}
-
 .cuisine-index {
-  margin: var(--space-5) 0 0;
+  margin: 0;
   padding: var(--space-2) var(--space-6);
   border-radius: var(--radius-lg);
   background: var(--surface);

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { GlobeIcon } from "@/components/GlobeIcon";
+import { SectionHeading } from "@/components/SectionHeading";
 import { inSentence, joinWithAnd, type CuisineView, type Ingredient } from "@/kitchen/kitchen";
 import { CombinationLink } from "../combination";
 import { getKitchen } from "../kitchen";
@@ -30,19 +32,24 @@ function prints(views: CuisineView[]): Map<string, Ingredient[]> {
 /**
  * Every Cuisine, named regionally: a second way into the same Ingredients and Pairings, as an index on paper to
  * compare at a glance. Each row is told apart by a fan of prints of what it leans on, rather than by a flag, since
- * a regional Cuisine isn't a country's; then its name, where it is, what it leans on, and its counts.
+ * a regional Cuisine isn't a country's; then its name, where it is, what it leans on, and its counts. Its heading is
+ * the Dishes page's, as every index page's is.
  */
 export default async function CuisinesPage() {
   const kitchen = await getKitchen();
   const views = kitchen.cuisines().map(({ id }) => kitchen.cuisine(id)!);
   const fans = prints(views);
   return (
-    <>
-      <div className="cuisines-title">
-        <p className="dish-eyebrow">Cuisine du monde</p>
-        <h1 id="cuisines">Cuisines</h1>
-        <p className="lede">What&rsquo;s common in a cooking tradition, and what pairs in it.</p>
-      </div>
+    <div className="index-page">
+      <SectionHeading
+        id="cuisines"
+        eyebrow="Cuisine du monde"
+        title="Cuisines"
+        Icon={GlobeIcon}
+        size="page"
+        aside="What’s common in a cooking tradition, and what pairs in it."
+        level={1}
+      />
       <ol className="cuisine-index" aria-labelledby="cuisines">
         {views.map(({ cuisine, ingredients, mostPaired, pairings }, i) => (
           <li key={cuisine.id}>
@@ -70,6 +77,6 @@ export default async function CuisinesPage() {
           </li>
         ))}
       </ol>
-    </>
+    </div>
   );
 }

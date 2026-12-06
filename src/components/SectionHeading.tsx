@@ -14,8 +14,14 @@ type Props = {
   limit?: number;
   /** The count, in words, for a screen reader: "2 of 6". */
   countLabel?: string;
-  /** "spread" sets it large, to open a screen of its own; "section" to head part of a page. */
-  size?: "spread" | "section";
+  /** On a page's heading, opposite the title: a line saying what the page holds. Under it, where there's no room. */
+  aside?: React.ReactNode;
+  /**
+   * "page" heads a page of its own, as the Dishes, Ingredients and Cuisines pages: its sign in a ring, the label as a
+   * subtitle under the title, in line with its words. "spread" sets it large, to open a screen of its own, as the
+   * open basket; "section" heads part of a page.
+   */
+  size?: "page" | "spread" | "section";
   level?: 1 | 2 | 3;
   titleRef?: React.Ref<HTMLHeadingElement>;
   className?: string;
@@ -33,12 +39,35 @@ export function SectionHeading({
   count,
   limit,
   countLabel = limit === undefined ? `${count}` : `${count} of ${limit}`,
+  aside,
   size = "section",
   level = 2,
   titleRef,
   className = "",
 }: Props) {
   const Heading = `h${level}` as const;
+  const counted = count !== undefined && (
+    <p className={styles.count} aria-label={countLabel}>
+      {count}
+      {limit !== undefined && <span>/{limit}</span>}
+    </p>
+  );
+  if (size === "page")
+    return (
+      <header className={`${styles.header} ${styles.page} ${className}`}>
+        {Icon && (
+          <span className={styles.ring}>
+            <Icon className={styles.icon} />
+          </span>
+        )}
+        <Heading ref={titleRef} id={id} className={styles.title} tabIndex={-1}>
+          {title}
+        </Heading>
+        <p className={styles.eyebrow}>{eyebrow}</p>
+        {counted}
+        {aside && <p className={styles.aside}>{aside}</p>}
+      </header>
+    );
   return (
     <header className={`${styles.header} ${styles[size]} ${className}`}>
       <p className={styles.eyebrow}>{eyebrow}</p>
@@ -46,12 +75,7 @@ export function SectionHeading({
         {Icon && <Icon className={styles.icon} />}
         {title}
       </Heading>
-      {count !== undefined && (
-        <p className={styles.count} aria-label={countLabel}>
-          {count}
-          {limit !== undefined && <span>/{limit}</span>}
-        </p>
-      )}
+      {counted}
     </header>
   );
 }

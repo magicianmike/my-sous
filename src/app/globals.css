@@ -762,29 +762,33 @@ main:has(.ingredient-shelves) {
 }
 
 /*
- * On a phone, the finder and the kinds are each their own part of the page, and the kinds stick alone. Wider, they
- * stick together, on the page's colour, and a shelf jumped to lands below them both.
+ * The finder and the kinds stick to the top together, on the page's colour, and a shelf jumped to lands below them.
+ * A phone has room for the search alone: the ideas and the kinds go, and the search sticks by itself.
  */
 .ingredient-finder-bar {
-  display: contents;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--bg);
 }
 
-@media (min-width: 40rem) {
-  .ingredient-finder-bar {
-    position: sticky;
-    top: 0;
-    z-index: 3;
-    display: block;
-    background: var(--bg);
-  }
+.ingredient-finder-bar .ingredient-kinds {
+  position: static;
+  margin-top: 0;
+}
 
+.ingredient-shelf-section {
+  scroll-margin-top: calc(var(--finder-bar-height, var(--target)) + var(--space-5));
+}
+
+@media (max-width: 40rem) {
+  .ingredient-finder-ideas,
   .ingredient-finder-bar .ingredient-kinds {
-    position: static;
-    margin-top: 0;
+    display: none;
   }
 
-  .ingredient-shelf-section {
-    scroll-margin-top: calc(var(--finder-bar-height, var(--target)) + var(--space-5));
+  .ingredient-finder {
+    border-radius: var(--radius-lg);
   }
 }
 

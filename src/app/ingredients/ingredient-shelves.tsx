@@ -22,7 +22,8 @@ const IDEAS = 8;
  * Every Ingredient, a shelf for each kind, headed by what that kind does in a dish: its prints on linen, in as
  * many rows as they take. Above them, on linen, a search that narrows the shelves in place (Enter opens the one
  * Ingredient that matches) beside a few to add in a tap; under it, the kinds, to jump between shelves, marking the
- * one in view. The search and the kinds stay at the top of the screen together; on a phone, the kinds alone.
+ * one in view. The search and the kinds stay at the top of the screen together. A phone has the search alone,
+ * stuck to the top.
  */
 export const IngredientShelves = withSearchParams(
   function IngredientShelves() {
@@ -111,7 +112,7 @@ function Shelves({ field, ideas, matching }: { field: React.ReactNode; ideas: Re
   }, []);
   return (
     <div ref={shelves} className="ingredient-shelves">
-      {/* The finder and the kinds, stuck to the top of the screen together; on a phone, the kinds alone. */}
+      {/* The finder and the kinds, stuck to the top of the screen together; on a phone, the search alone. */}
       <div ref={bar} className="ingredient-finder-bar">
         <div className={`ingredient-finder ${linenClass()}`}>
           <div className="ingredient-finder-field">{field}</div>

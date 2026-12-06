@@ -89,13 +89,14 @@ test("adding from the list to a full basket says why nothing was added", async (
 
 const filter = (page: Page) => page.getByRole("searchbox", { name: "Find an ingredient" });
 
-test("typing in the Ingredients page's search narrows the list below it, with a count", async ({ page }) => {
+test("typing in the Ingredients page's search narrows the list below it, with a count", async ({ page, isMobile }) => {
   await page.goto("/ingredients");
   await filter(page).fill("ba");
   const main = page.getByRole("main");
   await expect(page.getByRole("listbox")).toHaveCount(0);
   await expect(main.locator(".ingredient-shelf-section h2")).toHaveText(["Herbs", "Condiments"]);
-  await expect(main.getByRole("navigation", { name: "Kinds" }).getByRole("link")).toHaveText(["Herbs", "Condiments"]);
+  // The kinds, where there are any (a phone has the search alone), narrow with the shelves.
+  if (!isMobile) await expect(main.getByRole("navigation", { name: "Kinds" }).getByRole("link")).toHaveText(["Herbs", "Condiments"]);
   await expect(main.locator(".ingredient-shelf").getByRole("link")).toHaveText(["Basil", "Doubanjiang"]);
   await expect(page.getByText("2 ingredients match.")).toBeVisible();
 });
@@ -127,23 +128,21 @@ test("in the dark theme, a print's Add and Remove are written in paper's ink, as
   await expect(print(page, "Basil").getByRole("button", { name: "Remove Basil from your basket" })).toHaveCSS("color", "rgb(179, 38, 30)");
 });
 
-test("the kinds under the search jump to their shelf, stay at the top as the shelves scroll by, and mark the one in view", async ({
+test("the kinds under the search jump to their shelf, stay at the top with it as the shelves scroll by, and mark the one in view", async ({
   page,
   isMobile,
 }) => {
+  test.skip(isMobile, "a phone has the search alone");
   await page.goto("/ingredients");
   const kinds = page.getByRole("navigation", { name: "Kinds" });
   await kinds.getByRole("link", { name: "Condiments", exact: true }).click();
   await expect(page).toHaveURL(/#shelf-condiment$/);
   await expect(kinds.getByRole("link", { name: "Condiments", exact: true })).toHaveAttribute("aria-current", "location");
   await expect(kinds.locator("[aria-current]")).toHaveCount(1);
-  // Stuck to the top (with the search above them, but on a phone, alone), and the shelf jumped to just below them,
-  // its heading in sight.
-  const stuck = isMobile ? kinds : page.locator(".ingredient-finder-bar");
-  if (isMobile) await expect(filter(page)).not.toBeInViewport();
-  else await expect(filter(page)).toBeInViewport();
+  // The search and the kinds stuck to the top, and the shelf jumped to just below them, its heading in sight.
+  await expect(filter(page)).toBeInViewport();
   const [top, bar, heading] = [
-    await stuck.boundingBox(),
+    await page.locator(".ingredient-finder-bar").boundingBox(),
     await kinds.boundingBox(),
     await page.getByRole("heading", { level: 2, name: "Condiments" }).boundingBox(),
   ];
@@ -152,9 +151,24 @@ test("the kinds under the search jump to their shelf, stay at the top as the she
   expect(heading!.y).toBeLessThan(bar!.y + bar!.height + 100);
 });
 
+test("on a phone, the search alone stays at the top as the shelves scroll by, with no kinds or ideas", async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(!isMobile, "the phone layout");
+  await page.goto("/ingredients");
+  await expect(page.getByRole("navigation", { name: "Kinds" })).toHaveCount(0);
+  await expect(page.getByRole("region", { name: /^Pairs/ })).toHaveCount(0);
+  await page.getByRole("heading", { level: 2, name: "Condiments" }).scrollIntoViewIfNeeded();
+  await expect(filter(page)).toBeInViewport();
+  expect((await page.locator(".ingredient-finder-bar").boundingBox())!.y).toBeLessThanOrEqual(1);
+});
+
 test("beside the search, a few to add in a tap: those that pair with the most, then those that pair well with the basket", async ({
   page,
+  isMobile,
 }) => {
+  test.skip(isMobile, "a phone has the search alone");
   await page.goto("/ingredients");
   const ideas = page.getByRole("region", { name: "Pairs with the most" });
   await expect(ideas.getByRole("button")).toHaveCount(8);

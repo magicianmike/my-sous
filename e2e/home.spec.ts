@@ -1,56 +1,48 @@
 import { expect, test, type Locator } from "@playwright/test";
 
-test("Home teaches the basket in three steps, the search in the first, then offers three ways to browse", async ({
+test("Home is one large print on a table: what a basket makes, the headline, the search, and how it works", async ({
   page,
 }) => {
   await page.goto("/");
   const main = page.getByRole("main");
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Find what goes with what, and why.");
-  await expect(main.getByRole("heading", { level: 2 })).toHaveText([
-    "Find an ingredient",
-    "Fill your basket",
-    "See what to make",
-    "Or browse by",
-  ]);
-  await expect(main.getByRole("listitem").first().getByRole("combobox", { name: "Find an ingredient" })).toBeVisible();
-  await expect(main).toContainText("Up to six ingredients you want to cook around.");
-  const browse = main.getByRole("region", { name: "Or browse by" });
-  await expect(browse.getByRole("link", { name: /^Ingredients/ })).toHaveAttribute("href", "/ingredients");
-  await expect(browse.getByRole("link", { name: /^Cuisines/ })).toHaveAttribute("href", "/cuisines");
-  await expect(browse.getByRole("link", { name: /^Dishes/ })).toHaveAttribute("href", "/dishes");
+  const card = main.locator(".home-card");
+  await expect(card.getByRole("heading", { level: 1 })).toHaveText("Find what goes with what, and why.");
+  await expect(card).toContainText("Chicken thigh · Garlic · Lemon → Pan sauce");
+  await expect(card.getByRole("combobox", { name: "Find an ingredient" })).toBeVisible();
+  const steps = card.getByRole("list", { name: "How it works" }).getByRole("listitem");
+  await expect(steps.locator("strong")).toHaveText(["Find an ingredient", "Fill your basket", "See what to make"]);
+  await expect(steps.nth(2).getByRole("link", { name: /^Pan sauce and \d+ more →$/ })).toHaveAttribute("href", "/formulas/pan-sauce");
 });
 
-test("on a wide screen, Home's three steps sit side by side, and the browse heading sits on its rule", async ({
-  page,
-}) => {
-  await page.setViewportSize({ width: 1280, height: 900 });
+test("Home's ways in lead to Ingredients, Cuisines and Dishes, each row its link", async ({ page }) => {
   await page.goto("/");
-  const titles = page.getByRole("main").getByRole("heading", { level: 2 });
-  await expect(titles.first()).toBeVisible();
-  const tops = await Promise.all([0, 1, 2].map(async (i) => (await titles.nth(i).boundingBox())!.y));
-  expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(2);
-
-  const section = (await page.getByRole("region", { name: "Or browse by" }).boundingBox())!;
-  const heading = (await titles.nth(3).boundingBox())!;
-  expect(heading.y).toBeLessThan(section.y);
-  expect(heading.y + heading.height).toBeGreaterThan(section.y);
-});
-
-test("in Home's basket step, each drawing sits in the middle of its circle", async ({ page }) => {
-  await page.goto("/");
-  const marks = page.locator(".step-basket > .ingredient-mark");
-  await expect(marks).toHaveCount(3);
-  for (const mark of await marks.all()) {
-    const circle = (await mark.boundingBox())!;
-    const drawing = (await mark.locator("svg").boundingBox())!;
-    expect(Math.abs(drawing.x + drawing.width / 2 - (circle.x + circle.width / 2))).toBeLessThan(1);
-    expect(Math.abs(drawing.y + drawing.height / 2 - (circle.y + circle.height / 2))).toBeLessThan(1);
+  const ways = page.getByRole("list", { name: "Ways in" });
+  await expect(ways.getByRole("link")).toHaveText(["Ingredients", "Cuisines", "Dishes"]);
+  for (const [name, href] of [["Ingredients", "/ingredients"], ["Cuisines", "/cuisines"], ["Dishes", "/dishes"]]) {
+    await expect(ways.getByRole("link", { name })).toHaveAttribute("href", href);
   }
+});
+
+test("on a wide screen, Home's three steps sit side by side; on any, the card stays on the page", async ({ page, isMobile }) => {
+  await page.goto("/");
+  const steps = page.locator(".home-how li");
+  await expect(steps).toHaveCount(3);
+  const boxes = await Promise.all([0, 1, 2].map(async (i) => (await steps.nth(i).boundingBox())!));
+  // The card lies a degree askew, so a row's tops differ by a few pixels; a stack's by a step's height.
+  if (!isMobile) {
+    expect(Math.max(...boxes.map(({ y }) => y)) - Math.min(...boxes.map(({ y }) => y))).toBeLessThan(boxes[0].height / 2);
+    expect(boxes[1].x).toBeGreaterThan(boxes[0].x + boxes[0].width / 2);
+  } else expect(boxes[1].y).toBeGreaterThan(boxes[0].y + boxes[0].height / 2);
+  const overflow = await page.evaluate(() => {
+    const card = document.querySelector(".home-card")!.getBoundingClientRect();
+    return [...document.querySelectorAll(".home-card *")].filter((el) => el.getBoundingClientRect().right > card.right + 1).length;
+  });
+  expect(overflow).toBe(0);
 });
 
 test("from Home, a Cook browses ingredients, fills the basket and sees what to make", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: /^Ingredients.*Browse ingredients/ }).click();
+  await page.getByRole("list", { name: "Ways in" }).getByRole("link", { name: "Ingredients" }).click();
   await expect(page).toHaveURL(/\/ingredients$/);
   await page.getByRole("main").getByRole("link", { name: "Lemon" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();

@@ -428,197 +428,365 @@ button:hover .plus-icon {
 
 /* Home */
 
-/* The steps and cards take the page's full width, out of the measure. */
+/* A table spread, at the wide page's width, as the index pages take. */
 main:has(.home) {
   max-width: none;
 }
 
-.home h1 {
-  text-align: center;
+@media (min-width: 56rem) {
+  .shell:has(.home),
+  .app:has(.home),
+  body:has(.home) .site-header {
+    max-width: var(--page-width-wide);
+  }
 }
 
-/* The one idea, taught in three steps side by side, or stacked on a phone. */
-.home-steps {
+.home {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(var(--door-min), 100%), 1fr));
-  gap: var(--space-4);
-  margin: var(--space-6) 0 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-7);
+}
+
+/* Linen, prints scattered on it, and the card in the middle over them; their corners clipped at its edge. */
+.home-table {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: var(--space-8) var(--space-5);
+  overflow: clip;
+  border-radius: var(--radius-lg);
+}
+
+.home-scatter {
+  position: absolute;
+  inset: 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.home-steps > li {
-  display: grid;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-5) var(--space-4);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
+.home-scatter li {
+  position: absolute;
+  width: calc(var(--space-8) * 2.4);
 }
 
-.home-steps h2 {
-  margin: var(--space-2) 0 0;
-  font-size: var(--text-xl);
-}
+.home-scatter li:nth-child(1) { top: 6%; left: 3%; }
+.home-scatter li:nth-child(2) { top: 52%; left: 6%; }
+.home-scatter li:nth-child(3) { top: 4%; left: 19%; }
+.home-scatter li:nth-child(4) { top: 62%; left: 20%; }
+.home-scatter li:nth-child(5) { top: 5%; right: 19%; }
+.home-scatter li:nth-child(6) { top: 58%; right: 21%; }
+.home-scatter li:nth-child(7) { top: 8%; right: 3%; }
+.home-scatter li:nth-child(8) { top: 55%; right: 5%; }
+.home-scatter li:nth-child(9) { top: 76%; left: 36%; }
+.home-scatter li:nth-child(10) { top: -6%; left: 42%; }
 
-.home-steps p {
-  margin: 0;
-}
-
-.step-number {
-  display: grid;
-  place-items: center;
-  width: var(--target);
-  height: var(--target);
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--bg);
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  font-weight: var(--weight-display);
-}
-
-.step-basket {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-1);
-  margin-top: var(--space-3);
-}
-
-/* The basket's own sign only, not the drawings in the circles beside it. */
-.step-basket > svg {
-  width: var(--space-5);
-  height: var(--space-5);
-  margin-inline-end: var(--space-2);
-}
-
-.step-dish {
-  display: grid;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-}
-
-.step-dish-name {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-weight: var(--weight-display);
-}
-
-.step-dish img {
-  aspect-ratio: 3;
-  border-radius: var(--radius-md);
-}
-
-/* A second way in, set apart by a rule with its heading sitting on it. */
-.browse-by {
-  margin-top: calc(var(--space-7) * 1.5);
-  border-top: var(--border-hairline) solid var(--line);
-}
-
-/* The heading cuts the rule with the page's own background. */
-.browse-by h2 {
-  width: fit-content;
-  margin: 0 auto var(--space-5);
-  padding-inline: var(--space-4);
-  background: var(--bg);
-  text-align: center;
-  transform: translateY(-50%);
-}
-
-.browse-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(var(--door-min), 100%), 1fr));
-  gap: var(--space-4);
-  margin: 0;
-}
-
-/* Each card is one link: a band of art, then what's behind it. */
-.browse-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
+.home-scatter-photo {
+  display: block;
+  aspect-ratio: 1;
   overflow: hidden;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  box-shadow: var(--shadow-raised);
-  text-decoration: none;
-  transition:
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
+  background: var(--paper-sunk);
 }
 
-/* The whole card lifts under the pointer, so it reads as one thing to open. */
-.browse-card:hover {
-  color: inherit;
-  transform: translateY(calc(var(--space-1) * -1));
-  box-shadow: var(--shadow-floating);
-}
+/* On a phone, a few prints peep from behind the card's top. */
+@media (max-width: 48rem) {
+  .home-scatter li {
+    width: calc(var(--space-8) * 1.6);
+  }
 
-@media (prefers-reduced-motion: reduce) {
-  .browse-card:hover {
-    transform: none;
+  .home-scatter li:nth-child(n + 5) {
+    display: none;
   }
 }
 
-.browse-art {
+/*
+ * The card: one large print, paper in both themes. A dish's photo, said on it to be what a basket makes; the
+ * headline as its caption; the search; and the three steps.
+ */
+.home-card {
+  position: relative;
+  z-index: 1;
   display: grid;
-  flex: none;
-  order: -1;
-  aspect-ratio: 16 / 9;
-  background: var(--sunk);
-}
-
-.browse-marks {
-  grid-template-columns: repeat(3, auto);
-  place-content: center;
-  gap: var(--space-2);
-}
-
-.browse-names {
-  display: flex;
-  flex-wrap: wrap;
-  align-content: center;
-  justify-content: center;
-  gap: 0 var(--space-3);
-  padding: var(--space-4) var(--space-5);
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-style: italic;
-  font-weight: var(--weight-display);
-  line-height: var(--leading-tight);
+  gap: var(--space-4);
+  width: min(100%, calc(var(--space-8) * 12));
+  padding: var(--space-3) var(--space-3) var(--space-6);
+  color: var(--paper-ink);
   text-align: center;
 }
 
-/* Every other name quieter, so the names have a rhythm. */
-.browse-names > :nth-child(even) {
-  color: var(--ink-muted);
+.home-card > * {
+  min-width: 0;
 }
 
-.browse-dish img {
-  height: 100%;
-  aspect-ratio: 16 / 9;
-  border-radius: 0;
+/* The search is the page's, not the paper's: its field and its list take the page's colours in either theme. */
+.home-card :is([role="combobox"], [role="listbox"]) {
+  color: var(--ink);
 }
 
-.browse-body {
-  display: grid;
-  flex: 1;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-4) var(--space-4) var(--space-5);
+/* What the search says under it sits on the paper, so it takes the paper's ink. */
+.home-card :has(> [role="combobox"]) > p {
+  color: var(--paper-ink-muted);
 }
 
-.browse-title {
-  font-family: var(--font-display);
+.home-card-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 5 / 2;
+  overflow: hidden;
+}
+
+/* A tag on a photo sits in a dark pill. */
+.home-card-pill {
+  position: absolute;
+  bottom: var(--space-3);
+  left: var(--space-3);
+  max-width: calc(100% - var(--space-8));
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--photo-tag);
+  color: var(--on-photo);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-align: start;
+}
+
+.home-card h1 {
+  margin: 0;
+  padding-inline: var(--space-4);
   font-size: var(--text-2xl);
-  font-weight: var(--weight-display);
+  font-style: italic;
   line-height: var(--leading-tight);
 }
 
-.browse-cue {
-  margin-top: var(--space-2);
-  font-weight: var(--weight-heavy);
+.home-card > :not(.home-card-photo, h1) {
+  margin-inline: var(--space-3);
+}
+
+/* The search's status takes no room until there's something to say, and the search no room under it. */
+.home-card [role="status"]:empty {
+  min-height: 0;
+}
+
+.home-card > :has([role="combobox"]) {
+  margin-bottom: 0;
+}
+
+/* The three steps, under the search, each with a glimpse of itself; one under another on a phone. */
+.home-how {
+  display: grid;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: var(--border-hairline) dashed var(--paper-ink-muted);
+}
+
+.home-how h2 {
+  margin: 0;
+  color: var(--paper-ink-muted);
+  font-family: var(--font-text);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.home-how ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--space-8) * 3), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0 var(--space-2);
+  list-style: none;
+  text-align: start;
+}
+
+.home-how li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-1) var(--space-2);
+}
+
+.home-step-number {
+  display: grid;
+  grid-row: 1 / 4;
+  place-items: center;
+  width: var(--space-7);
+  aspect-ratio: 1;
+  border: var(--border-control) solid currentColor;
+  border-radius: 50%;
+  font-family: var(--font-display);
+}
+
+.home-how strong {
+  align-self: center;
+}
+
+.home-step-line {
+  color: var(--paper-ink-muted);
+  font-size: var(--text-sm);
+}
+
+.home-step-art {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+}
+
+/* Drawings overlap a little, as a hand of cards, so a step's glimpse keeps to one line. */
+.home-step-hand > * {
+  flex: none;
+}
+
+.home-step-hand > * + * {
+  margin-inline-start: calc(var(--space-2) * -1);
+}
+
+.home-step-hand > svg:first-child {
+  margin-inline-end: var(--space-2);
+}
+
+/* On the narrowest phones, the drawings overlap more and the numbers draw in, so the six places still fit. */
+@media (max-width: 26rem) {
+  .home-step-hand > * + * {
+    margin-inline-start: calc(var(--space-3) * -1);
+  }
+
+  .home-step-number {
+    width: var(--space-6);
+  }
+}
+
+/* At the very narrowest, a step's drawings wrap rather than run off the card. */
+@media (max-width: 22rem) {
+  .home-step-hand {
+    flex-wrap: wrap;
+    row-gap: var(--space-1);
+  }
+}
+
+.home-step-arrow {
+  color: var(--paper-ink-muted);
+}
+
+.home-step-basket {
+  width: var(--space-5);
+  height: var(--space-5);
+  stroke-width: 1.5;
+}
+
+.home-step-dish {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--weight-display);
+}
+
+/* The three ways in, as rows, set as the index pages head themselves: a ringed sign, the name and its label. */
+.home-ways {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  border-top: var(--border-control) solid var(--ink);
+  list-style: none;
+}
+
+.home-ways li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, calc(var(--space-8) * 3.5)) minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5) 0;
+  border-bottom: var(--border-hairline) solid var(--line);
+}
+
+.home-way-ring {
+  display: grid;
+  place-items: center;
+  width: calc(var(--space-8) + var(--space-2));
+  aspect-ratio: 1;
+  border: var(--border-control) solid var(--ink);
+  border-radius: 50%;
+}
+
+.home-way-ring svg {
+  width: 55%;
+  height: 55%;
+  stroke-width: 1.5;
+}
+
+.home-way-name {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.home-way-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-style: italic;
+  font-weight: var(--weight-display);
+  text-decoration: none;
+}
+
+/* The whole row is the name's target. */
+.home-way-title::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.home-way-label {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.home-way-line {
+  color: var(--ink-muted);
+}
+
+.home-way-dish {
+  display: block;
+  width: calc(var(--space-8) * 1.6);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: var(--space-1) solid var(--paper);
+  box-shadow: var(--shadow-print);
+  rotate: 3deg;
+}
+
+.home-way-arrow {
+  font-size: var(--text-2xl);
+  transition: translate var(--motion-fast) var(--ease-out);
+}
+
+.home-ways li:hover .home-way-arrow {
+  translate: var(--space-2) 0;
+}
+
+@media (max-width: 48rem) {
+  .home-ways li {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .home-way-line {
+    grid-column: 2 / -1;
+  }
+
+  .home-way-arrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .home-ways .cuisine-fan,
+  .home-way-dish {
+    display: none;
+  }
 }
 
 /*

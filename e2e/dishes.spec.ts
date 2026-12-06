@@ -5,7 +5,7 @@ const turnedOver = (dishes: Locator) => dishes.locator(":scope > li").filter({ h
 
 test("from Home, a Cook browses dishes, turns one over and opens its recipe, keeping the basket", async ({ page }) => {
   await page.goto("/?with=garlic");
-  await page.getByRole("link", { name: /^Dishes.*Browse dishes/ }).click();
+  await page.getByRole("list", { name: "Ways in" }).getByRole("link", { name: "Dishes" }).click();
   await expect(page).toHaveURL(/\/dishes\?with=garlic$/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Dishes");
 

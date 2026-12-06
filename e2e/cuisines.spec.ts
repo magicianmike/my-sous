@@ -15,42 +15,43 @@ test("from Home, a Cook explores a Cuisine, opens an Ingredient and filters its 
   const garlicGroup = page.getByRole("region", { name: "With garlic" });
   await expect(garlicGroup.getByRole("listitem").first()).toContainText(/\w+/);
 
-  // Each Ingredient opens with its Pairings filtered to the Cuisine.
+  // Each Ingredient opens on its Pairings by tradition, narrowed to the Cuisine.
   await common.getByRole("link", { name: "Garlic" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Garlic" })).toBeVisible();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?cuisine=southern-italian$/);
-  const filter = page.getByRole("radiogroup", { name: "Show Pairings common in" });
-  await expect(filter.getByRole("radio", { name: "Southern Italian" })).toBeChecked();
-  const filtered = await page.locator(".pairing-group:not([hidden]) li").count();
+  await expect(page.getByRole("tab", { name: "by tradition" })).toHaveAttribute("aria-selected", "true");
+  const filter = page.getByRole("group", { name: "Show Pairings common in" });
+  await expect(filter.getByRole("button", { name: /^Southern Italian/ })).toHaveAttribute("aria-pressed", "true");
+  const prints = page.locator(".pairing-shelf li");
+  const filtered = await prints.count();
 
-  await filter.getByRole("radio", { name: "Any cuisine" }).click();
+  await filter.getByRole("button", { name: /^Any cuisine/ }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic$/);
-  const rows = page.locator(".pairing-group:not([hidden]) li");
-  await expect.poll(() => rows.count()).toBeGreaterThan(filtered);
-  const all = await rows.count();
-  await filter.getByRole("radio", { name: "Southern Italian" }).click();
+  await expect.poll(() => prints.count()).toBeGreaterThan(filtered);
+  const all = await prints.count();
+  await filter.getByRole("button", { name: /^Southern Italian/ }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?cuisine=southern-italian$/);
   const status = page.locator(".filter-status");
-  await expect(status).toHaveText(/^\d+ Pairings? common in Southern Italian cooking\.$/);
+  await expect(status).toHaveText(new RegExp(`^${filtered} of ${all} common in Southern Italian cooking\\. Show all$`));
   await expect(status).toHaveAttribute("aria-live", "polite");
-  await expect(page.locator(".pairing-group:not([hidden]) li")).toHaveCount(filtered);
+  await expect(prints).toHaveCount(filtered);
   expect(filtered).toBeGreaterThan(0);
   expect(filtered).toBeLessThan(all);
 
-  // Clearing, by choosing any cuisine or by going Back.
-  await filter.getByRole("radio", { name: "Any cuisine" }).click();
+  // Clearing, by Show all or by going Back.
+  await status.getByRole("button", { name: "Show all" }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic$/);
-  await expect(page.locator(".pairing-group:not([hidden]) li")).toHaveCount(all);
+  await expect(prints).toHaveCount(all);
   await page.goBack();
-  await expect(filter.getByRole("radio", { name: "Southern Italian" })).toBeChecked();
-  await expect(page.locator(".pairing-group:not([hidden]) li")).toHaveCount(filtered);
+  await expect(filter.getByRole("button", { name: /^Southern Italian/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(prints).toHaveCount(filtered);
 });
 
 test("a filtered Ingredient keeps the basket, and opens filtered from a link", async ({ page }) => {
   await page.goto("/ingredients/garlic?with=lemon&cuisine=cantonese");
-  const filter = page.getByRole("radiogroup", { name: "Show Pairings common in" });
-  await expect(filter.getByRole("radio", { name: "Cantonese" })).toBeChecked();
-  await filter.getByRole("radio", { name: "Any cuisine" }).click();
+  const filter = page.getByRole("group", { name: "Show Pairings common in" });
+  await expect(filter.getByRole("button", { name: /^Cantonese/ })).toHaveAttribute("aria-pressed", "true");
+  await filter.getByRole("button", { name: /^Any cuisine/ }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?with=lemon$/);
 });
 

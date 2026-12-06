@@ -108,3 +108,24 @@ export const Escape: Story = {
     await waitFor(() => expect(face).toHaveFocus());
   },
 };
+
+/**
+ * Ingredients take the same prints, with Add on each face, its own target above the face. Turned over, the card
+ * shows its back and Add is gone, so it's never reached through the back.
+ */
+export const Adds: Story = {
+  args: {
+    label: "Pairings",
+    turnOverFor: "why it goes with lemon",
+    renderAdds: ({ name }) => <button type="button">Add {name} to your basket</button>,
+  },
+  play: async ({ canvas, userEvent }) => {
+    const face = canvas.getByRole("button", { name: /^Pan sauce.*turn over for why it goes with lemon$/ });
+    const print = within(face.closest("li")!);
+    const add = print.getByRole("button", { name: "Add Pan sauce to your basket" });
+    await userEvent.click(add);
+    await expect(face).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(face);
+    await expect(print.queryByRole("button", { name: "Add Pan sauce to your basket" })).toBeNull();
+  },
+};

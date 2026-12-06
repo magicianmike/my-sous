@@ -40,7 +40,7 @@ for (const reduced of [false, true]) {
       });
     });
 
-    test("Pairing rows settle in one after another, once", async ({ page }) => {
+    test("Pairing prints settle in one after another, once", async ({ page }) => {
       // Note each row that starts to settle, from the page as first sent to the page once it's live.
       // Note too any row or Pairing group taken out of the page, which would mean rows were swapped.
       await page.addInitScript(() => {
@@ -54,20 +54,21 @@ for (const reduced of [false, true]) {
         );
         new MutationObserver((records) => {
           for (const { target, removedNodes } of records) {
-            // A row is a list item of a group; what's inside a row, such as its links arriving, can change.
-            const fromList = target instanceof Element && target.matches(".pairing-group ul");
+            // A print is a list item of a shelf; what's inside a print, such as its Add arriving, can change.
+            const fromList = target instanceof Element && target.matches(".pairing-shelf ul");
             for (const node of removedNodes) {
-              if (node instanceof Element && ((fromList && node.matches("li")) || node.matches(".pairing-group") || node.querySelector(".pairing-group"))) {
+              if (node instanceof Element && ((fromList && node.matches("li")) || node.matches(".pairing-shelf") || node.querySelector(".pairing-shelf"))) {
                 swapped.push(node);
               }
             }
           }
         }).observe(document, { childList: true, subtree: true });
       });
-      await page.goto("/ingredients/garlic");
+      // Basil's Pairings are all by tradition, so its shelf has the Cuisine control.
+      await page.goto("/ingredients/basil");
       // The Cuisine control appears only once the page is live, so by then any swap would have happened.
-      await expect(page.getByRole("radiogroup", { name: "Show Pairings common in" })).toBeVisible();
-      const rows = page.locator(".pairing-group li");
+      await expect(page.getByRole("group", { name: "Show Pairings common in" })).toBeVisible();
+      const rows = page.locator(".pairing-shelf li");
       const count = await rows.count();
       const settledRows = () =>
         page.evaluate(() => {
@@ -90,8 +91,9 @@ for (const reduced of [false, true]) {
       expect((await animation(rows.nth(2))).delay).toBe(reduced ? "0s" : "0.09s");
 
       // Filtering after first paint doesn't replay it.
-      await page.getByRole("radio", { name: "Tradition" }).check();
-      await page.getByRole("radio", { name: "All" }).check();
+      const cuisines = page.getByRole("group", { name: "Show Pairings common in" });
+      await cuisines.getByRole("button", { name: /^Southern Italian/ }).click();
+      await cuisines.getByRole("button", { name: /^Any cuisine/ }).click();
       expect((await animation(rows.nth(0))).name).toBe("none");
     });
 

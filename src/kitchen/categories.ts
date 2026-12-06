@@ -3,12 +3,12 @@ export const PAIRING_REASON_CATEGORIES = ["contrast", "aromatic bridge", "textur
 
 export type PairingReasonCategory = (typeof PAIRING_REASON_CATEGORIES)[number];
 
-/** How each category is headed for the Cook. */
+/** How each category is headed for the Cook: an answer to "What goes with lemon?". */
 export const PAIRING_REASON_HEADINGS: Record<PairingReasonCategory, string> = {
-  contrast: "Contrast",
-  "aromatic bridge": "Aromatic bridge",
-  texture: "Texture",
-  tradition: "Tradition",
+  contrast: "For contrast",
+  "aromatic bridge": "Through shared aromas",
+  texture: "For texture",
+  tradition: "By tradition",
 };
 
 /** The kinds of Ingredient, in the order the Ingredients page lists them. */

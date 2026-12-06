@@ -142,6 +142,7 @@ test.describe("on a phone, the tray is a bar that opens a sheet", () => {
 
   test("changes made with the sheet closed are announced", async ({ page }) => {
     await page.goto("/ingredients/lemon?with=lemon");
+    await page.getByRole("tab", { name: "by tradition" }).click();
     await page.getByRole("button", { name: "Add Garlic to your basket" }).click();
     await expect(page.getByRole("status")).toHaveText("Garlic added to your basket, 2 of 6.");
     await expect(opener(page)).toHaveAccessibleName("Your basket 2 of 6: Lemon, Garlic");

@@ -27,13 +27,30 @@ type Props<T extends DishLook> = {
   renderBack: (dish: T) => React.ReactNode;
   /** The key of the fact the dishes are sorted by, set in ink on every face; the others stay muted. */
   emphasis?: string;
+  /** What turning a card over shows, for a screen reader: "its parts", or for an Ingredient "why it goes with lemon". */
+  turnOverFor?: string;
+  /**
+   * On a face, under its name: what can be done in one tap, such as Add, as on the Ingredients page's shelves. Each
+   * is its own target above the face that turns the card; while the card is turned, they're gone.
+   */
+  renderAdds?: (dish: T) => React.ReactNode;
 };
 
 /**
- * Dishes as polaroids on a linen table, each turning over in place to say what it's made of. Escape on a card's back
+ * Dishes as polaroids on a linen table, each turning over in place to say what it's made of; or Ingredients, each
+ * turning over to say why it goes with another, with Add on its face. Escape on a card's back
  * turns it face up again, and puts focus back on its face.
  */
-export function DishTable<T extends DishLook>({ label, dishes, turned, onTurn, renderBack, emphasis }: Props<T>) {
+export function DishTable<T extends DishLook>({
+  label,
+  dishes,
+  turned,
+  onTurn,
+  renderBack,
+  emphasis,
+  turnOverFor = "its parts",
+  renderAdds,
+}: Props<T>) {
   const turnBack = (item: HTMLElement) => {
     onTurn(null);
     // Once the face is no longer inert.
@@ -41,7 +58,7 @@ export function DishTable<T extends DishLook>({ label, dishes, turned, onTurn, r
   };
   return (
     <ul className={styles.table} aria-label={label}>
-      {dishes.map((dish) => (
+      {dishes.map((dish, i) => (
         <Polaroid
           key={dish.id}
           as="li"
@@ -49,6 +66,7 @@ export function DishTable<T extends DishLook>({ label, dishes, turned, onTurn, r
           tilt={tiltOf(dish.id)}
           lifted={turned === dish.id}
           className={styles.place}
+          style={{ "--i": i } as React.CSSProperties}
           onKeyDown={(event) => {
             if (event.key === "Escape" && turned === dish.id) turnBack(event.currentTarget);
           }}
@@ -71,12 +89,14 @@ export function DishTable<T extends DishLook>({ label, dishes, turned, onTurn, r
                       ))}
                     </span>
                   )}
-                  <span className="visually-hidden">, turn over for its parts</span>
+                  <span className="visually-hidden">, turn over for {turnOverFor}</span>
+                  {renderAdds && <span className={styles.addsRoom} />}
                 </span>
               </>
             }
             back={renderBack(dish)}
           />
+          {renderAdds && turned !== dish.id && <span className={styles.adds}>{renderAdds(dish)}</span>}
         </Polaroid>
       ))}
     </ul>

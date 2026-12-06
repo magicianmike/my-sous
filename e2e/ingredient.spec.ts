@@ -1,42 +1,47 @@
 import { expect, test } from "@playwright/test";
 
-test("a Cook opens an Ingredient and follows a Pairing to another Ingredient", async ({ page }) => {
+test("a Cook opens an Ingredient, turns a Pairing over and follows it to the other Ingredient", async ({ page }) => {
   await page.goto("/ingredients");
   await page.getByRole("main").getByRole("link", { name: "Lemon" }).click();
 
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
-  const garlic = page.getByRole("listitem").filter({ hasText: "Garlic" });
-  await expect(garlic).toContainText("Garlic and lemon juice season the tahini sauces");
+  await expect(page.getByRole("heading", { level: 2, name: "What goes with lemon?" })).toBeVisible();
+  await page.getByRole("tab", { name: "by tradition" }).click();
+  const garlic = page.getByRole("tabpanel", { name: "by tradition" }).getByRole("listitem").filter({ hasText: "Garlic" });
+  await garlic.getByRole("button", { name: /^Garlic.*turn over for why it goes with lemon$/ }).click();
+  await expect(garlic.getByText(/Garlic and lemon juice season the tahini sauces/)).toBeVisible();
 
-  await garlic.getByRole("link", { name: "Garlic" }).click();
+  await garlic.getByRole("link", { name: "Open page →" }).click();
 
   await expect(page).toHaveURL(/\/ingredients\/garlic$/);
   await expect(page.getByRole("heading", { level: 1, name: "Garlic" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Lemon" })).toBeVisible();
 });
 
-test("a Cook narrows the Pairings to one Pairing Reason", async ({ page }) => {
+test("a Cook chooses why things go with an Ingredient, from its tabs", async ({ page }) => {
   await page.goto("/ingredients/chicken-thigh");
-  const filter = page.getByRole("radiogroup", { name: "Show Pairings by reason" });
-  const radios = filter.getByRole("radio");
-  await expect(radios).toHaveCount(4);
-  for (const [i, name] of ["All", "Contrast", "Aromatic bridge", "Tradition"].entries()) {
-    await expect(radios.nth(i)).toHaveAccessibleName(name);
-  }
-  await expect(filter.getByRole("radio", { name: "All" })).toBeChecked();
+  const tabs = page.getByRole("tablist", { name: "What goes with chicken thigh?" }).getByRole("tab");
+  await expect(tabs).toHaveText(["for contrast", "through shared aromas", "by tradition"]);
+  await expect(tabs.first()).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByRole("list", { name: "What goes with chicken thigh, for contrast" })).toBeVisible();
 
-  await filter.getByRole("radio", { name: "Tradition" }).check();
-  await expect(page.getByRole("heading", { level: 3, name: "Tradition" })).toBeVisible();
-  await expect(page.getByRole("heading", { level: 3, name: "Contrast" })).toBeHidden();
-
-  await filter.getByRole("radio", { name: "All" }).check();
-  await expect(page.getByRole("heading", { level: 3, name: "Contrast" })).toBeVisible();
+  await tabs.first().press("End");
+  await expect(tabs.last()).toBeFocused();
+  await expect(page.getByRole("list", { name: "What goes with chicken thigh, by tradition" })).toBeVisible();
+  await expect(page.getByRole("list", { name: "What goes with chicken thigh, for contrast" })).toHaveCount(0);
 });
 
-test("an Ingredient with one Pairing Reason has nothing to filter", async ({ page }) => {
+test("a Pairing's Add is on its face, and adds it without turning it over", async ({ page }) => {
+  await page.goto("/ingredients/chicken-thigh");
+  const shelf = page.getByRole("list", { name: "What goes with chicken thigh, for contrast" });
+  await shelf.getByRole("button", { name: /^Add .* to your basket$/ }).first().click();
+  await expect(shelf.getByRole("button", { name: /^Remove .* from your basket$/ })).toHaveCount(1);
+  await expect(shelf.getByRole("button", { expanded: true })).toHaveCount(0);
+});
+
+test("an Ingredient with one Pairing Reason has nothing to choose between", async ({ page }) => {
   await page.goto("/ingredients/basil");
-  await expect(page.getByRole("heading", { level: 3, name: "Tradition" })).toBeVisible();
-  await expect(page.getByRole("radiogroup", { name: "Show Pairings by reason" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { level: 3, name: "by tradition" })).toBeVisible();
+  await expect(page.getByRole("tablist")).toHaveCount(0);
 });
 
 test.describe("on desktop", () => {
@@ -47,20 +52,20 @@ test.describe("on desktop", () => {
   }) => {
     await page.goto("/ingredients/chicken-thigh");
     const name = (await page.getByRole("heading", { level: 1 }).boundingBox())!;
-    const pairings = (await page.getByRole("heading", { level: 2, name: "Pairs well with" }).boundingBox())!;
-    const firstPairing = (await page.locator(".pairing-group li").first().boundingBox())!;
+    const pairings = (await page.getByRole("heading", { level: 2, name: "What goes with chicken thigh?" }).boundingBox())!;
+    const firstPairing = (await page.locator(".pairing-shelf li").first().boundingBox())!;
     expect(pairings.x).toBeGreaterThan(name.x + name.width);
     expect(firstPairing.y + firstPairing.height).toBeLessThan(page.viewportSize()!.height);
   });
 });
 
-test("a selected Pairing filter is a raised white pill, not a solid one", async ({ page }) => {
+test("a chosen Cuisine is a solid pill; the others are white", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "light" });
-  await page.goto("/ingredients/garlic");
-  const all = page.locator("label").filter({ has: page.getByRole("radio", { name: "All", exact: true }) });
-  // The surface colour, white in the light theme.
-  await expect(all).toHaveCSS("background-color", "rgb(255, 255, 255)");
-  await expect(all).toHaveCSS("color", "rgb(31, 38, 32)");
+  await page.goto("/ingredients/garlic?cuisine=sichuan");
+  const cuisines = page.getByRole("group", { name: "Show Pairings common in" });
+  // Ink, and the surface colour, white in the light theme.
+  await expect(cuisines.getByRole("button", { name: /^Sichuan/ })).toHaveCSS("background-color", "rgb(31, 38, 32)");
+  await expect(cuisines.getByRole("button", { name: /^Ligurian/ })).toHaveCSS("background-color", "rgb(255, 255, 255)");
 });
 
 test("at a laptop width, the Ingredient and its Pairings sit side by side, each with room", async ({ page, isMobile }) => {

@@ -87,6 +87,9 @@ for (const viewport of viewports.filter(({ width }) => width < 896)) {
           // whole pixels, so an edge may land a fraction of one past the bar's top.
           const barTop = bar.getBoundingClientRect().top;
           if (bottom - barTop <= 1 || top >= innerHeight) return null;
+          // A control taller than the room above the bar, such as a Pairing's print on a short screen, can't clear
+          // it; some of it in view above the bar is enough, as Focus Not Obscured (Minimum) asks.
+          if (bottom - top > barTop && top < barTop && bottom > 0) return null;
           return `${focused.outerHTML.slice(0, 60)} bottom=${bottom} barTop=${barTop}`;
         });
         expect(covered).toBeNull();

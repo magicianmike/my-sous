@@ -60,6 +60,7 @@ test("a Cook builds a Combination, sees Suggestions and opens a Formula", async 
   await page.goto("/ingredients/chicken-thigh");
   await page.getByRole("button", { name: "Add Chicken thigh to your basket" }).click();
   await expectCombination(page, ["Chicken thigh"]);
+  await page.getByRole("tab", { name: "by tradition" }).click();
   await page.getByRole("button", { name: "Add Garlic to your basket" }).click();
   await expectCombination(page, ["Chicken thigh", "Garlic"]);
   await expect(page).toHaveURL(/\/ingredients\/chicken-thigh\?with=chicken-thigh,garlic$/);
@@ -228,6 +229,8 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   await expect(
     page.getByRole("button", { name: "Remove Chicken thigh from your basket" }),
   ).toBeFocused();
+  await tabTo(page, page.getByRole("tab", { name: "for contrast" }));
+  await page.keyboard.press("End");
   await tabTo(page, page.getByRole("button", { name: "Add Garlic to your basket" }));
   await page.keyboard.press("Enter");
   await expectCombination(page, ["Chicken thigh", "Garlic"]);

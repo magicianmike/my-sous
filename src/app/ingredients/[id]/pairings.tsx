@@ -2,58 +2,106 @@
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useLayoutEffect, useState } from "react";
-import { SegmentedControl } from "@/components/SegmentedControl";
+import { linenClass } from "@/components/BasketSpread";
+import { DishTable, type DishLook } from "@/components/DishTable";
+import { cardActionClass, CardBack } from "@/components/FlipCard";
+import { Tabs } from "@/components/Tabs";
 import type { PairingReasonCategory } from "@/kitchen/categories";
-import type { Cuisine } from "@/kitchen/kitchen";
-
-/** One Pairing's row, and the Cuisines it's common in, so it can be filtered to one. */
-export type PairingRow = { key: string; cuisineIds: string[]; node: React.ReactNode };
-
-export type PairingGroupView = { category: PairingReasonCategory; heading: string; rows: PairingRow[] };
-
-type Props = {
-  groups: PairingGroupView[];
-  /** The Cuisines the Ingredient's Pairings are common in, to filter by. */
-  cuisines: Cuisine[];
-};
+import { commonIn, inSentence, type Cuisine, type PairingGroup, type PairingView } from "@/kitchen/kitchen";
+import { AddToCombination, useKitchen } from "../../combination";
+import { IngredientLink } from "../../ingredient-link";
 
 /** The Cuisine filter lives in the URL beside the basket: a filtered view can be linked; Back clears it. */
 const CUISINE = "cuisine";
 
+/** The reason whose Pairings a Cuisine filters: a Pairing common in a Cuisine is one by tradition. */
+const FILTERED: PairingReasonCategory = "tradition";
+
 /**
- * An Ingredient's Pairings, grouped by Pairing Reason, with filters by reason and by Cuisine. The list
- * stays the same elements from the page as first sent to the page once it's live, so its rows settle in
- * once; only reading the Cuisine from the URL waits for the browser.
+ * An Ingredient's Pairings, under a question ("What goes with lemon?") whose answers are its Pairing Reasons, as
+ * tabs. Each reason's Pairings are prints on linen, as the Dishes page's, Add on each face, turning over to say why
+ * the two go together. Those by tradition can be narrowed to a Cuisine, kept in the URL; a link with one opens
+ * there. The page as first sent is the page once live, so the prints settle in once; only reading the Cuisine
+ * from the URL waits for the browser.
  */
-export function PairingFilter(props: Props) {
+export function Pairings({ ingredientId }: { ingredientId: string }) {
+  const { kitchen } = useKitchen();
   const router = useRouter();
   const pathname = usePathname();
-  // The Cuisine in the URL, or null for none; undefined until the browser takes over, when every
-  // Pairing shows, unfiltered, with no Cuisine control.
+  const ingredient = kitchen.ingredient(ingredientId)!;
+  const groups = kitchen.pairingsByReason(ingredientId);
+  // The Cuisine in the URL, or null for none; undefined until the browser takes over, when every Pairing shows,
+  // unfiltered, with no Cuisine control.
   const [requested, setRequested] = useState<string | null>();
-  const cuisine = props.cuisines.find(({ id }) => id === requested);
+  // The reason chosen; until one is, those a Cuisine narrows when a link brings one, else the first.
+  const [chosen, setChosen] = useState<PairingReasonCategory>();
+  // Prints settle in on first paint only; choosing shows them as they are.
+  const [settled, setSettled] = useState(false);
+  const cuisines = kitchen.pairingCuisines(ingredientId);
+  const cuisine = cuisines.find(({ id }) => id === requested);
+  const question = `What goes with ${inSentence(ingredient)}?`;
+  const shown = chosen ?? (requested ? FILTERED : undefined);
+  const group = groups.find(({ category }) => category === shown) ?? groups[0];
+
+  const shelf = group && (
+    <Shelf
+      key={group.category}
+      group={group}
+      about={inSentence(ingredient)}
+      settling={!settled}
+      cuisines={group.category === FILTERED ? cuisines : []}
+      cuisine={group.category === FILTERED ? cuisine : undefined}
+      onCuisine={
+        requested !== undefined
+          ? (id) => {
+              setSettled(true);
+              // Choosing any cuisine keeps to the Pairings a Cuisine narrows, though the URL no longer says one.
+              setChosen(FILTERED);
+              const next = new URLSearchParams(window.location.search);
+              if (id) next.set(CUISINE, id);
+              else next.delete(CUISINE);
+              const query = next.toString();
+              router.push(query ? `${pathname}?${query}` : pathname, { scroll: false });
+            }
+          : undefined
+      }
+    />
+  );
+
   return (
     <>
       <Suspense>
         <CuisineParam onRead={setRequested} />
       </Suspense>
-      <PairingList
-        {...props}
-        cuisine={cuisine}
-        onCuisine={
-          requested !== undefined
-            ? (id) => {
-                const next = new URLSearchParams(window.location.search);
-                if (id) next.set(CUISINE, id);
-                else next.delete(CUISINE);
-                const query = next.toString();
-                router.push(query ? `${pathname}?${query}` : pathname, { scroll: false });
-              }
-            : undefined
-        }
-      />
+      <h2 id="pairings-question">{question}</h2>
+      {groups.length > 1 ? (
+        <Tabs
+          label={question}
+          options={groups.map(({ category, heading }) => ({ value: category, label: answer(heading) }))}
+          value={group.category}
+          onChange={(category) => {
+            setSettled(true);
+            setChosen(category);
+          }}
+        >
+          {shelf}
+        </Tabs>
+      ) : (
+        // One reason has nothing to choose between: it stands as the only answer.
+        group && (
+          <section aria-labelledby="pairings-answer" className="pairings-one">
+            <h3 id="pairings-answer">{answer(group.heading)}</h3>
+            {shelf}
+          </section>
+        )
+      )}
     </>
   );
+}
+
+/** A reason as it follows its question: "for contrast". */
+function answer(heading: string): string {
+  return heading.charAt(0).toLowerCase() + heading.slice(1);
 }
 
 /**
@@ -66,87 +114,96 @@ function CuisineParam({ onRead }: { onRead: (id: string | null) => void }) {
   return null;
 }
 
-/**
- * The Pairings, filtered by reason here and by Cuisine as given. Without `onCuisine` (before the page is
- * live), the Cuisine control is hidden.
- */
-function PairingList({
-  groups,
-  cuisines,
-  cuisine,
-  onCuisine,
-}: Props & { cuisine?: Cuisine; onCuisine?: (id: string | undefined) => void }) {
-  const [shown, setShown] = useState<PairingReasonCategory | "all">("all");
-  // Rows settle in on first paint only; filtering shows them as they are.
-  const [settled, setSettled] = useState(false);
-  const visible = groups.map((group) => ({
-    ...group,
-    rows: cuisine ? group.rows.filter((row) => row.cuisineIds.includes(cuisine.id)) : group.rows,
+type ShelfProps = {
+  group: PairingGroup;
+  /** The Ingredient they pair with, as it reads in a sentence: "lemon". */
+  about: string;
+  settling: boolean;
+  /** The Cuisines its Pairings can be narrowed to; none for a reason a Cuisine doesn't narrow. */
+  cuisines: Cuisine[];
+  cuisine?: Cuisine;
+  /** Without it (before the page is live), the Cuisine control is hidden. */
+  onCuisine?: (id: string | undefined) => void;
+};
+
+type Print = DishLook & { pairing: PairingView };
+
+/** One reason's Pairings as prints on linen, narrowed to a Cuisine as given, with the Cuisines to choose above. */
+function Shelf({ group, about, settling, cuisines, cuisine, onCuisine }: ShelfProps) {
+  const [turned, setTurned] = useState<string | null>(null);
+  const { heading, pairings } = group;
+  const shown = cuisine ? pairings.filter(({ cuisines }) => cuisines.includes(cuisine)) : pairings;
+  const choices = onCuisine
+    ? cuisines
+        .map((option) => ({ option, count: pairings.filter(({ cuisines }) => cuisines.includes(option)).length }))
+        .filter(({ count }) => count > 0)
+    : [];
+  const prints: Print[] = shown.map((pairing) => ({
+    id: pairing.ingredient.id,
+    name: pairing.ingredient.name,
+    image: pairing.ingredient.image,
+    facts: [],
+    pairing,
   }));
-  // A Pairing with two reasons is in two groups, so count each once.
-  const pairingCount = new Set(visible.flatMap(({ rows }) => rows.map(({ key }) => key))).size;
-  // Each row's place on the page, so the rows settle in one after another.
-  let row = 0;
 
   return (
-    <>
-      <div className="pairing-filters">
-        {groups.length > 1 && (
-          <SegmentedControl
-            label="Show Pairings by reason"
-            options={[
-              { value: "all", label: "All" },
-              ...groups.map(({ category, heading }) => ({ value: category, label: heading })),
-            ]}
-            value={shown}
-            onChange={(value) => {
-              setSettled(true);
-              setShown(value);
-            }}
-          />
+    <div className={`pairing-shelf ${linenClass()} ${settling ? "settling" : ""}`}>
+      {choices.length > 0 && (
+        <div className="pairing-cuisines">
+          <div role="group" aria-label="Show Pairings common in">
+            <button type="button" aria-pressed={!cuisine} onClick={() => onCuisine!(undefined)}>
+              Any cuisine <span>{pairings.length}</span>
+            </button>
+            {choices.map(({ option, count }) => (
+              <button
+                key={option.id}
+                type="button"
+                aria-pressed={cuisine === option}
+                onClick={() => onCuisine!(cuisine === option ? undefined : option.id)}
+              >
+                {option.name} <span>{count}</span>
+              </button>
+            ))}
+          </div>
+          {/* A polite live region rather than a second status, so the page keeps one status for the basket. */}
+          <p aria-live="polite" className="filter-status">
+            {cuisine ? (
+              <>
+                {shown.length} of {pairings.length} common in {cuisine.name} cooking.{" "}
+                <button type="button" onClick={() => onCuisine!(undefined)}>
+                  Show all
+                </button>
+              </>
+            ) : (
+              "Pick a cuisine to see only what's common in its cooking."
+            )}
+          </p>
+        </div>
+      )}
+      <DishTable
+        label={`What goes with ${about}, ${answer(heading)}`}
+        dishes={prints}
+        turned={turned}
+        onTurn={setTurned}
+        turnOverFor={`why it goes with ${about}`}
+        renderAdds={({ id }) => <AddToCombination ingredientId={id} emphasis="secondary" />}
+        renderBack={({ pairing: { ingredient, reasons, cuisines } }) => (
+          <CardBack
+            label={heading}
+            title={ingredient.name}
+            onTurnBack={() => setTurned(null)}
+            action={
+              <IngredientLink ingredient={ingredient} className={cardActionClass()}>
+                Open page →
+              </IngredientLink>
+            }
+          >
+            {/* Why, and how, together: a small card's back shows only its first words, and scrolls them. */}
+            <p>{reasons.flatMap(({ note, detail }) => (detail ? [note, detail] : [note])).join(" ")}</p>
+            {cuisines.length > 0 && <p>{commonIn(cuisines)}</p>}
+          </CardBack>
         )}
-        {cuisines.length > 0 && onCuisine && (
-          <SegmentedControl
-            label="Show Pairings common in"
-            options={[
-              { value: "", label: "Any cuisine" },
-              ...cuisines.map(({ id, name }) => ({ value: id, label: name })),
-            ]}
-            value={cuisine?.id ?? ""}
-            onChange={(value) => {
-              setSettled(true);
-              onCuisine(value || undefined);
-            }}
-          />
-        )}
-      </div>
-      {/* A polite live region rather than a second status, so the page keeps one status for the basket. */}
-      <p aria-live="polite" className="muted filter-status">
-        {cuisine &&
-          `${pairingCount} ${pairingCount === 1 ? "Pairing" : "Pairings"} common in ${cuisine.name} cooking.`}
-      </p>
-      <div className={settled ? undefined : "settling"}>
-        {visible.map(({ category, heading, rows }) => {
-          const headingId = `pairings-${category.replaceAll(" ", "-")}`;
-          return (
-            <section
-              key={category}
-              className="pairing-group"
-              aria-labelledby={headingId}
-              hidden={rows.length === 0 || (shown !== "all" && shown !== category)}
-            >
-              <h3 id={headingId}>{heading}</h3>
-              <ul className="stack">
-                {rows.map(({ key, node }) => (
-                  <li key={key} style={{ "--row": row++ } as React.CSSProperties}>
-                    {node}
-                  </li>
-                ))}
-              </ul>
-            </section>
-          );
-        })}
-      </div>
-    </>
+      />
+    </div>
   );
 }

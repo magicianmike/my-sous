@@ -46,3 +46,23 @@
     padding: var(--space-6) var(--space-5);
   }
 }
+
+/* Room under the name for what's laid over the face. */
+.addsRoom {
+  height: var(--target);
+}
+
+/* Over the face, at its foot: each its own target. Paper's ink, as the print is paper in either theme. */
+.adds {
+  --ink: var(--paper-ink);
+  --ink-muted: var(--paper-ink-muted);
+  --sunk: var(--paper-sunk);
+  --danger: var(--paper-danger);
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  gap: var(--space-1);
+  translate: -50% 0;
+}

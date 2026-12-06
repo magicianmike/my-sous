@@ -3,19 +3,17 @@ import { notFound } from "next/navigation";
 import { linenClass } from "@/components/BasketSpread";
 import { Chip } from "@/components/Chip";
 import { ContentImage } from "@/components/ContentImage";
-import { Disclosure } from "@/components/Disclosure";
 import { DishPolaroid } from "@/components/DishPolaroid";
 import { hueStyle, IngredientMark } from "@/components/IngredientMark";
-import { ListRow } from "@/components/ListRow";
 import { Photo } from "@/components/Photo";
 import { Polaroid } from "@/components/Polaroid";
 import { SectionHeading } from "@/components/SectionHeading";
-import { INGREDIENT_CATEGORY_ROLES, type PairingReasonCategory } from "@/kitchen/categories";
-import { commonIn, inSentence, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
+import { INGREDIENT_CATEGORY_ROLES } from "@/kitchen/categories";
+import { inSentence, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
 import { AddToCombination, CombinationLink } from "../../combination";
 import { IngredientLink, IngredientMarkLink } from "../../ingredient-link";
 import { getKitchen } from "../../kitchen";
-import { PairingFilter } from "./pairing-filter";
+import { Pairings } from "./pairings";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -114,37 +112,7 @@ export default async function IngredientPage({ params }: Props) {
         </section>
 
         <div className="ingredient-pairings">
-          <h2>Pairs well with</h2>
-          <PairingFilter
-            cuisines={kitchen.pairingCuisines(id)}
-            groups={kitchen.pairingsByReason(id).map(({ category, heading, pairings }) => ({
-              category,
-              heading,
-              rows: pairings.map(({ ingredient: paired, reasons, cuisines }) => ({
-                key: paired.id,
-                cuisineIds: cuisines.map(({ id }) => id),
-                node: (
-                  <ListRow
-                    mark={<IngredientMarkLink ingredient={paired} size="md" />}
-                    title={<IngredientLink ingredient={paired} />}
-                    action={<AddToCombination ingredientId={paired.id} emphasis="secondary" />}
-                  >
-                    {reasons.map((reason) => (
-                      <div key={reason.note}>
-                        <p>{reason.note}</p>
-                        {(reason.detail || cuisines.length > 0) && (
-                          <Disclosure summary="More" hiddenSummary={moreAbout(ingredient, paired, category)}>
-                            {reason.detail && <p>{reason.detail}</p>}
-                            {cuisines.length > 0 && <p className="muted">{commonIn(cuisines)}</p>}
-                          </Disclosure>
-                        )}
-                      </div>
-                    ))}
-                  </ListRow>
-                ),
-              })),
-            }))}
-          />
+          <Pairings ingredientId={ingredient.id} />
         </div>
       </div>
 
@@ -188,9 +156,4 @@ function Dishes({ kitchen, ingredient }: { kitchen: Kitchen; ingredient: Ingredi
       </ul>
     </section>
   );
-}
-
-/** Finishes "More" for assistive technology, so each one says which Pairing it opens. */
-function moreAbout(ingredient: Ingredient, paired: Ingredient, category: PairingReasonCategory): string {
-  return `about ${inSentence(ingredient)} and ${inSentence(paired)}, ${category}`;
 }

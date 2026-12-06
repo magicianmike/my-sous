@@ -8,7 +8,7 @@ const combination = "?with=chicken-thigh,garlic";
 const screens: [string, (page: Page) => ReturnType<Page["getByRole"]>][] = [
   ["/", trayShown],
   ["/ingredients/lemon", (page) => page.getByRole("button", { name: "Add Lemon to your basket" })],
-  [`/ingredients/lemon${combination}`, (page) => page.getByRole("button", { name: "Remove Garlic from your basket" })],
+  [`/ingredients/lemon${combination}&cuisine=levantine`, (page) => page.getByRole("button", { name: "Remove Garlic from your basket" })],
   [`/suggestions${combination}`, (page) => page.getByRole("link", { name: "Pan sauce", exact: true })],
   [`/formulas/pan-sauce${combination}`, (page) => page.getByRole("heading", { name: "Method" })],
   ["/formulas/pan-sauce", (page) => page.getByRole("heading", { name: "Ingredients" })],
@@ -55,7 +55,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       });
     }
 
-    test("an open search, a no-match search and an expanded Pairing have no axe violations", async ({
+    test("an open search, a no-match search and a turned-over Pairing have no axe violations", async ({
       page,
     }) => {
       await page.goto("/");
@@ -69,7 +69,9 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expectNoViolations(page);
 
       await page.goto("/ingredients/lemon");
-      await page.getByText("More about lemon and parsley, contrast").click();
+      await page.getByRole("button", { name: /^Parsley.*turn over/ }).click();
+      const parsley = page.getByRole("listitem").filter({ hasText: "Parsley" });
+      await expect(parsley.getByRole("link", { name: "Open page →" })).toBeVisible();
       await expectNoViolations(page);
     });
 

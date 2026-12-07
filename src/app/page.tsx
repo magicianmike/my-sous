@@ -20,13 +20,16 @@ const EXAMPLE_BASKET = ["chicken-thigh", "garlic", "lemon"];
 /** The Ingredient step 1 shows what goes with. */
 const EXAMPLE_LEAD = "garlic";
 
-/** How many prints lie on the table round the card: ingredients, then dishes. */
-const SCATTERED = { ingredients: 8, dishes: 2 };
+/** How many prints lie on the table behind the notes and the card: ingredients, then dishes. */
+const SCATTERED = { ingredients: 16, dishes: 4 };
+
+/** The scattered prints lie on a grid this many across, each nudged off its place so they look dropped. */
+const SCATTER_COLUMNS = 5;
 
 /**
- * Home is a table spread with prints, round one large print: a dish's photo, said on it to be what a basket makes,
- * the headline as its caption, the search, and the three steps, each with a glimpse of itself. Below, the three
- * ways in, set as the index pages head themselves.
+ * Home is a table spread: prints scattered across linen, blurred behind, and on them the three steps as notes,
+ * each with a glimpse of itself, then one large print: the headline, the search, and a dish's photo, said on it to
+ * be what a basket makes. Below, the three ways in, set as the index pages head themselves.
  */
 export default async function Home() {
   const kitchen = await getKitchen();
@@ -92,20 +95,70 @@ export default async function Home() {
       ),
     },
   ];
+  const rows = Math.ceil(scattered.length / SCATTER_COLUMNS);
 
   return (
     <div className="home">
       <section className={`home-table ${linenClass()}`} aria-labelledby="home-title">
         <ul className="home-scatter" aria-hidden="true">
-          {scattered.map(({ key, photo }) => (
-            <li key={key}>
-              <Polaroid tilt={tiltOf(key, 8)} still>
-                <span className="home-scatter-photo">{photo}</span>
-              </Polaroid>
-            </li>
-          ))}
+          {scattered.map(({ key, photo }, i) => {
+            // Its place on the grid, nudged by up to a third of a cell either way, the same every time.
+            const nudge = (range: number) => tiltOf(key + range, 3) / 9;
+            const x = ((i % SCATTER_COLUMNS) + 0.5 + nudge(1)) / SCATTER_COLUMNS;
+            const y = (Math.floor(i / SCATTER_COLUMNS) + 0.5 + nudge(2)) / rows;
+            return (
+              <li key={key} style={{ "--x": `${x * 100}%`, "--y": `${y * 100}%` } as React.CSSProperties}>
+                <Polaroid tilt={tiltOf(key, 8)} still>
+                  <span className="home-scatter-photo">{photo}</span>
+                </Polaroid>
+              </li>
+            );
+          })}
         </ul>
+        <ol className="home-notes" aria-label="How it works">
+          <Polaroid as="li" tilt={-3} still>
+            <span className="home-step-number">1</span>
+            <strong>Find an ingredient</strong>
+            <span className="home-step-line">See what goes with it, and why.</span>
+            <span className="home-step-art" aria-hidden="true">
+              <IngredientMark ingredient={lead} size="sm" />
+              <span className="home-step-arrow">→</span>
+              <span className="home-step-art home-step-hand">
+                {partners.map((ingredient) => (
+                  <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
+                ))}
+              </span>
+            </span>
+          </Polaroid>
+          <Polaroid as="li" tilt={2} still>
+            <span className="home-step-number">2</span>
+            <strong>Fill your basket</strong>
+            <span className="home-step-line">Up to six to cook around.</span>
+            <span className="home-step-art home-step-hand" aria-hidden="true">
+              <BasketIcon className="home-step-basket" />
+              {basket.map((ingredient) => (
+                <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
+              ))}
+              {Array.from({ length: COMBINATION_LIMIT - basket.length }, (_, i) => (
+                <EmptyMark key={i} />
+              ))}
+            </span>
+          </Polaroid>
+          <Polaroid as="li" tilt={-1.5} still>
+            <span className="home-step-number">3</span>
+            <strong>See what to make</strong>
+            <span className="home-step-line">Each dish with a recipe.</span>
+            {hero && (
+              <CombinationLink href={`/formulas/${hero.formula.id}`} className="home-step-dish">
+                {hero.formula.name}
+                {others > 0 && ` and ${others} more`} →
+              </CombinationLink>
+            )}
+          </Polaroid>
+        </ol>
         <Polaroid tilt={-1} still className="home-card">
+          <h1 id="home-title">Find what goes with what, and why.</h1>
+          <IngredientSearch />
           <span className="home-card-photo">
             <Photo image={hero?.image} width={960} priority noted />
             {hero && (
@@ -114,52 +167,6 @@ export default async function Home() {
               </span>
             )}
           </span>
-          <h1 id="home-title">Find what goes with what, and why.</h1>
-          <IngredientSearch />
-          <div className="home-how">
-            <h2 id="home-how">How it works</h2>
-            <ol aria-labelledby="home-how">
-              <li>
-                <span className="home-step-number">1</span>
-                <strong>Find an ingredient</strong>
-                <span className="home-step-line">See what goes with it, and why.</span>
-                <span className="home-step-art" aria-hidden="true">
-                  <IngredientMark ingredient={lead} size="sm" />
-                  <span className="home-step-arrow">→</span>
-                  <span className="home-step-art home-step-hand">
-                    {partners.map((ingredient) => (
-                      <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
-                    ))}
-                  </span>
-                </span>
-              </li>
-              <li>
-                <span className="home-step-number">2</span>
-                <strong>Fill your basket</strong>
-                <span className="home-step-line">Up to six to cook around.</span>
-                <span className="home-step-art home-step-hand" aria-hidden="true">
-                  <BasketIcon className="home-step-basket" />
-                  {basket.map((ingredient) => (
-                    <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
-                  ))}
-                  {Array.from({ length: COMBINATION_LIMIT - basket.length }, (_, i) => (
-                    <EmptyMark key={i} />
-                  ))}
-                </span>
-              </li>
-              <li>
-                <span className="home-step-number">3</span>
-                <strong>See what to make</strong>
-                <span className="home-step-line">Each dish with a recipe.</span>
-                {hero && (
-                  <CombinationLink href={`/formulas/${hero.formula.id}`} className="home-step-dish">
-                    {hero.formula.name}
-                    {others > 0 && ` and ${others} more`} →
-                  </CombinationLink>
-                )}
-              </li>
-            </ol>
-          </div>
         </Polaroid>
       </section>
       <ul className="home-ways" aria-label="Ways in">

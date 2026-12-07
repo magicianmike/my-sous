@@ -1,17 +1,26 @@
 import { expect, test, type Locator } from "@playwright/test";
 
-test("Home is one large print on a table: what a basket makes, the headline, the search, and how it works", async ({
+test("Home is a table: the three steps as notes, then one large print with the headline, the search and what a basket makes", async ({
   page,
 }) => {
   await page.goto("/");
   const main = page.getByRole("main");
-  const card = main.locator(".home-card");
-  await expect(card.getByRole("heading", { level: 1 })).toHaveText("Find what goes with what, and why.");
-  await expect(card).toContainText("Chicken thigh · Garlic · Lemon → Pan sauce");
-  await expect(card.getByRole("combobox", { name: "Find an ingredient" })).toBeVisible();
-  const steps = card.getByRole("list", { name: "How it works" }).getByRole("listitem");
+  const steps = main.getByRole("list", { name: "How it works" }).getByRole("listitem");
   await expect(steps.locator("strong")).toHaveText(["Find an ingredient", "Fill your basket", "See what to make"]);
   await expect(steps.nth(2).getByRole("link", { name: /^Pan sauce and \d+ more →$/ })).toHaveAttribute("href", "/formulas/pan-sauce");
+  const card = main.locator(".home-card");
+  await expect(card.getByRole("heading", { level: 1 })).toHaveText("Find what goes with what, and why.");
+  await expect(card.getByRole("combobox", { name: "Find an ingredient" })).toBeVisible();
+  await expect(card).toContainText("Chicken thigh · Garlic · Lemon → Pan sauce");
+  // The notes lie above the card, the headline above the search, the search above the photo.
+  const [notes, title, search, photo] = await Promise.all(
+    [main.locator(".home-notes"), card.getByRole("heading", { level: 1 }), card.getByRole("combobox"), card.locator(".home-card-photo")].map(
+      async (locator) => (await locator.boundingBox())!,
+    ),
+  );
+  expect(notes.y + notes.height).toBeLessThan(title.y);
+  expect(title.y + title.height).toBeLessThanOrEqual(search.y + 1);
+  expect(search.y + search.height).toBeLessThan(photo.y);
 });
 
 test("Home's ways in lead to Ingredients, Cuisines and Dishes, each row its link", async ({ page }) => {
@@ -23,21 +32,31 @@ test("Home's ways in lead to Ingredients, Cuisines and Dishes, each row its link
   }
 });
 
-test("on a wide screen, Home's three steps sit side by side; on any, the card stays on the page", async ({ page, isMobile }) => {
+test("on a wide screen, Home's notes sit side by side and the search's label beside its field; nothing leaves its note or the card", async ({
+  page,
+  isMobile,
+}) => {
   await page.goto("/");
-  const steps = page.locator(".home-how li");
-  await expect(steps).toHaveCount(3);
-  const boxes = await Promise.all([0, 1, 2].map(async (i) => (await steps.nth(i).boundingBox())!));
-  // The card lies a degree askew, so a row's tops differ by a few pixels; a stack's by a step's height.
+  const notes = page.locator(".home-notes > li");
+  await expect(notes).toHaveCount(3);
+  const boxes = await Promise.all([0, 1, 2].map(async (i) => (await notes.nth(i).boundingBox())!));
+  // Each note lies askew, so a row's tops differ by a few pixels; a stack's by a note's height.
   if (!isMobile) {
     expect(Math.max(...boxes.map(({ y }) => y)) - Math.min(...boxes.map(({ y }) => y))).toBeLessThan(boxes[0].height / 2);
-    expect(boxes[1].x).toBeGreaterThan(boxes[0].x + boxes[0].width / 2);
+    const [label, field] = await Promise.all([
+      page.locator(".home-card label").boundingBox(),
+      page.getByRole("combobox", { name: "Find an ingredient" }).boundingBox(),
+    ]);
+    expect(Math.abs(label!.y + label!.height / 2 - (field!.y + field!.height / 2))).toBeLessThan(10);
   } else expect(boxes[1].y).toBeGreaterThan(boxes[0].y + boxes[0].height / 2);
-  const overflow = await page.evaluate(() => {
-    const card = document.querySelector(".home-card")!.getBoundingClientRect();
-    return [...document.querySelectorAll(".home-card *")].filter((el) => el.getBoundingClientRect().right > card.right + 1).length;
-  });
-  expect(overflow).toBe(0);
+  // The basket's six places in step 2 among them.
+  const overflow = await page.evaluate(() =>
+    [...document.querySelectorAll(".home-notes > li, .home-card")].flatMap((box) => {
+      const edge = box.getBoundingClientRect().right;
+      return [...box.querySelectorAll("*")].filter((el) => el.getBoundingClientRect().right > edge + 1).map((el) => el.className);
+    }),
+  );
+  expect(overflow).toEqual([]);
 });
 
 test("from Home, a Cook browses ingredients, fills the basket and sees what to make", async ({ page }) => {

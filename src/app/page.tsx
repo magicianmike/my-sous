@@ -21,15 +21,16 @@ const EXAMPLE_BASKET = ["chicken-thigh", "garlic", "lemon"];
 const EXAMPLE_LEAD = "garlic";
 
 /** How many prints lie on the table behind the notes and the card: ingredients, then dishes. */
-const SCATTERED = { ingredients: 16, dishes: 4 };
+const SCATTERED = { ingredients: 18, dishes: 6 };
 
 /** The scattered prints lie on a grid this many across, each nudged off its place so they look dropped. */
-const SCATTER_COLUMNS = 5;
+const SCATTER_COLUMNS = 6;
 
 /**
- * Home is a table spread: prints scattered across linen, blurred behind, and on them the three steps as notes,
- * each with a glimpse of itself, then one large print: the headline, the search, and a dish's photo, said on it to
- * be what a basket makes. Below, the three ways in, set as the index pages head themselves.
+ * Home is a table spread from edge to edge of the window: prints scattered across linen, blurred behind, and on
+ * them the three steps as notes, each with a glimpse of itself, then one large print: the headline, the search, and
+ * a dish's photo, said on it to be what a basket makes. Below, the three ways in, set as the index pages head
+ * themselves.
  */
 export default async function Home() {
   const kitchen = await getKitchen();

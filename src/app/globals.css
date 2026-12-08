@@ -456,9 +456,27 @@ main:has(.home) {
   display: grid;
   justify-items: center;
   gap: var(--space-6);
+  /* Out of the page's column to the window's edges, from the header down. */
+  margin-inline: calc(50% - 50vw);
+  margin-top: calc(var(--space-5) * -1);
   padding: var(--space-7) var(--space-5) var(--space-8);
   overflow: clip;
-  border-radius: var(--radius-lg);
+}
+
+/* The table reaches the window's edges; a scrollbar's width past them is clipped, not scrolled to. */
+html:has(.home-table),
+.page:has(.home-table) {
+  overflow-x: clip;
+}
+
+/*
+ * Above the table, the header sits on the page's colour, solid, from one edge of the window to the other. Not
+ * positioned, so the theme switch still places itself against the window.
+ */
+body:has(.home-table) .site-header {
+  background: var(--bg);
+  box-shadow: 0 0 0 100vmax var(--bg);
+  clip-path: inset(0 -100vmax);
 }
 
 .home-scatter {
@@ -518,6 +536,9 @@ main:has(.home) {
 }
 
 .home-notes li {
+  /* Empty places, and anything else recessed, sunk into the paper rather than the page. */
+  --sunk: var(--paper-sunk);
+  --line: color-mix(in srgb, var(--paper-ink-muted) 40%, transparent);
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-content: start;
@@ -529,6 +550,15 @@ main:has(.home) {
 
 .home-notes strong {
   align-self: center;
+}
+
+/*
+ * A note is paper in both themes, so its drawings keep their light washes, as a dish's parts on a print do. More
+ * specific than the dark theme's `:root:not([data-theme="light"]) .hue`.
+ */
+.home-table .home-notes li .hue {
+  --wash: var(--wash-light);
+  --stroke: var(--stroke-light);
 }
 
 /* The card: one large print, paper in both themes. The headline, the search, and a dish's photo, said on it to be

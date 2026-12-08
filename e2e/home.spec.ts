@@ -23,15 +23,17 @@ test("Home is a table: the three steps as notes, then one large print with the h
   expect(search.y + search.height).toBeLessThan(photo.y);
 });
 
-test("Home offers the starter baskets, as the empty basket does, each filling the basket in one tap", async ({ page }) => {
+test("Home offers the starter baskets, as the empty basket does, each filling the basket and going on to What to make", async ({ page }) => {
   await page.goto("/");
   const starters = page.getByRole("region", { name: "Start from a basket" });
   const baskets = starters.getByRole("button");
   await expect(baskets).toHaveCount(4);
   await expect(baskets.first()).toContainText("Chicken thigh · Garlic · Lemon");
   await expect(starters.getByRole("link")).toHaveCount(0);
+  // A pick fills the basket and goes on to What to make with it.
   await baskets.first().click();
-  await expect(page).toHaveURL(/\?with=chicken-thigh,garlic,lemon$/);
+  await expect(page).toHaveURL(/\/suggestions\?with=chicken-thigh,garlic,lemon$/);
+  await expect(page.getByRole("main").getByRole("link", { name: "Pan sauce", exact: true })).toBeVisible();
 });
 
 test("on a wide screen, Home's notes sit side by side and the search's label beside its field; nothing leaves its note or the card", async ({

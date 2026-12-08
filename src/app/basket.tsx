@@ -145,12 +145,13 @@ export function KitchenStarterBaskets() {
 
 /**
  * The starters on a page of their own rather than in the open basket, as Home has them under its own heading: the
- * baskets alone, once the page can read the basket from the URL; until then, shown, but with nothing to do yet.
+ * baskets alone, each filling the basket and going on to What to make with it. Once the page can read the basket
+ * from the URL; until then, shown, but with nothing to do yet.
  */
 export const PageStarterBaskets = withSearchParams(
   function PageStarterBaskets() {
     const { fill } = useCombination();
-    return <StarterBaskets baskets={useStarterBaskets()} onPick={fill} lead={null} />;
+    return <StarterBaskets baskets={useStarterBaskets()} onPick={(ingredients) => fill(ingredients, "/suggestions")} lead={null} />;
   },
   function StarterBasketsLoading() {
     return <StarterBaskets baskets={useStarterBaskets()} onPick={() => {}} lead={null} />;

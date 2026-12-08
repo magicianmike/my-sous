@@ -23,10 +23,11 @@ test("Home is a table: the three steps as notes, then one large print with the h
   expect(search.y + search.height).toBeLessThan(photo.y);
 });
 
-test("Home's ways in lead to Ingredients, Cuisines and Dishes, each row its link", async ({ page }) => {
+test("Home's ways in lead to Ingredients, Cuisines and Dishes by the numbers, each its link", async ({ page }) => {
   await page.goto("/");
   const ways = page.getByRole("list", { name: "Ways in" });
   await expect(ways.getByRole("link")).toHaveText(["Ingredients", "Cuisines", "Dishes"]);
+  await expect(ways.locator(".home-way-count")).toHaveText([/^\d+$/, /^\d+$/, /^\d+$/]);
   for (const [name, href] of [["Ingredients", "/ingredients"], ["Cuisines", "/cuisines"], ["Dishes", "/dishes"]]) {
     await expect(ways.getByRole("link", { name })).toHaveAttribute("href", href);
   }

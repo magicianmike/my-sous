@@ -722,9 +722,13 @@ body:has(.home-table) .site-header {
   font-weight: var(--weight-display);
 }
 
-/* The three ways in, as rows, set as the index pages head themselves: a ringed sign, the name and its label. */
+/*
+ * The three ways in, by the numbers: how many of each, large, as a menu's figures; its name, the link, under it;
+ * a line; and a glimpse of what it holds. Side by side, ruled between; one under another on a phone.
+ */
 .home-ways {
   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--space-8) * 4), 1fr));
   margin: 0;
   padding: 0;
   border-top: var(--border-control) solid var(--ink);
@@ -734,34 +738,35 @@ body:has(.home-table) .site-header {
 .home-ways li {
   position: relative;
   display: grid;
-  grid-template-columns: auto minmax(0, calc(var(--space-8) * 3.5)) minmax(0, 1fr) auto auto;
-  align-items: center;
-  gap: var(--space-5);
-  padding: var(--space-5) 0;
-  border-bottom: var(--border-hairline) solid var(--line);
+  justify-items: center;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
 }
 
-.home-way-ring {
-  display: grid;
-  place-items: center;
-  width: calc(var(--space-8) + var(--space-2));
-  aspect-ratio: 1;
-  border: var(--border-control) solid var(--ink);
-  border-radius: 50%;
+.home-ways li + li {
+  border-inline-start: var(--border-hairline) solid var(--line);
 }
 
-.home-way-ring svg {
-  width: 55%;
-  height: 55%;
-  stroke-width: 1.5;
+@media (max-width: 48rem) {
+  .home-ways li + li {
+    border-inline-start: 0;
+    border-top: var(--border-hairline) solid var(--line);
+  }
 }
 
-.home-way-name {
-  display: grid;
-  gap: var(--space-1);
+.home-way-count {
+  font-family: var(--font-display);
+  font-size: calc(var(--text-spread) * 1.8);
+  font-variant-numeric: lining-nums;
+  line-height: 1;
 }
 
 .home-way-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
   font-family: var(--font-display);
   font-size: var(--text-2xl);
   font-style: italic;
@@ -769,23 +774,29 @@ body:has(.home-table) .site-header {
   text-decoration: none;
 }
 
-/* The whole row is the name's target. */
+.home-way-title svg {
+  width: 0.8em;
+  height: 0.8em;
+  stroke-width: 1.5;
+}
+
+/* The whole column is the name's target. */
 .home-way-title::after {
   content: "";
   position: absolute;
   inset: 0;
 }
 
-.home-way-label {
-  color: var(--ink-muted);
-  font-size: var(--text-xs);
-  font-weight: var(--weight-bold);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-}
-
 .home-way-line {
   color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.home-way-art {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: var(--target);
 }
 
 .home-way-dish {
@@ -796,35 +807,6 @@ body:has(.home-table) .site-header {
   border: var(--space-1) solid var(--paper);
   box-shadow: var(--shadow-print);
   rotate: 3deg;
-}
-
-.home-way-arrow {
-  font-size: var(--text-2xl);
-  transition: translate var(--motion-fast) var(--ease-out);
-}
-
-.home-ways li:hover .home-way-arrow {
-  translate: var(--space-2) 0;
-}
-
-@media (max-width: 48rem) {
-  .home-ways li {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-  }
-
-  .home-way-line {
-    grid-column: 2 / -1;
-  }
-
-  .home-way-arrow {
-    grid-column: 3;
-    grid-row: 1;
-  }
-
-  .home-ways .cuisine-fan,
-  .home-way-dish {
-    display: none;
-  }
 }
 
 /*

@@ -31,3 +31,13 @@ export const Starters: Story = {
     await expect(canvas.getByRole("button", { name: /Makes 1 dish$/ })).toBeInTheDocument();
   },
 };
+
+/** Under a heading of its own, as Home has it: the baskets alone, with no line above or link below. */
+export const BasketsAlone: Story = {
+  args: { lead: null, renderBrowse: undefined },
+  play: async ({ canvas }) => {
+    await expect(canvas.queryByText("Start from a basket, then make it yours.")).toBeNull();
+    await expect(canvas.queryByRole("link")).toBeNull();
+    await expect(canvas.getAllByRole("button")).toHaveLength(2);
+  },
+};

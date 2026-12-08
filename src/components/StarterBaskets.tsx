@@ -5,15 +5,22 @@ type Props<T extends IngredientPhotoLook> = {
   /** Ready-made baskets, each with how many dishes it makes. */
   baskets: { ingredients: T[]; dishes: number }[];
   onPick: (ingredients: T[]) => void;
-  /** A way to start from scratch instead, as a link the container provides, with `linkClassName`. */
-  renderBrowse: (linkClassName: string) => React.ReactNode;
+  /** A way to start from scratch instead, as a link the container provides, with `linkClassName`. None where the page has its own. */
+  renderBrowse?: (linkClassName: string) => React.ReactNode;
+  /** Above the baskets, what they're for; none where a heading already says it. */
+  lead?: string | null;
 };
 
 /** Where an empty basket starts: a few ready-made baskets, each a bundle of prints, one tap to fill it. */
-export function StarterBaskets<T extends IngredientPhotoLook>({ baskets, onPick, renderBrowse }: Props<T>) {
+export function StarterBaskets<T extends IngredientPhotoLook>({
+  baskets,
+  onPick,
+  renderBrowse,
+  lead = "Start from a basket, then make it yours.",
+}: Props<T>) {
   return (
     <div className={styles.starters}>
-      <p className={styles.lead}>Start from a basket, then make it yours.</p>
+      {lead && <p className={styles.lead}>{lead}</p>}
       <ul className={styles.bundles}>
         {baskets.map(({ ingredients, dishes }, i) => {
           const names = ingredients.map(({ name }) => name);
@@ -40,7 +47,7 @@ export function StarterBaskets<T extends IngredientPhotoLook>({ baskets, onPick,
           );
         })}
       </ul>
-      {renderBrowse(styles.browse)}
+      {renderBrowse?.(styles.browse)}
     </div>
   );
 }

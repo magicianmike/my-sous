@@ -23,14 +23,15 @@ test("Home is a table: the three steps as notes, then one large print with the h
   expect(search.y + search.height).toBeLessThan(photo.y);
 });
 
-test("Home's ways in lead to Ingredients, Cuisines and Dishes by the numbers, each its link", async ({ page }) => {
+test("Home offers the starter baskets, as the empty basket does, each filling the basket in one tap", async ({ page }) => {
   await page.goto("/");
-  const ways = page.getByRole("list", { name: "Ways in" });
-  await expect(ways.getByRole("link")).toHaveText(["Ingredients", "Cuisines", "Dishes"]);
-  await expect(ways.locator(".home-way-count")).toHaveText([/^\d+$/, /^\d+$/, /^\d+$/]);
-  for (const [name, href] of [["Ingredients", "/ingredients"], ["Cuisines", "/cuisines"], ["Dishes", "/dishes"]]) {
-    await expect(ways.getByRole("link", { name })).toHaveAttribute("href", href);
-  }
+  const starters = page.getByRole("region", { name: "Start from a basket" });
+  const baskets = starters.getByRole("button");
+  await expect(baskets).toHaveCount(4);
+  await expect(baskets.first()).toContainText("Chicken thigh · Garlic · Lemon");
+  await expect(starters.getByRole("link")).toHaveCount(0);
+  await baskets.first().click();
+  await expect(page).toHaveURL(/\?with=chicken-thigh,garlic,lemon$/);
 });
 
 test("on a wide screen, Home's notes sit side by side and the search's label beside its field; nothing leaves its note or the card", async ({
@@ -62,7 +63,7 @@ test("on a wide screen, Home's notes sit side by side and the search's label bes
 
 test("from Home, a Cook browses ingredients, fills the basket and sees what to make", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("list", { name: "Ways in" }).getByRole("link", { name: "Ingredients" }).click();
+  await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Ingredients" }).click();
   await expect(page).toHaveURL(/\/ingredients$/);
   await page.getByRole("main").getByRole("link", { name: "Lemon" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();

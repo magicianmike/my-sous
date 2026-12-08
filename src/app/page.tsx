@@ -1,16 +1,15 @@
 import { linenClass } from "@/components/BasketSpread";
 import { BasketIcon } from "@/components/BasketIcon";
 import { EmptyMark } from "@/components/EmptyMark";
-import { GlobeIcon } from "@/components/GlobeIcon";
 import { IngredientMark } from "@/components/IngredientMark";
 import { IngredientPhoto, Photo } from "@/components/Photo";
 import { Polaroid } from "@/components/Polaroid";
-import { SprigIcon } from "@/components/SprigIcon";
+import { SectionHeading } from "@/components/SectionHeading";
 import { tiltOf } from "@/components/tilt";
-import { COMBINATION_LIMIT, type Ingredient } from "@/kitchen/kitchen";
+import { COMBINATION_LIMIT } from "@/kitchen/kitchen";
 import { CombinationLink } from "./combination";
-import { PanIcon } from "./combination-tray";
-import { photographed, photosFirst } from "./cuisines/cuisine-fan";
+import { PageStarterBaskets } from "./basket";
+import { photographed } from "./cuisines/cuisine-fan";
 import { IngredientSearch } from "./ingredient-search";
 import { getKitchen } from "./kitchen";
 
@@ -23,17 +22,14 @@ const EXAMPLE_LEAD = "garlic";
 /** How many prints lie on the table behind the notes and the card: ingredients, then dishes. */
 const SCATTERED = { ingredients: 18, dishes: 6 };
 
-/** How many drawings each way in shows of what it holds. */
-const WAY_MARKS = 5;
-
 /** The scattered prints lie on a grid this many across, each nudged off its place so they look dropped. */
 const SCATTER_COLUMNS = 6;
 
 /**
  * Home is a table spread from edge to edge of the window: prints scattered across linen, blurred behind, and on
  * them the three steps as notes, each with a glimpse of itself, then one large print: the headline, the search, and
- * a dish's photo, said on it to be what a basket makes. Below, the three ways in by the numbers: how many of each,
- * large, its name the link, a line, and a glimpse of what it holds.
+ * a dish's photo, said on it to be what a basket makes. Below, the starter baskets, as the empty basket offers them:
+ * one tap fills the basket.
  */
 export default async function Home() {
   const kitchen = await getKitchen();
@@ -68,44 +64,6 @@ export default async function Home() {
       .map(({ formula, image }) => ({ key: formula.id, photo: <Photo image={image} width={240} /> })),
   ];
   const others = makes.length - 1;
-  // Each Cuisine's lead: a photo no Cuisine before it leads with, as the Cuisines page picks, so no two repeat.
-  const cuisineLeads = kitchen.cuisines().reduce<Ingredient[]>((leads, cuisine) => {
-    const ordered = photosFirst(kitchen.cuisine(cuisine.id)!.mostPaired);
-    const lead = ordered.find((ingredient) => photographed(ingredient) && !leads.includes(ingredient)) ?? ordered[0];
-    return lead ? [...leads, lead] : leads;
-  }, []);
-  const glimpse = (shown: Ingredient[]) =>
-    shown.slice(0, WAY_MARKS).map((ingredient) => <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />);
-  const ways = [
-    {
-      href: "/ingredients",
-      Icon: SprigIcon,
-      title: "Ingredients",
-      count: ingredients.length,
-      line: `All ${ingredients.length}, on ${kitchen.ingredientsByCategory().length} shelves, each with what goes with it.`,
-      art: glimpse(photos),
-    },
-    {
-      href: "/cuisines",
-      Icon: GlobeIcon,
-      title: "Cuisines",
-      count: kitchen.cuisines().length,
-      line: `${kitchen.cuisines().length} cooking traditions, and what's common and pairs in each.`,
-      art: glimpse(cuisineLeads),
-    },
-    {
-      href: "/dishes",
-      Icon: PanIcon,
-      title: "Dishes",
-      count: kitchen.formulas().length,
-      line: `${kitchen.formulas().length} dishes, each with the parts your basket fills.`,
-      art: pictured[2] && (
-        <span className="home-way-dish">
-          <Photo image={pictured[2].image} width={240} />
-        </span>
-      ),
-    },
-  ];
   const rows = Math.ceil(scattered.length / SCATTER_COLUMNS);
 
   return (
@@ -180,21 +138,12 @@ export default async function Home() {
           </span>
         </Polaroid>
       </section>
-      <ul className="home-ways" aria-label="Ways in">
-        {ways.map(({ href, Icon, title, count, line, art }) => (
-          <li key={href}>
-            <span className="home-way-count">{count}</span>
-            <CombinationLink href={href} className="home-way-title">
-              <Icon />
-              {title}
-            </CombinationLink>
-            <span className="home-way-line">{line}</span>
-            <span className="home-way-art" aria-hidden="true">
-              {art}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <section className="home-starters" aria-labelledby="home-starters">
+        <SectionHeading id="home-starters" title="Start from a basket" Icon={BasketIcon} />
+        <div className={`home-starters-table ${linenClass()}`}>
+          <PageStarterBaskets />
+        </div>
+      </section>
     </div>
   );
 }

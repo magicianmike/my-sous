@@ -3,8 +3,8 @@ import styles from "./SectionHeading.module.css";
 type Props = {
   /** The heading's id, for what it names to point at. */
   id: string;
-  /** A small label above, in capitals: the kind of thing this is, such as "Mise en place". */
-  eyebrow: string;
+  /** A small label above, in capitals: the kind of thing this is, such as "Mise en place". None where the title says enough. */
+  eyebrow?: string;
   title: React.ReactNode;
   /** A sign before the title, such as BasketIcon; decorative, since the title says it in words. */
   Icon?: React.ComponentType<{ className?: string }>;
@@ -63,14 +63,14 @@ export function SectionHeading({
         <Heading ref={titleRef} id={id} className={styles.title} tabIndex={-1}>
           {title}
         </Heading>
-        <p className={styles.eyebrow}>{eyebrow}</p>
+        {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}
         {counted}
         {aside && <p className={styles.aside}>{aside}</p>}
       </header>
     );
   return (
     <header className={`${styles.header} ${styles[size]} ${className}`}>
-      <p className={styles.eyebrow}>{eyebrow}</p>
+      {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}
       <Heading ref={titleRef} id={id} className={styles.title} tabIndex={-1}>
         {Icon && <Icon className={styles.icon} />}
         {title}

@@ -8,7 +8,7 @@ import { IngredientPrintPicker } from "@/components/IngredientPrintPicker";
 import { StarterBaskets } from "@/components/StarterBaskets";
 import { INGREDIENT_CATEGORY_HEADINGS } from "@/kitchen/categories";
 import { COMBINATION_LIMIT, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
-import { CombinationLink, useCombination, useKitchen } from "./combination";
+import { CombinationLink, useCombination, useKitchen, withSearchParams } from "./combination";
 import { IngredientLink } from "./ingredient-link";
 import { notInMySous } from "./ingredient-search";
 
@@ -123,22 +123,36 @@ function AddPicker({
   );
 }
 
-/** An empty basket's starters, each filling the basket in one tap, which stays open. */
-export function KitchenStarterBaskets() {
+/** The starter baskets, each with how many dishes it makes. */
+function useStarterBaskets() {
   const { kitchen } = useKitchen();
-  const { fill } = useCombination();
-  const baskets = STARTER_BASKETS.map((ids) => kitchen.combination(ids).ingredients)
+  return STARTER_BASKETS.map((ids) => kitchen.combination(ids).ingredients)
     .filter((ingredients) => ingredients.length > 0)
     .map((ingredients) => ({ ingredients, dishes: kitchen.suggest(ingredients).length }));
-  return (
-    <StarterBaskets
-      baskets={baskets}
-      onPick={fill}
-      renderBrowse={(className) => (
-        <CombinationLink href="/ingredients" className={className}>
-          Or start from scratch: browse every Ingredient →
-        </CombinationLink>
-      )}
-    />
-  );
 }
+
+const browseEveryIngredient = (className: string) => (
+  <CombinationLink href="/ingredients" className={className}>
+    Or start from scratch: browse every Ingredient →
+  </CombinationLink>
+);
+
+/** An empty basket's starters, each filling the basket in one tap, which stays open. */
+export function KitchenStarterBaskets() {
+  const { fill } = useCombination();
+  return <StarterBaskets baskets={useStarterBaskets()} onPick={fill} renderBrowse={browseEveryIngredient} />;
+}
+
+/**
+ * The starters on a page of their own rather than in the open basket, as Home has them under its own heading: the
+ * baskets alone, once the page can read the basket from the URL; until then, shown, but with nothing to do yet.
+ */
+export const PageStarterBaskets = withSearchParams(
+  function PageStarterBaskets() {
+    const { fill } = useCombination();
+    return <StarterBaskets baskets={useStarterBaskets()} onPick={fill} lead={null} />;
+  },
+  function StarterBasketsLoading() {
+    return <StarterBaskets baskets={useStarterBaskets()} onPick={() => {}} lead={null} />;
+  },
+);

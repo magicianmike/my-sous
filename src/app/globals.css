@@ -722,91 +722,15 @@ body:has(.home-table) .site-header {
   font-weight: var(--weight-display);
 }
 
-/*
- * The three ways in, by the numbers: how many of each, large, as a menu's figures; its name, the link, under it;
- * a line; and a glimpse of what it holds. Side by side, ruled between; one under another on a phone.
- */
-.home-ways {
+/* The starter baskets, on linen, as the empty basket shows them. */
+.home-starters {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(calc(var(--space-8) * 4), 1fr));
-  margin: 0;
-  padding: 0;
-  border-top: var(--border-control) solid var(--ink);
-  list-style: none;
+  gap: var(--space-3);
 }
 
-.home-ways li {
-  position: relative;
-  display: grid;
-  justify-items: center;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-6) var(--space-4);
-  text-align: center;
-}
-
-.home-ways li + li {
-  border-inline-start: var(--border-hairline) solid var(--line);
-}
-
-@media (max-width: 48rem) {
-  .home-ways li + li {
-    border-inline-start: 0;
-    border-top: var(--border-hairline) solid var(--line);
-  }
-}
-
-.home-way-count {
-  font-family: var(--font-display);
-  font-size: calc(var(--text-spread) * 1.8);
-  font-variant-numeric: lining-nums;
-  line-height: 1;
-}
-
-.home-way-title {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  font-family: var(--font-display);
-  font-size: var(--text-2xl);
-  font-style: italic;
-  font-weight: var(--weight-display);
-  text-decoration: none;
-}
-
-.home-way-title svg {
-  width: 0.8em;
-  height: 0.8em;
-  stroke-width: 1.5;
-}
-
-/* The whole column is the name's target. */
-.home-way-title::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-
-.home-way-line {
-  color: var(--ink-muted);
-  font-size: var(--text-sm);
-}
-
-.home-way-art {
-  display: flex;
-  justify-content: center;
-  gap: var(--space-1);
-  min-height: var(--target);
-}
-
-.home-way-dish {
-  display: block;
-  width: calc(var(--space-8) * 1.6);
-  aspect-ratio: 1;
-  overflow: hidden;
-  border: var(--space-1) solid var(--paper);
-  box-shadow: var(--shadow-print);
-  rotate: 3deg;
+.home-starters-table {
+  padding: var(--space-5) var(--space-4);
+  border-radius: var(--radius-lg);
 }
 
 /*

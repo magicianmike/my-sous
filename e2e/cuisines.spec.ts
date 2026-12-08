@@ -4,7 +4,7 @@ test("from Home, a Cook explores a Cuisine, opens an Ingredient and filters its 
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("list", { name: "Ways in" }).getByRole("link", { name: "Cuisines" }).click();
+  await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Cuisines" }).click();
   await expect(page).toHaveURL(/\/cuisines$/);
   await page.getByRole("link", { name: "Southern Italian" }).click();
 

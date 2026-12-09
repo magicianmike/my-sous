@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
-import { expect, fn, within } from "storybook/test";
+import { expect, fn, waitFor, within } from "storybook/test";
 import { COMBINATION_LIMIT } from "@/kitchen/kitchen";
 import { basil, garlic, lemon } from "../../.storybook/fixtures";
 import { ADD_PLACE, BasketTable } from "./BasketTable";
@@ -100,7 +100,8 @@ export const TurnOver: Story = {
 export const RoomForOneMore: Story = {
   args: { turned: ADD_PLACE },
   play: async ({ canvas }) => {
-    await expect(canvas.getByText("A way to add one goes here.")).toBeVisible();
+    // Waited for, as the cards are measured once they're on the page, and what's on its back may move into a popover.
+    await waitFor(() => expect(canvas.getByText("A way to add one goes here.")).toBeVisible());
   },
 };
 

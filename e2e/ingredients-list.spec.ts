@@ -157,6 +157,8 @@ test("on a phone, the search alone stays at the top as the shelves scroll by, wi
 }) => {
   test.skip(!isMobile, "the phone layout");
   await page.goto("/ingredients");
+  // Live, so the shelves are the page's own and stay put while it scrolls.
+  await expect(filter(page)).toBeEnabled();
   await expect(page.getByRole("navigation", { name: "Kinds" })).toHaveCount(0);
   await expect(page.getByRole("region", { name: /^Pairs/ })).toHaveCount(0);
   await page.getByRole("heading", { level: 2, name: "Condiments" }).scrollIntoViewIfNeeded();

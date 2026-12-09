@@ -456,11 +456,18 @@ main:has(.home) {
   display: grid;
   justify-items: center;
   gap: var(--space-6);
-  /* Out of the page's column to the window's edges, from the header down. */
-  margin-inline: calc(50% - 50vw);
+  /* Out of the page's column to the window's edges, from the header down: past the page's own gutter on a phone. */
+  margin-inline: calc(var(--space-4) * -1);
   margin-top: calc(var(--space-5) * -1);
   padding: var(--space-7) var(--space-5) var(--space-8);
   overflow: clip;
+}
+
+/* Wider, the page is a centred column, so the table reaches out to the window's edges from its middle. */
+@media (min-width: 56rem) {
+  .home-table {
+    margin-inline: calc(50% - 50vw);
+  }
 }
 
 /* The table reaches the window's edges; a scrollbar's width past them is clipped, not scrolled to. */

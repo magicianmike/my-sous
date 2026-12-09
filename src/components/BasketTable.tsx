@@ -52,7 +52,9 @@ export function BasketTable<T extends IngredientPhotoLook>({
   const roomy = useRoomyPlaces(places, fit);
   const popoverId = useId();
   const adding = turned === ADD_PLACE;
-  const popover = useAddPopover(places, adding, (open) => onTurn(open ? ADD_PLACE : null));
+  // Open only while what's on the place's back is in it: when the cards narrow mid-add, its contents move into the
+  // popover, and it opens then too.
+  const popover = useAddPopover(places, adding && !roomy, (open) => onTurn(open ? ADD_PLACE : null));
   return (
     <div className={`${styles.table} ${styles[fit]}`}>
       <div ref={places} className={styles.places}>

@@ -48,13 +48,18 @@ for (const viewport of viewports) {
       test(`${path} doesn't scroll sideways`, async ({ page }) => {
         await open(page, path);
         // On a phone the page scrolls inside .page, so it can move sideways while the document doesn't.
-        const overflow = await page.evaluate(() =>
-          Math.max(
+        const { overflow, past } = await page.evaluate(() => ({
+          overflow: Math.max(
             document.documentElement.scrollWidth - innerWidth,
             ...[...document.querySelectorAll(".page")].map((el) => el.scrollWidth - el.clientWidth),
           ),
-        );
-        expect(overflow).toBeLessThanOrEqual(0);
+          // What reaches past the window's right edge, to say what to fix when this fails.
+          past: [...document.querySelectorAll("body *")]
+            .filter((el) => el.getBoundingClientRect().right > innerWidth)
+            .slice(0, 12)
+            .map((el) => `${el.tagName.toLowerCase()}.${String(el.className).split(" ")[0]} ${el.getBoundingClientRect().right.toFixed(2)}`),
+        }));
+        expect(overflow, `past the right edge: ${past.join(", ")}`).toBeLessThanOrEqual(0);
       });
     }
   });

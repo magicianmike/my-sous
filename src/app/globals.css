@@ -470,9 +470,12 @@ main:has(.home) {
   }
 }
 
-/* The table reaches the window's edges; a scrollbar's width past them is clipped, not scrolled to. */
-html:has(.home-table),
-.page:has(.home-table) {
+/*
+ * Wide, the table reaches the window's edges from the middle of the page, and a scrollbar's width past them is
+ * clipped, not scrolled to. Not on the page's own column: on a phone the table fits it exactly, and clipped, the
+ * column would widen to its content's narrowest rather than keep to the window.
+ */
+html:has(.home-table) {
   overflow-x: clip;
 }
 

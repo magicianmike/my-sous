@@ -4,7 +4,7 @@ function search(page: Page) {
   return page.getByRole("combobox", { name: "Find an ingredient" });
 }
 
-test("a Cook finds an Ingredient by typing, opens it and expands a Pairing", async ({ page }) => {
+test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", async ({ page }) => {
   await page.goto("/");
   await search(page).fill("lem");
   await expect(page.getByRole("listbox")).toBeVisible();
@@ -21,12 +21,12 @@ test("a Cook finds an Ingredient by typing, opens it and expands a Pairing", asy
   await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese"]);
   await expect(page.getByText("Zest before you juice")).toBeVisible();
 
-  const contrast = page.getByRole("region", { name: "Contrast" });
-  const more = contrast.getByText("More about lemon and parsley, contrast");
-  const detail = contrast.getByText(/Dress it close to serving/);
-  await expect(detail).toBeHidden();
-  await more.click();
-  await expect(detail).toBeVisible();
+  // Turned over, a Pairing says why the two go together, and how.
+  const contrast = page.getByRole("tabpanel", { name: "for contrast" });
+  const parsley = contrast.getByRole("button", { name: /^Parsley.*turn over/ });
+  await parsley.click();
+  await expect(parsley).toHaveAttribute("aria-expanded", "true");
+  await expect(contrast.getByText(/Dress it close to serving/)).toBeVisible();
 });
 
 test("arrow keys move through matches, and Escape closes then clears", async ({ page }) => {

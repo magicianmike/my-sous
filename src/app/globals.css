@@ -231,16 +231,30 @@ body:has(.case-study) .site-theme {
  * a row of its own; on wider screens it's fixed over the window's foot, the width of a line of text.
  */
 
+/* Above a print that's picked up (2), which would otherwise rise over the bar. */
 .tray-dock {
-  z-index: 1;
+  z-index: 3;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* What to make shows the Combination under its heading, no wider than a line of text. */
-.suggestions-combination {
-  max-width: var(--measure);
-  margin-bottom: var(--space-4);
+/* What to make, with the basket beside the board, takes a wider screen's room. */
+main:has(.suggestions-board) {
+  max-width: none;
+}
+
+/* The basket's table beside the board, on linen, as the open tray shows it. */
+.suggestions-basket {
+  padding: var(--space-2) var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+}
+
+@media (min-width: 56rem) {
+  .shell:has(.suggestions-board),
+  .app:has(.suggestions-board),
+  body:has(.suggestions-board) .site-header {
+    max-width: var(--page-width-wide);
+  }
 }
 
 /* Toasts sit centred above the docked bar, or near the foot of the screen when there's none. */
@@ -258,9 +272,9 @@ body:has(.case-study) .site-theme {
   pointer-events: auto;
 }
 
-/* With the sheet open, its own toast sits just above the sheet, in the dimmed space. */
+/* With the sheet open, its own toast sits at the foot of the screen, over the sheet. */
 .toast-spot-sheet {
-  bottom: calc(var(--tray-sheet-height) + var(--space-3));
+  bottom: var(--space-3);
 }
 
 /* The page's toast keeps its timing behind the sheet, so closing doesn't replay an old message. */
@@ -268,21 +282,33 @@ html:has(.tray-sheet:modal) .toast-spot:not(.toast-spot-sheet) {
   visibility: hidden;
 }
 
+/* The open basket: a screen of its own, unfolding from the bar at the foot of the screen. */
 .tray-sheet {
   width: 100%;
   max-width: none;
-  max-height: var(--sheet-max-height);
-  margin: auto 0 0;
-  padding: 0 0 var(--space-4);
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
   border: 0;
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-  background: var(--surface);
   color: var(--ink);
-  box-shadow: var(--shadow-floating);
+  clip-path: inset(0 round 0);
+  transition:
+    clip-path var(--motion-slow) var(--ease-out),
+    overlay var(--motion-slow) allow-discrete,
+    display var(--motion-slow) allow-discrete;
 }
 
-.tray-sheet[open] {
-  animation: sheet-in var(--motion-slow) var(--ease-out);
+.tray-sheet:not([open]) {
+  display: none;
+  clip-path: inset(100% 20% 0 20% round var(--radius-lg));
+}
+
+@starting-style {
+  .tray-sheet[open] {
+    clip-path: inset(100% 20% 0 20% round var(--radius-lg));
+  }
 }
 
 .tray-sheet::backdrop {
@@ -290,33 +316,34 @@ html:has(.tray-sheet:modal) .toast-spot:not(.toast-spot-sheet) {
   backdrop-filter: blur(var(--scrim-blur));
 }
 
-.tray-sheet > aside {
+/* Fixed in the corner, clear of the heading. */
+.tray-sheet-close {
+  position: fixed;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: var(--target);
+  height: var(--target);
   border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  color: var(--ink-muted);
+  cursor: pointer;
+  backdrop-filter: blur(var(--scrim-blur));
+  transition:
+    background var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
 }
 
-/*
- * Close, then See what to make, on one row where both fit at their least width. Where they don't, See what
- * to make wraps above Close, nearer the basket it acts on.
- */
-.tray-sheet-actions {
-  display: flex;
-  flex-wrap: wrap-reverse;
-  gap: var(--space-2);
-  padding-inline: var(--space-4);
-}
-
-.tray-sheet-actions > * {
-  flex: 1 1 var(--sheet-action-min);
+.tray-sheet-close:hover {
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  color: var(--ink);
 }
 
 html:has(.tray-sheet:modal) .page {
   overflow: hidden;
-}
-
-@keyframes sheet-in {
-  from {
-    transform: translateY(100%);
-  }
 }
 
 @media (min-width: 56rem) {
@@ -340,11 +367,6 @@ html:has(.tray-sheet:modal) .page {
     justify-content: center;
     grid-template-columns: minmax(0, var(--measure));
     padding-inline: var(--space-4);
-  }
-
-  .tray-sheet {
-    max-width: var(--measure);
-    margin-inline: auto;
   }
 }
 
@@ -406,506 +428,585 @@ button:hover .plus-icon {
 
 /* Home */
 
-/* The steps and cards take the page's full width, out of the measure. */
+/* A table spread, at the wide page's width, as the index pages take. */
 main:has(.home) {
   max-width: none;
 }
 
-.home h1 {
-  text-align: center;
+@media (min-width: 56rem) {
+  .shell:has(.home),
+  .app:has(.home),
+  body:has(.home) .site-header {
+    max-width: var(--page-width-wide);
+  }
 }
 
-/* The one idea, taught in three steps side by side, or stacked on a phone. */
-.home-steps {
+.home {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(var(--door-min), 100%), 1fr));
-  gap: var(--space-4);
-  margin: var(--space-6) 0 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-7);
+}
+
+/*
+ * Linen, prints scattered across it and blurred behind, and on them the notes and the card; the prints' corners
+ * clipped at the linen's edge.
+ */
+.home-table {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-6);
+  /* Out of the page's column to the window's edges, from the header down: past the page's own gutter on a phone. */
+  margin-inline: calc(var(--space-4) * -1);
+  margin-top: calc(var(--space-5) * -1);
+  padding: var(--space-7) var(--space-5) var(--space-8);
+  overflow: clip;
+}
+
+/* Wider, the page is a centred column, so the table reaches out to the window's edges from its middle. */
+@media (min-width: 56rem) {
+  .home-table {
+    margin-inline: calc(50% - 50vw);
+  }
+}
+
+/*
+ * Wide, the table reaches the window's edges from the middle of the page, and a scrollbar's width past them is
+ * clipped, not scrolled to. Not on the page's own column: on a phone the table fits it exactly, and clipped, the
+ * column would widen to its content's narrowest rather than keep to the window.
+ */
+html:has(.home-table) {
+  overflow-x: clip;
+}
+
+/*
+ * Above the table, the header sits on the page's colour, solid, from one edge of the window to the other. Not
+ * positioned, so the theme switch still places itself against the window.
+ */
+body:has(.home-table) .site-header {
+  background: var(--bg);
+  box-shadow: 0 0 0 100vmax var(--bg);
+  clip-path: inset(0 -100vmax);
+}
+
+.home-scatter {
+  position: absolute;
+  inset: 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.home-steps > li {
-  display: grid;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-5) var(--space-4);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-}
-
-.home-steps h2 {
-  margin: var(--space-2) 0 0;
-  font-size: var(--text-xl);
-}
-
-.home-steps p {
-  margin: 0;
-}
-
-.step-number {
-  display: grid;
-  place-items: center;
-  width: var(--target);
-  height: var(--target);
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--bg);
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  font-weight: var(--weight-display);
-}
-
-.step-basket {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-1);
-  margin-top: var(--space-3);
-}
-
-/* The basket's own sign only, not the drawings in the circles beside it. */
-.step-basket > svg {
-  width: var(--space-5);
-  height: var(--space-5);
-  margin-inline-end: var(--space-2);
-}
-
-.step-dish {
-  display: grid;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-}
-
-.step-dish-name {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-weight: var(--weight-display);
-}
-
-.step-dish img {
-  aspect-ratio: 3;
-  border-radius: var(--radius-md);
-}
-
-/* A second way in, set apart by a rule with its heading sitting on it. */
-.browse-by {
-  margin-top: calc(var(--space-7) * 1.5);
-  border-top: var(--border-hairline) solid var(--line);
-}
-
-/* The heading cuts the rule with the page's own background. */
-.browse-by h2 {
-  width: fit-content;
-  margin: 0 auto var(--space-5);
-  padding-inline: var(--space-4);
-  background: var(--bg);
-  text-align: center;
-  transform: translateY(-50%);
-}
-
-.browse-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(var(--door-min), 100%), 1fr));
-  gap: var(--space-4);
-  margin: 0;
-}
-
-/* Each card is one link: a band of art, then what's behind it. */
-.browse-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  box-shadow: var(--shadow-raised);
-  text-decoration: none;
-  transition:
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
-}
-
-/* The whole card lifts under the pointer, so it reads as one thing to open. */
-.browse-card:hover {
-  color: inherit;
-  transform: translateY(calc(var(--space-1) * -1));
-  box-shadow: var(--shadow-floating);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .browse-card:hover {
-    transform: none;
-  }
-}
-
-.browse-art {
-  display: grid;
-  flex: none;
-  order: -1;
-  aspect-ratio: 16 / 9;
-  background: var(--sunk);
-}
-
-.browse-marks {
-  grid-template-columns: repeat(3, auto);
-  place-content: center;
-  gap: var(--space-2);
-}
-
-.browse-names {
-  display: flex;
-  flex-wrap: wrap;
-  align-content: center;
-  justify-content: center;
-  gap: 0 var(--space-3);
-  padding: var(--space-4) var(--space-5);
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-style: italic;
-  font-weight: var(--weight-display);
-  line-height: var(--leading-tight);
-  text-align: center;
-}
-
-/* Every other name quieter, so the names have a rhythm. */
-.browse-names > :nth-child(even) {
-  color: var(--ink-muted);
-}
-
-.browse-dish img {
-  height: 100%;
-  aspect-ratio: 16 / 9;
-  border-radius: 0;
-}
-
-.browse-body {
-  display: grid;
-  flex: 1;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-4) var(--space-4) var(--space-5);
-}
-
-.browse-title {
-  font-family: var(--font-display);
-  font-size: var(--text-2xl);
-  font-weight: var(--weight-display);
-  line-height: var(--leading-tight);
-}
-
-.browse-cue {
-  margin-top: var(--space-2);
-  font-weight: var(--weight-heavy);
-}
-
-.ingredient-links {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(var(--tile-min), 1fr));
-  gap: var(--space-2);
-}
-
-.ingredient-links li {
-  position: relative;
-}
-
-.ingredient-links a {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: var(--target);
-  /* Room at the end for the add button, so a long name never runs under it. */
-  padding: var(--space-2) var(--target) var(--space-2) var(--space-2);
-  /* Every pill keeps the border's room, so nothing moves when one is added to the basket. */
-  border: var(--border-control) solid transparent;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  font-weight: var(--weight-bold);
-  text-decoration: none;
-}
-
-/* In the basket: a solid edge in ink. Its button says Remove, for those who don't see the edge. */
-.ingredient-links .in-basket a {
-  border-color: var(--ink);
-}
-
-.ingredient-group h2 {
-  margin-top: var(--space-6);
-  /* A kind jumped to from the index lands with room above its heading. */
-  scroll-margin-top: var(--space-4);
-}
-
-/*
- * The Ingredients page: the search and an index of the kinds above the drawings on a phone, and in a
- * sidebar that stays in view beside them once there's room. The page takes its full width, out of the measure.
- */
-main:has(.ingredient-finder) {
-  max-width: none;
-}
-
-.ingredient-finder {
-  display: grid;
-  /* No wider than the screen, however long the row of kinds, which scrolls within it. */
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-4);
-}
-
-/* On a phone, the kinds are one row of links that scrolls sideways, so the drawings start on the first screen. */
-.kind-index {
-  display: flex;
-  gap: var(--space-2);
-  margin: var(--space-3) 0 0;
-  padding-bottom: var(--space-1);
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.kind-index li {
-  flex: none;
-}
-
-.kind-index a {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: var(--target);
-  padding-inline: var(--space-3);
-  border-radius: var(--radius-pill);
-  background: var(--surface);
-  font-weight: var(--weight-bold);
-}
-
-.kind-count {
-  color: var(--ink-muted);
-  font-size: var(--text-sm);
-}
-
-@media (min-width: 48rem) {
-  .ingredient-finder {
-    grid-template-columns: var(--ingredient-sidebar-width) minmax(0, 1fr);
-    gap: var(--space-6);
-    align-items: start;
-  }
-
-  /*
-   * In view as the drawings scroll, no taller than the window above the basket bar. The search stays put and the
-   * kinds take the room that's left, scrolling on their own when there are more than fit.
-   */
-  .ingredient-sidebar {
-    position: sticky;
-    top: var(--space-4);
-    display: flex;
-    flex-direction: column;
-    max-height: calc(100dvh - var(--space-4) * 2 - var(--tray-dock-height));
-  }
-
-  .ingredient-sidebar nav {
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-
-  /* Beside the drawings, the kinds are a column, each count at the row's end. */
-  .kind-index {
-    position: relative;
-    display: block;
-    min-height: 0;
-    padding-bottom: 0;
-    overflow: hidden auto;
-    scrollbar-width: thin;
-  }
-
-  /* Faded at an edge where more kinds are hidden, so it's plain the list goes on. */
-  .kind-index[data-more-below] {
-    mask-image: linear-gradient(to bottom, black calc(100% - var(--space-7)), transparent);
-  }
-
-  .kind-index[data-more-above] {
-    mask-image: linear-gradient(to top, black calc(100% - var(--space-7)), transparent);
-  }
-
-  .kind-index[data-more-above][data-more-below] {
-    mask-image: linear-gradient(
-      to bottom,
-      transparent,
-      black var(--space-7),
-      black calc(100% - var(--space-7)),
-      transparent
-    );
-  }
-
-  .kind-index a {
-    display: flex;
-    justify-content: space-between;
-    padding-inline: var(--space-2);
-    border-radius: var(--radius-sm);
-    background: none;
-  }
-
-  .kind-index a:hover {
-    background: var(--sunk);
-  }
-
-  /* The kind being read, as the drawings scroll. */
-  .kind-index a[aria-current] {
-    background: var(--surface);
-  }
-
-  /* With a precise pointer, the rows need less height, so more kinds fit before the list scrolls. */
-  @media (pointer: fine) {
-    .kind-index a {
-      min-height: var(--target-dense);
-    }
-  }
-
-  /* The first kind's heading lines up with the top of the search. */
-  .ingredient-finder .ingredient-group:first-child h2 {
-    margin-top: 0;
-  }
-}
-
-/* Each Ingredient a tile, its drawing large over its name, and Add to the basket at its foot. */
-.ingredient-gallery {
-  display: grid;
-  /* At least two across, even on a phone. */
-  grid-template-columns: repeat(auto-fill, minmax(min(var(--tile-min), calc(50% - var(--space-3) / 2)), 1fr));
-  gap: var(--space-3);
-  margin: 0;
-}
-
-.ingredient-gallery li {
-  position: relative;
-  /* The foot of each tile, where the add button sits. */
-  --tile-foot: calc(var(--target) + var(--space-3) * 2);
-}
-
-/*
- * Every tile is one shape, its drawing and name at the foot, so they line up across a row. Above them is the
- * Ingredient's photo (see .tile-photo) or, until it has one, its own wash; either gives way to the tile's
- * ground, where the name and the add button sit, so they read whatever is behind them.
- */
-.ingredient-gallery a {
-  display: grid;
-  justify-items: center;
-  align-content: end;
-  gap: var(--space-2);
-  aspect-ratio: 1;
-  /* Room at the foot for the add button, which sits over the link rather than in it. */
-  padding: var(--space-4) var(--space-3) var(--tile-foot);
-  /* Every tile keeps the border's room, so nothing moves when one is added to the basket. */
-  border: var(--border-control) solid transparent;
-  border-radius: var(--radius-lg);
-  /* The Ingredient's colour falls from the top and clears before the drawing, so its circle stands out. */
-  background:
-    linear-gradient(to bottom, var(--wash), transparent 55%) border-box,
-    var(--surface);
-  font-weight: var(--weight-bold);
-  text-align: center;
-}
-
-/* In the basket: a solid edge in ink. Its button says Remove, for those who don't see the edge. */
-.ingredient-gallery .in-basket a {
-  border-color: var(--ink);
-}
-
-/* It stops above the add button, so the photo shows near its own shape and the subject stays whole. */
-.ingredient-gallery .tile-photo {
+/* Each at its place on a grid, nudged off it (set in the page), centred there. */
+.home-scatter li {
   position: absolute;
-  inset: 0 0 var(--tile-foot);
+  top: var(--y);
+  left: var(--x);
+  width: calc(var(--space-8) * 2.4);
+  translate: -50% -50%;
 }
 
-.tile-photo picture,
-.tile-photo img {
-  height: 100%;
+.home-scatter-photo {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--paper-sunk);
 }
 
-.tile-photo img {
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+/* The prints behind are a backdrop: frosted, so the notes and the card in front read as what to look at. */
+.home-table::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(var(--scrim-blur));
 }
 
-/* The sparkle sits over the link, so the pointer can reach it for its tooltip. */
-.tile-photo figcaption {
+/* The notes and the card lie on the frosting, in front of it. */
+.home-notes,
+.home-card {
+  position: relative;
   z-index: 1;
 }
 
-/*
- * Over a photo, the Ingredient's own colour, translucent, falls from the top and clears to nothing; the
- * tile's ground rises behind the name, so it reads whatever the photo shows.
- */
-.ingredient-gallery .has-photo a {
-  position: relative;
-  background:
-    linear-gradient(
-        to top,
-        var(--surface) calc(var(--tile-foot) + var(--space-4)),
-        transparent calc(var(--tile-foot) + var(--space-7))
-      )
-      border-box,
-    linear-gradient(to bottom, color-mix(in srgb, var(--wash) 85%, transparent), transparent 70%) border-box;
+@media (max-width: 48rem) {
+  .home-scatter li {
+    width: calc(var(--space-8) * 1.6);
+  }
 }
 
-.tile-add {
+/* The three steps, as notes taped on the table above the card; one under another on a phone. */
+.home-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--space-8) * 3.5), 1fr));
+  gap: var(--space-5);
+  width: min(100%, calc(var(--space-8) * 14));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-notes li {
+  /* Empty places, and anything else recessed, sunk into the paper rather than the page. */
+  --sunk: var(--paper-sunk);
+  --line: color-mix(in srgb, var(--paper-ink-muted) 40%, transparent);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-1) var(--space-2);
+  padding: var(--space-5) var(--space-4) var(--space-4);
+  color: var(--paper-ink);
+  text-align: start;
+}
+
+.home-notes strong {
+  align-self: center;
+}
+
+/*
+ * A note is paper in both themes, so its drawings keep their light washes, as a dish's parts on a print do. More
+ * specific than the dark theme's `:root:not([data-theme="light"]) .hue`.
+ */
+.home-table .home-notes li .hue {
+  --wash: var(--wash-light);
+  --stroke: var(--stroke-light);
+}
+
+/* The card: one large print, paper in both themes. The headline, the search, and a dish's photo, said on it to be
+ * what a basket makes. */
+.home-card {
+  display: grid;
+  gap: var(--space-4);
+  width: min(100%, calc(var(--space-8) * 10));
+  padding: var(--space-5) var(--space-3) var(--space-3);
+  color: var(--paper-ink);
+  text-align: center;
+}
+
+.home-card > * {
+  min-width: 0;
+}
+
+/* The search is the page's, not the paper's: its field and its list take the page's colours in either theme. */
+.home-card :is([role="combobox"], [role="listbox"]) {
+  color: var(--ink);
+}
+
+/* What the search says under it sits on the paper, so it takes the paper's ink. */
+.home-card :has(> [role="combobox"]) > p {
+  color: var(--paper-ink-muted);
+}
+
+.home-card-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 5 / 2;
+  overflow: hidden;
+}
+
+/* A tag on a photo sits in a dark pill. */
+.home-card-pill {
   position: absolute;
   bottom: var(--space-3);
-  left: 50%;
-  transform: translateX(-50%);
+  left: var(--space-3);
+  max-width: calc(100% - var(--space-8));
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--photo-tag);
+  color: var(--on-photo);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-align: start;
+}
+
+.home-card h1 {
+  margin: 0;
+  padding-inline: var(--space-4);
+  font-size: var(--text-2xl);
+  font-style: italic;
+  line-height: var(--leading-tight);
+}
+
+.home-card > :not(.home-card-photo, h1) {
+  margin-inline: var(--space-3);
+}
+
+/*
+ * The search's label beside its field, on one line; what it lists and says under both. On a narrow phone, the
+ * label above, so the field keeps room to type in.
+ */
+@media (min-width: 30rem) {
+  .home-card :has(> [role="combobox"]) {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: var(--space-3);
+  }
+
+  .home-card :has(> [role="combobox"]) > :not(label, [role="combobox"]) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* The search's status takes no room until there's something to say, and the search no room under it. */
+.home-card [role="status"]:empty {
+  min-height: 0;
+}
+
+.home-card > :has([role="combobox"]) {
+  margin-bottom: 0;
+}
+
+.home-step-number {
+  display: grid;
+  grid-row: 1 / 3;
+  place-items: center;
+  width: var(--space-7);
+  aspect-ratio: 1;
+  border: var(--border-control) solid currentColor;
+  border-radius: 50%;
+  font-family: var(--font-display);
+}
+
+.home-step-line {
+  color: var(--paper-ink-muted);
+  font-size: var(--text-sm);
+}
+
+/* A step's glimpse of itself, under its words, across the whole note. */
+.home-step-art {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+}
+
+/* Drawings overlap a little, as a hand of cards, so a step's glimpse keeps to one line. */
+.home-step-hand > * {
+  flex: none;
+}
+
+.home-step-hand > * + * {
+  margin-inline-start: calc(var(--space-2) * -1);
+}
+
+.home-step-hand > svg:first-child {
+  margin-inline-end: var(--space-2);
+}
+
+/* On the narrowest phones, the drawings overlap more and the numbers draw in, so the six places still fit. */
+@media (max-width: 26rem) {
+  .home-step-hand > * + * {
+    margin-inline-start: calc(var(--space-3) * -1);
+  }
+
+  .home-step-number {
+    width: var(--space-6);
+  }
+}
+
+/* At the very narrowest, a step's drawings wrap rather than run off the card. */
+@media (max-width: 22rem) {
+  .home-step-hand {
+    flex-wrap: wrap;
+    row-gap: var(--space-1);
+  }
+}
+
+.home-step-arrow {
+  color: var(--paper-ink-muted);
+}
+
+.home-step-basket {
+  width: var(--space-5);
+  height: var(--space-5);
+  stroke-width: 1.5;
+}
+
+.home-step-dish {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--weight-display);
+}
+
+/* The starter baskets, on linen, as the empty basket shows them. */
+.home-starters {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.home-starters-table {
+  padding: var(--space-5) var(--space-4);
+  border-radius: var(--radius-lg);
+}
+
+/*
+ * The Ingredients page: a shelf for each kind, its prints on linen in as many rows as they take.
+ * The page takes its full width, out of the measure, and widens as What to make's does.
+ */
+main:has(.ingredient-shelves) {
+  max-width: none;
+}
+
+@media (min-width: 56rem) {
+  .shell:has(.ingredient-shelves),
+  .app:has(.ingredient-shelves),
+  body:has(.ingredient-shelves) .site-header {
+    max-width: var(--page-width-wide);
+  }
+}
+
+/*
+ * No wider than the page, however many prints a shelf holds; a tilted print's corner clipped at its edge rather
+ * than widening the page. Clipped, not scrolled, so the kinds still stick.
+ */
+.ingredient-shelves {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  overflow-x: clip;
+  gap: var(--space-7);
+}
+
+/*
+ * The finder, on linen as the basket is: the search, and beside it on a wide screen a few to add in a tap. The
+ * kinds join its foot, so the two read as one thing until the kinds stick to the top of the screen.
+ */
+.ingredient-finder {
+  display: grid;
+  gap: var(--space-2) var(--space-6);
+  padding: var(--space-4) var(--space-5) var(--space-3);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+@media (min-width: 56rem) {
+  .ingredient-finder {
+    grid-template-columns: minmax(calc(var(--space-8) * 4), calc(var(--space-8) * 6)) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.ingredient-finder-field > * {
+  margin-bottom: 0;
+}
+
+/* The status takes no room until there's something to say, so the linen holds no empty line. */
+.ingredient-finder-field [aria-live]:empty {
+  min-height: 0;
+}
+
+.ingredient-finder-ideas {
+  display: grid;
+  gap: var(--space-1);
+}
+
+/* As the field's label, so the two sides of the finder sit level. */
+.ingredient-finder-ideas h2 {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: var(--weight-bold);
+  line-height: inherit;
+}
+
+/* One row that scrolls sideways on a phone; on a wide screen, as many rows as fill the linen beside the search. */
+.ingredient-finder-ideas ul {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0 calc(var(--space-5) * -1);
+  padding: 0 var(--space-5) var(--space-1);
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.ingredient-finder-ideas li {
+  flex: none;
+}
+
+@media (min-width: 56rem) {
+  .ingredient-finder-ideas ul {
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+}
+
+/* Stuck to the top of the screen, on the page's colour, as the shelves scroll under it. */
+.ingredient-kinds {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  margin-top: calc(var(--space-7) * -1);
+  border: var(--border-hairline) solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--bg);
+}
+
+.ingredient-kinds ul {
+  display: flex;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0 var(--space-3);
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.ingredient-kinds a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding-inline: var(--space-2);
+  border-bottom: var(--border-control) solid transparent;
+  color: var(--ink-muted);
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ingredient-kinds a:hover {
+  color: var(--ink);
+}
+
+.ingredient-kinds a[aria-current] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+}
+
+/* A shelf jumped to lands below the kinds stuck at the top. */
+.ingredient-shelf-section {
+  scroll-margin-top: calc(var(--target) + var(--space-5));
+}
+
+/*
+ * The finder and the kinds stick to the top together, on the page's colour, and a shelf jumped to lands below them.
+ * A phone has room for the search alone: the ideas and the kinds go, and the search sticks by itself.
+ */
+.ingredient-finder-bar {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--bg);
+}
+
+.ingredient-finder-bar .ingredient-kinds {
+  position: static;
+  margin-top: 0;
+}
+
+.ingredient-shelf-section {
+  scroll-margin-top: calc(var(--finder-bar-height, var(--target)) + var(--space-5));
+}
+
+@media (max-width: 40rem) {
+  .ingredient-finder-ideas,
+  .ingredient-finder-bar .ingredient-kinds {
+    display: none;
+  }
+
+  .ingredient-finder {
+    border-radius: var(--radius-lg);
+  }
+}
+
+/* A print is paper in both themes, so its Add and Remove take paper's ink rather than the page's. */
+.shelf-add {
+  --ink: var(--paper-ink);
+  --ink-muted: var(--paper-ink-muted);
+  --sunk: var(--paper-sunk);
+  --danger: var(--paper-danger);
+}
+
+/*
+ * As many prints to a row as fit, wrapping to the next; room above each row for the tape, and below for the
+ * shadow, as the basket's own row has. Two to a row on a phone.
+ */
+.ingredient-shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 2), 1fr));
+  gap: var(--space-6) var(--space-5);
+  margin: var(--space-3) 0 0;
+  padding: var(--space-5) var(--space-5) var(--space-4);
+  border-radius: var(--radius-lg);
+  list-style: none;
+}
+
+@media (max-width: 40rem) {
+  .ingredient-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-4);
+    padding-inline: var(--space-4);
+  }
 }
 
 /* Dishes */
 
-/* The cards take the page's full width, out of the measure; the lede above them keeps it. */
-main:has(.dish-grid) {
+/* The table of dishes, and a dish's open book, take the page's full width; the page widens as What to make's does. */
+main:has(.dishes-page, .dish-page) {
   max-width: none;
 }
 
-.dish-grid {
+@media (min-width: 56rem) {
+  .shell:has(.dishes-page, .dish-page),
+  .app:has(.dishes-page, .dish-page),
+  body:has(.dishes-page, .dish-page) .site-header {
+    max-width: var(--page-width-wide);
+  }
+}
+
+/* An index page (Dishes, Ingredients, Cuisines): the Dishes page's heading, then what it lists. */
+.index-page {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(var(--dish-card-min), 100%), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
-  margin: var(--space-5) 0 0;
 }
 
-/* The picture leads, edge to edge; what the dish is made with sits at the card's foot, level across a row. */
-.dish-card {
+/* The sort, at the right, on the linen over the prints it sorts. */
+.dish-table-bar {
+  padding: var(--space-5) var(--space-6) 0;
   display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  box-shadow: var(--shadow-raised);
-}
-
-.dish-card-image img {
-  aspect-ratio: 4 / 3;
-  border-radius: 0;
-}
-
-.dish-card-body {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: var(--space-2);
-  padding: var(--space-4) var(--space-4) var(--space-5);
-}
-
-.dish-card-body h2 {
-  margin: 0;
-  font-size: var(--text-xl);
-}
-
-.dish-card-body h2 a {
-  display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
-  min-height: var(--target);
+  justify-content: flex-end;
+  gap: var(--space-3) var(--space-6);
 }
 
-.dish-card-body p {
-  margin: 0;
+.dish-table-sort {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
 }
 
-.dish-card-made-with {
-  margin-top: auto;
-  padding-top: var(--space-3);
+.dish-table-sort-label {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.dish-table {
+  border-radius: var(--radius-lg);
+}
+
+/* On a phone, the linen gives the sort more of its width, so the three sorts fit in a row. */
+@media (max-width: 40rem) {
+  .dish-table-bar {
+    padding-inline: var(--space-2);
+  }
+}
+
+/* On a phone, the sorts draw in too. */
+@media (max-width: 26rem) {
+  .dish-table-sort label {
+    padding-inline: var(--space-2);
+  }
 }
 
 /* Cuisines */
@@ -915,108 +1016,179 @@ main:has(.dish-grid) {
   font-size: var(--text-lg);
 }
 
-/* An index of every Cuisine, to compare at a glance; it takes the page's full width, out of the measure. */
-main:has(.cuisine-table) {
+/*
+ * An index of every Cuisine on paper, to compare at a glance: a row each, numbered, with a fan of prints of what
+ * it leans on, its name and where, and its counts large. It takes the page's full width, out of the measure.
+ */
+main:has(.cuisine-index) {
   max-width: none;
 }
 
-.cuisine-table {
-  width: 100%;
-  margin-top: var(--space-5);
-  border-collapse: collapse;
+@media (min-width: 56rem) {
+  .shell:has(.cuisine-index),
+  .app:has(.cuisine-index),
+  body:has(.cuisine-index) .site-header {
+    max-width: var(--page-width-wide);
+  }
 }
 
-.cuisine-table :is(th, td) {
-  padding: var(--space-3) var(--space-3) var(--space-3) 0;
+.cuisine-index {
+  margin: 0;
+  padding: var(--space-2) var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
+  list-style: none;
+}
+
+/* Positioned, so the name's link can cover the whole row. */
+.cuisine-index li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3) var(--space-6);
+  padding: var(--space-5) 0;
   border-bottom: var(--border-hairline) solid var(--line);
-  text-align: start;
-  vertical-align: middle;
 }
 
-.cuisine-table :is(th, td):last-child {
-  padding-inline-end: 0;
+.cuisine-index li:last-child {
+  border-bottom: 0;
 }
 
-.cuisine-table thead th {
-  border-bottom: var(--border-control) solid var(--ink);
+@media (min-width: 56rem) {
+  .cuisine-index li {
+    grid-template-columns: auto auto minmax(0, 1fr) auto;
+  }
+}
+
+.cuisine-number {
+  color: var(--ink-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Three prints fanned from their foot, the lead one on top. */
+.cuisine-fan {
+  display: grid;
+  width: calc(var(--space-8) * 2);
+  height: calc(var(--space-8) + var(--space-5));
+}
+
+.cuisine-fan > * {
+  grid-area: 1 / 1;
+  justify-self: center;
+  width: calc(var(--space-8) + var(--space-3));
+  aspect-ratio: 1;
+  padding: var(--space-1);
+  background: var(--paper);
+  box-shadow: var(--shadow-print);
+  transform: rotate(var(--fan)) translateX(calc(var(--fan) * var(--space-1) / 3deg));
+  transform-origin: bottom center;
+  transition: transform var(--motion-base) var(--ease-out);
+}
+
+/* The fan opens a little under the pointer, as a hand of cards does. */
+.cuisine-index li:hover .cuisine-fan > * {
+  transform: rotate(calc(var(--fan) * 1.4)) translateX(calc(var(--fan) * var(--space-2) / 3deg));
+}
+
+.cuisine-about {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.cuisine-name {
+  justify-self: start;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-display);
+  font-style: italic;
+  line-height: var(--leading-tight);
+  text-decoration: none;
+}
+
+/* The whole row is the name's target. */
+.cuisine-name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.cuisine-index li:hover .cuisine-name {
+  text-decoration: underline;
+}
+
+.cuisine-where {
   color: var(--ink-muted);
   font-size: var(--text-sm);
+}
+
+.cuisine-leans {
+  font-size: var(--text-xs);
   font-weight: var(--weight-bold);
 }
 
-.cuisine-table tbody th {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-weight: var(--weight-display);
-}
-
-.cuisine-table tbody th a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--target);
-}
-
-.cuisine-table td {
+.cuisine-counts {
+  display: flex;
+  gap: var(--space-5);
+  color: var(--ink-muted);
   font-size: var(--text-sm);
 }
 
-.cuisine-table .count {
-  text-align: end;
-  font-size: var(--text-base);
-  font-variant-numeric: tabular-nums;
-  font-weight: var(--weight-bold);
+.cuisine-counts > * {
+  display: grid;
+  justify-items: end;
 }
 
-/* On a phone, each name and its counts; what the Cuisine is and leans on is a tap away, on its own page. */
+.cuisine-counts strong {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+/* Between a phone and a wide screen, the counts under what the Cuisine is. */
+@media (min-width: 40rem) and (max-width: 56rem) {
+  .cuisine-counts {
+    grid-column: 3;
+  }
+}
+
+/* On a phone, no number, and a smaller fan beside the name; the counts across the foot of the row. */
 @media (max-width: 40rem) {
-  .cuisine-table .wide-only {
+  .cuisine-index {
+    padding-inline: var(--space-4);
+  }
+
+  .cuisine-index li {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--space-2) var(--space-4);
+  }
+
+  .cuisine-number {
     display: none;
   }
-}
 
-/* Once there's room, a name keeps to one line. */
-@media (min-width: 40rem) {
-  .cuisine-table tbody th {
-    white-space: nowrap;
+  .cuisine-fan {
+    width: calc(var(--space-8) + var(--space-5));
+    height: calc(var(--space-8) + var(--space-2));
   }
-}
 
-/* The drawings overlap a little, as a cluster, each ringed in the page's colour so they read apart. */
-.cuisine-marks {
-  display: flex;
-}
+  .cuisine-fan > * {
+    width: calc(var(--space-8) - var(--space-2));
+  }
 
-.cuisine-marks > * + * {
-  margin-inline-start: calc(var(--space-3) * -1);
-  box-shadow: 0 0 0 var(--border-control) var(--bg);
-}
+  .cuisine-name {
+    font-size: var(--text-xl);
+  }
 
-.cuisine-pairings p {
-  margin: var(--space-1) 0 0;
-}
-
-.cuisine-pairing {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: var(--target);
-  font-weight: var(--weight-bold);
-}
-
-.cuisine-pairing a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--target);
-}
-
-.cuisine-chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--target);
-  padding-inline: var(--space-4);
-  border-radius: var(--radius-pill);
-  background: var(--sunk);
-  font-weight: var(--weight-bold);
+  .cuisine-counts {
+    grid-column: 1 / -1;
+    justify-content: end;
+  }
 }
 
 /* "Common in" and the Cuisines an Ingredient is common in, each a link. */
@@ -1034,94 +1206,130 @@ main:has(.cuisine-table) {
   min-height: var(--target);
 }
 
-.pairing-filters {
+
+/* Ingredient and Cuisine */
+
+/*
+ * An open book, as a dish's page is: the Ingredient (or Cuisine) on the left page (its name, its photo as a print, what it is,
+ * a tip taped down), what pairs with it on the right, the spine between. One page above the other on a phone.
+ */
+
+@media (min-width: 56rem) {
+  .shell:has(.ingredient, .cuisine),
+  .app:has(.ingredient, .cuisine),
+  body:has(.ingredient, .cuisine) .site-header {
+    max-width: var(--page-width-wide);
+  }
+
+  main:has(.ingredient, .cuisine) {
+    max-width: none;
+  }
+}
+
+.ingredient,
+.cuisine {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
+}
+
+.ingredient-lead,
+.ingredient-pairings,
+.cuisine-lead,
+.cuisine-pairings {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  padding: var(--space-7) var(--space-6);
+}
+
+.ingredient-pairings,
+.cuisine-pairings {
+  padding-top: var(--space-4);
+}
+
+@media (min-width: 56rem) {
+  .ingredient,
+  .cuisine {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+
+  .ingredient-lead,
+  .cuisine-lead {
+    padding-inline-end: var(--space-7);
+    border-inline-end: var(--border-hairline) solid var(--line);
+    box-shadow: inset calc(var(--space-4) * -1) 0 var(--space-5) calc(var(--space-4) * -1) color-mix(in srgb, var(--ink) 14%, transparent);
+  }
+
+  .ingredient-pairings,
+  .cuisine-pairings {
+    padding-inline-start: var(--space-7);
+    padding-top: var(--space-7);
+  }
+
+  /* The right page's heading at the top of its page, as the left page's eyebrow is, so the first Pairings show. */
+  .ingredient-pairings > h2:first-child,
+  .cuisine-pairings > h2:first-child {
+    margin: 0;
+  }
+}
+
+.ingredient-title {
   display: grid;
   gap: var(--space-2);
 }
 
-/* Kept in the page while empty, so screen readers hear it when it fills. */
-.filter-status:empty {
+.ingredient-title h1 {
   margin: 0;
 }
 
-/* Ingredient */
-
-/* The Ingredient stacks above its Pairings until the screen fits both side by side, on a wider page. */
-
-@media (min-width: 56rem) {
-  .shell:has(.ingredient),
-  .app:has(.ingredient),
-  body:has(.ingredient) .site-header {
-    max-width: var(--page-width-wide);
-  }
-
-  main:has(.ingredient) {
-    max-width: none;
-  }
-
-  .ingredient {
-    display: grid;
-    grid-template-columns: var(--ingredient-column) minmax(0, 1fr);
-    gap: var(--space-6);
-    align-items: start;
-  }
-
-  .ingredient-pairings > h2:first-child {
-    margin-top: 0;
-  }
-}
-
-/* Drawing, name, Cuisines and about card, centred as one column. */
-.hero {
+/* The photo as a print, with room for its tape; the drawing on its lower corner, ringed in the page's colour. */
+.ingredient-print {
+  position: relative;
   display: grid;
-  justify-items: center;
-  gap: var(--space-3);
-  text-align: center;
+  margin-block: var(--space-2);
 }
 
-.hero h1 {
-  margin: 0;
+.ingredient-print .dish-print {
+  margin-block: var(--space-3) 0;
+}
+
+.ingredient-print .dish-print + .hero-mark {
+  position: absolute;
+  bottom: calc(var(--mark-md) / -2);
+  left: var(--space-4);
+  border-radius: 50%;
+  box-shadow: 0 0 0 var(--space-1) var(--surface);
+}
+
+/* With no photo yet, the drawing alone stands in, large. */
+.hero-mark {
+  display: grid;
+  justify-self: start;
+}
+
+/* Clear of the drawing on the print's corner, when there's a print. */
+.ingredient-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+}
+
+.ingredient-print:has(.dish-print) + .ingredient-actions {
+  margin-top: calc(var(--mark-md) / 2);
+}
+
+.ingredient-actions .common-in {
+  justify-content: start;
 }
 
 /* A Suggestion card's dish: a low strip across its top. */
 .card-image img {
   aspect-ratio: 3;
   border-radius: var(--radius-md);
-}
-
-/*
- * A banner across the top of an Ingredient's hero or a dish's page: low on a phone, so what the Cook
- * came for (the name and Add, or whether the dish is ready) stays on the first screen.
- */
-.hero-image {
-  width: 100%;
-}
-
-.hero-image img,
-.dish-image img {
-  max-height: min(var(--hero-image-height), 28svh);
-}
-
-.hero-mark {
-  display: grid;
-}
-
-/* The drawing sits on the image's lower corner, ringed in the page's colour so it stands apart. */
-.hero-image + .hero-mark {
-  position: relative;
-  justify-self: start;
-  margin-top: calc(var(--mark-md) / -2 - var(--space-3));
-  margin-inline-start: var(--space-4);
-  border-radius: 50%;
-  box-shadow: 0 0 0 var(--space-1) var(--bg);
-}
-
-.hero .title {
-  flex-direction: column;
-}
-
-.hero .chips {
-  justify-content: center;
 }
 
 .chips {
@@ -1131,43 +1339,58 @@ main:has(.cuisine-table) {
   margin: 0;
 }
 
-/* Centred by the hero; its text reads from the left. */
 .about {
+  display: grid;
+  gap: var(--space-3);
   max-width: var(--measure);
-  text-align: start;
-  margin-top: var(--space-2);
-  padding: var(--space-4) var(--space-5);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
 }
 
 .about > p {
-  margin: 0 0 var(--space-3);
-  font-size: var(--text-lg);
-}
-
-.tip {
-  display: grid;
-  gap: var(--space-1);
-  margin: 0 0 var(--space-3);
-  padding: var(--space-3) var(--space-4);
-  border-radius: var(--radius-md);
-  background: var(--wash);
-}
-
-.tip h2,
-.about h2 {
   margin: 0;
   font-size: var(--text-lg);
 }
 
-.tip p {
-  margin: 0;
+.about h2,
+.components h2 {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-lg);
 }
 
 .context {
   margin: 0;
   color: var(--ink-muted);
+}
+
+/* The tip, a slip of paper taped to the page, in the display face. */
+.tip {
+  justify-self: start;
+  gap: var(--space-2);
+  max-width: calc(var(--space-8) * 5);
+  margin-top: var(--space-4);
+  padding: var(--space-5) var(--space-4) var(--space-4);
+}
+
+.tip h2 {
+  margin: 0;
+  color: var(--paper-ink-muted);
+  font-family: var(--font-text);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.tip p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: italic;
+  line-height: var(--leading-tight);
+}
+
+.components {
+  display: grid;
+  gap: var(--space-2);
 }
 
 .components a {
@@ -1176,23 +1399,311 @@ main:has(.cuisine-table) {
   min-height: var(--target);
 }
 
-.pairing-group h3 {
-  font-family: var(--font-text);
-  font-size: var(--text-xs);
-  font-weight: var(--weight-heavy);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
+/*
+ * Each reason's Pairings as prints on linen, as the Dishes page's, a little smaller so more fit across the page. Those a
+ * Cuisine narrows have the Cuisines across the top of the same linen, each with how many it has, and a line saying
+ * what shows.
+ */
+.pairing-shelf {
+  --dish-card-min: calc(var(--space-8) * 3.5);
+  border-radius: var(--radius-lg);
+}
+
+/* One to a row, a print keeps to a print's size rather than growing to the whole width, so it fits on the screen. */
+.pairing-shelf li {
+  justify-self: center;
+  width: 100%;
+  max-width: calc(var(--space-8) * 4.5);
+}
+
+.pairing-cuisines {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 var(--space-5);
+  padding: var(--space-5) 0 var(--space-4);
+  border-bottom: var(--border-hairline) dashed var(--ink-muted);
+}
+
+.pairing-cuisines [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.pairing-cuisines [role="group"] button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+  padding: 0 var(--space-3);
+  border: var(--border-hairline) solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+}
+
+.pairing-cuisines [role="group"] button span {
   color: var(--ink-muted);
+  font-weight: var(--weight-regular);
+}
+
+.pairing-cuisines [role="group"] button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.pairing-cuisines [role="group"] button[aria-pressed="true"] span {
+  color: inherit;
+}
+
+.filter-status {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+/* A link's look, a control's size to tap. */
+.filter-status button {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: var(--weight-bold);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* An Ingredient with one reason: that reason under the question, as a tab would read, with nothing to choose. */
+.pairings-one {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.pairings-one h3 {
+  margin: 0;
+  padding-bottom: var(--space-1);
+  border-bottom: var(--border-hairline) solid var(--line);
+  font-size: var(--text-lg);
+  font-style: italic;
+  font-weight: var(--weight-regular);
+}
+
+/* The dishes it goes into, below the book; a tilted print's corner clipped rather than widening the page. */
+.ingredient-dishes {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+  overflow-x: clip;
+}
+
+/* A Cuisine's own page: the left page's back link, its fan large, every Ingredient common in it. */
+.cuisine-lead > .back-link {
+  justify-self: start;
+}
+
+.cuisine-lead h2,
+.cuisine-pairings > h2:first-child {
+  margin: var(--space-3) 0 0;
+}
+
+.cuisine-lead .lede {
+  margin: 0;
+}
+
+.cuisine-fan-large {
+  justify-self: center;
+  width: calc(var(--space-8) * 4);
+  height: calc(var(--space-8) * 3);
+  margin-block: var(--space-3);
+}
+
+.cuisine-fan-large > * {
+  align-self: end;
+  width: calc(var(--space-8) * 2 + var(--space-5));
+  padding: var(--space-2);
+}
+
+.cuisine-lead .cuisine-counts > * {
+  justify-items: start;
+}
+
+.cuisine-pantry {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 2 + var(--space-3)), 1fr));
+  gap: 0 var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cuisine-pantry li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target);
+  font-weight: var(--weight-bold);
+}
+
+.cuisine-pantry li > a:last-child,
+.cuisine-partner {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+}
+
+/*
+ * Each lead: a small print beside its heading, centred on it, ruled; its partners in as many columns as fit
+ * beneath. Well apart from the next lead, so each reads as its own.
+ */
+.cuisine-group {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  margin-top: var(--space-7);
+}
+
+.cuisine-pairings > p + .cuisine-group {
+  margin-top: var(--space-5);
+}
+
+.cuisine-group-print {
+  width: calc(var(--space-8) + var(--space-3));
+  padding: var(--space-1);
+}
+
+.cuisine-group-print > span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--paper-sunk);
+}
+
+.cuisine-group h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: 0;
+  padding-bottom: var(--space-1);
+  border-bottom: var(--border-control) solid var(--ink);
+  font-size: var(--text-xl);
+  font-style: italic;
+}
+
+.cuisine-group h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  text-decoration: none;
+}
+
+.cuisine-group-count {
+  color: var(--ink-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: normal;
+}
+
+/* Clear of the heading's rule, so the partners read as under it, not on it. */
+.cuisine-group ul {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 4), 1fr));
+  gap: var(--space-2) var(--space-5);
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cuisine-group li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-2);
+}
+
+.cuisine-group li .muted {
+  display: block;
+  font-size: var(--text-sm);
+}
+
+.cuisine-partner {
+  min-height: auto;
+  font-weight: var(--weight-bold);
+}
+
+/* The other Cuisines, below the book: each a small photo and its name, the whole card its link. */
+.cuisine-others {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+}
+
+.cuisine-others h2 {
+  margin: 0;
+}
+
+.cuisine-others ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 2 + var(--space-4)), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cuisine-others li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
+}
+
+.cuisine-other-photo {
+  display: block;
+  width: var(--target);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+
+.cuisine-other-name {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-style: italic;
+  text-decoration: none;
+}
+
+.cuisine-other-name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.cuisine-others li:hover .cuisine-other-name {
+  text-decoration: underline;
 }
 
 /* Suggestions and Formula */
-
-/* A Pairing's two drawings, side by side. */
-.pair-marks {
-  display: flex;
-  flex: none;
-  gap: var(--space-1);
-}
 
 /* What to make before there's a Combination: six open Slots and one way forward. */
 .nothing-yet {
@@ -1287,22 +1798,6 @@ main:has(.cuisine-table) {
   margin-bottom: var(--space-3);
 }
 
-.slots {
-  display: grid;
-  gap: var(--space-2);
-}
-
-/* A name standing alone, not in a sentence, so no underline. */
-.slot-fill {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-}
-
-.slot-fill a {
-  text-decoration: none;
-}
-
 .formula-readiness {
   display: flex;
   flex-wrap: wrap;
@@ -1314,27 +1809,12 @@ main:has(.cuisine-table) {
   margin: 0;
 }
 
-/* Where a part's Ingredient came from, or that the part is optional: quiet notes in the row's top corner. */
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: var(--space-1);
-  margin: 0;
-}
-
 .tag {
   padding: 0 var(--space-2);
   border-radius: var(--radius-pill);
   background: var(--sunk);
   color: var(--ink-muted);
   font-size: var(--text-xs);
-}
-
-/* Add to the basket, in the bottom corner of its Ingredient's row. */
-.slot-actions {
-  display: flex;
-  justify-content: flex-end;
 }
 
 /* What could be in a part, each ticked while it's in it; a row is a full-size target. */
@@ -1420,89 +1900,334 @@ main:has(.cuisine-table) {
   font-size: var(--text-sm);
 }
 
-/* A part of a dish: its role as a label across the top, then what fills it and why, then its actions. */
-.part {
-  display: grid;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4) var(--space-4);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
+.method li {
+  margin-bottom: var(--space-2);
 }
 
-/* The role, then its tags, then Options at the far end. */
-.part-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+/* A dish */
+
+.dish-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+/* The basket across the top, in place of the tray: on linen, its heading and the way back, then its row. */
+.dish-basket {
+  display: grid;
   gap: var(--space-2);
-  padding-bottom: var(--space-2);
-  border-bottom: var(--border-hairline) solid var(--line);
+  padding: var(--space-4) var(--space-5) var(--space-2);
+  border-radius: var(--radius-lg);
 }
 
-.slot-role {
-  margin: 0;
-  font-family: var(--font-text);
-  font-size: var(--text-sm);
-  font-weight: var(--weight-heavy);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--ink);
-}
-
-.part-fills {
-  display: grid;
-  gap: var(--space-4);
-  margin: 0;
-}
-
-/* One Ingredient in the part: its drawing beside its name, why it's there, and its actions. */
-.part-fill {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
-  gap: var(--space-3);
-}
-
-.part-fill-title {
+.dish-basket-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-2);
+  gap: var(--space-3) var(--space-5);
 }
 
-/* Undo, below the part's Ingredients. */
-.part-foot {
+/* The count a little way from the title, rather than across the panel. */
+.dish-basket-head > .dish-basket-heading {
+  column-gap: var(--space-5);
+}
+
+/*
+ * An open cookbook: the dish's name and photo, then its parts, on the left page; the recipe on the right, a
+ * spine between. The name and photo are drawn before the rest, so the left page is two blocks.
+ */
+.dish-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
+}
+
+.dish-spread-lead,
+.dish-spread-parts,
+.dish-spread-recipe {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  padding-inline: var(--space-6);
+}
+
+.dish-spread-lead {
+  padding-top: var(--space-7);
+}
+
+/* Each block is on paper of its own, with the spread's corners, so a page that turns is paper, not just words. */
+.dish-spread-lead,
+.dish-spread-parts,
+.dish-spread-recipe {
+  background: var(--surface);
+}
+
+.dish-spread-lead {
+  border-start-start-radius: var(--radius-lg);
+  border-start-end-radius: var(--radius-lg);
+}
+
+.dish-spread-recipe {
+  border-end-start-radius: var(--radius-lg);
+  border-end-end-radius: var(--radius-lg);
+}
+
+.dish-spread-parts {
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.dish-spread-recipe {
+  padding-bottom: var(--space-7);
+}
+
+.dish-spread-parts h2 {
+  margin: var(--space-4) 0 0;
+}
+
+.dish-spread-recipe > h2:first-child,
+.dish-spread-recipe > :is(.pager-link, .pager-slot) + h2 {
+  margin-top: 0;
+}
+
+@media (min-width: 56rem) {
+  .dish-spread {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .dish-spread-lead,
+  .dish-spread-parts {
+    grid-column: 1;
+    border-inline-end: var(--border-hairline) solid var(--line);
+    box-shadow: inset calc(var(--space-4) * -1) 0 var(--space-5) calc(var(--space-4) * -1) var(--scrim);
+  }
+
+  /* The right page's first heading, level with the middle of the dish's name across the spine. */
+  .dish-spread-recipe > :is(.pager-link, .pager-slot) + h2 {
+    display: flex;
+    align-items: center;
+    min-block-size: calc(var(--text-display) * var(--leading-tight));
+  }
+
+  .dish-spread-recipe {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    padding-top: var(--space-7);
+    border-start-end-radius: var(--radius-lg);
+    border-end-start-radius: 0;
+  }
+
+  .dish-spread-lead {
+    border-start-end-radius: 0;
+  }
+
+  .dish-spread-parts {
+    border-end-start-radius: var(--radius-lg);
+  }
+}
+
+/* The dish's photo, landscape across the page; low on a phone, so the dish isn't all photo. */
+/* Under the name, with room for its tape. */
+.dish-print {
+  margin-block: var(--space-3);
+}
+
+.dish-print img {
+  aspect-ratio: 3 / 2;
+  max-height: min(var(--hero-image-height), 28svh);
+  border-radius: var(--radius-xs);
+}
+
+@media (min-width: 56rem) {
+  .dish-print img {
+    max-height: none;
+  }
+}
+
+/* The caption is written on the print's paper, light in both themes. */
+.dish-print figcaption {
+  color: var(--paper-ink-muted);
+  text-align: center;
+}
+
+.dish-title {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.dish-title h1 {
+  margin: 0;
+  font-style: italic;
+}
+
+.dish-eyebrow {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.dish-deck {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+/* What the dish still needs, one tap each, in a dashed box: not in the basket yet. */
+.still-needed {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-control) dashed var(--line);
+  border-radius: var(--radius-md);
+}
+
+.still-needed p {
+  margin: 0;
+  font-weight: var(--weight-bold);
+}
+
+.still-needed ul {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.still-needed li {
+  display: flex;
+  align-items: center;
   gap: var(--space-2);
-  padding-top: var(--space-2);
-  border-top: var(--border-hairline) solid var(--line);
 }
 
-.part-head > button {
+/* What goes in, as a cookbook's ingredient list. */
+.part-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.part-line {
+  border-bottom: var(--border-hairline) solid var(--line);
+}
+
+.part-line-heading {
+  margin: 0;
+  font: inherit;
+}
+
+/* The whole line is the button that opens it. */
+.part-line-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--target);
+  padding: var(--space-2) 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.part-line-name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: italic;
+  font-weight: var(--weight-display);
+}
+
+.part-line-empty {
+  color: var(--ink-muted);
+}
+
+/* The dotted leader between the name and its role. */
+.part-line-leader {
+  flex: 1;
+  min-width: var(--space-4);
+  border-bottom: var(--border-control) dotted var(--line);
+}
+
+.part-line-role {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+}
+
+.part-line-tags {
+  display: flex;
+  gap: var(--space-1);
+}
+
+/* At the line's end, even when the line wraps. */
+.part-line-chevron {
+  flex: none;
   margin-inline-start: auto;
+  width: var(--space-2);
+  height: var(--space-2);
+  border-right: var(--border-control) solid var(--ink-muted);
+  border-bottom: var(--border-control) solid var(--ink-muted);
+  transform: rotate(45deg);
+  transition: transform var(--motion-fast) var(--ease-out);
 }
 
-/* The Options list, opened between the top row and what's in the part. */
-.part-options {
-  padding: 0 var(--space-3) var(--space-2);
+[aria-expanded="true"] > .part-line-chevron {
+  transform: rotate(-135deg);
+}
+
+/* On a narrow page the role and tags wrap under the name, with no leader. */
+@media (max-width: 40rem) {
+  .part-line-toggle {
+    flex-wrap: wrap;
+  }
+
+  .part-line-leader {
+    display: none;
+  }
+}
+
+/* Why it's there, what to add, and what could go in, opened under the line. */
+.part-line-panel {
+  display: grid;
+  gap: var(--space-3);
+  margin-block-end: var(--space-3);
+  padding: var(--space-3);
   border-radius: var(--radius-md);
   background: var(--sunk);
 }
 
-.part-detail {
-  display: grid;
-  gap: var(--space-1);
+.part-line-panel[hidden] {
+  display: none;
 }
 
-.part-detail > p {
+.part-line-panel > p {
   margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
 }
 
-.method li {
-  margin-bottom: var(--space-2);
+.part-line-adds,
+.part-line-panel > .part-line-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.part-line-panel > .part-line-links {
+  font-weight: var(--weight-bold);
+}
+
+.part-line-undo {
+  padding-block-end: var(--space-3);
 }
 
 /* Recipe */
@@ -1520,10 +2245,20 @@ main:has(.cuisine-table) {
   background: var(--sunk);
 }
 
+/* Whom it serves and how long it takes, in one line between rules. */
 .recipe-facts {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3) var(--space-6);
+  gap: var(--space-1) var(--space-5);
+  margin: 0;
+  padding-block: var(--space-3);
+  border-block: var(--border-hairline) solid var(--line);
+}
+
+.recipe-facts div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
 }
 
 .recipe-facts dt {
@@ -1533,8 +2268,7 @@ main:has(.cuisine-table) {
 
 .recipe-facts dd {
   margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
 }
 
 /* Amount, then what: two columns, so the names line up down the list. */
@@ -1576,24 +2310,359 @@ main:has(.cuisine-table) {
   font-weight: var(--weight-bold);
 }
 
-.back-link {
+/*
+ * Back to the screen before: a tab of paper with an arrow, quieter than a button, that nudges back under
+ * the pointer. A dish either side is a card of the same paper, squarer, with its photo and a word on
+ * which side it's on, so it doesn't read as the way back.
+ */
+.back-link,
+.pager-link {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-2);
   min-height: var(--target);
+  padding: 0 var(--space-4) 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  box-shadow: var(--shadow-small);
+  color: var(--ink);
   font-weight: var(--weight-bold);
+  text-decoration: none;
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out);
 }
 
-/* Design specimen */
+/*
+ * In the page's top corner, on its paper rather than raised off it: the outer one of each page. The same
+ * height on both pages, with a dish there or not, so the pages' headings start level.
+ */
+.pager-link,
+.pager-slot {
+  block-size: calc(var(--target) + var(--space-2));
+  margin-top: calc(var(--space-7) * -1 + var(--space-3));
+}
 
-.swatch {
-  width: var(--mark-sm-drawing);
-  height: var(--mark-sm-drawing);
-  border: var(--border-hairline) solid var(--ink-muted);
+.pager-link {
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+  border-radius: var(--radius-md);
+  background: none;
+  box-shadow: none;
+  transition: none;
+}
+
+.pager-back {
+  justify-self: start;
+  margin-inline-start: calc(var(--space-6) * -1 + var(--space-3));
+}
+
+.pager-forward {
+  justify-self: end;
+  margin-inline-end: calc(var(--space-6) * -1 + var(--space-3));
+  padding-inline: var(--space-4) var(--space-3);
+  text-align: end;
+}
+
+/* Within the pager, so it outranks Photo's own fill, whichever stylesheet loads last. */
+.pager-link .pager-thumb {
+  flex: none;
+  width: var(--space-6);
+  height: var(--space-6);
   border-radius: 50%;
 }
 
-.specimen-tray {
-  max-width: var(--tray-width);
+.pager-words {
+  display: grid;
+  line-height: var(--leading-tight);
+}
+
+.pager-label {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+/* The arrow is for the eye; the words say where it goes. */
+.back-link::before,
+.pager-back::before,
+.pager-forward::after {
+  content: "←" / "";
+  color: var(--ink-muted);
+  transition:
+    translate var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.pager-forward::after {
+  content: "→" / "";
+}
+
+/* Under the pointer the way back sinks into the page; a dish either side has only its arrow move. */
+.back-link:hover {
+  background: var(--sunk);
+  box-shadow: none;
+}
+
+.back-link:hover::before,
+.pager-back:hover::before,
+.pager-forward:hover::after {
+  color: var(--ink);
+}
+
+/* The way back to What to make, from a dish's basket, carries its pan in place of the arrow, as See what to make does. */
+.back-link-pan::before {
+  content: none;
+}
+
+.back-link-icon {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  color: var(--ink-muted);
+  transition:
+    translate var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.back-link:hover .back-link-icon {
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .back-link:hover::before,
+  .back-link:hover .back-link-icon,
+  .pager-back:hover::before {
+    translate: calc(var(--space-1) * -1) 0;
+  }
+
+  .pager-forward:hover::after {
+    translate: var(--space-1) 0;
+  }
+}
+
+/*
+ * Page turn (see page-turn.tsx). A page turns over about its left edge, onto the next beneath, which
+ * comes out of the shade. An open book turns about its spine: the right page lifts until it's edge
+ * on, then the next left page, on its back, comes down over the left; back, the other way. Where a
+ * book's pages stack, it turns as one page. The duration is a motion token, so under reduced motion
+ * the page just swaps.
+ */
+::view-transition {
+  /* So a press during the turn reaches the page. */
+  pointer-events: none;
+}
+
+:root {
+  /* How far the eye is from the page: far enough that a turning page doesn't loom, even on a phone. */
+  --page-turn-depth: max(200vw, 120em);
+}
+
+/* The basket, in the tray's bar or across a dish's page, stays put above the turning pages. */
+.tray-bar {
+  view-transition-name: tray-bar;
+}
+
+.dish-basket {
+  view-transition-name: dish-basket;
+}
+
+::view-transition-group(tray-bar),
+::view-transition-group(dish-basket) {
+  z-index: 2;
+  animation: none;
+}
+
+::view-transition-old(tray-bar),
+::view-transition-old(dish-basket) {
+  display: none;
+}
+
+::view-transition-new(tray-bar),
+::view-transition-new(dish-basket) {
+  animation: none;
+}
+
+/* A page: the leaving page turns over the arriving one, or back, the arriving one over the leaving. */
+::view-transition-group(.page-turn-forward-page-old),
+::view-transition-group(.page-turn-back-page-new) {
+  z-index: 1;
+}
+
+::view-transition-old(.page-turn-forward-page-old) {
+  transform-origin: left center;
+  animation: page-turn-over var(--motion-turn) var(--ease-out) both;
+}
+
+::view-transition-new(.page-turn-back-page-new) {
+  transform-origin: left center;
+  animation: page-turn-over var(--motion-turn) var(--ease-out) both reverse;
+}
+
+::view-transition-new(.page-turn-forward-page-new) {
+  animation: page-turn-shade var(--motion-turn) var(--ease-out) both;
+}
+
+::view-transition-old(.page-turn-back-page-old) {
+  animation: page-turn-shade var(--motion-turn) var(--ease-out) both reverse;
+}
+
+/* A book whose pages stack turns as a page. */
+@media (max-width: 55.99rem) {
+  ::view-transition-group(.page-turn-forward-spread-old),
+  ::view-transition-group(.page-turn-back-spread-new) {
+    z-index: 1;
+  }
+
+  ::view-transition-old(.page-turn-forward-spread-old) {
+    transform-origin: left center;
+    animation: page-turn-over var(--motion-turn) var(--ease-out) both;
+  }
+
+  ::view-transition-new(.page-turn-back-spread-new) {
+    transform-origin: left center;
+    animation: page-turn-over var(--motion-turn) var(--ease-out) both reverse;
+  }
+
+  ::view-transition-new(.page-turn-forward-spread-new) {
+    animation: page-turn-shade var(--motion-turn) var(--ease-out) both;
+  }
+
+  ::view-transition-old(.page-turn-back-spread-old) {
+    animation: page-turn-shade var(--motion-turn) var(--ease-out) both reverse;
+  }
+}
+
+/*
+ * An open book. Only while a page turns does each leaf (each block of a page) take a name, so it's
+ * paired with the leaf of that name on the next page: the leaving one and the arriving one in one
+ * group, one above the other. Around the leaves, the book's cover and what's above it swap at once.
+ */
+@media (min-width: 56rem) {
+  :root:active-view-transition-type(page-turn-forward, page-turn-back) [data-leaf] {
+    view-transition-name: var(--page-turn-leaf);
+  }
+
+  [data-leaf="verso"] {
+    view-transition-class: page-turn-verso;
+  }
+
+  [data-leaf="recto"] {
+    view-transition-class: page-turn-recto;
+  }
+
+  ::view-transition-old(.page-turn-forward-spread-old),
+  ::view-transition-old(.page-turn-back-spread-old) {
+    display: none;
+  }
+
+  ::view-transition-new(.page-turn-forward-spread-new),
+  ::view-transition-new(.page-turn-back-spread-new) {
+    animation: none;
+  }
+
+  /* Where the leaf was while the first page turns, then where it lands for the second. */
+  ::view-transition-group(.page-turn-verso),
+  ::view-transition-group(.page-turn-recto) {
+    z-index: 1;
+    animation-duration: var(--motion-turn);
+    animation-timing-function: steps(2, jump-none);
+  }
+
+  ::view-transition-old(.page-turn-verso),
+  ::view-transition-new(.page-turn-verso),
+  ::view-transition-old(.page-turn-recto),
+  ::view-transition-new(.page-turn-recto) {
+    mix-blend-mode: normal;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-old(.page-turn-recto),
+  :root:active-view-transition-type(page-turn-back)::view-transition-old(.page-turn-verso) {
+    z-index: 1;
+    animation: page-turn-lift var(--motion-turn) ease-in both;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-new(.page-turn-verso),
+  :root:active-view-transition-type(page-turn-back)::view-transition-new(.page-turn-recto) {
+    animation: page-turn-land var(--motion-turn) var(--ease-out) both;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-new(.page-turn-recto),
+  :root:active-view-transition-type(page-turn-back)::view-transition-new(.page-turn-verso) {
+    animation: page-turn-uncover var(--motion-turn) var(--ease-out) both;
+  }
+
+  :root:active-view-transition-type(page-turn-forward)::view-transition-old(.page-turn-verso),
+  :root:active-view-transition-type(page-turn-back)::view-transition-old(.page-turn-recto) {
+    animation: page-turn-cover var(--motion-turn) var(--ease-out) both;
+  }
+
+  /* Each turns about the spine: a right page about its left edge, a left page about its right. */
+  ::view-transition-old(.page-turn-recto),
+  ::view-transition-new(.page-turn-recto) {
+    --page-turn-angle: -90deg;
+    transform-origin: left center;
+  }
+
+  ::view-transition-old(.page-turn-verso),
+  ::view-transition-new(.page-turn-verso) {
+    --page-turn-angle: 90deg;
+    transform-origin: right center;
+  }
+}
+
+/* Edge on, a page is out of sight without fading: paper doesn't. */
+@keyframes page-turn-over {
+  to {
+    transform: perspective(var(--page-turn-depth)) rotateY(-90deg);
+  }
+}
+
+@keyframes page-turn-shade {
+  from {
+    filter: brightness(0.85);
+  }
+}
+
+@keyframes page-turn-lift {
+  50%,
+  to {
+    transform: perspective(var(--page-turn-depth)) rotateY(var(--page-turn-angle));
+  }
+}
+
+@keyframes page-turn-land {
+  from,
+  50% {
+    transform: perspective(var(--page-turn-depth)) rotateY(var(--page-turn-angle));
+  }
+
+  to {
+    transform: perspective(var(--page-turn-depth)) rotateY(0deg);
+  }
+}
+
+@keyframes page-turn-uncover {
+  from {
+    filter: brightness(0.85);
+  }
+
+  50%,
+  to {
+    filter: none;
+  }
+}
+
+@keyframes page-turn-cover {
+  from,
+  50% {
+    filter: none;
+  }
+
+  to {
+    filter: brightness(0.85);
+  }
 }
 
 /* Page frame: the skip links */
@@ -1640,43 +2709,24 @@ main:has(.cuisine-table) {
   gap: var(--space-6);
 }
 
-.chapter-nav ol {
-  display: grid;
-  gap: var(--space-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
+/* See also: after the text on a phone, under the chapters on a wide screen. */
+.see-also-beside {
+  display: none;
 }
 
-/* A phone keeps full-size touch targets; wider screens set the chapters closer to their text. */
-.chapter-nav a {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: var(--target);
-  padding-inline-start: calc(var(--chapter-marker-width) + var(--space-3));
-  font-weight: var(--weight-bold);
+/* At the end of the page, with room to scroll clear of Back to top, fixed in the window's corner. */
+.see-also-after {
+  padding-bottom: calc(var(--target) + var(--space-6));
 }
 
-/* The chapter being read has a bar at its edge, which grows in: marked by shape, never by colour alone. */
-.chapter-nav a::before {
-  content: "";
-  position: absolute;
-  inset-block: 0;
-  inset-inline-start: 0;
-  width: var(--chapter-marker-width);
-  border-radius: var(--radius-pill);
-  background: var(--current);
-  transform: scaleY(0);
-  transition: transform var(--motion-base) var(--ease-out);
-}
+@media (min-width: 56rem) {
+  .see-also-beside {
+    display: block;
+  }
 
-.chapter-nav a[aria-current="location"] {
-  color: var(--current);
-}
-
-.chapter-nav a[aria-current="location"]::before {
-  transform: scaleY(1);
+  .see-also-after {
+    display: none;
+  }
 }
 
 .case-study-content {
@@ -1946,11 +2996,6 @@ body:has(.case-study) .site-header {
     position: sticky;
     top: var(--case-study-top-row);
   }
-
-  .chapter-nav a {
-    min-height: auto;
-    padding-block: var(--space-1);
-  }
 }
 
 /* A link off the site keeps the fine underline of a link in a sentence, in a list item too. */
@@ -1974,16 +3019,13 @@ body:has(.case-study) .site-header {
 
 /* Motion: only on first paint, or on the thing that changed. Durations are 0ms under reduced motion. */
 
-/*
- * The Case Study's chapter links glide to their chapter, and the Ingredients page's kinds to their kind, wherever
- * the page scrolls; the kinds list glides too, keeping the one being read in view. Under reduced motion they jump.
- */
+/* The Case Study's chapter links glide to their chapter, and the Ingredients page's kinds to their shelf, wherever the
+ * page scrolls. Under reduced motion they jump. */
 @media (prefers-reduced-motion: no-preference) {
   html:has(.case-study),
   .page:has(.case-study),
-  html:has(.ingredient-finder),
-  .page:has(.ingredient-finder),
-  .kind-index {
+  html:has(.ingredient-kinds),
+  .page:has(.ingredient-kinds) {
     scroll-behavior: smooth;
   }
 }
@@ -1994,10 +3036,10 @@ html:has(.case-study),
   scroll-padding-top: var(--case-study-title-height);
 }
 
-.settling .pairing-group li {
+.pairing-shelf.settling li {
   animation: settle var(--motion-slow) var(--ease-out) backwards;
-  /* Past the first screen of rows, the rest arrive together rather than keep the Cook waiting. */
-  animation-delay: calc(min(var(--row), 8) * var(--motion-stagger));
+  /* Past the first screen of prints, the rest arrive together rather than keep the Cook waiting. */
+  animation-delay: calc(min(var(--i), 8) * var(--motion-stagger));
 }
 
 @keyframes settle {
@@ -2005,4 +3047,51 @@ html:has(.case-study),
     opacity: 0;
     transform: translateY(var(--space-3));
   }
+}
+
+/* Documentation pages: the design system and its tokens */
+
+/* Their sections and pictures take the page's full width, on a wider page; their words keep the measure (see Docs). */
+main:has(.docs-page) {
+  max-width: none;
+}
+
+@media (min-width: 56rem) {
+  .shell:has(.docs-page),
+  .app:has(.docs-page),
+  body:has(.docs-page) .site-header {
+    max-width: var(--page-width-wide);
+  }
+}
+
+
+/* Their tables and code, set for reading. */
+.docs-page table {
+  width: 100%;
+  max-width: var(--page-width);
+  margin-block: var(--space-4);
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.docs-page :is(th, td) {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: var(--border-hairline) solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.docs-page thead th {
+  color: var(--ink-muted);
+  font-weight: var(--weight-bold);
+}
+
+.docs-page pre {
+  margin: var(--space-3) 0;
+  padding: var(--space-3) var(--space-4);
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  background: var(--sunk);
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
 }

@@ -10,8 +10,8 @@ function animation(locator: Locator) {
 
 /** Where the Combination's Ingredients show at a glance: the bar's drawings. */
 function trayItems(page: Page) {
-  // Each drawing's wrapper, which carries the animation; empty slots have no drawing.
-  return page.locator(".tray-bar [class*=marks] > :has(svg)");
+  // Each card's slot in the bar's hand, which carries the animation.
+  return page.locator(".tray-bar [class*=hand] > *");
 }
 
 for (const reduced of [false, true]) {
@@ -30,23 +30,6 @@ for (const reduced of [false, true]) {
       await expect(page.getByRole("heading", { level: 2, name: "The module" })).toBeInViewport();
     });
 
-    test("the Ingredients page's kinds glide to their kind", async ({ page, isMobile }) => {
-      await page.goto("/ingredients");
-      // Once the page is live, so the kinds aren't swapped out from under the click.
-      await expect(page.getByRole("searchbox", { name: "Find an ingredient" })).toBeEnabled();
-      const behaviours = await page.evaluate(() =>
-        [document.documentElement, document.querySelector(".page")!].map((el) => getComputedStyle(el).scrollBehavior),
-      );
-      expect(behaviours).toEqual(reduced ? ["auto", "auto"] : ["smooth", "smooth"]);
-
-      const index = page.getByRole("navigation", { name: "Kinds of ingredient" });
-      // On a phone the row of kinds scrolls sideways, so the last may be out of sight until it's scrolled to.
-      const condiments = index.getByRole("link", { name: /^Condiments/ });
-      if (isMobile) await condiments.scrollIntoViewIfNeeded();
-      await condiments.click();
-      await expect(page.getByRole("heading", { level: 2, name: "Condiments" })).toBeInViewport();
-    });
-
     test("the Ingredient's drawing draws itself in", async ({ page }) => {
       await page.goto("/ingredients/lemon");
       const stroke = page.locator(".hero-mark svg > *").first();
@@ -57,7 +40,7 @@ for (const reduced of [false, true]) {
       });
     });
 
-    test("Pairing rows settle in one after another, once", async ({ page }) => {
+    test("Pairing prints settle in one after another, once", async ({ page }) => {
       // Note each row that starts to settle, from the page as first sent to the page once it's live.
       // Note too any row or Pairing group taken out of the page, which would mean rows were swapped.
       await page.addInitScript(() => {
@@ -71,20 +54,21 @@ for (const reduced of [false, true]) {
         );
         new MutationObserver((records) => {
           for (const { target, removedNodes } of records) {
-            // A row is a list item of a group; what's inside a row, such as its links arriving, can change.
-            const fromList = target instanceof Element && target.matches(".pairing-group ul");
+            // A print is a list item of a shelf; what's inside a print, such as its Add arriving, can change.
+            const fromList = target instanceof Element && target.matches(".pairing-shelf ul");
             for (const node of removedNodes) {
-              if (node instanceof Element && ((fromList && node.matches("li")) || node.matches(".pairing-group") || node.querySelector(".pairing-group"))) {
+              if (node instanceof Element && ((fromList && node.matches("li")) || node.matches(".pairing-shelf") || node.querySelector(".pairing-shelf"))) {
                 swapped.push(node);
               }
             }
           }
         }).observe(document, { childList: true, subtree: true });
       });
-      await page.goto("/ingredients/garlic");
+      // Basil's Pairings are all by tradition, so its shelf has the Cuisine control.
+      await page.goto("/ingredients/basil");
       // The Cuisine control appears only once the page is live, so by then any swap would have happened.
-      await expect(page.getByRole("radiogroup", { name: "Show Pairings common in" })).toBeVisible();
-      const rows = page.locator(".pairing-group li");
+      await expect(page.getByRole("group", { name: "Show Pairings common in" })).toBeVisible();
+      const rows = page.locator(".pairing-shelf li");
       const count = await rows.count();
       const settledRows = () =>
         page.evaluate(() => {
@@ -107,8 +91,9 @@ for (const reduced of [false, true]) {
       expect((await animation(rows.nth(2))).delay).toBe(reduced ? "0s" : "0.09s");
 
       // Filtering after first paint doesn't replay it.
-      await page.getByRole("radio", { name: "Tradition" }).check();
-      await page.getByRole("radio", { name: "All" }).check();
+      const cuisines = page.getByRole("group", { name: "Show Pairings common in" });
+      await cuisines.getByRole("button", { name: /^Southern Italian/ }).click();
+      await cuisines.getByRole("button", { name: /^Any cuisine/ }).click();
       expect((await animation(rows.nth(0))).name).toBe("none");
     });
 

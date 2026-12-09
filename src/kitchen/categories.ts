@@ -3,12 +3,12 @@ export const PAIRING_REASON_CATEGORIES = ["contrast", "aromatic bridge", "textur
 
 export type PairingReasonCategory = (typeof PAIRING_REASON_CATEGORIES)[number];
 
-/** How each category is headed for the Cook. */
+/** How each category is headed for the Cook: an answer to "What goes with lemon?". */
 export const PAIRING_REASON_HEADINGS: Record<PairingReasonCategory, string> = {
-  contrast: "Contrast",
-  "aromatic bridge": "Aromatic bridge",
-  texture: "Texture",
-  tradition: "Tradition",
+  contrast: "For contrast",
+  "aromatic bridge": "Through shared aromas",
+  texture: "For texture",
+  tradition: "By tradition",
 };
 
 /** The kinds of Ingredient, in the order the Ingredients page lists them. */
@@ -45,4 +45,21 @@ export const INGREDIENT_CATEGORY_HEADINGS: Record<IngredientCategory, string> = 
   grain: "Grains and bread",
   condiment: "Condiments",
   blend: "Blends",
+};
+
+/** What each kind does in a dish, in a few words, for the eyebrow over its shelf. */
+export const INGREDIENT_CATEGORY_ROLES: Record<IngredientCategory, string> = {
+  herb: "Fresh and green, to finish",
+  allium: "The savoury base",
+  aromatic: "Warmth and perfume",
+  spice: "Heat and depth",
+  citrus: "Brightness and lift",
+  produce: "Body and colour",
+  meat: "The heart of the plate",
+  seafood: "Light and briny",
+  egg: "Richness that binds",
+  dairy: "Cream and tang",
+  grain: "Something to soak it up",
+  condiment: "Salt, sour and sweet",
+  blend: "Many flavours at once",
 };

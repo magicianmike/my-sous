@@ -12,7 +12,7 @@ import {
   useHover,
   useInteractions,
 } from "@floating-ui/react";
-import { cloneElement, useId, useState } from "react";
+import { cloneElement, useId, useLayoutEffect, useRef, useState } from "react";
 import styles from "./Tooltip.module.css";
 
 type Props = {
@@ -51,6 +51,15 @@ export function Tooltip({ label, describes = false, children }: Props) {
     useDismiss(context),
   ]);
 
+  // In the top layer, as a popover, so nothing the control sits in can cover it: a print's tape, an open sheet.
+  const tip = useRef<HTMLSpanElement | null>(null);
+  useLayoutEffect(() => {
+    const element = tip.current;
+    if (!element?.isConnected) return;
+    if (shown && !element.matches(":popover-open")) element.showPopover();
+    if (!shown && element.matches(":popover-open")) element.hidePopover();
+  }, [shown]);
+
   return (
     <>
       <span ref={refs.setReference} className={styles.anchor} {...getReferenceProps()}>
@@ -59,11 +68,14 @@ export function Tooltip({ label, describes = false, children }: Props) {
       {/* A description has to be in the page to be read, so it's hidden rather than left out. */}
       {label !== null && (shown || describes) && (
         <span
-          ref={refs.setFloating}
+          ref={(element) => {
+            tip.current = element;
+            refs.setFloating(element);
+          }}
           id={id}
+          popover="manual"
           role={describes ? "tooltip" : undefined}
           aria-hidden={describes ? undefined : true}
-          hidden={!shown}
           className={styles.tooltip}
           style={floatingStyles}
           {...getFloatingProps()}

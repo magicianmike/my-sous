@@ -1,0 +1,54 @@
+.nav {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.nav:focus {
+  outline: none;
+}
+
+.heading {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.nav ol {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A phone keeps full-size touch targets; a precise pointer sets the parts closer. */
+.nav a {
+  display: flex;
+  align-items: center;
+  min-height: var(--target);
+  padding-inline-start: var(--space-3);
+  border-inline-start: var(--border-control) solid var(--line);
+  color: var(--ink-muted);
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  transition:
+    border-color var(--motion-base) var(--ease-out),
+    color var(--motion-base) var(--ease-out);
+}
+
+@media (pointer: fine) {
+  .nav a {
+    min-height: var(--target-dense);
+  }
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+.nav a[aria-current="location"] {
+  border-color: var(--current);
+  color: var(--current);
+}

@@ -1,46 +1,57 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
 test("from Home, a Cook explores a Cuisine, opens an Ingredient and filters its Pairings to it", async ({
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: "Browse cuisines" }).click();
+  await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Cuisines" }).click();
   await expect(page).toHaveURL(/\/cuisines$/);
   await page.getByRole("link", { name: "Southern Italian" }).click();
 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Southern Italian");
   const common = page.getByRole("list", { name: "Ingredients common in Southern Italian cooking" });
   await expect(common.getByRole("link", { name: "Garlic" })).toBeVisible();
-  await expect(page.locator(".cuisine-pairings li").first()).toContainText(/\w+ and \w+/);
+  // Its Pairings gathered under what it leans on, garlic first.
+  const garlicGroup = page.getByRole("region", { name: "With garlic" });
+  await expect(garlicGroup.getByRole("listitem").first()).toContainText(/\w+/);
 
+  // Each Ingredient opens on its Pairings by tradition, narrowed to the Cuisine.
   await common.getByRole("link", { name: "Garlic" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Garlic" })).toBeVisible();
-  const all = await page.locator(".pairing-group:not([hidden]) li").count();
+  await expect(page).toHaveURL(/\/ingredients\/garlic\?cuisine=southern-italian$/);
+  await expect(page.getByRole("tab", { name: "by tradition" })).toHaveAttribute("aria-selected", "true");
+  const filter = page.getByRole("group", { name: "Show Pairings common in" });
+  await expect(filter.getByRole("button", { name: /^Southern Italian/ })).toHaveAttribute("aria-pressed", "true");
+  const prints = page.locator(".pairing-shelf li");
+  const filtered = await prints.count();
 
-  const filter = page.getByRole("radiogroup", { name: "Show Pairings common in" });
-  await filter.getByRole("radio", { name: "Southern Italian" }).click();
+  await filter.getByRole("button", { name: /^Any cuisine/ }).click();
+  await expect(page).toHaveURL(/\/ingredients\/garlic$/);
+  await expect.poll(() => prints.count()).toBeGreaterThan(filtered);
+  const all = await prints.count();
+  await filter.getByRole("button", { name: /^Southern Italian/ }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?cuisine=southern-italian$/);
   const status = page.locator(".filter-status");
-  await expect(status).toHaveText(/^\d+ Pairings? common in Southern Italian cooking\.$/);
+  await expect(status).toHaveText(new RegExp(`^${filtered} of ${all} common in Southern Italian cooking\\. Show all$`));
   await expect(status).toHaveAttribute("aria-live", "polite");
-  const filtered = await page.locator(".pairing-group:not([hidden]) li").count();
+  await expect(prints).toHaveCount(filtered);
   expect(filtered).toBeGreaterThan(0);
   expect(filtered).toBeLessThan(all);
 
-  // Clearing, by choosing any cuisine or by going Back.
-  await filter.getByRole("radio", { name: "Any cuisine" }).click();
+  // Clearing, by Show all or by going Back.
+  await status.getByRole("button", { name: "Show all" }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic$/);
-  await expect(page.locator(".pairing-group:not([hidden]) li")).toHaveCount(all);
+  await expect(prints).toHaveCount(all);
   await page.goBack();
-  await expect(filter.getByRole("radio", { name: "Southern Italian" })).toBeChecked();
-  await expect(page.locator(".pairing-group:not([hidden]) li")).toHaveCount(filtered);
+  await expect(filter.getByRole("button", { name: /^Southern Italian/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(prints).toHaveCount(filtered);
 });
 
 test("a filtered Ingredient keeps the basket, and opens filtered from a link", async ({ page }) => {
   await page.goto("/ingredients/garlic?with=lemon&cuisine=cantonese");
-  const filter = page.getByRole("radiogroup", { name: "Show Pairings common in" });
-  await expect(filter.getByRole("radio", { name: "Cantonese" })).toBeChecked();
-  await filter.getByRole("radio", { name: "Any cuisine" }).click();
+  const filter = page.getByRole("group", { name: "Show Pairings common in" });
+  await expect(filter.getByRole("button", { name: /^Cantonese/ })).toHaveAttribute("aria-pressed", "true");
+  await filter.getByRole("button", { name: /^Any cuisine/ }).click();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?with=lemon$/);
 });
 
@@ -50,37 +61,68 @@ test("an Ingredient's Cuisines lead to their pages", async ({ page }) => {
   await expect(page).toHaveURL(/\/cuisines\/southern-italian$/);
 });
 
-test("the Cuisines index gives each Cuisine a row: where it is, its counts, and the drawings of what it leans on", async ({
-  page,
-}) => {
+/** A Cuisine's row in the index, found by its name's link. */
+const row = (page: Page, name: string) =>
+  page
+    .getByRole("list", { name: "Cuisines" })
+    .getByRole("listitem")
+    .filter({ has: page.getByRole("link", { name, exact: true }) });
+
+test("the Cuisines index gives each Cuisine a row: where it is, what it leans on, and its counts", async ({ page }) => {
   await page.setViewportSize({ width: 1024, height: 768 });
   await page.goto("/cuisines");
-  const table = page.getByRole("table", { name: "Cuisines" });
-  await expect(table.getByRole("columnheader")).toHaveText(["Cuisine", "Where", "Ingredients", "Pairings", "Leans on"]);
-  const sichuan = table.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Sichuan" }) });
-  await expect(sichuan.getByRole("cell")).toHaveText([/^The cooking of Sichuan province/, "19", /^\d+$/, ""]);
-  await expect(sichuan.getByRole("img")).toHaveAccessibleName(
-    "Sichuan pepper, Black vinegar, Doubanjiang, Chicken breast and Dried chile",
-  );
-  await expect(sichuan.locator(".ingredient-mark")).toHaveCount(5);
+  await expect(page.getByRole("list", { name: "Cuisines" }).getByRole("listitem")).toHaveCount(8);
+  const sichuan = row(page, "Sichuan");
+  await expect(sichuan).toContainText(/The cooking of Sichuan province/);
+  await expect(sichuan).toContainText("Leans on sichuan pepper, black vinegar and doubanjiang");
+  await expect(sichuan).toContainText("19 ingredients");
+  await expect(sichuan).toContainText(/\d+ pairings/);
+  // A fan of three prints, decorative: the row names what it leans on in words.
+  await expect(sichuan.locator(".cuisine-fan img, .cuisine-fan .ingredient-mark")).toHaveCount(3);
+  await expect(sichuan.locator(".cuisine-fan")).toHaveAttribute("aria-hidden", "true");
   await sichuan.getByRole("link", { name: "Sichuan" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Sichuan" })).toBeVisible();
 });
 
-test("a Cuisine with fewer than five Ingredients shows them all", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 768 });
+test("a Cuisine with one Pairing says so in the singular", async ({ page }) => {
   await page.goto("/cuisines");
-  const ligurian = page.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Ligurian" }) });
-  await expect(ligurian.locator(".ingredient-mark")).toHaveCount(3);
-  await expect(ligurian.getByRole("cell").nth(1)).toHaveText("3");
+  const ligurian = row(page, "Ligurian");
+  await expect(ligurian.locator(".cuisine-counts > *")).toHaveText(["3 ingredients", "1 pairing"]);
 });
 
-test("on a narrow screen, the Cuisines index keeps each name and its counts", async ({ page }) => {
+test("no two Cuisines in the index lead with the same photo", async ({ page }) => {
+  await page.goto("/cuisines");
+  // The lead print is the last in each fan, lying on top.
+  const leads = await page
+    .locator(".cuisine-fan > :last-child img")
+    .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).src));
+  expect(leads).toHaveLength(8);
+  expect(new Set(leads).size).toBe(8);
+});
+
+test("on a narrow screen, the Cuisines index keeps each name, where it is and its counts", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await page.goto("/cuisines");
-  const table = page.getByRole("table", { name: "Cuisines" });
-  await expect(table.getByRole("columnheader")).toHaveText(["Cuisine", "Ingredients", "Pairings"]);
-  const sichuan = table.getByRole("row").filter({ has: page.getByRole("rowheader", { name: "Sichuan" }) });
-  await expect(sichuan.getByRole("cell")).toHaveText(["19", /^\d+$/]);
-  await expect(sichuan.getByRole("img")).toBeHidden();
+  const sichuan = row(page, "Sichuan");
+  await expect(sichuan.getByRole("link", { name: "Sichuan" })).toBeVisible();
+  await expect(sichuan.getByText(/The cooking of Sichuan province/)).toBeVisible();
+  await expect(sichuan.getByText("ingredients")).toBeVisible();
+  await expect(sichuan.locator(".cuisine-number")).toBeHidden();
+});
+
+test("a Cuisine's page keeps the basket on its links, and the Cuisine's filter after it", async ({ page }) => {
+  await page.goto("/cuisines/southern-italian?with=lemon");
+  const common = page.getByRole("list", { name: "Ingredients common in Southern Italian cooking" });
+  await expect(common.getByRole("link", { name: "Garlic" })).toHaveAttribute(
+    "href",
+    "/ingredients/garlic?with=lemon&cuisine=southern-italian",
+  );
+});
+
+test("a Cuisine's Pairings are each listed once, under the first of the two it leans on", async ({ page }) => {
+  await page.goto("/cuisines/southern-italian");
+  const groups = page.locator(".cuisine-group");
+  await expect(groups.first().getByRole("heading")).toHaveText(/^With garlic\s*13$/);
+  const partners = await groups.locator("li").count();
+  expect(partners).toBe(52);
 });

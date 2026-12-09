@@ -1,25 +1,19 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { BasketIcon } from "@/components/BasketIcon";
+import { linenClass } from "@/components/BasketSpread";
 import { buttonClass } from "@/components/Button";
-import { ContentImage } from "@/components/ContentImage";
 import { EmptyMark } from "@/components/EmptyMark";
 import { ListRow } from "@/components/ListRow";
-import { MarkGroup } from "@/components/MarkGroup";
-import { Readiness } from "@/components/Readiness";
-import { TrayView } from "@/components/TrayView";
-import {
-  COMBINATION_LIMIT,
-  inSentence,
-  isCooksOwn,
-  joinWithAnd,
-  type Ingredient,
-  type Suggestion,
-} from "@/kitchen/kitchen";
+import { SectionHeading } from "@/components/SectionHeading";
+import { SidebarLayout } from "@/components/SidebarLayout";
+import { COMBINATION_LIMIT, inSentence, joinWithAnd, type Ingredient } from "@/kitchen/kitchen";
+import { KitchenBasketTable } from "../basket";
 import { AddToCombination, CombinationLink, useCombination, useKitchen, withSearchParams } from "../combination";
+import { PanIcon } from "../combination-tray";
 import { IngredientLink, IngredientMarkLink } from "../ingredient-link";
-import { ReadinessSentence } from "../readiness";
-import { PairsWell } from "./pairs-well";
+import { SuggestionBoard } from "./suggestion-board";
 
 export const SuggestionList = withSearchParams(
   function SuggestionList() {
@@ -34,28 +28,6 @@ export const SuggestionList = withSearchParams(
       if (empty && removedLast.current) emptyHeading.current?.focus();
       removedLast.current = false;
     }, [empty]);
-    // Here the Combination sits under the heading, in place of the tray.
-    const shown = (
-      <div className="suggestions-combination">
-        <TrayView
-          ingredients={combination.ingredients}
-          titleId="combination-heading"
-          limit={COMBINATION_LIMIT}
-          unknown={combination.unknown}
-          overLimit={combination.overLimit}
-          titleRef={combinationHeading}
-          onRemove={(ingredient) => {
-            removedLast.current = combination.ingredients.length === 1;
-            remove(ingredient);
-            combinationHeading.current?.focus();
-          }}
-          renderName={(ingredient) => <IngredientLink ingredient={ingredient} />}
-          renderMark={(ingredient) => <IngredientMarkLink ingredient={ingredient} />}
-        >
-          <PairsWell onAdd={() => combinationHeading.current?.focus()} />
-        </TrayView>
-      </div>
-    );
     if (empty) {
       return (
         <section className="nothing-yet" aria-labelledby="nothing-yet-heading">
@@ -82,33 +54,63 @@ export const SuggestionList = withSearchParams(
     }
 
     const suggestions = kitchen.suggest(combination.ingredients);
-    if (suggestions.length === 0) {
-      return (
-        <>
-          {shown}
-          <NothingFits basket={combination.ingredients} />
-        </>
-      );
-    }
-
+    // Here the basket sits beside the Suggestions, in place of the tray, as the open tray shows it.
     return (
-      <>
-        {shown}
-        <h2 id="suggestions-heading">
-          Suggestions
-        </h2>
-        <p className="muted">
-          Ready means your basket fills every part a dish needs. Those come first; the rest say what
-          else they need.
-        </p>
-        <ul className="stack" aria-labelledby="suggestions-heading">
-          {suggestions.map((suggestion) => (
-            <li key={suggestion.formula.id}>
-              <SuggestionCard suggestion={suggestion} />
-            </li>
-          ))}
-        </ul>
-      </>
+      <SidebarLayout
+        className="suggestions-board"
+        aside={{
+          labelledBy: "combination-heading",
+          heading: (
+            <SectionHeading
+              id="combination-heading"
+              eyebrow="Mise en place"
+              title="Your basket"
+              Icon={BasketIcon}
+              count={combination.ingredients.length}
+              limit={COMBINATION_LIMIT}
+              titleRef={combinationHeading}
+            />
+          ),
+          body: (
+            <div className={`suggestions-basket ${linenClass()}`}>
+              {combination.unknown.length > 0 && (
+                <p className="muted">
+                  Some Ingredients in this link aren&rsquo;t in MySous yet, so they&rsquo;re left out:{" "}
+                  {combination.unknown.join(", ")}.
+                </p>
+              )}
+              {combination.overLimit.length > 0 && (
+                <p className="muted">
+                  A basket holds up to {COMBINATION_LIMIT} Ingredients, so these are left out:{" "}
+                  {combination.overLimit.map(({ name }) => name).join(", ")}.
+                </p>
+              )}
+              <KitchenBasketTable
+                fit="column"
+                onRemove={(ingredient) => {
+                  removedLast.current = combination.ingredients.length === 1;
+                  remove(ingredient);
+                  combinationHeading.current?.focus();
+                }}
+              />
+            </div>
+          ),
+        }}
+        main={{
+          heading: (
+            <SectionHeading
+              id="suggestions-heading"
+              eyebrow="À la carte"
+              title="Suggestions"
+              Icon={PanIcon}
+              count={suggestions.length}
+              countLabel={`${suggestions.length} ${suggestions.length === 1 ? "dish" : "dishes"}`}
+            />
+          ),
+          body:
+            suggestions.length === 0 ? <NothingFits basket={combination.ingredients} /> : <SuggestionBoard suggestions={suggestions} />,
+        }}
+      />
     );
   },
   () => <p>Finding Suggestions…</p>,
@@ -155,58 +157,5 @@ function NothingFits({ basket }: { basket: Ingredient[] }) {
         ))}
       </ul>
     </div>
-  );
-}
-
-/** One Suggestion: whether it's ready, what fills it and from where, why it ranks here. */
-export function SuggestionCard({ suggestion }: { suggestion: Suggestion }) {
-  const { kitchen } = useKitchen();
-  const { formula, slots, rankReason, needs } = suggestion;
-  // The card's heading names the dish, so its image is decorative.
-  const image = kitchen.dishImage(suggestion)?.image;
-  const fills = slots.flatMap(({ slot, fills }) => fills.map((fill) => ({ ...fill, required: slot.required })));
-  const yours = fills.flatMap(({ ingredient, source }) => (isCooksOwn(source) ? [ingredient] : []));
-  // Suggested: what a required Slot still needs. Optional: extras, which never block Ready.
-  const suggested = fills.flatMap(({ ingredient, source, required }) =>
-    !isCooksOwn(source) && required ? [ingredient] : [],
-  );
-  const optional = fills.flatMap(({ ingredient, source, required }) =>
-    !isCooksOwn(source) && !required ? [ingredient] : [],
-  );
-  const open = needs.filter(({ fills }) => fills.length === 0).length;
-  // Nothing else on the card names these Ingredients, so each drawing carries its name, and shows it on hover.
-  const markLink = (ingredient: Ingredient) => <IngredientMarkLink ingredient={ingredient} named alone />;
-  return (
-    <ListRow
-      media={
-        image && (
-          <ContentImage image={image} sizes="(min-width: 50rem) 40rem, 100vw" decorative noteOnImage className="card-image" />
-        )
-      }
-      title={
-        <h3>
-          <CombinationLink href={`/formulas/${formula.id}`}>{formula.name}</CombinationLink>
-        </h3>
-      }
-      action={<Readiness missing={needs.length} />}
-    >
-      <div className="mark-groups">
-        {yours.length > 0 && <MarkGroup label="Yours" ingredients={yours} renderMark={markLink} />}
-        {(suggested.length > 0 || open > 0) && (
-          <MarkGroup
-            label="Suggested"
-            ingredients={suggested}
-            empty={{ count: open, label: `${open} part${open === 1 ? "" : "s"} nothing pairs with yet` }}
-            renderMark={markLink}
-          />
-        )}
-        {optional.length > 0 && <MarkGroup label="Optional" ingredients={optional} renderMark={markLink} />}
-      </div>
-      {/* Why it ranks here: whether the basket fills it, then how well its Ingredients pair. */}
-      <p>
-        <ReadinessSentence suggestion={suggestion} /> {rankReason}
-      </p>
-      <p className="muted">{formula.description}</p>
-    </ListRow>
   );
 }

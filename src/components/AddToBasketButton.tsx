@@ -6,7 +6,7 @@ import { Tooltip } from "./Tooltip";
 type Props = Omit<React.ComponentProps<typeof Button>, "children" | "variant"> & {
   /** What's added, for the button's name and tooltip: "Add Garlic to your basket". */
   name: string;
-  /** Once it's in the basket, the same button says Remove, so keyboard focus stays on it after a press. */
+  /** Once it's in the basket, the same button says Remove, in red, so keyboard focus stays on it after a press. */
   added?: boolean;
   /**
    * How strongly Add calls: solid where it's the screen's one action, such as an Ingredient's page, or
@@ -24,7 +24,7 @@ export function basketWords(name: string, added: boolean): string {
 export function AddToBasketButton({ name, added = false, emphasis = "primary", ...props }: Props) {
   return (
     <Tooltip label={added ? null : basketWords(name, false)}>
-      <Button variant={added ? "secondary" : emphasis} {...props}>
+      <Button variant={added ? "danger" : emphasis} {...props}>
         {added ? (
           <>
             Remove<span className="visually-hidden"> {name} from your basket</span>

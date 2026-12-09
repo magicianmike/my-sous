@@ -14,6 +14,8 @@ const viewports = [
 
 const screens = [
   "/",
+  "/design-system",
+  "/design-tokens",
   "/ingredients/chicken-thigh?with=chicken-thigh,garlic,lemon,basil",
   "/ingredients/gremolata",
   "/ingredients/lemon",
@@ -46,13 +48,18 @@ for (const viewport of viewports) {
       test(`${path} doesn't scroll sideways`, async ({ page }) => {
         await open(page, path);
         // On a phone the page scrolls inside .page, so it can move sideways while the document doesn't.
-        const overflow = await page.evaluate(() =>
-          Math.max(
+        const { overflow, past } = await page.evaluate(() => ({
+          overflow: Math.max(
             document.documentElement.scrollWidth - innerWidth,
             ...[...document.querySelectorAll(".page")].map((el) => el.scrollWidth - el.clientWidth),
           ),
-        );
-        expect(overflow).toBeLessThanOrEqual(0);
+          // What reaches past the window's right edge, to say what to fix when this fails.
+          past: [...document.querySelectorAll("body *")]
+            .filter((el) => el.getBoundingClientRect().right > innerWidth)
+            .slice(0, 12)
+            .map((el) => `${el.tagName.toLowerCase()}.${String(el.className).split(" ")[0]} ${el.getBoundingClientRect().right.toFixed(2)}`),
+        }));
+        expect(overflow, `past the right edge: ${past.join(", ")}`).toBeLessThanOrEqual(0);
       });
     }
   });
@@ -85,6 +92,9 @@ for (const viewport of viewports.filter(({ width }) => width < 896)) {
           // whole pixels, so an edge may land a fraction of one past the bar's top.
           const barTop = bar.getBoundingClientRect().top;
           if (bottom - barTop <= 1 || top >= innerHeight) return null;
+          // A control taller than the room above the bar, such as a Pairing's print on a short screen, can't clear
+          // it; some of it in view above the bar is enough, as Focus Not Obscured (Minimum) asks.
+          if (bottom - top > barTop && top < barTop && bottom > 0) return null;
           return `${focused.outerHTML.slice(0, 60)} bottom=${bottom} barTop=${barTop}`;
         });
         expect(covered).toBeNull();

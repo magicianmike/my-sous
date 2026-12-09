@@ -18,8 +18,11 @@ import {
 /** The Combination lives in the URL, as `?with=lemon,garlic`: the source of truth for it. */
 const PARAM = "with";
 
+/** A path with the Combination in its query, first, before any query the path has of its own (`?cuisine=…`). */
 export function hrefWith(path: string, ids: string[]): string {
-  return ids.length > 0 ? `${path}?${PARAM}=${ids.join(",")}` : path;
+  if (ids.length === 0) return path;
+  const [base, query] = path.split("?");
+  return `${base}?${PARAM}=${ids.join(",")}${query ? `&${query}` : ""}`;
 }
 
 /**
@@ -103,6 +106,16 @@ export function useCombination() {
       navigateTo(next);
       announce(changed(ingredient, "removed from", next.length));
     },
+    /**
+     * Puts these in the basket in place of what's there, as a starter basket does: staying on this screen, or
+     * going on to `to` (such as What to make) with them, from its top.
+     */
+    fill(ingredients: Ingredient[], to?: string) {
+      const next = kitchen.combination(ingredients.map(({ id }) => id)).ingredients;
+      if (to) router.push(hrefWith(to, next.map(({ id }) => id)));
+      else navigateTo(next);
+      announce(`${next.map(({ name }) => name).join(", ")} in your basket, ${next.length} of ${COMBINATION_LIMIT}.`);
+    },
   };
 }
 
@@ -129,7 +142,7 @@ export function withSearchParams<P extends object>(
   };
 }
 
-type LinkProps = Omit<React.AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & { href: string };
+type LinkProps = Omit<React.ComponentProps<typeof Link>, "href"> & { href: string };
 
 /** A link to another app screen that keeps the current Combination. */
 export const CombinationLink = withSearchParams(

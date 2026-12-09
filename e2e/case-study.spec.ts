@@ -151,10 +151,9 @@ test("every live dish card opens the same card in the app", async ({ page }) => 
     const promised = await embed.locator(":scope > :first-child").innerText();
     await embed.getByRole("link", { name: "Open this basket in MySous" }).click();
     await expect(page.getByRole("heading", { level: 1, name: "What to make" })).toBeVisible();
-    const inApp = page
-      .locator(".stack > li")
-      .filter({ has: page.getByRole("heading", { level: 3, name: dish, exact: true }) });
-    expect(await inApp.innerText()).toBe(promised);
+    // The app shows the dish on its board now, as a polaroid; the card above is how it looked then.
+    expect(promised).toContain(dish);
+    await expect(page.getByRole("main").getByRole("article").getByRole("link", { name: dish, exact: true })).toBeVisible();
   }
 });
 
@@ -297,6 +296,32 @@ test("the link to Storybook opens in a new tab and says so, since Storybook has 
   await expect(storybook).toHaveAttribute("href", "/storybook");
   await expect(storybook).toHaveAttribute("target", "_blank");
   await expect(storybook.locator("svg.new-tab-icon")).toHaveAttribute("aria-hidden", "true");
+});
+
+test("See also, under the chapters, leads to the design system, its tokens, Storybook and the code", async ({ page }) => {
+  await page.goto("/case-study");
+  const seeAlso = page.getByRole("navigation", { name: "See also" });
+  await expect(seeAlso.getByRole("link")).toHaveText(["Design system", "Design tokens", /^Storybook/, /^GitHub/]);
+  await expect(seeAlso.getByRole("link", { name: "Design system" })).toHaveAttribute("href", "/design-system");
+  await expect(seeAlso.getByRole("link", { name: "Design tokens" })).toHaveAttribute("href", "/design-tokens");
+  for (const [name, href] of [
+    ["Storybook (opens in a new tab)", "/storybook"],
+    ["GitHub (opens in a new tab)", "https://github.com/magicianmike/my-sous"],
+  ]) {
+    await expect(seeAlso.getByRole("link", { name })).toHaveAttribute("href", href);
+    await expect(seeAlso.getByRole("link", { name })).toHaveAttribute("target", "_blank");
+  }
+  // Nothing about the design sits in the title's band any more.
+  await expect(page.locator(".case-study-title").getByRole("link")).toHaveText([/^View the code on GitHub/]);
+});
+
+test("the site serves Storybook where the Case Study links to it", async ({ request }) => {
+  // The build makes it into public/storybook, so every deploy carries it.
+  for (const page of ["/storybook/index.html", "/storybook/iframe.html"]) {
+    const response = await request.get(page);
+    expect(response.status(), page).toBe(200);
+    expect(await response.text(), page).toContain('<base href="/storybook/" />');
+  }
 });
 
 test("a link to the code sits beside the title, on the first screen and while reading", async ({ page }) => {

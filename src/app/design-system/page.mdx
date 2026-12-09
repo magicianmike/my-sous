@@ -1,0 +1,197 @@
+import { Docs, DocsIntro, DocsSection } from "@/components/Docs";
+import { seeAlso } from "../see-also";
+import { StoryLink } from "./story-link";
+import { Visual } from "./visual";
+
+export const metadata = {
+  title: "Design system",
+  robots: { index: false },
+};
+
+<Docs name="Design system" related={seeAlso("/design-system")}>
+
+<DocsIntro>
+
+# Design system
+
+How MySous looks and behaves, and why, so every screen reads as one product. The [voice guide](https://github.com/magicianmike/my-sous/blob/main/docs/voice-guide.md) does the same for words, and the [image style guide](https://github.com/magicianmike/my-sous/blob/main/docs/image-style-guide.md) for pictures. The reference screens are **the basket** (the tray's bar and its open screen) and **[What to make](/suggestions?with=chicken-thigh,garlic,lemon)**. When a choice isn't covered here, do what they do. [Journal 0030](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0030-basket-redesign.md) records how they were chosen.
+
+This page says what to do and when. The values it's built from, and how to use them in code, are in [Design tokens](/design-tokens). Each component, with its props and every state, is in [Storybook](/storybook).
+
+</DocsIntro>
+
+<DocsSection id="idea" number={1} title="The idea: a kitchen table" lead="Prints on linen, a menu's headings, and photos where there's room." visual={<Visual of="idea" />}>
+
+MySous is a calm sous chef's table: prints laid on linen, a menu's headings, and photos where there's room. Each part has one job:
+
+- **Photos lead where there's room.** Dishes and Ingredients show as photos on prints, banners and thumbnails. An Ingredient's line drawing is its mark at small sizes and wherever it has no photo yet.
+- **Ingredient colour identifies an Ingredient.** Its wash and stroke belong to its drawing and chips. The interface itself stays neutral ink.
+- **Prints are paper.** A print (a polaroid, a starter basket's card) keeps the same paper, ink and tape in both themes, as a photo on a table does. The page around it changes with the theme.
+- **State is said in words.** Counts, readiness and what changed are written out ("2 of 6", "Ready now", "Garlic added to your basket, 2 of 6."), and colour or motion only repeats them.
+
+</DocsSection>
+
+<DocsSection id="type" number={2} title="Type" lead="Fraunces in italics for what things are called; Nunito for everything you read and press." visual={<Visual of="type" />}>
+
+Fraunces, at its softest, for headings; Nunito for everything else (journal 0002). On the reference screens, each role has one treatment:
+
+- **Eyebrow:** a small label in bold capitals, muted, naming what kind of thing follows. Pick it from a kitchen's or a menu's language ("Mise en place", "À la carte").
+- **Heading:** Fraunces in italics, with its sign before it. Every heading on a page takes the same treatment.
+- **Count:** beside its heading, in Fraunces, with the most there can be smaller and muted ("3/6").
+- **A thing's name on a print:** Fraunces in italics, centred under its photo.
+- **A column's name:** Fraunces, with a line under it, in muted Nunito, saying what the column means.
+- **Body, labels and controls:** Nunito.
+
+A section heading is a [SectionHeading](/storybook?path=/docs/components-sectionheading--docs): eyebrow, title and count together. Its large size opens a screen of its own, as the open basket does; the smaller one heads part of a page. A screen has one main heading: the [PhotoBanner](/storybook?path=/docs/components-photobanner--docs)'s title, or a plain one when there's no photo.
+
+</DocsSection>
+
+<DocsSection id="surfaces" number={3} title="Colour and surfaces" lead="A neutral page. Colour belongs to Ingredients, and prints stay paper in both themes." visual={<Visual of="surfaces" />}>
+
+Each surface has one use:
+
+- **The page** is the ground everything sits on. Cards and panels sit a step above it, the bar that floats over the foot of the screen higher still, and a board's columns are recessed into it.
+- **Linen** is the table the basket lies on: the tray's open screen, and the basket beside What to make. It goes under prints, and only there.
+- **Paper** is a print's own colour, with its own ink and tape. Anything set on a print takes paper's colours, so it reads the same in either theme.
+- **On a photo,** words sit on a shade of the photo, darker where they are, so they read on any picture. A tag on a photo sits in a dark pill.
+- **Danger** is only for taking something away: Remove, and a print's remove button under the pointer.
+
+Every colour's value, in both themes, and the pairs that must contrast, are in [Design tokens](/design-tokens#colour).
+
+</DocsSection>
+
+<DocsSection id="components" number={4} title="Components" lead="Reach for these before writing a new one.">
+
+Each name opens the component in Storybook, with its props and every state.
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Need</th>
+      <th scope="col">Component</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>The top of a page with a photo</td>
+      <td><StoryLink of="PhotoBanner" /></td>
+    </tr>
+    <tr>
+      <td>A section heading</td>
+      <td><StoryLink of="SectionHeading" /></td>
+    </tr>
+    <tr>
+      <td>A main column with a sidebar beside it, their headings in view</td>
+      <td><StoryLink of="SidebarLayout" /></td>
+    </tr>
+    <tr>
+      <td>Things grouped by how close each is</td>
+      <td><StoryLink of="ReadinessBoard" /></td>
+    </tr>
+    <tr>
+      <td>A dish</td>
+      <td><StoryLink of="DishPolaroid" /></td>
+    </tr>
+    <tr>
+      <td>Dishes to browse, each turning over to say what it's made of</td>
+      <td><StoryLink of="DishTable" />, its back listing <StoryLink of="DishParts" /></td>
+    </tr>
+    <tr>
+      <td>A print</td>
+      <td><StoryLink of="Polaroid" /></td>
+    </tr>
+    <tr>
+      <td>A few views of the same things, one at a time, such as why things go with an Ingredient</td>
+      <td><StoryLink of="Tabs" /></td>
+    </tr>
+    <tr>
+      <td>Something that says more about itself without leaving</td>
+      <td><StoryLink of="FlipCard" /></td>
+    </tr>
+    <tr>
+      <td>A photo beside the name that says what it is: a print, a thumbnail, a banner</td>
+      <td><StoryLink of="Photo" /></td>
+    </tr>
+    <tr>
+      <td>An image that stands on its own, with alt text and a caption</td>
+      <td><StoryLink of="ContentImage" /></td>
+    </tr>
+    <tr>
+      <td>The basket</td>
+      <td><StoryLink of="BasketTable" />, on a screen of its own in a <StoryLink of="BasketSpread" /></td>
+    </tr>
+    <tr>
+      <td>Adding an Ingredient in place</td>
+      <td><StoryLink of="IngredientPicker" />, <StoryLink of="AddChip" />, <StoryLink of="StarterBaskets" /></td>
+    </tr>
+    <tr>
+      <td>An action</td>
+      <td><StoryLink of="Button" /></td>
+    </tr>
+    <tr>
+      <td>A page of documentation, as this one</td>
+      <td><StoryLink of="Docs" /></td>
+    </tr>
+  </tbody>
+</table>
+
+How a component is written, so it fits beside these, is on Storybook's [Conventions](/storybook?path=/docs/conventions--docs) page.
+
+</DocsSection>
+
+<DocsSection id="layout" number={5} title="Layout" lead="Width follows the content, nothing widens its column, and headings stay in view." visual={<Visual of="layout" />}>
+
+- **A screen's width answers to its content.** Text keeps to a comfortable line. A board, or a sidebar beside a main column, takes a wider page.
+- **A part answers to the room it's given, not to the screen.** The same component lays itself out for a narrow column or a wide one.
+- **Nothing can widen its column.** Something wider than its room, such as a board on a phone, scrolls across within its own box; the page never scrolls sideways.
+- **A screen of its own fits everything at once.** The open basket shows all six places with no scrolling, and gives them whatever height is left.
+- **Headings stay in view** as their content scrolls, and what's under them never shows through.
+
+How the code does each of these is in [Design tokens](/design-tokens#in-code).
+
+</DocsSection>
+
+<DocsSection id="interaction" number={6} title="Interaction" lead="Stay in place, one tap to act, and one action leads." visual={<Visual of="interaction" />}>
+
+- **Stay in place.** A card turns over to say more, and a place for one more turns over to add one. The basket stays open while it fills, and Escape inside a card turns it back without closing what holds it. A link to another screen is the last thing on a card's back ("Open page →").
+- **One tap to act.** What a dish still needs is a chip that adds it. A starter basket fills the basket in one tap.
+- **One action leads.** A screen of its own ends on a single large action (See what to make). Close is an icon in the corner.
+- **An empty state invites.** An empty basket's bar says "Your basket is empty" and offers Start a basket. Opened, it offers starter baskets and a way to browse.
+- **Names follow one pattern.** "Add X to your basket", "Remove X", and a count as "2 of 6". A control's name starts with the words it shows, for voice control. A card's face says it turns over, and whether it has; the face not showing can't be reached.
+- **Everything is big enough to tap.** A precise pointer may get denser controls; a small control, such as a print's remove button, sits in a target a finger can hit.
+- **Every change is announced** to a screen reader, and shown as a toast. A screen of its own announces its own changes, keeps Tab within it, and returns focus to what opened it.
+
+</DocsSection>
+
+<DocsSection id="motion" number={7} title="Motion" lead="Only on first paint or on the thing that changed, and off under reduced motion." visual={<Visual of="motion" />}>
+
+Motion is on first paint, or on the thing that changed, and the Cook who asks for reduced motion gets none of it:
+
+- **Deal:** a screen's prints drop onto the table one after another as it opens.
+- **Turn:** a card flips over, its tape peeling off while it's turned.
+- **Lift:** a print that does something, turning over or opening a page, straightens and rises under the pointer or focus, and its shadow deepens. A print that only shows a photo, such as a dish's on its page, lies still.
+- **Arrive:** a newly added Ingredient grows in; those already there stay still.
+- **Settle:** a banner's photo eases from a slight zoom.
+- **Page turn:** going on to the next dish turns the page like a cookbook's. On a wide screen the spread is an open book: the right page lifts at the spine and turns over, and the next dish's left page comes down on its back; where the pages stack, on a phone, they turn as one page about its left edge. The basket's bar stays put. Only a link that says which way turns the page, and only between pages wrapped to turn (`turns`, `PageTurn` and `Leaf`, in `src/app/page-turn.tsx`); for now, a dish's.
+
+</DocsSection>
+
+<DocsSection id="images" number={8} title="Images on screen" lead="Every AI-generated photo says so." visual={<Visual of="images" />}>
+
+Every AI-generated photo says so, with the sparkle note: on prints and banners, in the photo's corner, or at a banner's foot, where its tag holds the top. Thumbnails (a bar's hand, a chip, a picker's list) go without it, as does a photo inside a card that turns over, where the note couldn't be reached. How images are made, and what they show, is in the [image style guide](https://github.com/magicianmike/my-sous/blob/main/docs/image-style-guide.md).
+
+</DocsSection>
+
+<DocsSection id="ship" number={9} title="Before it ships" lead="Five design checks before anything new ships." visual={<Visual of="ship" />}>
+
+- It looks right in both themes.
+- It holds at every width, from a 320-pixel phone to a wide desktop and at 200% zoom, with no sideways scroll.
+- It does what it should with reduced motion, and moves only as Motion says.
+- Every control is big enough to tap, and named as Interaction says.
+- Every AI-generated photo says so.
+
+The checks on the code are in [Design tokens](/design-tokens#in-code), and on components in Storybook's [Conventions](/storybook?path=/docs/conventions--docs).
+
+</DocsSection>
+
+</Docs>

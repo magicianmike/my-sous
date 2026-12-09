@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CombinationLink } from "../../combination";
 import { getKitchen } from "../../kitchen";
+import { PageTurn } from "../../page-turn";
+import { DishBasket } from "./dish-basket";
 import { FormulaFill } from "./formula-fill";
 
 type Props = { params: Promise<{ id: string }> };
@@ -23,13 +24,20 @@ export default async function FormulaPage({ params }: Props) {
   if (!formula) notFound();
 
   return (
-    <>
-      <CombinationLink href="/suggestions" className="back-link">
-        Back to what to make
-      </CombinationLink>
-      <h1>{formula.name}</h1>
-      <p>{formula.description}</p>
-      <FormulaFill formulaId={formula.id} />
-    </>
+    <PageTurn spread>
+      <div className="dish-page">
+        <DishBasket />
+        <FormulaFill
+          formulaId={formula.id}
+          title={
+            <div className="dish-title">
+              <h1>{formula.name}</h1>
+              <p className="dish-eyebrow">À la carte</p>
+              <p className="dish-deck">{formula.description}</p>
+            </div>
+          }
+        />
+      </div>
+    </PageTurn>
   );
 }

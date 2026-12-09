@@ -1,5 +1,6 @@
-import { BANNER_SIZES, ContentImage } from "@/components/ContentImage";
+import { ContentImage } from "@/components/ContentImage";
 import { IngredientMark } from "@/components/IngredientMark";
+import { Polaroid } from "@/components/Polaroid";
 import { Tooltip } from "@/components/Tooltip";
 import { inSentence, joinWithAnd, type Citation, type Recipe, type Suggestion } from "@/kitchen/kitchen";
 import { useKitchen } from "../../combination";
@@ -16,18 +17,23 @@ function Source({ citation: { title, url }, label }: { citation: Citation; label
 }
 
 /**
- * The dish's image: its Recipe's, captioned as the dish as written, since what fills it now may differ;
- * or its Formula's, a typical one. Without either, a dish with a Recipe keeps its frame, with the
- * drawings of what's in it now, and one without has none.
+ * The dish's photo as a print taped across the page: its Recipe's, captioned as the dish as written, since what
+ * fills it now may differ; or its Formula's, a typical one. Nothing is on its back, so it lies still under the
+ * pointer. Without a photo, a dish with a Recipe keeps its frame, with the drawings of what's in it, and one
+ * without has none.
  */
-export function DishImage({ suggestion, recipe }: { suggestion: Suggestion; recipe?: Recipe }) {
+export function DishPrint({ suggestion, recipe }: { suggestion: Suggestion; recipe?: Recipe }) {
   const { kitchen } = useKitchen();
   const dish = kitchen.dishImage(suggestion);
   if (dish) {
     const caption = dish.asWritten
       ? `As written: ${joinWithAnd(dish.asWritten.map(inSentence))}.`
       : `A typical ${suggestion.formula.name.toLowerCase()}.`;
-    return <ContentImage image={dish.image} sizes={BANNER_SIZES} priority caption={caption} className="dish-image" />;
+    return (
+      <Polaroid tilt={-1} still className="dish-print">
+        <ContentImage image={dish.image} sizes={PAGE_SIZES} priority caption={caption} />
+      </Polaroid>
+    );
   }
   if (!recipe) return null;
   return (
@@ -39,29 +45,35 @@ export function DishImage({ suggestion, recipe }: { suggestion: Suggestion; reci
   );
 }
 
-/** How long a Recipe takes and how many it serves. */
-export function RecipeHeader({ recipe }: { recipe: Recipe }) {
-  const { serves, time } = recipe;
+/** A page of the open book: the wide page's half from 56rem, all of it below. */
+const PAGE_SIZES = "(min-width: 56rem) 40rem, 100vw";
+
+/** Whom a Recipe serves and how long it takes, in one ruled line. */
+export function RecipeFacts({ recipe: { serves, time } }: { recipe: Recipe }) {
+  const facts = [
+    ["Serves", String(serves)],
+    ["Prep", minutes(time.prep)],
+    ["Cook", minutes(time.cook)],
+    ["In all", minutes(time.total)],
+  ];
   return (
     <dl className="recipe-facts">
-      <div>
-        <dt>Serves</dt>
-        <dd>{serves}</dd>
-      </div>
-      <div>
-        <dt>Prep</dt>
-        <dd>{time.prep} minutes</dd>
-      </div>
-      <div>
-        <dt>Cook</dt>
-        <dd>{time.cook} minutes</dd>
-      </div>
-      <div>
-        <dt>Total</dt>
-        <dd>{time.total} minutes</dd>
-      </div>
+      {facts.map(([term, value]) => (
+        <div key={term}>
+          <dt>{term}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
     </dl>
   );
+}
+
+/** A time as a cook says it: "40 min", "1 h 10 min". */
+function minutes(total: number): string {
+  const hours = Math.floor(total / 60);
+  const rest = total % 60;
+  if (hours === 0) return `${rest} min`;
+  return rest === 0 ? `${hours} h` : `${hours} h ${rest} min`;
 }
 
 /** How much of each Ingredient, then the full method, written for what fills the dish now. */

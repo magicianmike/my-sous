@@ -24,5 +24,17 @@
       "source": "/storybook/iframe.html",
       "destination": "/storybook/iframe"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/style-guide",
+      "destination": "/design-system",
+      "permanent": true
+    },
+    {
+      "source": "/design",
+      "destination": "/design-tokens",
+      "permanent": true
+    }
   ]
 }

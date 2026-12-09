@@ -1,0 +1,63 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.aside,
+.main {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+/* Nothing inside can widen a column: a board that scrolls across scrolls within it. */
+.aside > *,
+.main > * {
+  min-width: 0;
+}
+
+/*
+ * Headings on one row, what they head on the next, so the sidebar's body is level with the main column's. The
+ * columns' own rows are the frame's, shared through subgrid.
+ */
+@media (min-width: 56rem) {
+  .layout {
+    --sticky-top: var(--sticky-heads);
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    row-gap: var(--space-3);
+  }
+
+  .aside,
+  .main {
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: inherit;
+  }
+
+  /*
+   * Both headings stay in view at the top of the window, on the page's colour so what's under them scrolls out
+   * of sight; they reach down over the gap below, so nothing shows between them and what sticks beneath.
+   */
+  .heading {
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    box-sizing: border-box;
+    height: var(--sticky-heads);
+    align-self: end;
+    align-content: end;
+    display: grid;
+    margin-bottom: calc(var(--space-3) * -1);
+    padding-block: var(--space-4) var(--space-3);
+    background: var(--bg);
+  }
+
+  .stays {
+    position: sticky;
+    top: var(--sticky-heads);
+    align-self: start;
+  }
+}

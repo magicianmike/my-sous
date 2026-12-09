@@ -36,7 +36,7 @@ export { PAIRING_REASON_CATEGORIES } from "./categories";
 /** An Ingredient's Pairings for one Pairing Reason category, each with only that category's reasons. */
 export type PairingGroup = {
   category: PairingReasonCategory;
-  /** The category as the Cook sees it, such as "Aromatic bridge". */
+  /** The category as the Cook sees it, such as "Through shared aromas". */
   heading: string;
   pairings: PairingView[];
 };

@@ -1,10 +1,8 @@
 .bar {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-2);
-  /* Room above the content for the grabber. */
-  padding: var(--space-4) var(--space-3) var(--space-3);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
   border: var(--border-hairline) solid var(--line);
   border-bottom: 0;
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;
@@ -12,34 +10,15 @@
   box-shadow: var(--shadow-docked);
 }
 
-/* A grabber, as a sheet has: the bar sits above the page and lifts into the tray. */
-.bar::before {
-  content: "";
-  position: absolute;
-  top: var(--space-1);
-  left: 50%;
-  width: var(--space-7);
-  height: var(--space-1);
-  border-radius: var(--radius-pill);
-  background: var(--ink-muted);
-  transform: translateX(-50%);
-}
-
-.bar > a {
-  width: 100%;
-}
-
-/* The title, count and chevron on one line; on a phone the drawings go under it, so four never squeeze the title. */
 .opener {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
-  grid-template-areas: "title count chevron";
+  display: flex;
+  flex: 1;
   align-items: center;
-  column-gap: var(--space-2);
+  gap: var(--space-4);
+  min-width: 0;
   min-height: var(--target);
-  padding: 0 var(--space-1);
+  padding: var(--space-2) var(--space-1);
   border: 0;
-  border-radius: var(--radius-md);
   background: transparent;
   color: var(--ink);
   font: inherit;
@@ -47,89 +26,82 @@
   cursor: pointer;
 }
 
-/* An upward chevron: the sheet opens from here. */
-.opener::after {
-  content: "";
-  grid-area: chevron;
-  width: var(--space-2);
-  height: var(--space-2);
-  margin: var(--space-1) var(--space-2) 0;
-  border-top: var(--border-control) solid currentColor;
-  border-left: var(--border-control) solid currentColor;
-  transform: rotate(45deg);
-}
-
-.marks {
-  order: 1;
-  display: flex;
-  gap: var(--space-1);
-  padding: 0 var(--space-1);
-}
-
-.marks > * {
-  display: flex;
+/* A hand of cards, fanned; it opens wider under the pointer. */
+.hand {
+  position: relative;
+  display: grid;
   flex: none;
-  border-radius: 50%;
+  width: var(--hand-width);
+  height: var(--hand-height);
+}
+
+.slot {
+  display: grid;
+  grid-area: 1 / 1;
+  justify-self: center;
+}
+
+.card {
+  width: var(--hand-card-width);
+  height: var(--hand-card-height);
+  overflow: hidden;
+  border: var(--border-control) solid var(--floating);
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-small);
+  transform-origin: 50% 140%;
+  transform: rotate(var(--fan));
+  transition: transform var(--motion-slow) var(--ease-overshoot);
+}
+
+.opener:is(:hover, :focus-visible) .card {
+  transform: rotate(calc(var(--fan) * 2)) translateY(calc(var(--space-1) * -1));
+}
+
+.label {
+  display: grid;
+  min-width: 0;
 }
 
 .title {
-  grid-area: title;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
   font-family: var(--font-display);
-  font-size: var(--text-lg);
+  font-size: var(--text-xl);
+  font-style: italic;
   font-weight: var(--weight-display);
-}
-
-/* The basket's sign, before the title, sized to its line. */
-.titleIcon {
-  width: var(--space-5);
-  height: var(--space-5);
-  margin-inline-end: var(--space-2);
-  vertical-align: -0.2em;
+  white-space: nowrap;
 }
 
 .count {
-  grid-area: count;
   color: var(--ink-muted);
   font-size: var(--text-sm);
-  font-weight: var(--weight-bold);
 }
 
-/*
- * With room, one row, "See what to make" at its end: the bar takes less of a short screen, such as at 200%
- * zoom. The link stays first in the bar's order, so Tab reaches it first, as on a phone.
- */
-@media (min-width: 40rem) {
+.count b {
+  color: var(--ink);
+}
+
+/* Empty: the basket's sign, and an invitation beside it. */
+.empty .opener {
+  gap: var(--space-3);
+}
+
+.icon {
+  flex: none;
+  width: var(--hand-card-width);
+  height: var(--hand-card-width);
+  color: var(--ink-muted);
+}
+
+/* On a phone, the action takes a row of its own. */
+@media (max-width: 30rem) {
   .bar {
-    display: flex;
-    align-items: center;
+    flex-wrap: wrap;
   }
 
-  .bar > a {
-    order: 1;
-    width: auto;
+  .bar > .opener ~ * {
+    flex: 1 1 100%;
   }
 
-  .opener {
-    flex: 1;
-    min-width: 0;
-  }
-
-  /* On one row the drawings overlap, leaving the title room on a laptop screen zoomed to 200%. */
-  .marks {
-    order: 0;
-    gap: 0;
-  }
-
-  .marks > * + * {
-    margin-inline-start: calc(var(--space-4) * -1);
-    box-shadow: 0 0 0 var(--border-control) var(--floating);
-  }
-
-  /* On one row the count says what's free, so the empty circles give the title their room. */
-  .free {
-    display: none;
+  .empty .title {
+    white-space: normal;
   }
 }

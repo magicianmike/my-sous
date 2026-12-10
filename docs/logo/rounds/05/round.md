@@ -28,3 +28,9 @@ Nothing was dropped outright; four first drafts were redrawn after looking at th
 Also noted, not fixed: all of this is fine detail. At 16 px every one of the six is the round-4 favicon, and on the dark page the shading is faint, since a shadow on near-black has little room to be darker. The dimension lives at header, icon and print sizes.
 
 ## Picks
+
+The author: "improving - let's see what wells and rim look like combined"
+
+- Kept: c3 Rim, c4 Wells.
+- Dropped: c1 Daylight, c2 Hollow, c5 Tilted, c6 Riso.
+- Note for round 6: Rim and Wells combined.

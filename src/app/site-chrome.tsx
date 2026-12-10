@@ -12,18 +12,21 @@ export function useIsCaseStudy(): boolean {
 
 /** The logo, its tray holding the Cook's basket; an empty tray until the page can read the basket from the URL. */
 const BasketLogo = withSearchParams(
-  function BasketLogo() {
-    return <Logo ingredients={useCombination().combination.ingredients} />;
+  function BasketLogo({ nameClassName }: { nameClassName?: string }) {
+    return <Logo ingredients={useCombination().combination.ingredients} nameClassName={nameClassName} />;
   },
-  () => <Logo ingredients={[]} />,
+  ({ nameClassName }) => <Logo ingredients={[]} nameClassName={nameClassName} />,
 );
 
-/** The logo, home to the app. The Case Study's own title is its only header, so it has none. */
-export function SiteLogo() {
+/**
+ * The logo, home to the app. The Case Study's own title is its only header, so it has none. In the header's bar, its
+ * name can go where there's no room (`nameClassName`).
+ */
+export function SiteLogo({ className = "site-logo", nameClassName }: { className?: string; nameClassName?: string }) {
   if (useIsCaseStudy()) return null;
   return (
-    <CombinationLink href="/" className="site-logo">
-      <BasketLogo />
+    <CombinationLink href="/" className={className}>
+      <BasketLogo nameClassName={nameClassName} />
     </CombinationLink>
   );
 }
@@ -50,8 +53,8 @@ export function SkipLinks() {
 }
 
 /**
- * The three ways to browse, on every app screen; the current section is marked, in words and with an
- * underline. The Case Study is a document about MySous, so it keeps a quiet header without it.
+ * The three ways to browse, on every app screen, set as a menu's sections; the current one is marked, in words and
+ * with an underline. The Case Study is a document about MySous, so it keeps a quiet header without it.
  */
 export function SiteNav() {
   const pathname = usePathname();

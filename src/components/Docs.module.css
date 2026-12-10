@@ -17,7 +17,7 @@
 
   .nav {
     position: sticky;
-    top: var(--space-5);
+    top: calc(var(--space-5) + var(--header-offset, 0em));
     display: grid;
     gap: var(--space-3);
   }
@@ -131,7 +131,7 @@
 @media (min-width: 70rem) and (min-height: 52rem) {
   .section:not(.wide) .visual {
     position: sticky;
-    top: var(--space-5);
+    top: calc(var(--space-5) + var(--header-offset, 0em));
   }
 }
 

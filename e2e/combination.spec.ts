@@ -310,7 +310,8 @@ test("Add shows a basket and a plus, with its words in a tooltip on hover or foc
 });
 
 test("the logo's tray holds the basket, a bowl for each Ingredient in the order added, and keeps its name", async ({ page }) => {
-  const logo = page.getByRole("link", { name: "MySous", exact: true });
+  // The masthead's: adding scrolls the page, and the header's bar, with a logo of its own, may take its place.
+  const logo = page.getByRole("banner").getByRole("link", { name: "MySous", exact: true });
   const bowls = logo.locator("g.hue");
   const wash = (id: string) => readFileSync(`content/ingredients/${id}.md`, "utf8").match(/\n\s+wash: "(#[0-9a-f]+)"/)![1];
 

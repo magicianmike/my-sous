@@ -145,7 +145,8 @@ How a component is written, so it fits beside these, is on Storybook's [Conventi
 - **A part answers to the room it's given, not to the screen.** The same component lays itself out for a narrow column or a wide one.
 - **Nothing can widen its column.** Something wider than its room, such as a board on a phone, scrolls across within its own box; the page never scrolls sideways.
 - **A screen of its own fits everything at once.** The open basket shows all six places with no scrolling, and gives them whatever height is left.
-- **Headings stay in view** as their content scrolls, and what's under them never shows through.
+- **Headings stay in view** as their content scrolls, and what's under them never shows through. They stop under the header's bar while it shows.
+- **The top of every screen is a menu's masthead:** the logo centred, the Case Study's link and the theme in its corner, and the three sections in Fraunces italic between two rules from edge to edge. It scrolls away with the page, and a bar of one line takes its place at the top of the window: the logo, the sections and the theme, over a hairline and a soft shadow. Where the bar has no room, the theme is one button and the Case Study's link stays in the masthead ([journal 0035](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0035-site-header.md)).
 
 How the code does each of these is in [Design tokens](/design-tokens#in-code).
 

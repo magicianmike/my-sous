@@ -24,7 +24,7 @@
  */
 @media (min-width: 56rem) {
   .layout {
-    --sticky-top: var(--sticky-heads);
+    --sticky-top: calc(var(--sticky-heads) + var(--header-offset, 0em));
     grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
     grid-template-rows: auto 1fr;
     row-gap: var(--space-3);
@@ -43,7 +43,7 @@
    */
   .heading {
     position: sticky;
-    top: 0;
+    top: var(--header-offset, 0em);
     z-index: 4;
     box-sizing: border-box;
     height: var(--sticky-heads);
@@ -57,7 +57,7 @@
 
   .stays {
     position: sticky;
-    top: var(--sticky-heads);
+    top: calc(var(--sticky-heads) + var(--header-offset, 0em));
     align-self: start;
   }
 }

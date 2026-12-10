@@ -85,16 +85,15 @@ test.describe("with the device set to dark", () => {
   });
 });
 
-test("wider than a phone, the switch sits in the window's top-right corner, level with the header", async ({ page, isMobile }) => {
-  test.skip(isMobile, "on a phone it has a row of its own");
+test("the switch ends the masthead's first row, at the page's edge, level with the logo", async ({ page }) => {
   await page.setViewportSize({ width: 1600, height: 900 });
   await page.goto("/");
-  const [control, nav] = await Promise.all([
+  const [control, logo, header] = await Promise.all([
     theme(page).boundingBox(),
-    page.getByRole("banner").getByRole("navigation").boundingBox(),
+    page.getByRole("banner").getByRole("link", { name: "MySous", exact: true }).boundingBox(),
+    page.getByRole("banner").boundingBox(),
   ]);
 
-  // In the body's 16px gutter from the window's edge, not the page's.
-  expect(Math.round(1600 - (control!.x + control!.width))).toBe(16);
-  expect(Math.abs(control!.y + control!.height / 2 - (nav!.y + nav!.height / 2))).toBeLessThan(4);
+  expect(Math.abs(control!.x + control!.width - (header!.x + header!.width))).toBeLessThan(2);
+  expect(Math.abs(control!.y + control!.height / 2 - (logo!.y + logo!.height / 2))).toBeLessThan(8);
 });

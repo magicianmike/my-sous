@@ -17,7 +17,7 @@ describe("design tokens", () => {
 
   it("light a hollow's near wall in the light theme and its far wall in the dark, where shade would glow", () => {
     const css = themeCss();
-    expect(css).toMatch(/^:root \{ color-scheme: light;[^}]* --shade-near: 0\.22; --shade-far: 0; --shade-cast: 0\.16; --outline-strength: 0\.55;/);
+    expect(css).toMatch(/^:root \{ color-scheme: light;[^}]* --shade-near: 0\.22; --shade-far: 0; --shade-cast: 0\.16; --outline-strength: 0\.7;/);
     expect(css).toMatch(/:root\[data-theme="dark"\] \{ color-scheme: dark;[^}]* --shade-near: 0; --shade-far: 0\.22; --shade-cast: 0; --outline-strength: 1;/);
   });
 

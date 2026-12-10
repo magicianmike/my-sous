@@ -370,10 +370,10 @@ export const motion = {
  * under whatever stands on the page. On the dark page, shade in its light ink would glow, so the light catches a
  * hollow's far wall instead and nothing casts a shadow. Each is an opacity of the ink. The logo's tray uses them.
  * `outlineStrength` is how much of an Ingredient's stroke colour a small outline lets through: in light the deep
- * strokes read as dark rings at header size, so half; on the dark page the strokes are already light, so all.
+ * strokes read as dark rings at header size, so less; on the dark page the strokes are already light, so all.
  */
 export const lighting: Record<"light" | "dark", Record<string, string>> = {
-  light: { shadeNear: "0.22", shadeFar: "0", shadeCast: "0.16", outlineStrength: "0.55" },
+  light: { shadeNear: "0.22", shadeFar: "0", shadeCast: "0.16", outlineStrength: "0.7" },
   dark: { shadeNear: "0", shadeFar: "0.22", shadeCast: "0", outlineStrength: "1" },
 };
 

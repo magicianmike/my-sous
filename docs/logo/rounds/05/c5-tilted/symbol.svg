@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<g transform="translate(0 8) scale(1 0.84)">
+<rect x="10" y="18" width="80" height="64" rx="16" fill="none" stroke="currentColor" stroke-width="3.6"/>
+<path d="M21 37 A8 6.2 0 0 0 37 37 V40.2 A8 6.2 0 0 1 21 40.2 Z" fill="#5b4675" fill-opacity="0.9"/>
+<ellipse cx="29" cy="37" rx="8" ry="6.2" fill="#ece6f2" stroke="#5b4675" stroke-width="3.06"/>
+<path d="M42 37 A8 6.2 0 0 0 58 37 V40.2 A8 6.2 0 0 1 42 40.2 Z" fill="#6b5a0c" fill-opacity="0.9"/>
+<ellipse cx="50" cy="37" rx="8" ry="6.2" fill="#f6ecb8" stroke="#6b5a0c" stroke-width="3.06"/>
+<path d="M63 37 A8 6.2 0 0 0 79 37 V40.2 A8 6.2 0 0 1 63 40.2 Z" fill="#8e2416" fill-opacity="0.9"/>
+<ellipse cx="71" cy="37" rx="8" ry="6.2" fill="#f7cfc8" stroke="#8e2416" stroke-width="3.06"/>
+<ellipse cx="29" cy="63" rx="8" ry="6.2" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<ellipse cx="50" cy="63" rx="8" ry="6.2" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<ellipse cx="71" cy="63" rx="8" ry="6.2" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<path d="M10 66 V71 A16 16 0 0 0 26 87 H74 A16 16 0 0 0 90 71 V66" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</svg>

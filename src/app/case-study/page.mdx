@@ -32,6 +32,7 @@ export const metadata = {
 
 - A hand-curated graph of Ingredient Pairings, each with a plain-language reason and a cited source, and no LLM: every claim can be checked.
 - One way in and one concept to learn, the basket. I built a Pantry, used it, and cut it.
+- A logo that is the basket: a tray of six bowls that fills with the Cook's Ingredients, in their colours.
 - Regional Cuisines, never "authentic", with a voice guide the build enforces.
 - Accessible by construction: WCAG 2.2 AA in both themes, checked on every change.
 
@@ -152,6 +153,14 @@ The result is single-line drawings on a shared 48-unit grid, each Ingredient in 
 />
 </div>
 
+**The logo, the same way.** I chose the logo over six rounds of concepts, each shown on paper, on linen and on the dark page, in a browser tab at 16 pixels, on a phone's home screen and in the app's header. The first round drew cooking: a towel, a curl of lemon peel, an order ticket. None of it struck me as creative. What I kept was the one concept drawn from the product: a tray of six bowls, the basket's six places. The logo became that tray, and it's live. Each Ingredient the Cook adds fills a bowl in its own colour, so the header shows what they're cooking with, and a new Cook sees six empty wells. It's drawn in the Ingredient drawings' light line, beside the name in Fraunces at book weight, and lit from the left like the photos. The rounds are in the [journal](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0034-logo.md).
+
+<Screenshot
+  name="logo-final"
+  alt="The logo: a tray of six bowls beside the word MySous, and below it the tray four times, filling from empty to one, three and six Ingredients in their colours."
+  caption="The logo, and its tray as a basket fills: empty, one, three, and full."
+/>
+
 **Accessible by construction.** Every component is built to WCAG 2.2 AA in light and dark. Nothing is said by colour alone, every change the Cook makes is announced, and focus moves where it should after every action that moves it. Touch targets are 44px on a phone, and nothing scrolls sideways from 320px wide, or at 200% zoom. I check each screen by hand with VoiceOver on an iPhone and a Mac, this Case Study included. [Testing approach](#testing) covers the checks that run on every change.
 
 </Chapter>
@@ -247,6 +256,8 @@ I built MySous with Claude Code. I make the product, design and content decision
 
 **Research with sources.** Pairing and cultural research ran as background research agents, reading primary sources: cooks and writers from each tradition, culinary institutions, official food-safety bodies. They cited only pages they had fetched. Their notes are kept in the repo, and I check what goes into the content.
 
+**Skills for the job.** Some work gets a skill of its own before it starts. For the logo, Claude questioned me until we had a spec (what it draws in, where I review, what's banned, how a round ends), then wrote the skill that ran the rounds. It drew each concept as SVG and checked it at 16 pixels and on the dark page before I saw it, redrawing what failed and noting why. I chose at every round.
+
 **What stays mine.** Choosing between options, approving the copy, running each VoiceOver pass on an iPhone and a Mac, cooking each Recipe, and reviewing each generated image before the build will accept it.
 
 </Chapter>
@@ -310,6 +321,26 @@ I built MySous with Claude Code. I make the product, design and content decision
   name="basket-r4-sentence"
   alt="The Sentence variant of What to make's heading: the basket and its dishes as one large line of type."
   caption="The sentence: the most original heading, but it repeated what the board says."
+/>
+</div>
+
+**Logo concepts.** Some of the logo's other rounds, with why they lost:
+
+<div className="shots">
+<Screenshot
+  name="logo-r1-directions"
+  alt="Six logo directions at every size: an italic M on a rule, a striped kitchen towel, a tray of six bowls, an S of lemon peel, an order ticket, and an m and s in one line."
+  caption="Round 1: each drew cooking from one word of the brief. Only the tray of six came from the product."
+/>
+<Screenshot
+  name="logo-r2-six-letters"
+  alt="MySous with each letter in its own coloured bowl, and the same six bowls as a tray: M, y and S filled, o, u and s waiting."
+  caption="Six letters: MySous has six letters, as the basket has six places. Lovely large, but its letters blur in a browser tab."
+/>
+<Screenshot
+  name="logo-r3-variants"
+  alt="Three versions of the tray of six: a solid block with six cups, bowls seen from the side on two shelves, and a tray turned as if set down by hand."
+  caption="The tray made heavy, seen from the side, and set down by hand. The light, drawn line won."
 />
 </div>
 

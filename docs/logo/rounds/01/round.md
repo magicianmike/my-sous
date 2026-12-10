@@ -26,3 +26,9 @@ Nothing was dropped outright; four first drafts failed and were redrawn:
 - c5: on the dark page its letters took the dark theme's ink and vanished into the paper. A print stays paper in both themes, so the letters now keep paper's ink.
 
 ## Picks
+
+The author: "Of these C3 is my favorite, but none of them are really striking me as creative or innovative."
+
+- Kept: c3 Six bowls.
+- Dropped: c1 Under, c2 Torchon, c4 Zest, c5 Ticket, c6 One line.
+- Note for round 2: the round as a whole was too safe; push for something more creative and innovative.

@@ -26,3 +26,9 @@ Nothing was dropped outright; two first drafts failed and were redrawn:
 Also noted, not fixed: c5 is two overlapping circles, a shape well known from Mastercard, and that resemblance is strongest in one colour. c2's ring of dots can read as a loading spinner at 16 px.
 
 ## Picks
+
+The author: "I like the living tray c1, give me some meaningfully differentiated design variants on this concept."
+
+- Kept: c1 Living tray.
+- Dropped: c2 Spice wheel, c3 Six letters, c4 Braille, c5 Pairing, c6 Close up.
+- Note for round 3: variants of the living tray that differ in a meaningful way, not in detail.

@@ -26,3 +26,9 @@ Nothing was dropped outright; two first drafts failed and were redrawn:
 Also noted, not fixed: c5's symbol is a long bar inside a square, so it's small in a browser tab and on a home screen; it's at its best as the lockup under the name. c3's drawings only read at large sizes; small, it's c1 of round 2.
 
 ## Picks
+
+The author: "Cull c1, c3, c4, c5, riff on the other 2."
+
+- Kept: c2 Line, c6 Set down.
+- Dropped: c1 Six-cup tin, c3 With drawings, c4 Shelf, c5 Strip.
+- Note for round 4: riffs on Line and Set down.

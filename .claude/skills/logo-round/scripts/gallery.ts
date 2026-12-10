@@ -45,17 +45,27 @@ const roundDoc = matter(readFileSync(join(round, "round.md"), "utf8"));
 const direction = roundDoc.content.match(/## Direction\s*\n([\s\S]*?)(?=\n## |$)/)?.[1] ?? "";
 const number = basename(round);
 
-const concepts = readdirSync(round, { withFileTypes: true })
-  .filter((entry) => entry.isDirectory() && existsSync(join(round, entry.name, "symbol.svg")))
-  .map((entry) => entry.name)
-  .sort()
+// A folder holding its own symbol.svg, such as the finalist kit, is one concept; a round holds several.
+const single = existsSync(join(round, "symbol.svg"));
+const concepts = (
+  single
+    ? ["."]
+    : readdirSync(round, { withFileTypes: true })
+        .filter((entry) => entry.isDirectory() && existsSync(join(round, entry.name, "symbol.svg")))
+        .map((entry) => entry.name)
+        .sort()
+)
   .map((name) => {
     const folder = join(round, name);
     const read = (file: string) => (existsSync(join(folder, file)) ? readFileSync(join(folder, file), "utf8") : undefined);
     const notes = matter(read("concept.md") ?? "");
     const symbol = read("symbol.svg")!;
-    const ink = read("symbol-ink.svg") ?? symbol;
+    // A browser tab shows the favicon where the kit has one, else the one-colour symbol.
+    const ink = read("favicon.svg") ?? read("symbol-ink.svg") ?? symbol;
     const wordmark = read("wordmark.svg");
+    // The header shows the lockup where there is one, as the app would.
+    const header = read("lockup-horizontal.svg") ?? wordmark;
+    const headerDark = read("lockup-horizontal-dark.svg") ?? read("wordmark-dark.svg") ?? header;
     const title = String(notes.data.name ?? name);
     const fonts = (notes.data.fonts ?? []) as string[];
     const colours = (notes.data.colours ?? []) as string[];
@@ -63,9 +73,9 @@ const concepts = readdirSync(round, { withFileTypes: true })
     const standard = ["symbol.svg", "symbol-ink.svg", "symbol-dark.svg", "wordmark.svg", "wordmark-dark.svg"];
     const extras = readdirSync(folder).filter((f) => f.endsWith(".svg") && !standard.includes(f)).sort();
     return `
-<article class="concept" id="${escape(name)}">
+<article class="concept" id="${escape(single ? number : name)}">
   <header class="concept-head">
-    <p class="eyebrow">${escape(name.split("-")[0])}</p>
+    <p class="eyebrow">${escape(single ? "Finalist" : name.split("-")[0])}</p>
     <h2>${escape(title)}</h2>
   </header>
   <div class="stages">
@@ -76,7 +86,11 @@ const concepts = readdirSync(round, { withFileTypes: true })
   ${
     extras.length
       ? `<div class="extras">${extras
-          .map((f) => `<figure class="extra on-paper">${svgImage(read(f)!, prints.paperInk, `${title}, ${f.replace(".svg", "")}`, "extra-art")}<figcaption>${escape(f.replace(".svg", ""))}</figcaption></figure>`)
+          .map((f) => {
+            // A file named for the dark page sits on it, in its ink.
+            const onDark = f.includes("-dark");
+            return `<figure class="extra ${onDark ? "on-dark" : "on-paper"}">${svgImage(read(f)!, onDark ? dark.ink : prints.paperInk, `${title}, ${f.replace(".svg", "")}`, "extra-art")}<figcaption>${escape(f.replace(".svg", ""))}</figcaption></figure>`;
+          })
           .join("")}</div>`
       : ""
   }
@@ -97,8 +111,8 @@ const concepts = readdirSync(round, { withFileTypes: true })
   ${
     wordmark
       ? `<div class="wordmarks">
-    <figure class="bar on-light-chrome">${svgImage(wordmark, light.ink, `${title} wordmark`, "wordmark")}<span class="nav">Ingredients · Cuisines · Dishes</span></figure>
-    <figure class="bar on-dark-chrome">${svgImage(read("wordmark-dark.svg") ?? wordmark, dark.ink, `${title} wordmark, dark`, "wordmark")}<span class="nav">Ingredients · Cuisines · Dishes</span></figure>
+    <figure class="bar on-light-chrome">${svgImage(header!, light.ink, `${title} wordmark`, "wordmark")}<span class="nav">Ingredients · Cuisines · Dishes</span></figure>
+    <figure class="bar on-dark-chrome">${svgImage(headerDark!, dark.ink, `${title} wordmark, dark`, "wordmark")}<span class="nav">Ingredients · Cuisines · Dishes</span></figure>
     <figure class="hero on-paper">${svgImage(wordmark, prints.paperInk, `${title} wordmark, large`, "wordmark-large")}</figure>
   </div>`
       : ""
@@ -190,10 +204,10 @@ code { font-size: 0.9em; overflow-wrap: anywhere; }
 </style>
 <main>
   <header class="intro">
-    <p class="eyebrow">Logo round ${escape(number)}</p>
+    <p class="eyebrow">${single ? "Logo" : `Logo round ${escape(number)}`}</p>
     <h1>${escape(String(roundDoc.data.title ?? `Round ${number}`))}</h1>
     ${markdown(direction)}
-    <p>Reply in the chat with what to keep, what to drop, and what to push: “keep c2 and c5, push c5 bolder”.</p>
+    <p>${single ? "Reply in the chat: is the kit right, or what should change?" : "Reply in the chat with what to keep, what to drop, and what to push: “keep c2 and c5, push c5 bolder”."}</p>
   </header>
   ${concepts.join("\n")}
 </main>

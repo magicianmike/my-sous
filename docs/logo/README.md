@@ -12,3 +12,4 @@ MySous's logo, drawn round by round with the `logo-round` skill (`.claude/skills
 - [04](rounds/04/round.md), Line and Set down: Line turned, Drawn, Line lockup, Set down bolder, Being added, Slanted.
 - [05](rounds/05/round.md), The line lockup, with dimension: Daylight, Hollow, Rim, Wells, Tilted, Riso.
 - [06](rounds/06/round.md), Rim and wells: Rim and wells, Deeper, Sunk floor.
+- Finalist: [round 06, c1 Rim and wells](rounds/06/round.md); the kit is in [final/](final/), recorded in journal 0034. Shipping: #155.

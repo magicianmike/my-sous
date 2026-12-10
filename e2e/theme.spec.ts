@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 /** The page's background, as the browser paints it. */
 const background = (page: Page) => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
@@ -88,12 +88,16 @@ test.describe("with the device set to dark", () => {
 test("the switch ends the masthead's first row, at the page's edge, level with the logo", async ({ page }) => {
   await page.setViewportSize({ width: 1600, height: 900 });
   await page.goto("/");
-  const [control, logo, header] = await Promise.all([
-    theme(page).boundingBox(),
-    page.getByRole("banner").getByRole("link", { name: "MySous", exact: true }).boundingBox(),
-    page.getByRole("banner").boundingBox(),
-  ]);
+  // Polled: a bounding box doesn't wait for the page as expect does, and is null while the page goes live.
+  const box = async (locator: Locator) => {
+    let found: Awaited<ReturnType<Locator["boundingBox"]>> = null;
+    await expect.poll(async () => (found = await locator.boundingBox())).not.toBeNull();
+    return found!;
+  };
+  const control = await box(theme(page));
+  const logo = await box(page.getByRole("banner").getByRole("link", { name: "MySous", exact: true }));
+  const header = await box(page.getByRole("banner"));
 
-  expect(Math.abs(control!.x + control!.width - (header!.x + header!.width))).toBeLessThan(2);
-  expect(Math.abs(control!.y + control!.height / 2 - (logo!.y + logo!.height / 2))).toBeLessThan(8);
+  expect(Math.abs(control.x + control.width - (header.x + header.width))).toBeLessThan(2);
+  expect(Math.abs(control.y + control.height / 2 - (logo.y + logo.height / 2))).toBeLessThan(8);
 });

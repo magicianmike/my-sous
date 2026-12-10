@@ -10,6 +10,13 @@ const scrollBy = (page: Page, y: number) =>
 /** The bar's row: the bar itself takes no room, so it hangs from a line at the top. */
 const bar = (page: Page) => page.locator(".site-bar-row");
 
+/** Scrolls down until the bar has taken the masthead's place, which it does once the page is live. */
+const scrollToBar = (page: Page) =>
+  expect(async () => {
+    await scrollBy(page, 1200);
+    await expect(bar(page)).toBeVisible({ timeout: 1000 });
+  }).toPass();
+
 test("the masthead scrolls away, and a bar of one line takes its place with the logo, the sections and the theme", async ({
   page,
   isMobile,
@@ -19,9 +26,7 @@ test("the masthead scrolls away, and a bar of one line takes its place with the 
   await expect(page.getByRole("navigation", { name: "Main" })).toHaveCount(1);
   await expect(bar(page)).toHaveCount(0);
 
-  await scrollBy(page, 1200);
-
-  await expect(bar(page)).toBeVisible();
+  await scrollToBar(page);
   await expect.poll(async () => (await bar(page).boundingBox())?.y).toBe(0);
   await expect(bar(page).getByRole("link", { name: "MySous", exact: true })).toBeVisible();
   const nav = bar(page).getByRole("navigation", { name: "Main" });
@@ -47,8 +52,7 @@ test("the masthead scrolls away, and a bar of one line takes its place with the 
 
 test("headings that stick to the top stop under the bar while it shows", async ({ page }) => {
   await page.goto("/ingredients?with=garlic");
-  await scrollBy(page, 1200);
-  await expect(bar(page)).toBeVisible();
+  await scrollToBar(page);
 
   const row = bar(page);
   const finder = page.locator(".ingredient-finder-bar");
@@ -69,7 +73,7 @@ test("the Case Study keeps its own header, with no bar", async ({ page }) => {
 
 test("a new screen opens at its top, its masthead in view", async ({ page }) => {
   await page.goto("/ingredients?with=garlic");
-  await scrollBy(page, 1200);
+  await scrollToBar(page);
   await bar(page).getByRole("link", { name: "Dishes" }).click();
   await expect(page).toHaveURL(/\/dishes/);
 

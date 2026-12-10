@@ -117,7 +117,7 @@ ul {
 
 /* Page frame */
 
-/* The wordmark, then the nav beside it, where the eye lands first; on the Case Study, its label instead. */
+/* The logo, then the nav beside it, where the eye lands first; on the Case Study, its label instead. */
 .site-header {
   display: flex;
   flex-wrap: wrap;
@@ -169,7 +169,7 @@ body:has(.case-study) .site-theme {
   }
 }
 
-/* Ingredients and Cuisines, beside the wordmark; the current one underlined as well as marked. */
+/* Ingredients and Cuisines, beside the logo; the current one underlined as well as marked. */
 .site-nav ul {
   display: flex;
   gap: var(--space-3);
@@ -190,14 +190,12 @@ body:has(.case-study) .site-theme {
   text-decoration-thickness: var(--border-control);
 }
 
-.wordmark {
+/* The logo: its size sets the name's, and the tray follows the name. */
+.site-logo {
   display: inline-flex;
   align-items: center;
   min-height: var(--target);
-  font-family: var(--font-display);
   font-size: var(--text-2xl);
-  font-style: italic;
-  font-weight: var(--weight-bold);
   text-decoration: none;
 }
 

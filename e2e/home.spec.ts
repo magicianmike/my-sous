@@ -96,7 +96,7 @@ test("the top nav reaches Ingredients, Cuisines and Dishes on app screens, marks
     const nav = page.getByRole("navigation", { name: "Main" });
     await expect(nav.getByRole("link")).toHaveText(["Ingredients", "Cuisines", "Dishes"]);
   }
-  // The Case Study keeps a quiet header: the wordmark and its label.
+  // The Case Study keeps a quiet header: the logo and its label.
   await page.goto("/case-study");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Main" })).toHaveCount(0);
@@ -118,11 +118,11 @@ test("the header starts where the page's content does, with room before it", asy
       await expect.poll(async () => (found = await locator.boundingBox())).not.toBeNull();
       return found!;
     };
-    const wordmark = await box(page.getByRole("link", { name: "MySous", exact: true }));
+    const logo = await box(page.getByRole("link", { name: "MySous", exact: true }));
     const heading = await box(page.getByRole("main").getByRole("heading", { level: 1 }));
     const content = await box(page.getByRole("main"));
     // The ingredient page's first column holds its drawing; elsewhere the title leads the content.
-    expect(Math.abs(wordmark.x - content.x)).toBeLessThan(2);
+    expect(Math.abs(logo.x - content.x)).toBeLessThan(2);
     const header = await box(page.locator(".site-header"));
     const first = Math.min(heading.y, content.y);
     expect(first - (header.y + header.height)).toBeGreaterThanOrEqual(24);

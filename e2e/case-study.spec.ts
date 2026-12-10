@@ -28,7 +28,7 @@ test("the app links to the Case Study only from beside the theme switch, and the
   await page.getByRole("link", { name: "How MySous was made" }).click();
   await expect(page).toHaveURL(/\/case-study$/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("How MySous was made: a Case Study");
-  // The title is the only header: no wordmark or label above it, though the theme switch stays.
+  // The title is the only header: no logo or label above it, though the theme switch stays.
   await expect(page.getByRole("link", { name: "MySous", exact: true })).toHaveCount(0);
   await expect(page.getByText("Case Study", { exact: true })).toHaveCount(0);
   await expect(page.getByRole("radiogroup", { name: "Theme" })).toBeVisible();

@@ -15,6 +15,12 @@ describe("design tokens", () => {
     expect(css.startsWith(`:root { color-scheme: light; --bg: ${palettes.light.bg};`)).toBe(true);
   });
 
+  it("light a hollow's near wall in the light theme and its far wall in the dark, where shade would glow", () => {
+    const css = themeCss();
+    expect(css).toMatch(/^:root \{ color-scheme: light;[^}]* --shade-near: 0\.22; --shade-far: 0; --shade-cast: 0\.16;/);
+    expect(css).toMatch(/:root\[data-theme="dark"\] \{ color-scheme: dark;[^}]* --shade-near: 0; --shade-far: 0\.22; --shade-cast: 0;/);
+  });
+
   it("are worked out the way WCAG does", () => {
     // Known values: black on white is 21:1, and #767676 on white is the classic 4.54:1.
     expect(contrastRatio("#000000", "#ffffff")).toBeCloseTo(21, 1);

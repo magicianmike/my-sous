@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AddChip } from "@/components/AddChip";
 import { BasketIcon } from "@/components/BasketIcon";
 import { linenClass } from "@/components/BasketSpread";
+import { Logo } from "@/components/Logo";
 import { CardBack, FlipCard } from "@/components/FlipCard";
 import { IngredientPhoto, Photo, type IngredientPhotoLook } from "@/components/Photo";
 import { Polaroid } from "@/components/Polaroid";
@@ -20,7 +21,7 @@ import styles from "./visuals.module.css";
 /** What the pictures show: a few Ingredients, and a dish with its photo. */
 export type VisualData = { ingredients: IngredientPhotoLook[]; dish: { id: string; name: string; image?: Image } };
 
-export type VisualName = "idea" | "type" | "surfaces" | "layout" | "interaction" | "motion" | "images" | "ship";
+export type VisualName = "idea" | "type" | "surfaces" | "layout" | "interaction" | "motion" | "images" | "logo" | "ship";
 
 /** One section's picture. */
 export function ClientVisual({ of, data }: { of: VisualName; data: VisualData }) {
@@ -32,6 +33,7 @@ export function ClientVisual({ of, data }: { of: VisualName; data: VisualData })
   if (of === "interaction") return <InteractionVisual garlic={garlic} lemon={lemon} />;
   if (of === "motion") return <MotionVisual ingredients={[lemon, garlic, basil]} />;
   if (of === "images") return <ImagesVisual dish={data.dish} lemon={lemon} />;
+  if (of === "logo") return <LogoVisual ingredients={[lemon, garlic, basil]} />;
   return <ShipVisual />;
 }
 
@@ -231,6 +233,17 @@ function ImagesVisual({ dish, lemon }: { dish: VisualData["dish"]; lemon: Ingred
 }
 
 const CHECKS = ["Both themes", "Every width, no sideways scroll", "Reduced motion", "Big enough to tap", "AI photos say so"];
+
+/** The logo as a basket fills: a new Cook's empty tray, one Ingredient in, and three. */
+function LogoVisual({ ingredients }: { ingredients: IngredientPhotoLook[] }) {
+  return (
+    <div className={styles.logos}>
+      {[0, 1, 3].map((n) => (
+        <Logo key={n} ingredients={ingredients.slice(0, n)} />
+      ))}
+    </div>
+  );
+}
 
 function ShipVisual() {
   return (

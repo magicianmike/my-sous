@@ -1,0 +1,64 @@
+/* The tray and the name in a row, the tray as tall as the capitals. */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2em;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 144;
+  line-height: var(--leading-tight);
+}
+
+/* Fraunces's capitals stand about 0.7 of the text's size. */
+.tray {
+  flex: none;
+  height: 0.78em;
+  overflow: visible;
+}
+
+.edge,
+.rim,
+.well circle {
+  fill: none;
+  stroke: currentColor;
+}
+
+.rim {
+  stroke-opacity: 0.4;
+}
+
+.well circle {
+  stroke-opacity: 0.35;
+}
+
+.near,
+.far,
+.shadow {
+  fill: currentColor;
+}
+
+.near {
+  fill-opacity: var(--shade-near);
+}
+
+.far {
+  fill-opacity: var(--shade-far);
+}
+
+.shadow {
+  fill-opacity: var(--shade-cast);
+}
+
+.bowl circle:last-child {
+  fill: var(--wash);
+  stroke: var(--stroke);
+}
+
+/* A bowl grows in from its own centre. */
+.bowl {
+  transform-box: fill-box;
+  transform-origin: center;
+}

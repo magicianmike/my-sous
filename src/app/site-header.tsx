@@ -64,9 +64,11 @@ export function SiteHeader() {
 
   useEffect(() => {
     if (isCaseStudy || !masthead.current) return;
-    const observer = new IntersectionObserver(([entry]) =>
-      setGone(!entry.isIntersecting && entry.boundingClientRect.top < 0),
-    );
+    // A busy page can hand over several entries at once, oldest first; the last is where the masthead is now.
+    const observer = new IntersectionObserver((entries) => {
+      const entry = entries.at(-1)!;
+      setGone(!entry.isIntersecting && entry.boundingClientRect.top < 0);
+    });
     observer.observe(masthead.current);
     return () => observer.disconnect();
   }, [isCaseStudy]);

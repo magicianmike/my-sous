@@ -52,9 +52,11 @@
   fill-opacity: var(--shade-cast);
 }
 
+/* A bowl's outline is its Ingredient's stroke colour, softened in the light theme so it's a tint, not a dark ring. */
 .bowl circle:last-child {
   fill: var(--wash);
   stroke: var(--stroke);
+  stroke-opacity: var(--outline-strength);
 }
 
 /* A bowl grows in from its own centre. */

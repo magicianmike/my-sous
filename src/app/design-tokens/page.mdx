@@ -107,7 +107,7 @@ A hairline decorates; a control's edge is the heavier line, in a colour that con
 }
 ```
 
-A drawn object, such as the logo's tray, shows depth with the `--shade-*` tokens, opacities of its ink: `--shade-near` on a hollow's near wall, `--shade-far` on its far wall, and `--shade-cast` under what stands on the page. They swap with the theme, as colours do: in light, the near wall is shaded and things cast shadows; on the dark page, where shade in a light ink would glow, the far wall catches the light instead and nothing casts one.
+A drawn object, such as the logo's tray, shows depth with the `--shade-*` tokens, opacities of its ink: `--shade-near` on a hollow's near wall, `--shade-far` on its far wall, and `--shade-cast` under what stands on the page. They swap with the theme, as colours do: in light, the near wall is shaded and things cast shadows; on the dark page, where shade in a light ink would glow, the far wall catches the light instead and nothing casts one. `--outline-strength` softens a small outline in an Ingredient's stroke colour: half in light, where the deep strokes read as dark rings at header size, and all of it on the dark page, where they're already light.
 
 ```css
 .well-near {

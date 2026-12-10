@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M6 44 H94" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M6 80 H94" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M13 31 A9 7 0 0 1 31 31 Z" fill="currentColor"/>
+<path d="M11 31 H33 A11 11 0 0 1 22 42 A11 11 0 0 1 11 31 Z" fill="currentColor"/>
+<path d="M41 31 A9 7 0 0 1 59 31 Z" fill="currentColor"/>
+<path d="M39 31 H61 A11 11 0 0 1 50 42 A11 11 0 0 1 39 31 Z" fill="currentColor"/>
+<path d="M69 31 A9 7 0 0 1 87 31 Z" fill="currentColor"/>
+<path d="M67 31 H89 A11 11 0 0 1 78 42 A11 11 0 0 1 67 31 Z" fill="currentColor"/>
+<path d="M11 67 H33 A11 11 0 0 1 22 78 A11 11 0 0 1 11 67 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-opacity="0.5" stroke-linejoin="round"/>
+<path d="M39 67 H61 A11 11 0 0 1 50 78 A11 11 0 0 1 39 67 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-opacity="0.5" stroke-linejoin="round"/>
+<path d="M67 67 H89 A11 11 0 0 1 78 78 A11 11 0 0 1 67 67 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-opacity="0.5" stroke-linejoin="round"/>
+</svg>

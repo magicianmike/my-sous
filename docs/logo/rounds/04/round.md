@@ -26,3 +26,9 @@ Nothing was dropped outright; two first drafts failed and were redrawn:
 Also noted, not fixed: c5 still hints at a badge at 16 px, since its lifted bowl is the one thing breaking the tray's outline. c2's open rings close up at 16 px, so its difference of shape only shows from about 32 px; colour still carries it below that.
 
 ## Picks
+
+The author: "let's solidify on the line lockup, but see if we can add some other design flavor to this mark without major additions / changes. Think dimension"
+
+- Kept: c3 Line lockup.
+- Dropped: c1 Line turned, c2 Drawn, c4 Set down bolder, c5 Being added, c6 Slanted.
+- Note for round 5: keep the line lockup as it is, and add dimension, with no major additions or changes.

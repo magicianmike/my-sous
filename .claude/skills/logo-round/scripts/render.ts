@@ -52,7 +52,8 @@ function check(file: string) {
     if (new RegExp(`<${tag}[\\s>]`).test(svg)) problems.push(`${where}: has <${tag}>; outline text and inline everything.`);
   if (/(href|src)\s*=\s*["'](https?:|\/\/|data:)/.test(svg)) problems.push(`${where}: references an outside file.`);
   if (/\b(rgb|hsl)a?\(/.test(svg)) problems.push(`${where}: uses rgb()/hsl(); use a token's hex.`);
-  const colours = svg.match(/#[0-9a-fA-F]{3,8}\b/g) ?? [];
+  // A mask's black and white say what shows, not what's painted, so they're any value.
+  const colours = svg.replace(/<mask[\s\S]*?<\/mask>/g, "").match(/#[0-9a-fA-F]{3,8}\b/g) ?? [];
   for (const colour of new Set(colours.map((c) => c.toLowerCase())))
     if (!allowed.has(colour)) problems.push(`${where}: ${colour} isn't a MySous token or Ingredient colour.`);
   if (basename(file).endsWith("-ink.svg") && colours.length > 0)

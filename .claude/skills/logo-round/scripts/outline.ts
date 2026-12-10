@@ -37,11 +37,27 @@ if (Object.keys(axes).length > 0) {
 }
 const features = Object.fromEntries((option("features") ?? "").split(",").filter(Boolean).map((tag) => [tag, true]));
 
-const path = font.getPath(text, 0, size, size, {
-  kerning: true,
-  letterSpacing: tracking / 1000,
-  features,
-});
+/** Glyph by glyph, with kerning but no OpenType features: for fonts whose lookups opentype.js can't run. */
+function plainPath() {
+  const path = new opentype.Path();
+  const glyphs = [...text].map((char) => font.charToGlyph(char));
+  let x = 0;
+  glyphs.forEach((glyph, i) => {
+    // Passing the font applies its variation; the varied glyph carries the varied advance.
+    path.extend(glyph.getPath(x, size, size, {}, font));
+    const advance = (font.variation ? font.variation.getTransform(glyph) : glyph).advanceWidth ?? 0;
+    x += advance * (size / font.unitsPerEm) + tracking * (size / 1000);
+    if (glyphs[i + 1]) x += font.getKerningValue(glyph, glyphs[i + 1]) * (size / font.unitsPerEm);
+  });
+  return path;
+}
+let path;
+try {
+  path = font.getPath(text, 0, size, size, { kerning: true, letterSpacing: tracking / 1000, features });
+} catch (error) {
+  console.error(`Shaping failed (${(error as Error).message}); set glyph by glyph, without OpenType features.`);
+  path = plainPath();
+}
 const box = path.getBoundingBox();
 console.log(path.toSVG(2));
 console.log(

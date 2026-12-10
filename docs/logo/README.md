@@ -2,8 +2,8 @@
 
 MySous's logo, drawn round by round with the `logo-round` skill (`.claude/skills/logo-round/`) against `brief.md`.
 
-**Gallery:** not published yet; round 1 publishes it and writes its URL here.
+**Gallery:** https://claude.ai/artifact/8MFrAYTUKT4DC5szHz5PBH (private; update it in place, as the same artifact, every round).
 
 ## Rounds
 
-None yet.
+- [01](rounds/01/round.md), Six directions: Under, Torchon, Six bowls, Zest, Ticket, One line.

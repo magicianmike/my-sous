@@ -15,3 +15,6 @@ storybook-static/
 *storybook.log
 # Storybook, built into the site at /storybook by `npm run build`.
 public/storybook/
+# The logo-round gallery, built by `npm run logo:gallery`, and the fonts it outlines from.
+docs/logo/gallery.html
+docs/logo/fonts/

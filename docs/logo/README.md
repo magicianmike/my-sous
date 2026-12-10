@@ -7,3 +7,4 @@ MySous's logo, drawn round by round with the `logo-round` skill (`.claude/skills
 ## Rounds
 
 - [01](rounds/01/round.md), Six directions: Under, Torchon, Six bowls, Zest, Ticket, One line.
+- [02](rounds/02/round.md), The basket of six: Living tray, Spice wheel, Six letters, Braille, Pairing, Close up.

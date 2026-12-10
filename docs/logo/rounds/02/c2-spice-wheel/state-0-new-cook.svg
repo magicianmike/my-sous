@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<circle cx="50" cy="19" r="10.5" fill="none" stroke="currentColor" stroke-width="2.4000000000000004" stroke-opacity="0.35"/>
+<circle cx="76.85" cy="34.5" r="10.5" fill="none" stroke="currentColor" stroke-width="2.4000000000000004" stroke-opacity="0.35"/>
+<circle cx="76.85" cy="65.5" r="10.5" fill="none" stroke="currentColor" stroke-width="2.4000000000000004" stroke-opacity="0.35"/>
+<circle cx="50" cy="81" r="10.5" fill="none" stroke="currentColor" stroke-width="2.4000000000000004" stroke-opacity="0.35"/>
+<circle cx="23.15" cy="65.5" r="10.5" fill="none" stroke="currentColor" stroke-width="2.4000000000000004" stroke-opacity="0.35"/>
+<circle cx="23.15" cy="34.5" r="10.5" fill="none" stroke="currentColor" stroke-width="2.4000000000000004" stroke-opacity="0.35"/>
+<path fill="currentColor" transform="translate(40.45 30.50)" d="M9.69 8.70Q12.42 8.70 14.35 9.97Q16.29 11.23 17.31 13.63Q18.33 16.02 18.33 19.47Q18.33 22.80 17.22 25.22Q16.11 27.64 14.12 28.97Q12.12 30.30 9.40 30.30Q6.69 30.30 4.75 29.03Q2.80 27.77 1.78 25.34Q0.77 22.92 0.77 19.50Q0.77 16.19 1.87 13.76Q2.97 11.34 4.98 10.02Q6.99 8.70 9.69 8.70M12.85 19.88Q12.85 16.74 12.46 14.84Q12.07 12.93 11.34 12.10Q10.61 11.27 9.53 11.27Q8.47 11.27 7.74 12.12Q7 12.98 6.61 14.72Q6.22 16.47 6.22 19.09Q6.22 22.27 6.61 24.17Q7 26.07 7.76 26.91Q8.52 27.75 9.58 27.75Q10.62 27.75 11.36 26.89Q12.09 26.02 12.47 24.28Q12.85 22.53 12.85 19.88"/>
+</svg>

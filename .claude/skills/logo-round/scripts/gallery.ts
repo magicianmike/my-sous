@@ -59,6 +59,9 @@ const concepts = readdirSync(round, { withFileTypes: true })
     const title = String(notes.data.name ?? name);
     const fonts = (notes.data.fonts ?? []) as string[];
     const colours = (notes.data.colours ?? []) as string[];
+    // Any other SVG is a state or variant the concept wants seen, such as a living mark's states.
+    const standard = ["symbol.svg", "symbol-ink.svg", "symbol-dark.svg", "wordmark.svg", "wordmark-dark.svg"];
+    const extras = readdirSync(folder).filter((f) => f.endsWith(".svg") && !standard.includes(f)).sort();
     return `
 <article class="concept" id="${escape(name)}">
   <header class="concept-head">
@@ -70,6 +73,13 @@ const concepts = readdirSync(round, { withFileTypes: true })
     <figure class="stage on-linen">${svgImage(symbol, prints.paperInk, `${title} symbol on linen`, "mark")}<figcaption>Linen</figcaption></figure>
     <figure class="stage on-dark">${svgImage(read("symbol-dark.svg") ?? symbol, dark.ink, `${title} symbol on the dark page`, "mark")}<figcaption>Dark page</figcaption></figure>
   </div>
+  ${
+    extras.length
+      ? `<div class="extras">${extras
+          .map((f) => `<figure class="extra on-paper">${svgImage(read(f)!, prints.paperInk, `${title}, ${f.replace(".svg", "")}`, "extra-art")}<figcaption>${escape(f.replace(".svg", ""))}</figcaption></figure>`)
+          .join("")}</div>`
+      : ""
+  }
   <div class="contexts">
     <figure class="context">
       <div class="tab on-light-chrome">${svgImage(ink, light.ink, "16 px", "px16")}<span>MySous</span></div>
@@ -147,6 +157,10 @@ figcaption { font-size: 13px; color: var(--ink-muted); }
 .stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .stage { display: grid; justify-items: center; gap: 8px; padding: 24px 12px 12px; border-radius: 4px; }
 .mark { width: min(180px, 100%); aspect-ratio: 1; }
+.extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.extra { display: grid; justify-items: center; align-content: center; gap: 8px; padding: 16px 12px 10px; border-radius: 4px; }
+.extra figcaption { color: inherit; opacity: 0.7; }
+.extra-art { height: 96px; width: auto; max-width: 100%; }
 .contexts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .context { display: grid; gap: 8px; align-content: start; padding: 16px; background: var(--sunk); border-radius: 4px; }
 .tab { display: flex; align-items: center; gap: 8px; width: 220px; max-width: 100%; padding: 8px 12px; border-radius: 8px 8px 0 0; font-size: 13px; }

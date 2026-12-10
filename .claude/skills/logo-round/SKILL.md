@@ -27,6 +27,7 @@ docs/logo/
       wordmark.svg         the name, outlined
       symbol-dark.svg      optional: the mark for the dark page, where its colours change
       wordmark-dark.svg    optional: likewise
+      <other>.svg          optional: states or variants the gallery shows in a row, named for what they show (state-3.svg)
       renders/             built by `npm run logo:render`
   final/                   the finalist kit
 ```

@@ -22,3 +22,7 @@ Nothing was dropped; one problem across all three was fixed:
 Also noted, not fixed: at 16 px all three are the same favicon as round 4's, since the depth is detail.
 
 ## Picks
+
+The author: "let's finalize on c1"
+
+- Finalist: c1 Rim and wells.

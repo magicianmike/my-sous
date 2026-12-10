@@ -5,7 +5,7 @@ import { themeCss } from "@/design/tokens";
 import { KitchenProvider } from "./combination";
 import { CombinationTray } from "./combination-tray";
 import "./globals.css";
-import { CaseStudyLink, SiteNav, SkipLinks, Wordmark } from "./site-chrome";
+import { CaseStudyLink, SiteLogo, SiteNav, SkipLinks } from "./site-chrome";
 import { ThemeSwitch } from "./theme-switch";
 
 const display = Fraunces({
@@ -26,6 +26,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://my-sous.vercel.app"),
   title: { default: "MySous", template: "%s · MySous" },
   description: "Find what goes with what, and why.",
+  // Rendered from the logo's kit by `npm run logo-assets` (journal 0034). The favicon's SVG first, its PNG for
+  // browsers that don't take one.
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -43,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="shell">
             <div className="page">
               <header id="top" className="site-header">
-                <Wordmark />
+                <SiteLogo />
                 <SiteNav />
                 <div className="site-theme">
                   <CaseStudyLink />

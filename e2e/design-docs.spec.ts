@@ -10,6 +10,7 @@ const SECTIONS = [
   "Interaction",
   "Motion",
   "Images on screen",
+  "The logo",
   "Before it ships",
 ];
 

@@ -2,19 +2,28 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CombinationLink } from "./combination";
+import { Logo } from "@/components/Logo";
+import { CombinationLink, useCombination, withSearchParams } from "./combination";
 
 /** Whether this screen is the Case Study, which reads as a document rather than an app screen. */
 export function useIsCaseStudy(): boolean {
   return usePathname().startsWith("/case-study");
 }
 
-/** The wordmark, home to the app. The Case Study's own title is its only header, so it has none. */
-export function Wordmark() {
+/** The logo, its tray holding the Cook's basket; an empty tray until the page can read the basket from the URL. */
+const BasketLogo = withSearchParams(
+  function BasketLogo() {
+    return <Logo ingredients={useCombination().combination.ingredients} />;
+  },
+  () => <Logo ingredients={[]} />,
+);
+
+/** The logo, home to the app. The Case Study's own title is its only header, so it has none. */
+export function SiteLogo() {
   if (useIsCaseStudy()) return null;
   return (
-    <CombinationLink href="/" className="wordmark">
-      MySous
+    <CombinationLink href="/" className="site-logo">
+      <BasketLogo />
     </CombinationLink>
   );
 }

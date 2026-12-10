@@ -182,7 +182,18 @@ Every AI-generated photo says so, with the sparkle note: on prints and banners, 
 
 </DocsSection>
 
-<DocsSection id="ship" number={9} title="Before it ships" lead="Five design checks before anything new ships." visual={<Visual of="ship" />}>
+<DocsSection id="logo" number={9} title="The logo" lead="The basket as a tray of six, beside the name. It fills as the Cook's basket does." visual={<Visual of="logo" />}>
+
+The logo is a tray of six, the basket's six places, drawn in the Ingredient drawings' light line, standing as tall as the capitals of "MySous" set in Fraunces at book weight ([journal 0034](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0034-logo.md)).
+
+- **It's the Cook's basket.** Each Ingredient added fills a bowl in its own colour, in the order added, and the empty places are wells. Use the [Logo](/storybook?path=/docs/components-logo--docs) with the basket, never a picture of it.
+- **Where it can't know the basket,** as an app icon, a favicon or a link preview, it shows three: garlic, lemon and chile. Those files come from the logo's kit, by `npm run logo-assets`.
+- **It's lit from the left,** as every photo is: shade on a well's near wall and under a filled bowl. On the dark page the light catches a well's far wall instead (the `--shade-*` tokens), since shade in a light ink would glow.
+- **Its name is the word.** The tray is decorative and never announced; the basket says what's in it, in words.
+
+</DocsSection>
+
+<DocsSection id="ship" number={10} title="Before it ships" lead="Five design checks before anything new ships." visual={<Visual of="ship" />}>
 
 - It looks right in both themes.
 - It holds at every width, from a 320-pixel phone to a wide desktop and at 200% zoom, with no sideways scroll.

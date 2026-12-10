@@ -6,6 +6,7 @@
   "scripts": {
     "images": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/build-images.ts",
     "placeholder": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/render-placeholder.ts",
+    "logo-assets": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/render-logo-assets.ts",
     "logo:outline": "node --experimental-strip-types --disable-warning=ExperimentalWarning .claude/skills/logo-round/scripts/outline.ts",
     "logo:render": "node --experimental-strip-types --disable-warning=ExperimentalWarning .claude/skills/logo-round/scripts/render.ts",
     "logo:gallery": "node --experimental-strip-types --disable-warning=ExperimentalWarning .claude/skills/logo-round/scripts/gallery.ts",

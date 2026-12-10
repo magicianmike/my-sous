@@ -365,6 +365,18 @@ export const motion = {
   "motion-stagger": "45ms",
 };
 
+/**
+ * How a drawn object shows depth, lit from the left as the app's photos are: shade on a hollow's near wall, and
+ * under whatever stands on the page. On the dark page, shade in its light ink would glow, so the light catches a
+ * hollow's far wall instead and nothing casts a shadow. Each is an opacity of the ink. The logo's tray uses them.
+ * `outlineStrength` is how much of an Ingredient's stroke colour a small outline lets through: in light the deep
+ * strokes read as dark rings at header size, so less; on the dark page the strokes are already light, so all.
+ */
+export const lighting: Record<"light" | "dark", Record<string, string>> = {
+  light: { shadeNear: "0.22", shadeFar: "0", shadeCast: "0.16", outlineStrength: "0.7" },
+  dark: { shadeNear: "0", shadeFar: "0.22", shadeCast: "0", outlineStrength: "1" },
+};
+
 const kebab = (key: string) => key.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
 const declarations = (tokens: Record<string, string>) =>
   Object.entries(tokens)
@@ -379,9 +391,9 @@ export function themeCss(): string {
   // The dark theme for whatever `root` selects, its Ingredient colours included. Content images are
   // a little less bright in it, so a light one doesn't glare from a dark page.
   const dark = (root: string) =>
-    `${root} { color-scheme: dark; ${declarations(palettes.dark)} --image-filter: brightness(0.85); } ${root} .hue { --wash: var(--wash-dark); --stroke: var(--stroke-dark); }`;
+    `${root} { color-scheme: dark; ${declarations(palettes.dark)} ${declarations(lighting.dark)} --image-filter: brightness(0.85); } ${root} .hue { --wash: var(--wash-dark); --stroke: var(--stroke-dark); }`;
   return [
-    `:root { color-scheme: light; ${declarations(palettes.light)} ${declarations(scales)} ${declarations(prints)} ${declarations(motion)} --image-filter: none; }`,
+    `:root { color-scheme: light; ${declarations(palettes.light)} ${declarations(scales)} ${declarations(prints)} ${declarations(motion)} ${declarations(lighting.light)} --image-filter: none; }`,
     // An Ingredient's colours arrive as --wash-light, --wash-dark and so on (see hueStyle);
     // .hue picks the pair for the theme, so dark stays a token swap.
     `.hue { --wash: var(--wash-light); --stroke: var(--stroke-light); }`,

@@ -209,6 +209,13 @@
   cursor: pointer;
 }
 
+.logos {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  font-size: var(--text-2xl);
+}
+
 .images {
   display: grid;
   grid-template-columns: minmax(0, 13em) auto;

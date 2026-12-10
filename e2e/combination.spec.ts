@@ -1,4 +1,5 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
 
 /** The Combination sits in a sheet opened from the bar, except on What to make and a dish's page, which show it in the page. */
 function inSheet(page: Page) {
@@ -306,4 +307,20 @@ test("Add shows a basket and a plus, with its words in a tooltip on hover or foc
   await page.keyboard.press("Shift+Tab");
   await page.keyboard.press("Tab");
   await expect(tooltip).toBeVisible();
+});
+
+test("the logo's tray holds the basket, a bowl for each Ingredient in the order added, and keeps its name", async ({ page }) => {
+  const logo = page.getByRole("link", { name: "MySous", exact: true });
+  const bowls = logo.locator("g.hue");
+  const wash = (id: string) => readFileSync(`content/ingredients/${id}.md`, "utf8").match(/\n\s+wash: "(#[0-9a-f]+)"/)![1];
+
+  await page.goto("/ingredients/lemon");
+  await expect(bowls).toHaveCount(0);
+  await page.goto("/ingredients/lemon?with=garlic,chile");
+  await expect(bowls).toHaveCount(2);
+  await page.getByRole("button", { name: "Add Lemon to your basket" }).click();
+  await expect(bowls).toHaveCount(3);
+  for (const [i, id] of ["garlic", "chile", "lemon"].entries())
+    await expect(bowls.nth(i)).toHaveAttribute("style", new RegExp(`--wash-light: ?${wash(id)}`));
+  await expect(logo).toHaveAccessibleName("MySous");
 });

@@ -163,7 +163,7 @@ A token here is named for what it sizes. A new size goes in with a comment sayin
 - **A part answers to its container.** Inside a component, use container queries (`@container`, `cqw`, `cqh`); keep media queries for the page's layout.
 - **Nothing can widen its column.** Grid columns are `minmax(0, 1fr)`, and a grid's children get `min-width: 0`. Something wider scrolls across inside its own box, with `overflow-x: auto`.
 - **A page's width is set from the page.** A page that needs more room says so with a `:has()` rule in `globals.css`, as `main:has(.suggestions-board)` does, rather than each component reaching out.
-- **What stays in view sits below what's already there.** A heading that sticks uses `top: 0`; what sticks under it uses `top: var(--sticky-top)`, which the layout sets.
+- **What stays in view sits below what's already there.** A heading that sticks uses `top: var(--header-offset, 0em)`, so it stops under the header's bar while the bar shows; what sticks under it uses `top: var(--sticky-top)`, which the layout sets. A part of the page that's jumped to leaves room for the bar in its `scroll-margin-top` (`var(--site-bar-height)`).
 - **An animation leaves its end state free.** Use `animation-fill-mode: backwards`, so hover and focus can transition after it.
 - **Linen and buttons are classes, not components.** `linenClass()` puts linen under prints; `buttonClass(variant)` makes a link look like a button.
 

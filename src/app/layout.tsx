@@ -5,8 +5,8 @@ import { themeCss } from "@/design/tokens";
 import { KitchenProvider } from "./combination";
 import { CombinationTray } from "./combination-tray";
 import "./globals.css";
-import { CaseStudyLink, SiteLogo, SiteNav, SkipLinks } from "./site-chrome";
-import { ThemeSwitch } from "./theme-switch";
+import { SkipLinks } from "./site-chrome";
+import { SiteHeader } from "./site-header";
 
 const display = Fraunces({
   subsets: ["latin"],
@@ -51,14 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {/* On a phone, the page scrolls above the basket bar, which keeps a row of its own. */}
           <div className="shell">
             <div className="page">
-              <header id="top" className="site-header">
-                <SiteLogo />
-                <SiteNav />
-                <div className="site-theme">
-                  <CaseStudyLink />
-                  <ThemeSwitch />
-                </div>
-              </header>
+              <SiteHeader />
               <div className="app">
                 <main id="main">{children}</main>
               </div>

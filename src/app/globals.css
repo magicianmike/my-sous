@@ -117,36 +117,244 @@ ul {
 
 /* Page frame */
 
-/* The logo, then the nav beside it, where the eye lands first; on the Case Study, its label instead. */
+/* The top of the page: on app screens a masthead; on the Case Study, room for its corner links. */
 .site-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0 var(--space-5);
-  /* As wide as the page, so it starts where the content does rather than shrinking to its middle. */
+  /* As wide as the page, so it lines up with the content rather than shrinking to its middle. */
   width: 100%;
   max-width: var(--page-width);
   margin: 0 auto var(--space-5);
-  padding-block: var(--space-3);
 }
 
-/* The theme's sun and moon, at the end of the header; on a phone, on a row of their own. */
+/*
+ * A menu's masthead: the logo centred, the Case Study's link and the theme in the corner, and the three sections
+ * centred under the logo, between two rules. On a phone the logo moves to the start of its row.
+ */
+.site-masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-areas:
+    ". logo end"
+    "nav nav nav";
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+  padding-top: var(--space-4);
+}
+
+.site-masthead .site-logo {
+  grid-area: logo;
+  font-size: var(--text-title);
+}
+
+.site-masthead .site-theme {
+  grid-area: end;
+  justify-self: end;
+  align-self: start;
+}
+
+/*
+ * The rules run from one edge of the window to the other: a border image drawn out past the nav's sides, which widens
+ * nothing the window could scroll to.
+ */
+.site-masthead .site-nav {
+  grid-area: nav;
+  justify-self: stretch;
+  display: flex;
+  justify-content: center;
+  padding-block: var(--space-1);
+  border-block: var(--border-hairline) solid transparent;
+  border-image: linear-gradient(var(--line), var(--line)) 1 / var(--border-hairline) 0 / 0 100vmax;
+}
+
+.site-masthead .site-nav a {
+  font-size: var(--text-xl);
+}
+
+@media (max-width: 41.99rem) {
+  .site-masthead {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      "logo . end"
+      "nav nav nav";
+    column-gap: var(--space-2);
+  }
+
+  .site-masthead .site-nav a {
+    font-size: var(--text-lg);
+  }
+}
+
+/*
+ * Once the masthead has scrolled away, the bar takes its place at the top of the window, on the page's colour from
+ * edge to edge, over a hairline and a soft shadow. It takes no room in the page: it hangs from a line at the top
+ * that sticks.
+ */
+.page {
+  /* As tall as the theme's switch, with room around it; on a phone, as tall as its one button. */
+  --site-bar-height: calc(var(--target) + var(--space-4));
+}
+
+.site-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 0;
+}
+
+.site-bar-row {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: var(--space-4);
+  height: var(--site-bar-height);
+  /*
+   * The page's colour, with the hairline at its foot, drawn out to the window's edges as a border image, which widens
+   * nothing the window could scroll to. A filter casts the soft shadow under all of it. The background is the same
+   * colour, set too, so contrast checkers can see what the bar's words sit on.
+   */
+  background: var(--bg);
+  border-image: linear-gradient(to top, var(--line) var(--border-hairline), var(--bg) var(--border-hairline)) fill 0 //
+    0 100vmax;
+  filter: drop-shadow(var(--shadow-small));
+  transition:
+    translate var(--motion-slow) var(--ease-out),
+    opacity var(--motion-base) var(--ease-out);
+}
+
+/* It slides down into place as it arrives. */
+@starting-style {
+  .site-bar-row {
+    opacity: 0;
+    translate: 0 -100%;
+  }
+}
+
+/* Headings that stick to the top of the page stop under the bar while it shows. */
+.page:has(> .site-bar) {
+  --header-offset: calc(var(--site-bar-height) + var(--border-hairline));
+}
+
+.site-bar-logo {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  font-size: var(--text-xl);
+  text-decoration: none;
+}
+
+.site-bar .site-theme {
+  justify-self: end;
+}
+
+/*
+ * On a phone, the bar holds the tray, the sections from the start of the row, and the theme as one button; the name
+ * and the Case Study's link stay in the masthead. On the narrowest phones the sections go down a size.
+ */
+@media (max-width: 41.99rem) {
+  .page {
+    --site-bar-height: calc(var(--target) + var(--space-2));
+  }
+
+  .site-bar-row {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    column-gap: var(--space-2);
+  }
+
+  .site-bar-name {
+    position: absolute;
+    width: var(--border-hairline);
+    height: var(--border-hairline);
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .site-bar .case-study-link {
+    display: none;
+  }
+
+  .site-bar .site-nav li + li::before {
+    content: none;
+  }
+
+  .site-bar .site-nav a {
+    font-size: var(--text-base);
+  }
+}
+
+@media (max-width: 22.49rem) {
+  .site-bar .site-nav ul {
+    gap: var(--space-1);
+  }
+
+  .site-bar .site-nav a {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-bar-row {
+    transition: none;
+  }
+}
+
+/* The Case Study's link and the theme's sun and moon, side by side. */
 .site-theme {
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  margin-inline-start: auto;
+}
+
+.site-theme > * {
+  flex: none;
 }
 
 /*
- * Wider than a phone, in the window's top-right corner rather than the page's: placed against the
- * window, in the body's gutter, centred on the header's first row.
+ * The theme as one button, where the switch has no room: in the bar on a phone, and in the masthead on the narrowest
+ * phones.
  */
-@media (min-width: 32rem) {
-  .site-theme {
-    position: absolute;
-    top: calc(var(--space-3) - var(--space-1));
-    right: var(--space-4);
+.theme-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--target);
+  height: var(--target);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--sunk);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.theme-toggle svg {
+  width: var(--space-5);
+  height: var(--space-5);
+}
+
+@media (max-width: 41.99rem) {
+  .site-masthead .site-theme,
+  .site-bar .site-theme {
+    gap: var(--space-2);
+  }
+
+  .site-bar .site-theme [role="radiogroup"] {
+    display: none;
+  }
+
+  .site-bar .theme-toggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 22.49rem) {
+  .site-masthead .site-theme [role="radiogroup"] {
+    display: none;
+  }
+
+  .site-masthead .theme-toggle {
+    display: inline-flex;
   }
 }
 
@@ -169,11 +377,22 @@ body:has(.case-study) .site-theme {
   }
 }
 
-/* Ingredients and Cuisines, beside the logo; the current one underlined as well as marked. */
+/* The three sections, in the menu's italic, a dot between each; the current one underlined as well as marked. */
 .site-nav ul {
   display: flex;
-  gap: var(--space-3);
+  gap: var(--space-2);
   margin: 0;
+}
+
+.site-nav li {
+  display: flex;
+  align-items: center;
+}
+
+.site-nav li + li::before {
+  content: "·";
+  margin-inline-end: var(--space-2);
+  color: var(--ink-muted);
 }
 
 .site-nav a {
@@ -181,13 +400,24 @@ body:has(.case-study) .site-theme {
   align-items: center;
   min-height: var(--target);
   padding-inline: var(--space-1);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--weight-regular);
   font-size: var(--text-lg);
-  font-weight: var(--weight-heavy);
+  font-variation-settings: "SOFT" 100, "WONK" 1;
 }
 
 .site-nav a[aria-current="page"] {
   text-decoration-line: underline;
-  text-decoration-thickness: var(--border-control);
+  text-decoration-thickness: var(--border-hairline);
+  text-underline-offset: 0.2em;
+}
+
+/* On a phone the sections sit closer, without the dots. */
+@media (max-width: 41.99rem) {
+  .site-masthead .site-nav li + li::before {
+    content: none;
+  }
 }
 
 /* The logo: its size sets the name's, and the tray follows the name. */
@@ -201,7 +431,7 @@ body:has(.case-study) .site-theme {
 
 /*
  * On a phone, the screen is two rows: the page, which scrolls, and the basket bar at the foot, so
- * nothing on the page can sit under the bar. It's positioned so the theme switch scrolls with it.
+ * nothing on the page can sit under the bar. It's positioned, so what's placed against it scrolls with it.
  */
 .shell {
   display: grid;
@@ -477,10 +707,7 @@ html:has(.home-table) {
   overflow-x: clip;
 }
 
-/*
- * Above the table, the header sits on the page's colour, solid, from one edge of the window to the other. Not
- * positioned, so the theme switch still places itself against the window.
- */
+/* Above the table, the header sits on the page's colour, solid, from one edge of the window to the other. */
 body:has(.home-table) .site-header {
   background: var(--bg);
   box-shadow: 0 0 0 100vmax var(--bg);
@@ -836,7 +1063,7 @@ main:has(.ingredient-shelves) {
 /* Stuck to the top of the screen, on the page's colour, as the shelves scroll under it. */
 .ingredient-kinds {
   position: sticky;
-  top: 0;
+  top: var(--header-offset, 0em);
   z-index: 3;
   margin-top: calc(var(--space-7) * -1);
   border: var(--border-hairline) solid var(--line);
@@ -876,9 +1103,9 @@ main:has(.ingredient-shelves) {
   color: var(--ink);
 }
 
-/* A shelf jumped to lands below the kinds stuck at the top. */
+/* A shelf jumped to lands below the kinds stuck at the top, and the header's bar, which shows by the time it lands. */
 .ingredient-shelf-section {
-  scroll-margin-top: calc(var(--target) + var(--space-5));
+  scroll-margin-top: calc(var(--site-bar-height) + var(--target) + var(--space-5));
 }
 
 /*
@@ -887,7 +1114,7 @@ main:has(.ingredient-shelves) {
  */
 .ingredient-finder-bar {
   position: sticky;
-  top: 0;
+  top: var(--header-offset, 0em);
   z-index: 3;
   background: var(--bg);
 }
@@ -898,7 +1125,7 @@ main:has(.ingredient-shelves) {
 }
 
 .ingredient-shelf-section {
-  scroll-margin-top: calc(var(--finder-bar-height, var(--target)) + var(--space-5));
+  scroll-margin-top: calc(var(--site-bar-height) + var(--finder-bar-height, var(--target)) + var(--space-5));
 }
 
 @media (max-width: 40rem) {

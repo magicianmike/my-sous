@@ -9,6 +9,15 @@ function print(page: Page, name: string) {
 
 const opener = (page: Page) => page.getByRole("button", { name: /^Your basket/ });
 
+/** How far the stuck search sits from the foot of the header's bar, which takes the masthead's place once it has gone. */
+const underHeaderBar = async (page: Page) => {
+  const [search, bar] = await Promise.all([
+    page.locator(".ingredient-finder-bar").boundingBox(),
+    page.locator(".site-bar-row").boundingBox(),
+  ]);
+  return search && bar ? Math.abs(search.y - (bar.y + bar.height)) : Infinity;
+};
+
 test("every print has an outlined add button, always showing, quieter than an Ingredient page's solid one", async ({
   page,
 }) => {
@@ -143,14 +152,14 @@ test("the kinds under the search jump to their shelf, stay at the top with it as
   await expect(page).toHaveURL(/#shelf-condiment$/);
   await expect(kinds.getByRole("link", { name: "Condiments", exact: true })).toHaveAttribute("aria-current", "location");
   await expect(kinds.locator("[aria-current]")).toHaveCount(1);
-  // The search and the kinds stuck to the top, and the shelf jumped to just below them, its heading in sight.
+  // The search and the kinds stuck to the top, under the header's bar, and the shelf jumped to just below them, its
+  // heading in sight.
   await expect(filter(page)).toBeInViewport();
-  const [top, bar, heading] = [
-    await page.locator(".ingredient-finder-bar").boundingBox(),
+  await expect.poll(() => underHeaderBar(page)).toBeLessThanOrEqual(2);
+  const [bar, heading] = [
     await kinds.boundingBox(),
     await page.getByRole("heading", { level: 2, name: "Condiments" }).boundingBox(),
   ];
-  expect(top!.y).toBeLessThanOrEqual(1);
   expect(heading!.y).toBeGreaterThan(bar!.y + bar!.height);
   expect(heading!.y).toBeLessThan(bar!.y + bar!.height + 100);
 });
@@ -167,7 +176,7 @@ test("on a phone, the search alone stays at the top as the shelves scroll by, wi
   await expect(page.getByRole("region", { name: /^Pairs/ })).toHaveCount(0);
   await page.getByRole("heading", { level: 2, name: "Condiments" }).scrollIntoViewIfNeeded();
   await expect(filter(page)).toBeInViewport();
-  expect((await page.locator(".ingredient-finder-bar").boundingBox())!.y).toBeLessThanOrEqual(1);
+  await expect.poll(() => underHeaderBar(page)).toBeLessThanOrEqual(2);
 });
 
 test("beside the search, a few to add in a tap: those that pair with the most, then those that pair well with the basket", async ({

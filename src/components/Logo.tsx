@@ -65,12 +65,17 @@ export function LogoTray({ ingredients }: Props) {
   );
 }
 
+type LogoProps = Props & {
+  /** A class for the name, for a container that hides it where there's no room; the name still names the logo. */
+  nameClassName?: string;
+};
+
 /** The logo: the tray, the height of the name's capitals, beside "MySous". Its name is the word, whatever the tray holds. */
-export function Logo({ ingredients }: Props) {
+export function Logo({ ingredients, nameClassName }: LogoProps) {
   return (
     <span className={styles.logo}>
       <LogoTray ingredients={ingredients} />
-      <span className={styles.name}>MySous</span>
+      <span className={[styles.name, nameClassName].filter(Boolean).join(" ")}>MySous</span>
     </span>
   );
 }

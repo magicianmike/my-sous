@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect x="10" y="18" width="80" height="64" rx="16" fill="none" stroke="currentColor" stroke-width="3.6"/>
+<circle cx="29" cy="37" r="8" fill="#ece6f2"/>
+<clipPath id="b0"><circle cx="29" cy="37" r="8"/></clipPath>
+<g clip-path="url(#b0)"><circle cx="29" cy="37" r="8" fill="#5b4675" fill-opacity="0.6"/><circle cx="32.4" cy="40.6" r="8.4" fill="#ece6f2"/></g>
+<circle cx="29" cy="37" r="8" fill="none" stroke="#5b4675" stroke-width="3.6"/>
+<circle cx="50" cy="37" r="8" fill="#f6ecb8"/>
+<clipPath id="b1"><circle cx="50" cy="37" r="8"/></clipPath>
+<g clip-path="url(#b1)"><circle cx="50" cy="37" r="8" fill="#6b5a0c" fill-opacity="0.6"/><circle cx="53.4" cy="40.6" r="8.4" fill="#f6ecb8"/></g>
+<circle cx="50" cy="37" r="8" fill="none" stroke="#6b5a0c" stroke-width="3.6"/>
+<circle cx="71" cy="37" r="8" fill="#f7cfc8"/>
+<clipPath id="b2"><circle cx="71" cy="37" r="8"/></clipPath>
+<g clip-path="url(#b2)"><circle cx="71" cy="37" r="8" fill="#8e2416" fill-opacity="0.6"/><circle cx="74.4" cy="40.6" r="8.4" fill="#f7cfc8"/></g>
+<circle cx="71" cy="37" r="8" fill="none" stroke="#8e2416" stroke-width="3.6"/>
+<circle cx="29" cy="63" r="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<circle cx="50" cy="63" r="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<circle cx="71" cy="63" r="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+</svg>

@@ -11,3 +11,4 @@ MySous's logo, drawn round by round with the `logo-round` skill (`.claude/skills
 - [03](rounds/03/round.md), The living tray, six ways: Six-cup tin, Line, With drawings, Shelf, Strip, Set down.
 - [04](rounds/04/round.md), Line and Set down: Line turned, Drawn, Line lockup, Set down bolder, Being added, Slanted.
 - [05](rounds/05/round.md), The line lockup, with dimension: Daylight, Hollow, Rim, Wells, Tilted, Riso.
+- [06](rounds/06/round.md), Rim and wells: Rim and wells, Deeper, Sunk floor.

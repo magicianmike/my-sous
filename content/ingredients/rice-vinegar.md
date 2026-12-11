@@ -1,7 +1,7 @@
 ---
 name: Rice vinegar
 category: condiment
-cuisines: [japanese, cantonese]
+cuisines: [japanese, cantonese, korean]
 slotTypes: [acid]
 tip: Buy unseasoned rice vinegar; the seasoned kind already has sugar and salt in it, for sushi rice.
 culturalContext: In Japanese home cooking it seasons sushi rice, vinegared dishes such as namasu, marinades and dressings, and Kyoto has long treated vinegar as an essential seasoning. Many Cantonese cooks use white rice vinegar for sweet and sour sauces, for its low acidity.

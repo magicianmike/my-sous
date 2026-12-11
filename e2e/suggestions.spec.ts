@@ -44,7 +44,7 @@ test("a dish one Ingredient away offers it, one tap to add, and moves to Ready n
 test("the banner pictures the best match and counts the dishes by how close they are", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic,lemon");
   const banner = page.getByRole("heading", { level: 1, name: "What to make" }).locator("xpath=ancestor::header[1]");
-  await expect(banner).toContainText("1 ready now");
+  await expect(banner).toContainText("2 ready now");
   await banner.getByRole("link", { name: /^Pictured: / }).click();
   await expect(page).toHaveURL(/\/formulas\/[\w-]+\?with=chicken-thigh,garlic,lemon$/);
 });
@@ -59,12 +59,12 @@ test("with no Combination, What to make shows six open Slots and one way forward
 });
 
 test("What to make lists only the dishes the basket fits", async ({ page }) => {
-  // Chicken thigh and garlic cover at least half of what these five need, and too little of the rest.
+  // Chicken thigh and garlic cover at least half of what these six need, and too little of the rest.
   await page.goto("/suggestions?with=chicken-thigh,garlic");
   const links = page.getByRole("main").getByRole("article").getByRole("link");
-  await expect(links).toHaveCount(5);
+  await expect(links).toHaveCount(6);
   const names = await links.allTextContents();
-  expect(names.sort()).toEqual(["Fried rice", "One-pot braise", "Pan sauce", "Sheet-pan roast", "Stir-fry"]);
+  expect(names.sort()).toEqual(["Fried rice", "One-pot braise", "Pan sauce", "Sheet-pan roast", "Skewers", "Stir-fry"]);
 });
 
 test("when no dish fits, What to make names the closest and what to add, and adding one brings a dish in", async ({

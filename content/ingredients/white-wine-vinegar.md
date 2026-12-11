@@ -1,7 +1,7 @@
 ---
 name: White wine vinegar
 category: condiment
-cuisines: [southern-italian]
+cuisines: [southern-italian, ligurian]
 slotTypes: [acid]
 tip: For scapece, pour the vinegar over the vegetables while they're still hot from frying, with the mint and garlic, and let them sit for a while before serving.
 culturalContext: In Naples, zucchine alla scapece are fried, then left for a short time in white wine vinegar with mint and often garlic; the name likely comes from the Spanish escabeche.

@@ -1,7 +1,7 @@
 ---
 name: Lamb
 category: meat
-cuisines: [levantine, punjabi, southern-italian]
+cuisines: [levantine, punjabi, southern-italian, persian]
 slotTypes: [protein]
 tip: Ground lamb carries a lot of fat, so it browns well without much oil; for a karahi, finish the pan with green chiles, fine strips of ginger and cilantro.
 culturalContext: In Levantine cooking, lamb goes into kafta, eggplant fatteh and dumplings in yogurt, though many cooks use beef or a mix. In Punjabi and Pakistani cooking, "mutton" usually means goat or lamb, slow-cooked in karahi or with cauliflower in gobi gosht. In Naples, lamb with peas is a traditional Easter dish.

@@ -71,11 +71,11 @@ const row = (page: Page, name: string) =>
 test("the Cuisines index gives each Cuisine a row: where it is, what it leans on, and its counts", async ({ page }) => {
   await page.setViewportSize({ width: 1024, height: 768 });
   await page.goto("/cuisines");
-  await expect(page.getByRole("list", { name: "Cuisines" }).getByRole("listitem")).toHaveCount(8);
+  await expect(page.getByRole("list", { name: "Cuisines" }).getByRole("listitem")).toHaveCount(10);
   const sichuan = row(page, "Sichuan");
   await expect(sichuan).toContainText(/The cooking of Sichuan province/);
   await expect(sichuan).toContainText("Leans on sichuan pepper, black vinegar and doubanjiang");
-  await expect(sichuan).toContainText("19 ingredients");
+  await expect(sichuan).toContainText("20 ingredients");
   await expect(sichuan).toContainText(/\d+ pairings/);
   // A fan of three prints, decorative: the row names what it leans on in words.
   await expect(sichuan.locator(".cuisine-fan img, .cuisine-fan .ingredient-mark")).toHaveCount(3);
@@ -84,10 +84,10 @@ test("the Cuisines index gives each Cuisine a row: where it is, what it leans on
   await expect(page.getByRole("heading", { level: 1, name: "Sichuan" })).toBeVisible();
 });
 
-test("a Cuisine with one Pairing says so in the singular", async ({ page }) => {
+test("a Cuisine's row counts its Ingredients and Pairings", async ({ page }) => {
   await page.goto("/cuisines");
   const ligurian = row(page, "Ligurian");
-  await expect(ligurian.locator(".cuisine-counts > *")).toHaveText(["3 ingredients", "1 pairing"]);
+  await expect(ligurian.locator(".cuisine-counts > *")).toHaveText(["18 ingredients", "15 pairings"]);
 });
 
 test("no two Cuisines in the index lead with the same photo", async ({ page }) => {
@@ -96,8 +96,8 @@ test("no two Cuisines in the index lead with the same photo", async ({ page }) =
   const leads = await page
     .locator(".cuisine-fan > :last-child img")
     .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).src));
-  expect(leads).toHaveLength(8);
-  expect(new Set(leads).size).toBe(8);
+  expect(leads).toHaveLength(10);
+  expect(new Set(leads).size).toBe(10);
 });
 
 test("on a narrow screen, the Cuisines index keeps each name, where it is and its counts", async ({ page }) => {

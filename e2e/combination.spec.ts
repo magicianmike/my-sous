@@ -122,9 +122,9 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
 
   await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   const choices = await acid.getByRole("checkbox").count();
-  await acid.getByRole("checkbox", { name: "Lime" }).check();
+  await acid.getByRole("checkbox", { name: "Lime", exact: true }).check();
   await expect(page.getByRole("status")).toHaveText("Lime is now also an acid. Undo takes it out.");
-  await expect(acid.getByRole("checkbox", { name: "Lime" })).toBeFocused();
+  await expect(acid.getByRole("checkbox", { name: "Lime", exact: true })).toBeFocused();
   await acid.getByRole("checkbox", { name: "Lemon" }).uncheck();
 
   await expect(slot(page, "an acid")).toHaveText("Lime");
@@ -171,11 +171,11 @@ test("only the latest change offers Undo, and undoing it moves Undo to the chang
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const acid = slotItem(page, "an acid");
   await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
-  await acid.getByRole("checkbox", { name: "Lime" }).check();
+  await acid.getByRole("checkbox", { name: "Lime", exact: true }).check();
   const aromatic = slotItem(page, "an aromatic");
   // One line is open at a time: opening the aromatic's closes the acid's.
   await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
-  await expect(acid.getByRole("checkbox", { name: "Lime" })).toBeHidden();
+  await expect(acid.getByRole("checkbox", { name: "Lime", exact: true })).toBeHidden();
   await aromatic.getByRole("checkbox", { checked: false }).first().check();
 
   await expect(page.getByRole("button", { name: /^Undo change/ })).toHaveCount(1);
@@ -245,7 +245,7 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   // A part's line and undo, still by keyboard.
   await tabTo(page, slotItem(page, "an acid").getByRole("heading", { level: 3 }).getByRole("button"));
   await page.keyboard.press("Enter");
-  await tabTo(page, page.getByRole("checkbox", { name: "Lime" }));
+  await tabTo(page, page.getByRole("checkbox", { name: "Lime", exact: true }));
   await page.keyboard.press("Space");
   await expect(slot(page, "an acid")).toHaveText(["Lemon", "Lime"]);
   await tabTo(page, page.getByRole("button", { name: "Undo change to an acid" }));

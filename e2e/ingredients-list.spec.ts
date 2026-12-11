@@ -57,13 +57,13 @@ test("each kind's prints wrap to rows, two to a row on a phone, and nothing scro
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/ingredients");
   const herbs = page.getByRole("region", { name: "Herbs" }).getByRole("list");
-  await expect(herbs.getByRole("listitem")).toHaveCount(6);
+  await expect(herbs.getByRole("listitem")).toHaveCount(9);
   // Polled: on a slow machine the prints can be measured before they've wrapped into rows.
   const rows = () =>
     herbs
       .getByRole("listitem")
       .evaluateAll((prints) => new Set(prints.map((print) => Math.round(print.getBoundingClientRect().top))).size);
-  await expect.poll(rows).toBe(3);
+  await expect.poll(rows).toBe(5);
   const [scrolls, page_] = await Promise.all([
     herbs.evaluate((list) => list.scrollWidth > list.clientWidth),
     page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),

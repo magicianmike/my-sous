@@ -1,7 +1,7 @@
 ---
 name: Salmon
 category: seafood
-cuisines: [japanese]
+cuisines: [japanese, persian]
 slotTypes: [protein]
 tip: If you marinate salmon in miso, wipe off the marinade before you grill it, because miso burns quickly, and don't leave it overnight, or the fish turns salty.
 culturalContext: "Salmon is common in Japanese home cooking: grilled after a miso marinade, flaked into onigiri, or simmered in Ishikari nabe, the miso hot pot of Hokkaido's Ishikari River, where salmon has been fished since the Edo period."

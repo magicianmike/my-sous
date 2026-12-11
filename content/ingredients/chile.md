@@ -10,12 +10,16 @@ colour:
   washDark: "#3f1f1b"
   stroke: "#8e2416"
   strokeDark: "#f5ab9f"
-# A placeholder until the reviewed image arrives.
 image:
   file: chile.png
-  alt: A placeholder, the drawing of a chile on its pale red.
+  alt: Fresh red and green chiles, one split open to show its seeds.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few fresh red and green chiles, one sliced open lengthways to show its pale ribs and seeds, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Fresh chiles bring heat that varies with the variety, the weather and how ripe they are. Most of the heat is made in the pale core and ribs the seeds cling to, so cutting those away tames it.

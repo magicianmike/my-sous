@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect x="10" y="10" width="80" height="80" rx="16" fill="none" stroke="currentColor" stroke-width="3.6"/>
+<rect x="15.5" y="15.5" width="69" height="69" rx="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.4"/>
+<circle cx="30.71" cy="31.09" r="7.98" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="29" cy="29" r="7.6" fill="#ece6f2" stroke="#5b4675" stroke-width="3.42"/>
+<circle cx="51.71" cy="31.09" r="7.98" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="50" cy="29" r="7.6" fill="#f6ecb8" stroke="#6b5a0c" stroke-width="3.42"/>
+<circle cx="72.71" cy="31.09" r="7.98" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="71" cy="29" r="7.6" fill="#f7cfc8" stroke="#8e2416" stroke-width="3.42"/>
+<circle cx="30.71" cy="53.09" r="7.98" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="29" cy="51" r="7.6" fill="#d5ead0" stroke="#2b5a22" stroke-width="3.42"/>
+<circle cx="51.71" cy="53.09" r="7.98" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="50" cy="51" r="7.6" fill="#fadbc8" stroke="#8f3b12" stroke-width="3.42"/>
+<circle cx="72.71" cy="53.09" r="7.98" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="71" cy="51" r="7.6" fill="#f0dfc4" stroke="#6d4a17" stroke-width="3.42"/>
+<mask id="h40"><rect x="19" y="64" width="62" height="16" rx="8" fill="#ffffff"/><g transform="translate(3 3.4)"><rect x="18.8" y="63.8" width="62.4" height="16.4" rx="8.2" fill="#000000"/></g></mask>
+<rect x="19" y="64" width="62" height="16" rx="8" fill="currentColor" fill-opacity="0.22" mask="url(#h40)"/>
+<rect x="19" y="64" width="62" height="16" rx="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<g transform="translate(22 72) rotate(0)">
+<path d="M19.32 -5 L44.26 -5 Q53.8 -4.6 56 -1.4 Q48.66 5 37.66 5 L19.32 5 Z" fill="#f8f7f2" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+<path d="M20.79 2 L37.66 2 Q47.93 2 53.43 -1.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.4" stroke-linecap="round"/>
+<rect x="0" y="-4.6" width="16.8" height="6" rx="3" fill="#6d4a17"/>
+<circle cx="5.04" cy="-1.6" r="0.75" fill="#f8f7f2"/>
+<circle cx="10.42" cy="-1.6" r="0.75" fill="#f8f7f2"/>
+<rect x="16.24" y="-5" width="3.19" height="7.2" rx="0.6" fill="currentColor"/>
+</g>
+</svg>

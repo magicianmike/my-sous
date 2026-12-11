@@ -15,4 +15,11 @@ Nothing called MySous or My Sous turned up. Several cooking apps are called **So
 
 ## The mark
 
-No cooking or meal-planning app turned up with a tray of six, a muffin tin, an ice-cube tray or a grid of dots as its logo. The searches found generic meal icons on [Icons8](https://icons8.com/icons/set/meal) and meal-planning apps such as [Plan to Eat](https://apps.apple.com/ng/app/plan-to-eat/id1215348056) and [MealMood](https://apps.apple.com/app/id6759255553), none with a mark like it. The nearest familiar shapes are a muffin tin and a paint palette, and neither is a brand.
+Searched again for round 8's Divider, a chef's knife across a tray of six. No cooking or meal-planning app turned up with a knife laid across a tray or a set of bowls. The nearest:
+
+- A US trademark filing, [serial 87576199](https://trademark.justia.com/875/76/n-87576199.html), for a stylized knife with three rounded rectangles along its blade, for cooking photos and comments. It's a knife with three shapes on it, but it has no tray and no bowls; worth a professional's look, since both marks pair a knife with three of something.
+- [Mealio](https://metafizzy.co/blog/mealio-logo/), a meal-planning app whose M monogram fits a fork and knife in its counters: a knife in a meal app's mark, drawn nothing like this one.
+- Made In's [board, mise en place and chef's knife set](https://madeincookware.com/products/cutting-board-set/board-mise-chef-knife-set), a cookware product of the same three things (a knife, a board, prep bowls), not a logo.
+- Stock icon sets of cooking, bento and kitchenware icons on [Icons8](https://icons8.com/icon/set/bento/small) and generic knife-and-plate templates on [BrandCrowd](https://www.brandcrowd.com/maker/logo/meal-fork-cross-319411/details), none with a mark like it.
+
+The tray of six itself is unchanged from Rim and wells, and the earlier search (`../final-rim-and-wells/lookalikes.md`) found nothing like it.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M12 70 L12 26 Q12 12 26 12 L70 12 Q84 12 84 26 L84 70" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/>
+<rect x="17.5" y="17.5" width="61" height="47" rx="9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.4"/>
+<circle cx="28" cy="31" r="7.4" fill="#2e2836" stroke="#d2c3e6" stroke-width="3.33"/>
+<circle cx="48" cy="31" r="7.4" fill="#36311a" stroke="#eadb8a" stroke-width="3.33"/>
+<circle cx="68" cy="31" r="7.4" fill="#3f1f1b" stroke="#f5ab9f" stroke-width="3.33"/>
+<mask id="h16"><circle cx="28" cy="52" r="7.4" fill="#ffffff"/><g transform="translate(-2.78 -3.15)"><circle cx="28" cy="52" r="7.6" fill="#000000"/></g></mask>
+<circle cx="28" cy="52" r="7.4" fill="currentColor" fill-opacity="0.22" mask="url(#h16)"/>
+<circle cx="28" cy="52" r="7.4" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.35"/>
+<mask id="h17"><circle cx="48" cy="52" r="7.4" fill="#ffffff"/><g transform="translate(-2.78 -3.15)"><circle cx="48" cy="52" r="7.6" fill="#000000"/></g></mask>
+<circle cx="48" cy="52" r="7.4" fill="currentColor" fill-opacity="0.22" mask="url(#h17)"/>
+<circle cx="48" cy="52" r="7.4" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.35"/>
+<mask id="h18"><circle cx="68" cy="52" r="7.4" fill="#ffffff"/><g transform="translate(-2.78 -3.15)"><circle cx="68" cy="52" r="7.6" fill="#000000"/></g></mask>
+<circle cx="68" cy="52" r="7.4" fill="currentColor" fill-opacity="0.22" mask="url(#h18)"/>
+<circle cx="68" cy="52" r="7.4" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.35"/>
+<g transform="translate(98 78) scale(-1 1)">
+<path d="M32.43 -8 L74.3 -8 Q90.31 -7.36 94 -2.24 Q81.69 8 63.22 8 L32.43 8 Z" fill="#121412" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M34.89 3.2 L63.22 3.2 Q80.45 3.2 89.69 -2.24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.4" stroke-linecap="round"/>
+<rect x="0" y="-7.36" width="28.2" height="9.6" rx="4.8" fill="#e6c58f"/>
+<circle cx="8.46" cy="-2.56" r="1.2" fill="#121412"/>
+<circle cx="17.48" cy="-2.56" r="1.2" fill="#121412"/>
+<rect x="27.26" y="-8" width="5.36" height="11.52" rx="0.96" fill="currentColor"/>
+</g>
+</svg>

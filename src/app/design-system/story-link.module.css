@@ -1,0 +1,7 @@
+/* Standalone in a table cell, so a full touch target, though it reads as a link in text. */
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target);
+}

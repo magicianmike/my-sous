@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect x="10" y="18" width="80" height="64" rx="16" fill="none" stroke="currentColor" stroke-width="3.6"/>
+<rect x="15.5" y="23.5" width="69" height="53" rx="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.6"/>
+<circle cx="29" cy="37" r="8" fill="#2e2836" stroke="#d2c3e6" stroke-width="3.6"/>
+<circle cx="50" cy="37" r="8" fill="#36311a" stroke="#eadb8a" stroke-width="3.6"/>
+<circle cx="71" cy="37" r="8" fill="#3f1f1b" stroke="#f5ab9f" stroke-width="3.6"/>
+<mask id="w3"><circle cx="29" cy="63" r="8" fill="#ffffff"/><circle cx="26" cy="59.6" r="8.2" fill="#000000"/></mask>
+<circle cx="29" cy="63" r="8" fill="currentColor" fill-opacity="0.34" mask="url(#w3)"/>
+<circle cx="29" cy="63" r="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<mask id="w4"><circle cx="50" cy="63" r="8" fill="#ffffff"/><circle cx="47" cy="59.6" r="8.2" fill="#000000"/></mask>
+<circle cx="50" cy="63" r="8" fill="currentColor" fill-opacity="0.34" mask="url(#w4)"/>
+<circle cx="50" cy="63" r="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+<mask id="w5"><circle cx="71" cy="63" r="8" fill="#ffffff"/><circle cx="68" cy="59.6" r="8.2" fill="#000000"/></mask>
+<circle cx="71" cy="63" r="8" fill="currentColor" fill-opacity="0.34" mask="url(#w5)"/>
+<circle cx="71" cy="63" r="8" fill="none" stroke="currentColor" stroke-width="2.16" stroke-opacity="0.35"/>
+</svg>

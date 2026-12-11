@@ -1,0 +1,58 @@
+.linen {
+  background:
+    repeating-linear-gradient(0deg, var(--weave) 0 var(--border-hairline), transparent var(--border-hairline) calc(var(--border-hairline) * 3)),
+    repeating-linear-gradient(90deg, var(--weave) 0 var(--border-hairline), transparent var(--border-hairline) calc(var(--border-hairline) * 3)),
+    color-mix(in srgb, var(--bg) 92%, var(--linen-thread));
+}
+
+.spread {
+  --chrome: var(--basket-chrome);
+  container-type: size;
+  display: grid;
+  /* One column, as wide as the screen allows, so nothing inside can widen it. */
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: var(--space-7);
+  height: 100%;
+  max-width: var(--basket-table-width);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-5) var(--space-4);
+}
+
+@media (max-width: 40rem) {
+  .spread {
+    --chrome: var(--basket-chrome-phone);
+    gap: var(--space-6);
+  }
+}
+
+/* A short phone keeps the cards big enough to read before it gives them room. */
+@media (max-width: 40rem) and (max-height: 45rem) {
+  .spread {
+    --chrome: var(--basket-chrome-short);
+    gap: var(--space-5);
+  }
+
+  .spread .cta {
+    min-height: var(--cta-hero-height-short);
+    font-size: var(--text-lg);
+  }
+}
+
+/* Clear of a close button in the corner. */
+.heading {
+  padding-inline-end: calc(var(--target) + var(--space-1));
+}
+
+.action {
+  display: flex;
+  justify-content: center;
+}
+
+.cta {
+  min-width: min(var(--cta-hero-width), 100%);
+  min-height: var(--cta-hero-height);
+  padding-inline: var(--space-6);
+  border-width: calc(var(--border-control) * 1.5);
+  font-size: var(--text-xl);
+}

@@ -1,123 +1,148 @@
+import { linenClass } from "@/components/BasketSpread";
 import { BasketIcon } from "@/components/BasketIcon";
-import { ContentImage } from "@/components/ContentImage";
 import { EmptyMark } from "@/components/EmptyMark";
 import { IngredientMark } from "@/components/IngredientMark";
+import { IngredientPhoto, Photo } from "@/components/Photo";
+import { Polaroid } from "@/components/Polaroid";
+import { SectionHeading } from "@/components/SectionHeading";
+import { tiltOf } from "@/components/tilt";
 import { COMBINATION_LIMIT } from "@/kitchen/kitchen";
 import { CombinationLink } from "./combination";
+import { PageStarterBaskets } from "./basket";
+import { photographed } from "./cuisines/cuisine-fan";
 import { IngredientSearch } from "./ingredient-search";
 import { getKitchen } from "./kitchen";
 
-/** The basket step 2 shows filling: a Combination a Cook might start from. */
+/** The basket the hero shows filled, and the dish it makes in the photo. */
 const EXAMPLE_BASKET = ["chicken-thigh", "garlic", "lemon"];
 
-/** How many drawings the Ingredients card shows, as a glimpse rather than a list. */
-const GLIMPSE = 6;
+/** The Ingredient step 1 shows what goes with. */
+const EXAMPLE_LEAD = "garlic";
+
+/** How many prints lie on the table behind the notes and the card: ingredients, then dishes. */
+const SCATTERED = { ingredients: 18, dishes: 6 };
+
+/** The scattered prints lie on a grid this many across, each nudged off its place so they look dropped. */
+const SCATTER_COLUMNS = 6;
 
 /**
- * Home teaches the one idea in three steps, with the search inside the first; then, set apart on a rule,
- * three cards to browse by instead. Each dish shown is one with a real picture.
+ * Home is a table spread from edge to edge of the window: prints scattered across linen, blurred behind, and on
+ * them the three steps as notes, each with a glimpse of itself, then one large print: the headline, the search, and
+ * a dish's photo, said on it to be what a basket makes. Below, the starter baskets, as the empty basket offers them:
+ * one tap fills the basket.
  */
 export default async function Home() {
   const kitchen = await getKitchen();
   const ingredients = kitchen.ingredients();
-  const cuisines = kitchen.cuisines();
-  const formulas = kitchen.formulas();
-  const pictured = formulas.flatMap((formula) => {
-    const image = kitchen.dishImage(kitchen.suggestion(formula.id, [])!)?.image;
+  const basket = kitchen.combination(EXAMPLE_BASKET).ingredients;
+  const makes = kitchen.suggest(basket);
+  const dishImage = (formulaId: string) => kitchen.dishImage(kitchen.suggestion(formulaId, [])!)?.image;
+  const pictured = kitchen.formulas().flatMap((formula) => {
+    const image = dishImage(formula.id);
     return image?.made === "ai-generated" ? [{ formula, image }] : [];
   });
-  const [stepDish, browseDish] = pictured;
-  const basket = ingredients.filter(({ id }) => EXAMPLE_BASKET.includes(id));
+  // The dish the basket makes, with its photo; else the first with one.
+  const hero = pictured.find(({ formula }) => formula === makes[0]?.formula) ?? pictured[0];
+  const lead = kitchen.ingredient(EXAMPLE_LEAD)!;
+  const partners = [
+    ...new Map(
+      kitchen
+        .pairingsByReason(lead.id)
+        .flatMap(({ pairings }) => pairings)
+        .map(({ ingredient }) => [ingredient.id, ingredient]),
+    ).values(),
+  ].slice(0, 3);
+  const photos = ingredients.filter(photographed);
+  const scattered = [
+    ...photos.slice(0, SCATTERED.ingredients).map((ingredient) => ({
+      key: ingredient.id,
+      photo: <IngredientPhoto ingredient={ingredient} width={240} />,
+    })),
+    ...pictured
+      .filter((dish) => dish !== hero)
+      .slice(0, SCATTERED.dishes)
+      .map(({ formula, image }) => ({ key: formula.id, photo: <Photo image={image} width={240} /> })),
+  ];
+  const others = makes.length - 1;
+  const rows = Math.ceil(scattered.length / SCATTER_COLUMNS);
+
   return (
     <div className="home">
-      <h1>Find what goes with what, and why.</h1>
-      <ol className="home-steps">
-        <li>
-          <span className="step-number">1</span>
-          <h2>Find an ingredient</h2>
-          <p className="muted">From your fridge or not. Open it to see what pairs with it, and why.</p>
-          <IngredientSearch />
-        </li>
-        <li>
-          <span className="step-number">2</span>
-          <h2>Fill your basket</h2>
-          <p className="muted">Up to six ingredients you want to cook around.</p>
-          <span className="step-basket" aria-hidden="true">
-            <BasketIcon />
-            {basket.map((ingredient) => (
-              <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
-            ))}
-            {Array.from({ length: COMBINATION_LIMIT - basket.length }, (_, i) => (
-              <EmptyMark key={i} />
-            ))}
-          </span>
-        </li>
-        <li>
-          <span className="step-number">3</span>
-          <h2>See what to make</h2>
-          <p className="muted">Dishes your basket fits, each with a recipe.</p>
-          {stepDish && (
-            <CombinationLink href={`/formulas/${stepDish.formula.id}`} className="step-dish">
-              <ContentImage image={stepDish.image} sizes="20rem" decorative noteOnImage />
-              <span className="step-dish-name">{stepDish.formula.name}</span>
-            </CombinationLink>
-          )}
-        </li>
-      </ol>
-      <section aria-labelledby="browse-by" className="browse-by">
-        <h2 id="browse-by">Or browse by</h2>
-        <ul className="browse-cards">
-          <li>
-            <CombinationLink href="/ingredients" className="browse-card">
-              <span className="browse-art browse-marks" aria-hidden="true">
-                {ingredients.slice(0, GLIMPSE).map((ingredient) => (
-                  <IngredientMark key={ingredient.id} ingredient={ingredient} size="md" />
-                ))}
-              </span>
-              <span className="browse-body">
-                <span className="browse-title">Ingredients</span>
-                <span className="muted">All {ingredients.length}, by kind, each with what pairs with it and why.</span>
-                <span className="browse-cue">Browse ingredients →</span>
-              </span>
-            </CombinationLink>
-          </li>
-          <li>
-            <CombinationLink href="/cuisines" className="browse-card">
-              <span className="browse-art browse-names" aria-hidden="true">
-                {cuisines.map(({ id, name }) => (
-                  <span key={id}>{name}</span>
-                ))}
-              </span>
-              <span className="browse-body">
-                <span className="browse-title">Cuisines</span>
-                <span className="muted">
-                  {cuisines.length} cooking traditions, and what&rsquo;s common and pairs in each.
-                </span>
-                <span className="browse-cue">Browse cuisines →</span>
-              </span>
-            </CombinationLink>
-          </li>
-          <li>
-            <CombinationLink href="/dishes" className="browse-card">
-              <span className="browse-body">
-                <span className="browse-title">Dishes</span>
-                <span className="muted">{formulas.length} dishes, each with parts your ingredients fill.</span>
-                <span className="browse-cue">Browse dishes →</span>
-              </span>
-              {browseDish && (
-                // After the words, so they name the link, though it shows above them. Each picture says what it
-                // is on it, so the band holds one, large enough to carry the note.
-                <ContentImage
-                  image={browseDish.image}
-                  sizes="22rem"
-                  decorative
-                  noteOnImage
-                  className="browse-art browse-dish"
-                />
-              )}
-            </CombinationLink>
-          </li>
+      <section className={`home-table ${linenClass()}`} aria-labelledby="home-title">
+        <ul className="home-scatter" aria-hidden="true">
+          {scattered.map(({ key, photo }, i) => {
+            // Its place on the grid, nudged by up to a third of a cell either way, the same every time.
+            const nudge = (range: number) => tiltOf(key + range, 3) / 9;
+            const x = ((i % SCATTER_COLUMNS) + 0.5 + nudge(1)) / SCATTER_COLUMNS;
+            const y = (Math.floor(i / SCATTER_COLUMNS) + 0.5 + nudge(2)) / rows;
+            return (
+              <li key={key} style={{ "--x": `${x * 100}%`, "--y": `${y * 100}%` } as React.CSSProperties}>
+                <Polaroid tilt={tiltOf(key, 8)} still>
+                  <span className="home-scatter-photo">{photo}</span>
+                </Polaroid>
+              </li>
+            );
+          })}
         </ul>
+        <ol className="home-notes" aria-label="How it works">
+          <Polaroid as="li" tilt={-3} still>
+            <span className="home-step-number">1</span>
+            <strong>Find an ingredient</strong>
+            <span className="home-step-line">See what goes with it, and why.</span>
+            <span className="home-step-art" aria-hidden="true">
+              <IngredientMark ingredient={lead} size="sm" />
+              <span className="home-step-arrow">→</span>
+              <span className="home-step-art home-step-hand">
+                {partners.map((ingredient) => (
+                  <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
+                ))}
+              </span>
+            </span>
+          </Polaroid>
+          <Polaroid as="li" tilt={2} still>
+            <span className="home-step-number">2</span>
+            <strong>Fill your basket</strong>
+            <span className="home-step-line">Up to six to cook around.</span>
+            <span className="home-step-art home-step-hand" aria-hidden="true">
+              <BasketIcon className="home-step-basket" />
+              {basket.map((ingredient) => (
+                <IngredientMark key={ingredient.id} ingredient={ingredient} size="sm" />
+              ))}
+              {Array.from({ length: COMBINATION_LIMIT - basket.length }, (_, i) => (
+                <EmptyMark key={i} />
+              ))}
+            </span>
+          </Polaroid>
+          <Polaroid as="li" tilt={-1.5} still>
+            <span className="home-step-number">3</span>
+            <strong>See what to make</strong>
+            <span className="home-step-line">Each dish with a recipe.</span>
+            {hero && (
+              <CombinationLink href={`/formulas/${hero.formula.id}`} className="home-step-dish">
+                {hero.formula.name}
+                {others > 0 && ` and ${others} more`} →
+              </CombinationLink>
+            )}
+          </Polaroid>
+        </ol>
+        <Polaroid tilt={-1} still className="home-card">
+          <h1 id="home-title">Find what goes with what, and why.</h1>
+          <IngredientSearch />
+          <span className="home-card-photo">
+            <Photo image={hero?.image} width={960} priority noted />
+            {hero && (
+              <span className="home-card-pill">
+                {basket.map(({ name }) => name).join(" · ")} → {hero.formula.name}
+              </span>
+            )}
+          </span>
+        </Polaroid>
+      </section>
+      <section className="home-starters" aria-labelledby="home-starters">
+        <SectionHeading id="home-starters" title="Start from a basket" Icon={BasketIcon} />
+        <div className={`home-starters-table ${linenClass()}`}>
+          <PageStarterBaskets />
+        </div>
       </section>
     </div>
   );

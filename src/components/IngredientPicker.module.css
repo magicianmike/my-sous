@@ -1,0 +1,78 @@
+.search {
+  width: 100%;
+  min-height: var(--target);
+  padding: 0 var(--space-2);
+  border: var(--border-control) solid var(--paper-ink-muted);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  color: var(--paper-ink);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.choices {
+  display: grid;
+  align-content: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* On a sheet with room across, the choices in two columns. */
+@container (min-width: 30rem) {
+  .choices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-3);
+  }
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: var(--target);
+  padding: var(--space-1);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--paper-ink);
+  font: inherit;
+  font-weight: var(--weight-bold);
+  text-align: start;
+  cursor: pointer;
+}
+
+.choice:hover,
+.choice:focus-visible {
+  background: var(--paper-sunk);
+}
+
+/* Within the choice, so it outranks Photo's own fill, whichever stylesheet loads last. */
+.choice .thumb {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  border-radius: var(--radius-xs);
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.none {
+  padding: var(--space-1);
+  color: var(--paper-ink-muted);
+}
+
+/* A precise pointer needs less room. */
+@media (pointer: fine) {
+  .search,
+  .choice {
+    min-height: var(--target-dense);
+  }
+}

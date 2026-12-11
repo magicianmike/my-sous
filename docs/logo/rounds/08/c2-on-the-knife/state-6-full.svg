@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M12 70 L12 26 Q12 12 26 12 L70 12 Q84 12 84 26 L84 70" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/>
+<rect x="17.5" y="17.5" width="61" height="47" rx="9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.4"/>
+<circle cx="29.66" cy="33.03" r="7.77" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="28" cy="31" r="7.4" fill="#ece6f2" stroke="#5b4675" stroke-width="3.33"/>
+<circle cx="49.66" cy="33.03" r="7.77" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="48" cy="31" r="7.4" fill="#f6ecb8" stroke="#6b5a0c" stroke-width="3.33"/>
+<circle cx="69.67" cy="33.03" r="7.77" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="68" cy="31" r="7.4" fill="#f7cfc8" stroke="#8e2416" stroke-width="3.33"/>
+<circle cx="29.66" cy="54.03" r="7.77" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="28" cy="52" r="7.4" fill="#d5ead0" stroke="#2b5a22" stroke-width="3.33"/>
+<circle cx="49.66" cy="54.03" r="7.77" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="48" cy="52" r="7.4" fill="#fadbc8" stroke="#8f3b12" stroke-width="3.33"/>
+<circle cx="69.67" cy="54.03" r="7.77" fill="currentColor" fill-opacity="0.16"/>
+<circle cx="68" cy="52" r="7.4" fill="#f0dfc4" stroke="#6d4a17" stroke-width="3.33"/>
+<g transform="translate(98 78) scale(-1 1)">
+<path d="M32.43 -8 L74.3 -8 Q90.31 -7.36 94 -2.24 Q81.69 8 63.22 8 L32.43 8 Z" fill="#f8f7f2" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M34.89 3.2 L63.22 3.2 Q80.45 3.2 89.69 -2.24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.4" stroke-linecap="round"/>
+<rect x="0" y="-7.36" width="28.2" height="9.6" rx="4.8" fill="#6d4a17"/>
+<circle cx="8.46" cy="-2.56" r="1.2" fill="#f8f7f2"/>
+<circle cx="17.48" cy="-2.56" r="1.2" fill="#f8f7f2"/>
+<rect x="27.26" y="-8" width="5.36" height="11.52" rx="0.96" fill="currentColor"/>
+</g>
+</svg>

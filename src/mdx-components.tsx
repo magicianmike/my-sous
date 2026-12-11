@@ -2,7 +2,7 @@ import type { MDXComponents } from "mdx/types";
 import { NewTabIcon } from "@/components/NewTabIcon";
 
 /** Links that leave the app: off the site, such as to an ADR on GitHub, or to Storybook, which has no way back. */
-const LEAVES_THE_APP = /^(https?:\/\/|\/storybook(\/|$))/;
+const LEAVES_THE_APP = /^(https?:\/\/|\/storybook([/?]|$))/;
 
 /**
  * MDX pages use plain elements, except that a link that leaves the app opens in a new tab, so the reader
@@ -23,6 +23,8 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
           {children}
         </a>
       ),
+    // A code block scrolls across when its lines are long, so the keyboard can reach it to scroll.
+    pre: (props) => <pre tabIndex={0} {...props} />,
     ...components,
   };
 }

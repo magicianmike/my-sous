@@ -21,6 +21,9 @@ export function trayShown(page: Page) {
 export function animationsSettled(page: Page) {
   return page.evaluate(async () => {
     const running = () => document.getAnimations().filter(({ playState }) => playState === "running");
-    while (running().length) await Promise.allSettled(running().map(({ finished }) => finished));
+    // Looked at again every so often too: an animation restarted midway gets a new `finished`, and the old
+    // one never settles.
+    const awhile = () => new Promise((resolve) => setTimeout(resolve, 250));
+    while (running().length) await Promise.race([Promise.allSettled(running().map(({ finished }) => finished)), awhile()]);
   });
 }

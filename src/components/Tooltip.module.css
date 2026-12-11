@@ -2,9 +2,13 @@
   display: inline-flex;
 }
 
-/* Placed by the component: above the anchor where there's room, kept on screen. */
+/* Placed by the component: above the anchor where there's room, kept on screen. A popover, so none of its own
+ * place in the page, border or margin. */
 .tooltip {
-  z-index: 3;
+  inset: auto;
+  margin: 0;
+  border: 0;
+  overflow: visible;
   width: max-content;
   max-width: 20em;
   padding: var(--space-1) var(--space-2);

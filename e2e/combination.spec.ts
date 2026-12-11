@@ -1,12 +1,15 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
 
-/** The Combination sits in a sheet opened from the bar, except on What to make, which shows it in the page. */
+/** The Combination sits in a sheet opened from the bar, except on What to make and a dish's page, which show it in the page. */
 function inSheet(page: Page) {
-  return !new URL(page.url()).pathname.startsWith("/suggestions");
+  const { pathname } = new URL(page.url());
+  return !pathname.startsWith("/suggestions") && !pathname.startsWith("/formulas/");
 }
 
-/** The tray: on What to make, the basket in the page; elsewhere the sheet, opened from its bar. */
+/** The tray: on What to make, the basket beside the board; on a dish's page, across its top; elsewhere the sheet, opened from its bar. */
 async function tray(page: Page) {
+  if (new URL(page.url()).pathname.startsWith("/formulas/")) return page.getByRole("main").getByRole("region", { name: /Your basket/ });
   if (!inSheet(page)) return page.getByRole("main").getByRole("complementary", { name: /Your basket/ });
   const sheet = page.getByRole("dialog", { name: /Your basket/ });
   if (!(await sheet.isVisible())) await page.getByRole("button", { name: /^Your basket/ }).click();
@@ -26,8 +29,9 @@ function slot(page: Page, role: string) {
   return slotItem(page, role).locator(".slot-fill");
 }
 
-function suggestionList(page: Page) {
-  return page.getByRole("list", { name: "Suggestions" });
+/** What to make's dishes, column by column: Ready now, One away, A few away; each column best first. */
+function dishes(page: Page) {
+  return page.getByRole("main").getByRole("article");
 }
 
 /** Checks the Combination without moving focus: from the bar's name, or on What to make, its basket. */
@@ -40,14 +44,14 @@ async function expectCombination(page: Page, names: string[]) {
   }
   const shown = await tray(page);
   await expect(shown.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText(names.map((name) => new RegExp(`^${name}`)));
-  await expect(shown.getByRole("heading", { name: /^Your basket/ })).toContainText(`${names.length} of 6`);
+  await expect(shown.getByLabel(`${names.length} of 6`, { exact: true })).toBeVisible();
 }
 
-/** The names of the first few Suggestions, once they're drawn: the best-paired come first. */
+/** The names of the first few dishes, once they're drawn: the closest, and within each column the best-paired, first. */
 async function topSuggestions(page: Page, count: number) {
-  const headings = suggestionList(page).getByRole("heading");
-  await expect(headings.nth(count - 1)).toBeVisible();
-  return (await headings.allTextContents()).slice(0, count);
+  const names = dishes(page).getByRole("link");
+  await expect(names.nth(count - 1)).toBeVisible();
+  return (await names.allTextContents()).slice(0, count);
 }
 
 test("a Cook builds a Combination, sees Suggestions and opens a Formula", async ({
@@ -57,6 +61,7 @@ test("a Cook builds a Combination, sees Suggestions and opens a Formula", async 
   await page.goto("/ingredients/chicken-thigh");
   await page.getByRole("button", { name: "Add Chicken thigh to your basket" }).click();
   await expectCombination(page, ["Chicken thigh"]);
+  await page.getByRole("tab", { name: "by tradition" }).click();
   await page.getByRole("button", { name: "Add Garlic to your basket" }).click();
   await expectCombination(page, ["Chicken thigh", "Garlic"]);
   await expect(page).toHaveURL(/\/ingredients\/chicken-thigh\?with=chicken-thigh,garlic$/);
@@ -65,7 +70,7 @@ test("a Cook builds a Combination, sees Suggestions and opens a Formula", async 
   await expect(page.getByRole("heading", { level: 1, name: "What to make" })).toBeVisible();
   expect(await topSuggestions(page, 2)).toEqual(["Pan sauce", "Sheet-pan roast"]);
 
-  await page.getByRole("link", { name: "Pan sauce" }).click();
+  await page.getByRole("link", { name: "Pan sauce", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Pan sauce" })).toBeVisible();
   await expect(slot(page, "something to sear")).toHaveText("Chicken thigh");
   await expect(slot(page, "an aromatic")).toHaveText("Garlic");
@@ -90,26 +95,15 @@ test("a Cook builds a Combination, sees Suggestions and opens a Formula", async 
   await expectCombination(reopened, ["Chicken thigh", "Garlic"]);
 });
 
-test("Suggestions are ranked by how well their Ingredients pair, with a reason", async ({
-  page,
-}) => {
+test("Suggestions are ranked by how well their Ingredients pair", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic,tomato");
-
-  const suggestions = suggestionList(page).getByRole("listitem");
   // The best-paired come first; the rest follow.
   expect(await topSuggestions(page, 3)).toEqual(["Sheet-pan roast", "One-pot braise", "Fried rice"]);
-  await expect(suggestions.nth(0)).toContainText("Every Ingredient here pairs with every other.");
-  await expect(suggestions.nth(4)).toContainText("Chicken thigh and garlic pair well.");
 });
 
-test("a Combination where not everything pairs still gets the dishes it fits, each saying what doesn't pair", async ({
-  page,
-}) => {
+test("a Combination where not everything pairs still gets the dishes it fits", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,basil,ginger");
   expect(await topSuggestions(page, 3)).toEqual(["Pan sauce", "Sheet-pan roast", "Fried rice"]);
-  await expect(suggestionList(page).getByRole("listitem").first()).toContainText(
-    "Chicken thigh and ginger pair well, but basil doesn't pair with the rest.",
-  );
   await expect(page.getByRole("heading", { name: "Not everything pairs yet" })).toHaveCount(0);
 });
 
@@ -123,10 +117,10 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
     "Pairs with chicken thigh: Lemon juice goes into the tandoori marinade for chicken thighs",
   );
   await expect(acid.locator(".tag")).toHaveText(["Suggested"]);
-  await expect(slotItem(page, "a soft herb")).toContainText("Optional");
+  await expect(slotItem(page, "a soft herb")).toContainText("a soft herb, optional");
   await expect(page.locator(".formula-readiness")).toContainText("Also needs an acid (lemon pairs best).");
 
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   const choices = await acid.getByRole("checkbox").count();
   await acid.getByRole("checkbox", { name: "Lime" }).check();
   await expect(page.getByRole("status")).toHaveText("Lime is now also an acid. Undo takes it out.");
@@ -158,11 +152,12 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
 test("a Cook can take out a part's only Ingredient, and the part says it needs one", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = slotItem(page, "an aromatic");
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
   await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
 
-  await expect(slot(page, "an aromatic")).toHaveText("Needs an aromatic");
-  await expect(aromatic).toContainText("Empty for now. Garlic pairs best with the rest of the dish. Choose one in Options.");
+  await expect(slot(page, "an aromatic")).toHaveCount(0);
+  await expect(aromatic.getByRole("heading", { level: 3 })).toHaveAccessibleName(/^Choose one ?, an aromatic$/);
+  await expect(aromatic).toContainText("Empty for now. Garlic pairs best with the rest of the dish.");
   await expect(page.getByRole("status")).toHaveText("Garlic taken out of an aromatic. Undo puts it back.");
   await expect(page.locator(".formula-readiness")).toContainText("Also needs an aromatic (garlic pairs best) and an acid");
   await expect(aromatic.getByRole("checkbox", { name: "Garlic" })).toBeFocused();
@@ -175,10 +170,12 @@ test("a Cook can take out a part's only Ingredient, and the part says it needs o
 test("only the latest change offers Undo, and undoing it moves Undo to the change before", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const acid = slotItem(page, "an acid");
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   await acid.getByRole("checkbox", { name: "Lime" }).check();
   const aromatic = slotItem(page, "an aromatic");
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  // One line is open at a time: opening the aromatic's closes the acid's.
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
+  await expect(acid.getByRole("checkbox", { name: "Lime" })).toBeHidden();
   await aromatic.getByRole("checkbox", { checked: false }).first().check();
 
   await expect(page.getByRole("button", { name: /^Undo change/ })).toHaveCount(1);
@@ -233,18 +230,20 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   await expect(
     page.getByRole("button", { name: "Remove Chicken thigh from your basket" }),
   ).toBeFocused();
+  await tabTo(page, page.getByRole("tab", { name: "for contrast" }));
+  await page.keyboard.press("End");
   await tabTo(page, page.getByRole("button", { name: "Add Garlic to your basket" }));
   await page.keyboard.press("Enter");
   await expectCombination(page, ["Chicken thigh", "Garlic"]);
   await tabTo(page, page.getByRole("link", { name: "See what to make" }));
   await page.keyboard.press("Enter");
-  await tabTo(page, page.getByRole("link", { name: "Pan sauce" }));
+  await tabTo(page, page.getByRole("link", { name: "Pan sauce", exact: true }));
   await page.keyboard.press("Enter");
   await expect(page.getByRole("heading", { level: 1, name: "Pan sauce" })).toBeVisible();
   await expect(slot(page, "an aromatic")).toHaveText("Garlic");
 
-  // Options and undo, still by keyboard.
-  await tabTo(page, page.getByText("Options for an acid"));
+  // A part's line and undo, still by keyboard.
+  await tabTo(page, slotItem(page, "an acid").getByRole("heading", { level: 3 }).getByRole("button"));
   await page.keyboard.press("Enter");
   await tabTo(page, page.getByRole("checkbox", { name: "Lime" }));
   await page.keyboard.press("Space");
@@ -254,7 +253,7 @@ test("the whole journey works with the keyboard alone", async ({ page }) => {
   await expect(slot(page, "an acid")).toHaveText("Lemon");
 });
 
-test("What to make shows the Combination under its heading, in place of the tray", async ({ page }) => {
+test("What to make shows the Combination beside the Suggestions, in place of the tray", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic,lemon");
   const shown = page.getByRole("main").getByRole("complementary", { name: /Your basket/ });
   await expect(shown.getByRole("list", { name: "In your basket" }).getByRole("listitem")).toHaveText([/^Chicken thigh/, /^Garlic/, /^Lemon/]);
@@ -264,7 +263,7 @@ test("What to make shows the Combination under its heading, in place of the tray
   await shown.getByRole("button", { name: "Remove Lemon" }).click();
   await expect(page.getByRole("status")).toHaveText("Lemon removed from your basket, 2 of 6.");
   await expect(shown.getByRole("heading", { name: /Your basket/ })).toBeFocused();
-  await expect(suggestionList(page)).toBeVisible();
+  await expect(dishes(page).first()).toBeVisible();
 });
 
 test("a change shows as a toast, which fades after a few seconds", async ({ page }) => {
@@ -280,7 +279,10 @@ test("a change shows as a toast, which fades after a few seconds", async ({ page
 
 test("a Cook opens an Ingredient from the tray and keeps the Combination", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic");
-  await (await tray(page)).getByRole("link", { name: "Garlic" }).click();
+  // Its card turns over, and its back leads to its page.
+  const garlic = (await tray(page)).getByRole("listitem").filter({ hasText: /^Garlic/ });
+  await garlic.getByRole("button", { name: /^Garlic/ }).click();
+  await garlic.getByRole("link", { name: "Open page →" }).click();
 
   await expect(page.getByRole("heading", { level: 1, name: "Garlic" })).toBeVisible();
   await expect(page).toHaveURL(/\/ingredients\/garlic\?with=chicken-thigh,garlic$/);
@@ -305,4 +307,21 @@ test("Add shows a basket and a plus, with its words in a tooltip on hover or foc
   await page.keyboard.press("Shift+Tab");
   await page.keyboard.press("Tab");
   await expect(tooltip).toBeVisible();
+});
+
+test("the logo's tray holds the basket, a bowl for each Ingredient in the order added, and keeps its name", async ({ page }) => {
+  // The masthead's: adding scrolls the page, and the header's bar, with a logo of its own, may take its place.
+  const logo = page.getByRole("banner").getByRole("link", { name: "MySous", exact: true });
+  const bowls = logo.locator("g.hue");
+  const wash = (id: string) => readFileSync(`content/ingredients/${id}.md`, "utf8").match(/\n\s+wash: "(#[0-9a-f]+)"/)![1];
+
+  await page.goto("/ingredients/lemon");
+  await expect(bowls).toHaveCount(0);
+  await page.goto("/ingredients/lemon?with=garlic,chile");
+  await expect(bowls).toHaveCount(2);
+  await page.getByRole("button", { name: "Add Lemon to your basket" }).click();
+  await expect(bowls).toHaveCount(3);
+  for (const [i, id] of ["garlic", "chile", "lemon"].entries())
+    await expect(bowls.nth(i)).toHaveAttribute("style", new RegExp(`--wash-light: ?${wash(id)}`));
+  await expect(logo).toHaveAccessibleName("MySous");
 });

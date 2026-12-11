@@ -1,7 +1,7 @@
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { loadKitchen } from "@/kitchen";
-import { contrastRatio, nonTextPairings, palettes, textPairings, themeCss } from "./tokens";
+import { contrastRatio, nonTextPairings, palettes, printTextPairings, prints, textPairings, themeCss } from "./tokens";
 
 describe("design tokens", () => {
   it("give the dark palette under the device's dark setting unless Light is chosen, and whenever Dark is", () => {
@@ -13,6 +13,12 @@ describe("design tokens", () => {
     expect(darkUnder(':root[data-theme="dark"]')).toBe(true);
     expect(css).toContain(`:root[data-theme="dark"] .hue { --wash: var(--wash-dark)`);
     expect(css.startsWith(`:root { color-scheme: light; --bg: ${palettes.light.bg};`)).toBe(true);
+  });
+
+  it("light a hollow's near wall in the light theme and its far wall in the dark, where shade would glow", () => {
+    const css = themeCss();
+    expect(css).toMatch(/^:root \{ color-scheme: light;[^}]* --shade-near: 0\.22; --shade-far: 0; --shade-cast: 0\.16; --outline-strength: 0\.7;/);
+    expect(css).toMatch(/:root\[data-theme="dark"\] \{ color-scheme: dark;[^}]* --shade-near: 0; --shade-far: 0\.22; --shade-cast: 0; --outline-strength: 1;/);
   });
 
   it("are worked out the way WCAG does", () => {
@@ -32,6 +38,14 @@ describe("design tokens", () => {
       });
     });
   }
+
+  it.each(printTextPairings)("on a print, %s text on %s meets AA (4.5:1)", (fg, bg) => {
+    expect(contrastRatio(prints[fg], prints[bg])).toBeGreaterThanOrEqual(4.5);
+  });
+
+  it("on a print, a control's edge is visible (3:1)", () => {
+    expect(contrastRatio(prints.paperInkMuted, prints.paper)).toBeGreaterThanOrEqual(3);
+  });
 
   it("every Ingredient's colours read in both themes", async () => {
     const result = await loadKitchen(join(process.cwd(), "content"));

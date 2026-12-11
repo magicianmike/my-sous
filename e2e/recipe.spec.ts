@@ -19,9 +19,9 @@ test("with an empty basket, a dish with a recipe fills its parts from the recipe
 
   await expect(page.getByRole("main").getByRole("definition")).toHaveText([
     "2",
-    "10 minutes",
-    "30 minutes",
-    "40 minutes",
+    "10 min",
+    "30 min",
+    "40 min",
   ]);
   await expect(ingredientLines(page).first()).toContainText("4 chicken thighs");
 
@@ -85,7 +85,7 @@ test("the recipe follows the basket and every change, amounts included", async (
   await expect(acidLine).toHaveText(/^2 limes, juiced/);
 
   const acid = part(page, "an acid");
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   await acid.getByRole("checkbox", { name: "Lemon" }).check();
   await acid.getByRole("checkbox", { name: "Lime" }).uncheck();
 
@@ -103,7 +103,7 @@ test("a part can hold two Ingredients from the basket, each with its full amount
   await expect(ingredientLines(page).filter({ hasText: /^a thumb-sized piece ginger/ })).toHaveCount(1);
   await expect(page.getByRole("main").getByRole("list", { name: "Method" })).toContainText("add garlic and ginger");
 
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
   await aromatic.getByRole("checkbox", { name: "Ginger" }).uncheck();
   await expect(aromatic.locator(".slot-fill")).toHaveText(["Garlic"]);
   await expect(page.getByRole("status")).toHaveText("Ginger taken out of an aromatic. Undo puts it back.");
@@ -114,7 +114,7 @@ test("a part can hold two Ingredients from the basket, each with its full amount
 test("the Cook can keep adding Ingredients to a part, with no limit", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = part(page, "an aromatic");
-  await aromatic.getByRole("button", { name: /^Options/ }).click();
+  await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
   await aromatic.getByRole("checkbox", { name: "Ginger" }).check();
 
   await expect(aromatic.locator(".slot-fill")).toHaveText(["Garlic", "Ginger"]);
@@ -140,7 +140,7 @@ test("a dish with a staple fills it from its list, and a step can carry its own 
   // The vinegar part lists the vinegars a pickle can be made with, rather than every acid.
   const acid = part(page, "a vinegar of at least 5% acidity");
   await expect(acid).toContainText("Cider vinegar");
-  await acid.getByRole("button", { name: /^Options/ }).click();
+  await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
   const vinegars = acid.getByRole("checkbox");
   await expect(vinegars).toHaveCount(2);
   await expect(vinegars.nth(0)).toHaveAccessibleName("Cider vinegar");
@@ -161,4 +161,82 @@ test("fried rice shows the rice's own guidance on cooling and on reheating", asy
   await expect(steps.filter({ hasText: "steaming hot" }).first().locator(".safety-note")).toContainText(
     "reheat rice only once",
   );
+});
+
+test("the way back is named in words alone; its arrow is for the eye", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  await page.getByRole("link", { name: "Back to what to make", exact: true }).click();
+  await expect(page).toHaveURL(/\/suggestions\?with=chicken-thigh,garlic$/);
+});
+
+test("the next dish is the one after it on What to make, and after the last comes the first", async ({ page }) => {
+  await page.goto("/suggestions?with=chicken-thigh,garlic");
+  await expect(page.getByRole("main").locator("a[href^='/formulas/']").first()).toBeAttached();
+  const hrefs = await page
+    .getByRole("main")
+    .locator("a[href^='/formulas/']")
+    .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute("href")!))]);
+  expect(hrefs.length).toBeGreaterThan(1);
+
+  await page.goto(hrefs[0]);
+  const next = page.getByRole("main").getByRole("link", { name: /^Next / });
+  await next.click();
+  await expect(page).toHaveURL(hrefs[1]);
+
+  await page.goto(hrefs.at(-1)!);
+  await next.click();
+  await expect(page).toHaveURL(hrefs[0]);
+});
+
+test("the previous dish is the one before it on What to make, and before the first comes the last", async ({ page }) => {
+  await page.goto("/suggestions?with=chicken-thigh,garlic");
+  await expect(page.getByRole("main").locator("a[href^='/formulas/']").first()).toBeAttached();
+  const hrefs = await page
+    .getByRole("main")
+    .locator("a[href^='/formulas/']")
+    .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute("href")!))]);
+  expect(hrefs.length).toBeGreaterThan(2);
+
+  await page.goto(hrefs[1]);
+  const previous = page.getByRole("main").getByRole("link", { name: /^Previous / });
+  await previous.click();
+  await expect(page).toHaveURL(hrefs[0]);
+
+  await previous.click();
+  await expect(page).toHaveURL(hrefs.at(-1)!);
+});
+
+test("with nothing in the basket, there's no dish either side", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce");
+  await expect(page.getByRole("link", { name: "Back to what to make", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: /^(Next|Previous) / })).toHaveCount(0);
+});
+
+test("the next dish turns the page forward, the previous turns it back, and What to make doesn't turn it", async ({ page }) => {
+  // The transition types each view transition starts with, as React hands them to the browser.
+  await page.addInitScript(() => {
+    const start = document.startViewTransition?.bind(document);
+    if (!start) return;
+    (window as unknown as { turns: string[][] }).turns = [];
+    document.startViewTransition = ((options: StartViewTransitionOptions) => {
+      (window as unknown as { turns: string[][] }).turns.push([...(options?.types ?? [])]);
+      return start(options);
+    }) as typeof document.startViewTransition;
+  });
+  const turns = () => page.evaluate(() => (window as unknown as { turns: string[][] }).turns.flat());
+
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  await page.getByRole("link", { name: /^Next / }).click();
+  await expect(page).not.toHaveURL(/pan-sauce/);
+  await expect.poll(turns).toContain("page-turn-forward");
+
+  await page.evaluate(() => ((window as unknown as { turns: string[][] }).turns = []));
+  await page.getByRole("link", { name: /^Previous / }).click();
+  await expect(page).toHaveURL(/pan-sauce/);
+  await expect.poll(turns).toContain("page-turn-back");
+
+  await page.evaluate(() => ((window as unknown as { turns: string[][] }).turns = []));
+  await page.getByRole("link", { name: "Back to what to make", exact: true }).click();
+  await expect(page).toHaveURL(/\/suggestions/);
+  expect((await turns()).filter((type) => type.startsWith("page-turn"))).toEqual([]);
 });

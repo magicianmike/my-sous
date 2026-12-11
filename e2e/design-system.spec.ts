@@ -7,7 +7,8 @@ const screens = [
   "/ingredients/gremolata",
   "/suggestions?with=chicken-thigh,basil",
   "/formulas/pan-sauce?with=chicken-thigh,garlic",
-  "/design",
+  "/design-system",
+  "/design-tokens",
   "/case-study",
   "/cuisines/southern-italian",
   "/ingredients",
@@ -119,18 +120,6 @@ test.describe("motion", () => {
       expect(await motionBase(page)).toBe("0ms");
     });
   });
-});
-
-test("the specimen renders components from props alone, without the URL", async ({ page }) => {
-  await open(page, "/design");
-  const tray = page.getByRole("main").getByRole("complementary", { name: /Your basket/ });
-  await expect(tray).toContainText("2 of 6");
-  const remove = tray.getByRole("button", { name: /^Remove / }).first();
-  const name = (await remove.innerText()).trim().replace(/^Remove /, "");
-  await remove.click();
-  await expect(tray).toContainText("1 of 6");
-  await expect(tray.getByRole("button", { name: `Remove ${name}` })).toHaveCount(0);
-  await expect(page).toHaveURL(/\/design$/);
 });
 
 test("an outlined button fills and darkens its outline under the pointer", async ({ page, isMobile }) => {

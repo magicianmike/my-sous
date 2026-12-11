@@ -3,13 +3,19 @@ import { Tooltip } from "@/components/Tooltip";
 import type { Ingredient } from "@/kitchen/kitchen";
 import { CombinationLink } from "./combination";
 
-type LinkProps = { ingredient: Ingredient; className?: string; children?: React.ReactNode };
+type LinkProps = {
+  ingredient: Ingredient;
+  /** Opens its Pairings filtered to this Cuisine, as a Cuisine's page links to what's common in it. */
+  cuisineId?: string;
+  className?: string;
+  children?: React.ReactNode;
+};
 
 /** A link to an Ingredient's page, by its name unless given other content; it takes the Ingredient's colour under the pointer. */
-export function IngredientLink({ ingredient, className = "", children = ingredient.name }: LinkProps) {
+export function IngredientLink({ ingredient, cuisineId, className = "", children = ingredient.name }: LinkProps) {
   return (
     <CombinationLink
-      href={`/ingredients/${ingredient.id}`}
+      href={`/ingredients/${ingredient.id}${cuisineId ? `?cuisine=${cuisineId}` : ""}`}
       className={`hue ${className}`}
       style={hueStyle(ingredient.colour)}
     >

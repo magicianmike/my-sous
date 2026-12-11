@@ -32,6 +32,7 @@ export const metadata = {
 
 - A hand-curated graph of Ingredient Pairings, each with a plain-language reason and a cited source, and no LLM: every claim can be checked.
 - One way in and one concept to learn, the basket. I built a Pantry, used it, and cut it.
+- A logo that is the basket: a tray of six bowls that fills with the Cook's Ingredients, in their colours.
 - Regional Cuisines, never "authentic", with a voice guide the build enforces.
 - Accessible by construction: WCAG 2.2 AA in both themes, checked on every change.
 
@@ -137,6 +138,29 @@ I settled the look by rendering the real Ingredient page in three prototype roun
 
 The result is single-line drawings on a shared 48-unit grid, each Ingredient in its own colour pair for light and dark, a neutral interface so colour always identifies an Ingredient and never a state, Fraunces at its softest for headings ("the serif lends credibility and gives it an editorial authority") and rounded Nunito for everything else. Controls stay quiet so the Ingredients carry the colour: Add is the one solid button, and the rest are outlined. Motion happens only on first paint or on the thing that changed, and none of it under reduced motion. The rejected variants are in [What I rejected](#rejected).
 
+**The basket, redesigned the same way.** I redesigned the basket and What to make in seven more prototype rounds. This time the variants ran inside the app, and a switcher swapped them on the real page, with real Ingredients, dishes and photos. The chosen design lays the basket out as polaroids on a linen table. Every place fits on one screen, and a card turns over to say more rather than leaving the basket. What to make becomes a board: the basket beside it, and the dishes in columns by how close each is to ready. It's being built. Until it ships, the basket is the bar and sheet in [One basket](#one-basket). The rounds are in the [journal](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0030-basket-redesign.md).
+
+<div className="shots">
+<Screenshot
+  name="basket-table"
+  alt="The redesigned basket, open on desktop: four taped polaroids on linen, an empty place to add one more, and a See what to make button."
+  caption="The chosen basket: each Ingredient a polaroid, all six places on one screen."
+/>
+<Screenshot
+  name="what-to-make-board"
+  alt="The redesigned What to make: a photo banner, the basket in a sidebar, and dishes as polaroids in three columns."
+  caption="The chosen What to make: dishes in columns by how close each is to ready."
+/>
+</div>
+
+**The logo, the same way.** I chose the logo over six rounds of concepts, each shown on paper, on linen and on the dark page, in a browser tab at 16 pixels, on a phone's home screen and in the app's header. The first round drew cooking: a towel, a curl of lemon peel, an order ticket. None of it struck me as creative. What I kept was the one concept drawn from the product: a tray of six bowls, the basket's six places. The logo became that tray, and it's live. Each Ingredient the Cook adds fills a bowl in its own colour, so the header shows what they're cooking with, and a new Cook sees six empty wells. It's drawn in the Ingredient drawings' light line, beside the name in Fraunces at book weight, and lit from the left like the photos. The rounds are in the [journal](https://github.com/magicianmike/my-sous/blob/main/docs/journal/0034-logo.md).
+
+<Screenshot
+  name="logo-final"
+  alt="The logo: a tray of six bowls beside the word MySous, and below it the tray four times, filling from empty to one, three and six Ingredients in their colours."
+  caption="The logo, and its tray as a basket fills: empty, one, three, and full."
+/>
+
 **Accessible by construction.** Every component is built to WCAG 2.2 AA in light and dark. Nothing is said by colour alone, every change the Cook makes is announced, and focus moves where it should after every action that moves it. Touch targets are 44px on a phone, and nothing scrolls sideways from 320px wide, or at 200% zoom. I check each screen by hand with VoiceOver on an iPhone and a Mac, this Case Study included. [Testing approach](#testing) covers the checks that run on every change.
 
 </Chapter>
@@ -220,7 +244,7 @@ I built MySous with Claude Code. I make the product, design and content decision
 **The loop.** Every change goes the same way:
 
 1. **Spec and ticket.** A change starts as a GitHub issue under the product spec, written in the glossary's words. A domain-modeling skill keeps the [glossary](https://github.com/magicianmike/my-sous/blob/main/GLOSSARY.md) and the [ADRs](https://github.com/magicianmike/my-sous/tree/main/docs/adr) current as terms and decisions settle.
-2. **Decisions, as options.** Where a choice is mine, Claude asks with two to four options and a recommendation, and I pick. The journal records which choices were mine and which were defaults.
+2. **Decisions, as options.** Where a choice is mine, Claude asks with two to four options and a recommendation, and I pick. For how something looks, the options are live: variants in the running app, behind a switcher. The journal records which choices were mine and which were defaults.
 3. **Seams, then tests.** We agree where the tests go before any are written. Then each test is written, seen failing, and passed.
 4. **Two reviews, apart.** Two agents review the change in parallel: one against the repo's written standards and a list of code smells, one against the spec. They report separately, so code that's tidy but wrong, or right but messy, can't hide behind the other.
 5. **A journal entry,** with before and after screenshots, what was decided, what the reviews found and what was kept. The [journal](https://github.com/magicianmike/my-sous/tree/main/docs/journal) and the [tickets](https://github.com/magicianmike/my-sous/issues?q=is%3Aissue) are public.
@@ -231,6 +255,8 @@ I built MySous with Claude Code. I make the product, design and content decision
 **Pushing back.** The loop works because Claude raises conflicts rather than resolving them quietly. When I asked for country flags on the Cuisines page, it pointed out that flags undo the regional naming, and offered the drawings that shipped. When a test failed only in CI, it re-ran it in Docker before asking whether to change the test.
 
 **Research with sources.** Pairing and cultural research ran as background research agents, reading primary sources: cooks and writers from each tradition, culinary institutions, official food-safety bodies. They cited only pages they had fetched. Their notes are kept in the repo, and I check what goes into the content.
+
+**Skills for the job.** Some work gets a skill of its own before it starts. For the logo, Claude questioned me until we had a spec (what it draws in, where I review, what's banned, how a round ends), then wrote the skill that ran the rounds. It drew each concept as SVG and checked it at 16 pixels and on the dark page before I saw it, redrawing what failed and noting why. I chose at every round.
 
 **What stays mine.** Choosing between options, approving the copy, running each VoiceOver pass on an iPhone and a Mac, cooking each Recipe, and reviewing each generated image before the build will accept it.
 
@@ -273,6 +299,51 @@ I built MySous with Claude Code. I make the product, design and content decision
 />
 </div>
 
+**Basket designs.** Some of the redesign's other variants, with why they lost:
+
+<div className="shots">
+<Screenshot
+  name="basket-r1-island"
+  alt="The Island variant: a dark pill at the foot of the screen grown into a card of six round plates."
+  caption="Island: playful, but small plates showed less of each Ingredient."
+/>
+<Screenshot
+  name="basket-r2-deck"
+  alt="The Deck variant: one Ingredient's card in front of a stack, with its words beside it."
+  caption="Deck: one Ingredient at a time, when the basket is about all of them together."
+/>
+<Screenshot
+  name="basket-r3-menu"
+  alt="The Menu variant of What to make: dishes set in type on a printed menu card."
+  caption="Menu: the most charming, but text-only rows hid the dishes' photos."
+/>
+<Screenshot
+  name="basket-r4-sentence"
+  alt="The Sentence variant of What to make's heading: the basket and its dishes as one large line of type."
+  caption="The sentence: the most original heading, but it repeated what the board says."
+/>
+</div>
+
+**Logo concepts.** Some of the logo's other rounds, with why they lost:
+
+<div className="shots">
+<Screenshot
+  name="logo-r1-directions"
+  alt="Six logo directions at every size: an italic M on a rule, a striped kitchen towel, a tray of six bowls, an S of lemon peel, an order ticket, and an m and s in one line."
+  caption="Round 1: each drew cooking from one word of the brief. Only the tray of six came from the product."
+/>
+<Screenshot
+  name="logo-r2-six-letters"
+  alt="MySous with each letter in its own coloured bowl, and the same six bowls as a tray: M, y and S filled, o, u and s waiting."
+  caption="Six letters: MySous has six letters, as the basket has six places. Lovely large, but its letters blur in a browser tab."
+/>
+<Screenshot
+  name="logo-r3-variants"
+  alt="Three versions of the tray of six: a solid block with six cups, bowls seen from the side on two shelves, and a tray turned as if set down by hand."
+  caption="The tray made heavy, seen from the side, and set down by hand. The light, drawn line won."
+/>
+</div>
+
 **Product and engineering.**
 
 - **A compound-based pairing dataset.** Large and free, but its central claim is contested and doesn't hold across cuisines ([ADR 0001](https://github.com/magicianmike/my-sous/blob/main/docs/adr/0001-hand-curated-pairing-graph.md)).
@@ -282,12 +353,13 @@ I built MySous with Claude Code. I make the product, design and content decision
 - **A client-side store for the basket.** It would break Back and Forward, shared links and this page's deep links.
 - **Prerendering every Suggestion.** With dozens of Ingredients and up to six in a basket, there are millions of baskets.
 - **A disabled Add button at the limit.** A disabled button can't take focus or explain itself; Add stays active and says why nothing was added.
-- **A side panel for the basket on wide screens.** It took a column from every page; the bar at the foot works at every width.
+- **A side panel for the basket on every page.** It took a column from every page; the bar at the foot works at every width. The redesign puts the basket in a column on What to make only, where it already sat on the page in place of the bar.
 
 **What's next.**
 
 - **Rescue.** Guided help when something goes wrong mid-cook: a split sauce, too much salt, a missing ingredient. It's where an LLM might earn a place, because describing a problem in free text is valuable there. Following [ADR 0003](https://github.com/magicianmike/my-sous/blob/main/docs/adr/0003-no-llm-in-mvp.md), it would come with constrained outputs drawn from the same curated graph, and a deterministic fallback that works with no model at all.
 - **Content toward 100 Ingredients,** in sourced batches, with images generated and reviewed to the style guide, and each Recipe cooked before it ships.
+- **The redesigned basket,** built from the prototype with tests and a VoiceOver pass, as in [Look and feel](#look-and-feel).
 - **Shareable dishes,** by putting a dish's changes in its address as well as its basket.
 
 </Chapter>

@@ -29,7 +29,7 @@ async function holdImages(page: Page) {
 test.describe("an Ingredient's page", () => {
   test("shows its image above its drawing, with alt text and a note saying what it is", async ({ page }) => {
     await page.goto("/ingredients/lemon");
-    const hero = page.getByRole("region", { name: "Lemon" });
+    const hero = page.getByRole("region", { name: "Lemon", exact: true });
     const image = hero.getByRole("img", { name: "Two whole lemons and a halved one, cut side up, on a linen cloth." });
 
     await expect(image).toBeVisible();
@@ -51,7 +51,7 @@ test.describe("an Ingredient's page", () => {
   test("its image's sparkle says in a tooltip that the image is AI-generated", async ({ page, isMobile }) => {
     test.skip(isMobile, "hover is for a pointer");
     await page.goto("/ingredients/lemon");
-    const sparkle = page.getByRole("region", { name: "Lemon" }).locator("figcaption svg");
+    const sparkle = page.getByRole("region", { name: "Lemon", exact: true }).locator("figcaption svg");
     const tooltip = page.getByText("AI-generated image", { exact: true }).and(page.locator("[aria-hidden=true]"));
     await expect(tooltip).toHaveCount(0);
     await sparkle.hover();
@@ -64,7 +64,7 @@ test.describe("an Ingredient's page", () => {
     // Not waiting for the page's load, which waits for the images.
     await page.goto("/ingredients/lemon", { waitUntil: "domcontentloaded" });
     await expect(page.getByRole("button", { name: "Add Lemon to your basket" })).toBeVisible();
-    const image = page.getByRole("region", { name: "Lemon" }).locator("picture img");
+    const image = page.getByRole("region", { name: "Lemon", exact: true }).locator("picture img");
     const before = await image.boundingBox();
     const add = await page.getByRole("button", { name: "Add Lemon to your basket" }).boundingBox();
 
@@ -112,6 +112,17 @@ test.describe("a dish's page", () => {
     expect(image!.height).toBeLessThanOrEqual(page.viewportSize()!.height * 0.28 + 1);
   });
 
+  test("lies still under the pointer, since nothing is on its back", async ({ page, isMobile }) => {
+    test.skip(isMobile, "hover is for a pointer");
+    await page.goto("/formulas/pan-sauce?with=chicken-thigh,lime");
+    const print = page.locator(".dish-print");
+    await expect(print).toBeVisible();
+    const lying = await print.evaluate((el) => getComputedStyle(el).transform);
+    await print.hover();
+    await page.waitForTimeout(600);
+    expect(await print.evaluate((el) => getComputedStyle(el).transform)).toBe(lying);
+  });
+
   test("keeps its image's space before the file arrives", async ({ page }) => {
     const release = await holdImages(page);
     await page.goto("/formulas/pan-sauce", { waitUntil: "domcontentloaded" });
@@ -128,28 +139,23 @@ test.describe("a dish's page", () => {
 
 test.describe("a Suggestion card", () => {
   const card = (page: Page, name: string) =>
-    page
-      .getByRole("list", { name: "Suggestions" })
-      .getByRole("listitem")
-      .filter({ has: page.getByRole("heading", { name }) });
+    page.getByRole("main").getByRole("article").filter({ has: page.getByRole("link", { name, exact: true }) });
 
-  test("shows its dish's image, hidden from screen readers since the heading names it, and lazily", async ({ page }) => {
+  test("shows its dish's image, hidden from screen readers since the name beside it says it, and lazily", async ({ page }) => {
     await page.goto("/suggestions?with=chicken-thigh,garlic");
     const panSauce = card(page, "Pan sauce");
-    const image = panSauce.locator("picture img");
+    const image = panSauce.locator("img").first();
 
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute("alt", "");
     await expect(image).toHaveAttribute("loading", "lazy");
-    await expect(panSauce.getByText("AI-generated image", { exact: true })).toBeVisible();
-    // The card's drawings stay.
-    await expect(panSauce.getByRole("link", { name: "Garlic" }).first()).toBeVisible();
+    await expect(panSauce.getByText("AI-generated image", { exact: true })).toBeAttached();
   });
 
   test("keeps its image's space before the file arrives", async ({ page }) => {
     const release = await holdImages(page);
     await page.goto("/suggestions?with=chicken-thigh,garlic", { waitUntil: "domcontentloaded" });
-    const image = card(page, "Pan sauce").locator("picture img");
+    const image = card(page, "Pan sauce").locator("img").first();
     await image.scrollIntoViewIfNeeded();
     const before = await image.boundingBox();
     const sheetPan = await card(page, "Sheet-pan roast").boundingBox();

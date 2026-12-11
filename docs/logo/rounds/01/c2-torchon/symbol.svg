@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M14 24 H86" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+<circle cx="14" cy="24" r="5" fill="currentColor"/><circle cx="86" cy="24" r="5" fill="currentColor"/>
+<path d="M30 24 H70 V88 H30 Z" fill="#fffdf8" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+<rect x="30" y="76" width="40" height="5" fill="#8f3b12"/>
+<path d="M30 24 H70 V64 H30 Z" fill="#fffdf8" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+<rect x="30" y="50" width="40" height="5" fill="#8f3b12"/>
+<rect x="30" y="58" width="40" height="2.5" fill="#8f3b12"/>
+</svg>

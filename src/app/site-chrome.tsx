@@ -2,19 +2,40 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CombinationLink } from "./combination";
+import { Logo } from "@/components/Logo";
+import { CombinationLink, useCombination, useKitchen, withSearchParams } from "./combination";
 
 /** Whether this screen is the Case Study, which reads as a document rather than an app screen. */
 export function useIsCaseStudy(): boolean {
   return usePathname().startsWith("/case-study");
 }
 
-/** The wordmark, home to the app. The Case Study's own title is its only header, so it has none. */
-export function Wordmark() {
+/** The logo, its tray holding the Cook's basket; an empty tray until the page can read the basket from the URL. */
+const BasketLogo = withSearchParams(
+  function BasketLogo({ nameClassName }: { nameClassName?: string }) {
+    return (
+      <Logo ingredients={useCombination().combination.ingredients} handle={useHandle()} nameClassName={nameClassName} />
+    );
+  },
+  function EmptyLogo({ nameClassName }: { nameClassName?: string }) {
+    return <Logo ingredients={[]} handle={useHandle()} nameClassName={nameClassName} />;
+  },
+);
+
+/** The knife's handle in the logo is wood: cumin's colours. */
+function useHandle() {
+  return useKitchen().kitchen.ingredient("cumin")?.colour;
+}
+
+/**
+ * The logo, home to the app. The Case Study's own title is its only header, so it has none. In the header's bar, its
+ * name can go where there's no room (`nameClassName`).
+ */
+export function SiteLogo({ className = "site-logo", nameClassName }: { className?: string; nameClassName?: string }) {
   if (useIsCaseStudy()) return null;
   return (
-    <CombinationLink href="/" className="wordmark">
-      MySous
+    <CombinationLink href="/" className={className}>
+      <BasketLogo nameClassName={nameClassName} />
     </CombinationLink>
   );
 }
@@ -41,8 +62,8 @@ export function SkipLinks() {
 }
 
 /**
- * The three ways to browse, on every app screen; the current section is marked, in words and with an
- * underline. The Case Study is a document about MySous, so it keeps a quiet header without it.
+ * The three ways to browse, on every app screen, set as a menu's sections; the current one is marked, in words and
+ * with an underline. The Case Study is a document about MySous, so it keeps a quiet header without it.
  */
 export function SiteNav() {
   const pathname = usePathname();

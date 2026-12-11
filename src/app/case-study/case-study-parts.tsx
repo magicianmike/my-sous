@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { FixedCombination, hrefWith, useKitchen } from "../combination";
-import { SuggestionCard } from "../suggestions/suggestion-list";
+import { SuggestionCard } from "../suggestions/suggestion-card";
 import { CHAPTERS, type ChapterId } from "./chapters";
 
 /** A chapter: its section and heading, titled and anchored from the one list of chapters. */

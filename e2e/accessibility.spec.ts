@@ -8,15 +8,16 @@ const combination = "?with=chicken-thigh,garlic";
 const screens: [string, (page: Page) => ReturnType<Page["getByRole"]>][] = [
   ["/", trayShown],
   ["/ingredients/lemon", (page) => page.getByRole("button", { name: "Add Lemon to your basket" })],
-  [`/ingredients/lemon${combination}`, (page) => page.getByRole("button", { name: "Remove Garlic from your basket" })],
-  [`/suggestions${combination}`, (page) => page.getByRole("link", { name: "Pan sauce" })],
+  [`/ingredients/lemon${combination}&cuisine=levantine`, (page) => page.getByRole("button", { name: "Remove Garlic from your basket" })],
+  [`/suggestions${combination}`, (page) => page.getByRole("link", { name: "Pan sauce", exact: true })],
   [`/formulas/pan-sauce${combination}`, (page) => page.getByRole("heading", { name: "Method" })],
   ["/formulas/pan-sauce", (page) => page.getByRole("heading", { name: "Ingredients" })],
   ["/formulas/fried-rice", (page) => page.getByRole("heading", { name: "Ingredients" })],
   ["/formulas/quick-pickle", (page) => page.getByRole("heading", { name: "Ingredients" })],
   ["/formulas/one-pot-braise", (page) => page.getByRole("heading", { name: "Ingredients" })],
   ["/ingredients/gremolata", (page) => page.getByRole("heading", { name: "Typically includes" })],
-  ["/design", (page) => page.getByRole("heading", { name: "Combination tray" })],
+  ["/design-system", (page) => page.getByRole("heading", { level: 1, name: "Design system" })],
+  ["/design-tokens", (page) => page.getByRole("heading", { level: 1, name: "Design tokens" })],
   ["/case-study", (page) => page.getByRole("figure").first()],
   ["/cuisines", (page) => page.getByRole("heading", { level: 1, name: "Cuisines" })],
   ["/dishes", (page) => page.getByRole("heading", { level: 1, name: "Dishes" })],
@@ -54,7 +55,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       });
     }
 
-    test("an open search, a no-match search and an expanded Pairing have no axe violations", async ({
+    test("an open search, a no-match search and a turned-over Pairing have no axe violations", async ({
       page,
     }) => {
       await page.goto("/");
@@ -64,11 +65,13 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expect(page.getByRole("listbox")).toBeVisible();
       await expectNoViolations(page);
       await search.fill("mango");
-      await expect(page.getByText("browse every ingredient")).toBeVisible();
+      await expect(page.getByText("browse every ingredient", { exact: true })).toBeVisible();
       await expectNoViolations(page);
 
       await page.goto("/ingredients/lemon");
-      await page.getByText("More about lemon and parsley, contrast").click();
+      await page.getByRole("button", { name: /^Parsley.*turn over/ }).click();
+      const parsley = page.getByRole("listitem").filter({ hasText: "Parsley" });
+      await expect(parsley.getByRole("link", { name: "Open page →" })).toBeVisible();
       await expectNoViolations(page);
     });
 
@@ -79,12 +82,15 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expectNoViolations(page);
     });
 
-    test("a Formula with an empty Slot, an open Options list and a change made has no axe violations", async ({
+    test("a Formula with an empty Slot, an open part and a change made has no axe violations", async ({
       page,
     }) => {
       await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
-      const aromatic = page.getByRole("main").getByRole("listitem").filter({ hasText: /^an aromatic/ });
-      await aromatic.getByRole("button", { name: /^Options/ }).click();
+      const aromatic = page
+        .getByRole("main")
+        .getByRole("listitem")
+        .filter({ has: page.getByRole("heading", { level: 3, name: "an aromatic" }) });
+      await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
       // Taking out its only Ingredient leaves the part empty.
       await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
       await expect(aromatic).toContainText("Empty for now.");

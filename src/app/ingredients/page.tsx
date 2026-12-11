@@ -1,15 +1,29 @@
 import type { Metadata } from "next";
-import { IngredientFinder } from "./ingredient-finder";
+import { SectionHeading } from "@/components/SectionHeading";
+import { SprigIcon } from "@/components/SprigIcon";
+import { getKitchen } from "../kitchen";
+import { IngredientShelves } from "./ingredient-shelves";
 
 export const metadata: Metadata = { title: "Ingredients" };
 
-/** Every Ingredient, by kind, with a search above that narrows the list for when the Cook knows what they want. */
-export default function IngredientsPage() {
+/**
+ * Every Ingredient, a shelf for each kind, under the Dishes page's heading; a search above narrows them.
+ */
+export default async function IngredientsPage() {
+  const kitchen = await getKitchen();
+  const kinds = kitchen.ingredientsByCategory().length;
   return (
-    <>
-      <h1>Ingredients</h1>
-      <p className="lede">Open one to see what pairs with it, and why. Or add it to your basket from here.</p>
-      <IngredientFinder />
-    </>
+    <div className="index-page">
+      <SectionHeading
+        id="ingredients-heading"
+        eyebrow="Garde-manger"
+        title="Ingredients"
+        Icon={SprigIcon}
+        size="page"
+        aside={`${kinds} kinds, on a shelf each. Open one to see what goes with it.`}
+        level={1}
+      />
+      <IngredientShelves />
+    </div>
   );
 }

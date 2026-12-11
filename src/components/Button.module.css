@@ -22,7 +22,7 @@
 }
 
 /* The outlined button, under the pointer: a recessed fill, and the outline at full ink. */
-.button:not(.primary, .quiet, [aria-disabled="true"]):hover {
+.button:not(.primary, .quiet, .danger, [aria-disabled="true"]):hover {
   border-color: var(--ink);
   background: var(--sunk);
 }
@@ -42,6 +42,16 @@
   border-color: color-mix(in srgb, var(--accent) 85%, var(--bg));
   background: color-mix(in srgb, var(--accent) 85%, var(--bg));
   box-shadow: var(--shadow-raised);
+}
+
+/* Outlined in red, for an action that takes something away, such as Remove. */
+.danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.danger:not([aria-disabled="true"]):hover {
+  background: var(--sunk);
 }
 
 /* For an icon: the glyph alone, which changes colour under the pointer, as links do. */

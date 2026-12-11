@@ -3,9 +3,7 @@
 import { useEffect, useRef } from "react";
 import { buttonClass } from "@/components/Button";
 import { NewTabIcon } from "@/components/NewTabIcon";
-
-/** The repository, for a reader who wants to check the code. */
-const REPOSITORY = "https://github.com/magicianmike/my-sous";
+import { REPOSITORY } from "../see-also";
 
 /**
  * The Case Study's title, which stays at the top while reading, with the way to the code beside it, so a

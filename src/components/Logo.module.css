@@ -1,0 +1,93 @@
+/* The tray and the name in a row, the tray as tall as the capitals. */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2em;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 144;
+  line-height: var(--leading-tight);
+}
+
+/* A little taller than the capitals (about 0.7 of the text's size), so the bowls' outlines stay fine lines at header size. */
+.tray {
+  flex: none;
+  height: 0.92em;
+  overflow: visible;
+}
+
+.edge,
+.rim,
+.well circle {
+  fill: none;
+  stroke: currentColor;
+}
+
+.rim {
+  stroke-opacity: 0.4;
+}
+
+.well circle {
+  stroke-opacity: 0.35;
+}
+
+.near,
+.far,
+.shadow {
+  fill: currentColor;
+}
+
+.near {
+  fill-opacity: var(--shade-near);
+}
+
+.far {
+  fill-opacity: var(--shade-far);
+}
+
+.shadow {
+  fill-opacity: var(--shade-cast);
+}
+
+/* A bowl's outline is its Ingredient's stroke colour, softened in the light theme so it's a tint, not a dark ring. */
+.bowl circle:last-child {
+  fill: var(--wash);
+  stroke: var(--stroke);
+  stroke-opacity: var(--outline-strength);
+}
+
+/* A bowl grows in from its own centre. */
+.bowl {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* The knife: a blade of the page's colour in the tray's line, its handle wood (an Ingredient's stroke) or ink. */
+.blade {
+  fill: var(--bg);
+  stroke: currentColor;
+  stroke-linejoin: round;
+}
+
+.bevel {
+  fill: none;
+  stroke: currentColor;
+  stroke-opacity: 0.4;
+  stroke-linecap: round;
+}
+
+.handle,
+.bolster {
+  fill: currentColor;
+}
+
+.handle.hue {
+  fill: var(--stroke);
+}
+
+.rivet {
+  fill: var(--bg);
+}

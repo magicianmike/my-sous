@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 /** The page's background, as the browser paints it. */
 const background = (page: Page) => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
@@ -24,7 +24,7 @@ test.describe("with the device set to light", () => {
 
     expect(await background(page)).toBe(DARK);
     // An Ingredient's own colours follow, as they do under the device's setting.
-    const hero = page.getByRole("region", { name: "Lemon" });
+    const hero = page.getByRole("region", { name: "Lemon", exact: true });
     await expect(hero.locator(".hero-mark > *")).toHaveCSS("background-color", "rgb(54, 49, 26)");
 
     await page.getByRole("banner").getByRole("link", { name: "Cuisines" }).click();
@@ -38,7 +38,7 @@ test.describe("with the device set to light", () => {
 
   test("a chosen Dark dims images, as the device's dark setting does", async ({ page }) => {
     await page.goto("/ingredients/lemon");
-    const image = page.getByRole("region", { name: "Lemon" }).locator("picture img");
+    const image = page.getByRole("region", { name: "Lemon", exact: true }).locator("picture img");
     await expect(image).toHaveCSS("filter", "none");
 
     await theme(page).getByRole("radio", { name: "Dark" }).check();
@@ -85,16 +85,19 @@ test.describe("with the device set to dark", () => {
   });
 });
 
-test("wider than a phone, the switch sits in the window's top-right corner, level with the header", async ({ page, isMobile }) => {
-  test.skip(isMobile, "on a phone it has a row of its own");
+test("the switch ends the masthead's first row, at the page's edge, level with the logo", async ({ page }) => {
   await page.setViewportSize({ width: 1600, height: 900 });
   await page.goto("/");
-  const [control, nav] = await Promise.all([
-    theme(page).boundingBox(),
-    page.getByRole("banner").getByRole("navigation").boundingBox(),
-  ]);
+  // Polled: a bounding box doesn't wait for the page as expect does, and is null while the page goes live.
+  const box = async (locator: Locator) => {
+    let found: Awaited<ReturnType<Locator["boundingBox"]>> = null;
+    await expect.poll(async () => (found = await locator.boundingBox())).not.toBeNull();
+    return found!;
+  };
+  const control = await box(theme(page));
+  const logo = await box(page.getByRole("banner").getByRole("link", { name: "MySous", exact: true }));
+  const header = await box(page.getByRole("banner"));
 
-  // In the body's 16px gutter from the window's edge, not the page's.
-  expect(Math.round(1600 - (control!.x + control!.width))).toBe(16);
-  expect(Math.abs(control!.y + control!.height / 2 - (nav!.y + nav!.height / 2))).toBeLessThan(4);
+  expect(Math.abs(control.x + control.width - (header.x + header.width))).toBeLessThan(2);
+  expect(Math.abs(control.y + control.height / 2 - (logo.y + logo.height / 2))).toBeLessThan(8);
 });

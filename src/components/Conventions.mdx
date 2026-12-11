@@ -1,0 +1,36 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Conventions" />
+
+# Conventions
+
+<p>
+  <a href="/design-system" target="_top">Design system</a> · <a href="/design-tokens" target="_top">Design tokens</a>
+</p>
+
+How a component in `src/components` is written. When to use each one is in the <a href="/design-system" target="_top">Design system</a>; the tokens they're built from are in <a href="/design-tokens" target="_top">Design tokens</a>.
+
+## Props alone
+
+A component takes everything it shows as props. It never reads the URL or the Kitchen. Containers in `src/app` read those and pass the data in, so a component renders the same in the app, in the Case Study and here.
+
+- **Links come in through render props**, such as `renderName={(className) => <IngredientLink … />}`. The component gives the class; the container gives the link, which keeps the basket in the URL.
+- **State the app owns is a prop with a callback**: `turned` and `onTurn`, `query` and `onQuery`. The component holds only what nothing outside needs, such as a picker's focus.
+- **Types say what a component needs, no more**: an `IngredientLook` (name, colour, drawing) or an `IngredientPhotoLook` (plus a photo), not a whole Ingredient.
+
+## Every story is a test
+
+Each story renders in Chromium as a component test: it renders, its `play` function does what a Cook would (clicks, keys) and checks the result, and axe finds no accessibility violation. Cover each state a component has, and each thing it does on its own. Journeys across pages stay with the Playwright tests.
+
+- **Fixtures are real content**: names, colours, drawings and images read from `content/` in `.storybook/fixtures.ts`.
+- **Query by role and name**, as a screen reader would find it: `getByRole("button", { name: "Add Lemon to your basket" })`.
+
+## Styles
+
+- **One CSS module per component**, beside it, with every value from a token (see Design tokens).
+- **To size a child component with `className`**, qualify the selector by the parent's own class, such as `.chip .photo`. A bare class ties with the child's own rule, and whichever stylesheet loads last wins.
+- **Expose a class, not a wrapper, for a look others apply**: `buttonClass()`, `linenClass()`, `cardActionClass()`, `spreadActionClass()`.
+
+## Comments
+
+The comment above a component says what it is and how it behaves, in the voice of the rest of the code. It's what this page shows above the component's props.

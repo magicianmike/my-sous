@@ -1,6 +1,7 @@
 import { IMAGE_FORMATS, variantName, variantWidths } from "@/images/variants";
 import type { Image } from "@/kitchen/kitchen";
 import styles from "./ContentImage.module.css";
+import { PlaceholderIcon } from "./PlaceholderIcon";
 import { SparkleIcon } from "./SparkleIcon";
 import { Tooltip } from "./Tooltip";
 
@@ -24,10 +25,19 @@ export const BANNER_SIZES = "(min-width: 50rem) 50rem, 100vw";
 
 /**
  * Says what an image is: made by AI, as a sparkle, named for a screen reader and in a tooltip under the pointer;
- * or standing in until one is, in words.
+ * or standing in until one is, in words, or on a photo too small for them (a print), as a dashed frame named the
+ * same way.
  */
-function Note({ made }: { made: Image["made"] }) {
-  if (made === "placeholder") return <span className={styles.note}>Placeholder image</span>;
+export function ImageNote({ made }: { made: Image["made"] }) {
+  if (made === "placeholder")
+    return (
+      <Tooltip label="Placeholder image">
+        <span className={styles.placeholder}>
+          <PlaceholderIcon />
+          <span className={styles.note}>Placeholder image</span>
+        </span>
+      </Tooltip>
+    );
   return (
     <Tooltip label="AI-generated image">
       <span className={styles.sparkle}>
@@ -75,7 +85,7 @@ export function ContentImage({
       </picture>
       <figcaption className={`${styles.caption} ${noteOnImage ? styles.onImage : ""}`}>
         {caption && <span>{caption} </span>}
-        <Note made={image.made} />
+        <ImageNote made={image.made} />
       </figcaption>
     </figure>
   );

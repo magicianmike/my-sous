@@ -1,0 +1,51 @@
+.parts {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.parts li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* A part the basket fills is named in bold. */
+.parts li[data-yours] {
+  font-weight: var(--weight-bold);
+}
+
+.marks {
+  display: inline-flex;
+  flex: none;
+}
+
+/*
+ * Paper is light in both themes, so a drawing on it keeps its light wash and stroke. More specific than the dark
+ * theme's `:root:not([data-theme="light"]) .hue`, whichever stylesheet loads last.
+ */
+.parts li .marks :global(.hue) {
+  --wash: var(--wash-light);
+  --stroke: var(--stroke-light);
+}
+
+/* The width of a drawing, so the names line up. */
+.dot {
+  flex: none;
+  width: var(--space-3);
+  height: var(--space-3);
+  margin-inline: calc((var(--mark-sm) - var(--space-3)) / 2);
+  border: var(--border-control) solid var(--paper-ink);
+  border-radius: 50%;
+  background: var(--paper-ink);
+}
+
+.dot[data-optional] {
+  background: transparent;
+}
+
+.muted {
+  color: var(--paper-ink-muted);
+}

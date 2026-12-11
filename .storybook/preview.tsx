@@ -19,6 +19,8 @@ const text = Nunito({
 });
 
 const preview: Preview = {
+  // Each component gets a docs page: its props, from its types and comments, and every story.
+  tags: ["autodocs"],
   globalTypes: {
     theme: {
       description: "Light or dark, as the Cook's theme switch sets it",
@@ -42,6 +44,8 @@ const preview: Preview = {
     },
   ],
   parameters: {
+    // Conventions first: how a component is written, with links to the design system and its tokens.
+    options: { storySort: { order: ["Conventions", "Components"] } },
     // Any axe violation fails the story's test.
     a11y: { test: "error" },
   },

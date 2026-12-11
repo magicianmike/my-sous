@@ -1,0 +1,42 @@
+/* What's on the paper reads as on paper, in either theme. */
+.card {
+  --chip-ink: var(--paper-ink);
+  --chip-line: var(--paper-ink-muted);
+  --chip-hover: var(--paper-sunk);
+}
+
+.photo {
+  display: block;
+  aspect-ratio: 4 / 3;
+}
+
+/* Big enough to tap on its own, though the whole card is its target. */
+.name {
+  display: grid;
+  place-items: center;
+  min-height: var(--target);
+  color: inherit;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: italic;
+  font-weight: var(--weight-display);
+  text-align: center;
+  text-decoration: none;
+}
+
+/* The whole card is the name's target. */
+.name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.adds {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1);
+}

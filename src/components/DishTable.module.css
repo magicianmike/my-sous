@@ -1,0 +1,68 @@
+/* As many prints across as fit, each at least a dish card's width, on linen the container provides. */
+.table {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--dish-card-min), 100%), 1fr));
+  gap: var(--space-7) var(--space-6);
+  margin: 0;
+  padding: var(--space-7) var(--space-6);
+  border-radius: var(--radius-lg);
+  list-style: none;
+}
+
+/* A polaroid's shape; the card inside fills it. */
+.place {
+  aspect-ratio: 5 / 6;
+}
+
+.caption {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+  padding-block: var(--space-3) var(--space-4);
+  text-align: center;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-style: italic;
+  font-weight: var(--weight-display);
+  line-height: var(--leading-tight);
+}
+
+.facts {
+  color: var(--paper-ink-muted);
+  font-size: var(--text-sm);
+}
+
+.facts [data-emphasis] {
+  color: var(--paper-ink);
+  font-weight: var(--weight-bold);
+}
+
+@media (max-width: 40rem) {
+  .table {
+    gap: var(--space-6);
+    padding: var(--space-6) var(--space-5);
+  }
+}
+
+/* Room under the name for what's laid over the face. */
+.addsRoom {
+  height: var(--target);
+}
+
+/* Over the face, at its foot: each its own target. Paper's ink, as the print is paper in either theme. */
+.adds {
+  --ink: var(--paper-ink);
+  --ink-muted: var(--paper-ink-muted);
+  --sunk: var(--paper-sunk);
+  --danger: var(--paper-danger);
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  gap: var(--space-1);
+  translate: -50% 0;
+}

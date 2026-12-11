@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<g transform="translate(9 -11) scale(0.82)">
+<rect x="10" y="18" width="80" height="64" rx="16" fill="none" stroke="currentColor" stroke-width="5.5"/>
+<circle cx="29" cy="37" r="7.5" fill="currentColor"/>
+<circle cx="50" cy="37" r="7.5" fill="currentColor"/>
+<circle cx="71" cy="37" r="7.5" fill="currentColor"/>
+<circle cx="29" cy="63" r="7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-opacity="0.5"/>
+<circle cx="50" cy="63" r="7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-opacity="0.5"/>
+<circle cx="71" cy="63" r="7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-opacity="0.5"/>
+
+</g>
+<g transform="translate(11 78) rotate(-4) translate(0 0)">
+<path d="M26.91 -6.5 L61.65 -6.5 Q74.93 -5.98 78 -1.82 Q67.78 6.5 52.45 6.5 L26.91 6.5 Z" fill="currentColor"/>
+<rect x="0" y="-5.98" width="23.4" height="7.8" rx="3.9" fill="currentColor"/>
+<rect x="22.62" y="-6.5" width="4.45" height="9.36" rx="0.78" fill="currentColor"/>
+</g>
+</svg>

@@ -15,4 +15,4 @@ MySous's logo, drawn round by round with the `logo-round` skill (`.claude/skills
 - Finalist: [round 06, c1 Rim and wells](rounds/06/round.md); the kit is in [final-rim-and-wells/](final-rim-and-wells/), recorded in journal 0034. Shipping: #155.
 - [07](rounds/07/round.md), A kitchen implement: Station, Under, Mortar, Sliced, Mezzaluna, Chef and sous.
 - [08](rounds/08/round.md), The knife in the tray: Divider, On the knife, Slot.
-- Finalist: [round 08, c1 Divider](rounds/08/round.md); the kit is in [final/](final/).
+- Finalist: [round 08, c1 Divider](rounds/08/round.md); the kit is in [final/](final/), recorded in journal 0036. Shipped: #161.

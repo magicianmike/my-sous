@@ -10,12 +10,16 @@ colour:
   washDark: "#2f2338"
   stroke: "#5e3478"
   strokeDark: "#d6b8ea"
-# A placeholder until the reviewed image arrives.
 image:
   file: eggplant.png
-  alt: A placeholder, the drawing of an eggplant on its pale lilac.
+  alt: Two eggplants, one halved to show its pale flesh.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of two glossy deep purple eggplants with green caps, one cut in half to show its pale cream flesh, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Eggplant's flesh is spongy when raw and turns soft and silky once it's cooked through. It soaks up oil and sauce, so it carries strong seasonings well, and charring it over a flame gives it a deep, smoky flavour.

@@ -21,3 +21,6 @@ Fixed across all three: the blade was drawn as an outline, so the tray's lines s
 
 ## Picks
 
+The author: "let's go with C1"
+
+- Finalist: c1 Divider.

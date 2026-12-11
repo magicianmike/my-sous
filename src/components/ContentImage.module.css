@@ -58,7 +58,15 @@
 
 @container photo (width < 16rem) {
   .placeholder svg { display: block; }
-  .placeholder .note { position: absolute; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* Hidden as .visually-hidden is: clipped, and a hairline in size, so its words don't widen a list that scrolls. */
+  .placeholder .note {
+    position: absolute;
+    width: var(--border-hairline);
+    height: var(--border-hairline);
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 /* The sparkle sits on the text's line, at the size of a small icon. */

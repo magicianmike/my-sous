@@ -1,4 +1,4 @@
-// Renders the logo's kit (docs/logo/final, journal 0034) into the files the site serves: the favicon, the app
+// Renders the logo's kit (docs/logo/final, journals 0034 and 0036) into the files the site serves: the favicon, the app
 // icons the manifest and Apple devices use, and the link preview. Run it again whenever the kit changes; the
 // output is committed.
 //

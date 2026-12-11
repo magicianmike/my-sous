@@ -9,6 +9,8 @@ import basilDrawing from "../content/ingredients/basil.svg?raw";
 import basilMarkdown from "../content/ingredients/basil.md?raw";
 import chileDrawing from "../content/ingredients/chile.svg?raw";
 import chileMarkdown from "../content/ingredients/chile.md?raw";
+import cuminDrawing from "../content/ingredients/cumin.svg?raw";
+import cuminMarkdown from "../content/ingredients/cumin.md?raw";
 import chickenThighDrawing from "../content/ingredients/chicken-thigh.svg?raw";
 import chickenThighMarkdown from "../content/ingredients/chicken-thigh.md?raw";
 import garlicDrawing from "../content/ingredients/garlic.svg?raw";
@@ -35,6 +37,7 @@ export const chickenThigh = ingredient("chicken-thigh", chickenThighMarkdown, ch
 export const basil = ingredient("basil", basilMarkdown, basilDrawing);
 export const chile = ingredient("chile", chileMarkdown, chileDrawing);
 export const tomato = ingredient("tomato", tomatoMarkdown, tomatoDrawing);
+export const cumin = ingredient("cumin", cuminMarkdown, cuminDrawing);
 
 /** A placeholder, rendered from the drawings until a reviewed image arrives. The last Ingredient in the image loop, so it stays one longest. */
 export const whiteWineVinegarImage = image(whiteWineVinegarMarkdown, 1600, 1067);

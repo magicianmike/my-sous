@@ -11,6 +11,7 @@ export async function Visual({ of }: { of: VisualName }) {
   const [best] = kitchen.suggest(kitchen.combination(["chicken-thigh", "garlic", "lemon"]).ingredients);
   const data: VisualData = {
     ingredients,
+    handle: kitchen.ingredient("cumin")?.colour,
     dish: { id: best.formula.id, name: best.formula.name, image: kitchen.dishImage(best)?.image },
   };
   return <ClientVisual of={of} data={data} />;

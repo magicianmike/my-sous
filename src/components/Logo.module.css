@@ -64,3 +64,30 @@
   transform-box: fill-box;
   transform-origin: center;
 }
+
+/* The knife: a blade of the page's colour in the tray's line, its handle wood (an Ingredient's stroke) or ink. */
+.blade {
+  fill: var(--bg);
+  stroke: currentColor;
+  stroke-linejoin: round;
+}
+
+.bevel {
+  fill: none;
+  stroke: currentColor;
+  stroke-opacity: 0.4;
+  stroke-linecap: round;
+}
+
+.handle,
+.bolster {
+  fill: currentColor;
+}
+
+.handle.hue {
+  fill: var(--stroke);
+}
+
+.rivet {
+  fill: var(--bg);
+}

@@ -2,11 +2,14 @@
 
 No ticket. After Rim and wells shipped ([0034](0034-logo.md), #155), the author asked for "another logo run incorporating some sort of kitchen implement, a chef's knife is not ruled out". Two more rounds of the `logo-round` skill followed (`.claude/skills/logo-round/`), against the same brief (`docs/logo/brief.md`), with every concept shown on paper, linen and the dark page, at 16 px and in the header. The author chose at each round.
 
-**Status: decided, not shipped.** The kit is in `docs/logo/final/`; Rim and wells's kit, which the app still shows, moved to `docs/logo/final-rim-and-wells/`. Shipping it is the issue linked from this entry's PR.
+**Status: shipped (#161).** The kit is in `docs/logo/final/`; Rim and wells's kit moved to `docs/logo/final-rim-and-wells/`. The header's tray draws the knife in code (`LogoTray`), and the favicon, app icons and link preview are rendered from the kit by `npm run logo-assets`.
 
 **Final mark: Divider (round 8, c1).** Rim and wells's tray, made square to hold a chef's knife laid across it between its two rows, its wooden handle out over the rim to the left. The bowls the Cook has added sit above the knife and the empty wells wait below. Beside it, "MySous" in book-weight Fraunces, as shipped.
 
 ![The final kit: the symbol at 16 and 32 px, on paper and on the dark page, and the wordmark](../logo/final/sheet.png)
+![Shipped: the masthead on desktop, the tray with its knife beside MySous, three Ingredients in](0036-logo-knife/shipped-masthead-desktop-light.png)
+![Shipped: the scrolled bar on desktop in the dark theme](0036-logo-knife/shipped-bar-desktop-dark.png)
+![Shipped: the scrolled bar on a phone, the tray alone beside the sections](0036-logo-knife/shipped-bar-phone-light.png)
 
 ## Decisions
 
@@ -48,7 +51,7 @@ The author's one reason is quoted. The rest were **drafted by Claude from the re
 
 ## Consequences
 
-- **Shipping is its own work:** the header's `LogoTray` (`src/components/Logo.tsx`) draws the tray in code, so it needs the square tray, the new places and the knife; then `npm run logo-assets` renders the favicon, app icons and link preview from the new kit.
+- **Shipped in #161:** the header's `LogoTray` (`src/components/Logo.tsx`) draws the square tray, the new places and the knife, whose handle takes cumin's colours as a bowl takes its Ingredient's; `npm run logo-assets` rendered the favicon, app icons and link preview from the new kit. The tray is the same height beside the name as before, and narrower in proportion.
 - **0034 stays as the record of Rim and wells.** Its links now point at `docs/logo/final-rim-and-wells/`.
 - **The accessible name doesn't change:** still "MySous", whatever the tray holds.
 - **The name still needs checking,** and so does one mark: a web search found a US trademark filing for a knife with three shapes along its blade (`docs/logo/final/lookalikes.md`). That search isn't trademark clearance; a professional should check the name and mark before commercial use.

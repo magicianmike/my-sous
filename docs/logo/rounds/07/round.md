@@ -28,3 +28,7 @@ Also noted, not fixed: at 16 px, c5 is close to a boat, and c1's knife is a line
 
 ## Picks
 
+The author: "C1 but incorporate the knife into the design instead of just putting it next to the board"
+
+- Kept: c1 Station, with the knife made part of the tray rather than set beside it.
+- Dropped: c2 Under, c3 Mortar, c4 Sliced, c5 Mezzaluna, c6 Chef and sous.

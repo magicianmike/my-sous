@@ -10,12 +10,16 @@ colour:
   washDark: "#33281f"
   stroke: "#6b4425"
   strokeDark: "#dfc2a5"
-# A placeholder until the reviewed image arrives.
 image:
   file: tamarind.png
-  alt: A placeholder, the drawing of a tamarind pod on its pale brown.
+  alt: Tamarind pods, one cracked open to show its sticky pulp, beside a block of pulp.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few whole brown tamarind pods, one cracked open to show the sticky dark brown pulp around its seeds, beside a small block of tamarind pulp, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Tamarind is the sticky pulp of a tropical pod, usually sold as a block or a concentrate. Its sourness is deep and fruity rather than bright, so it gives a sweet-sour depth that lemon doesn't.

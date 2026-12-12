@@ -10,12 +10,16 @@ colour:
   washDark: "#2c2b27"
   stroke: "#55524a"
   strokeDark: "#d8d4c8"
-# A placeholder until the reviewed image arrives.
 image:
   file: coconut-milk.png
-  alt: A placeholder, the drawing of a can of coconut milk on its pale grey.
+  alt: A small bowl of creamy coconut milk, with half a coconut beside it.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic bowl of coconut milk, creamy white, with half a coconut shell beside it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Coconut milk is grated coconut flesh soaked in water and squeezed. It's rich and a little sweet, it softens the heat of chile, and left to stand, its thick cream rises to the top.

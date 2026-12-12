@@ -10,12 +10,16 @@ colour:
   washDark: "#40231a"
   stroke: "#923218"
   strokeDark: "#f4b096"
-# A placeholder until the reviewed image arrives.
 image:
   file: gochugaru.png
-  alt: A placeholder, the drawing of a small dish of red chile flakes on its pale orange.
+  alt: A small dish of coarse, bright red Korean chile flakes.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic dish of gochugaru, coarse, bright red Korean chile flakes, with a few flakes scattered beside it, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Gochugaru is Korean red chile, dried and ground: coarse flakes for kimchi, stews and soups, and a fine powder for making gochujang. It adds heat and a deep red colour without the sweetness and saltiness of gochujang, so it's the one to reach for when a dish needs spice but no more seasoning.

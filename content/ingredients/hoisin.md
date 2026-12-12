@@ -10,12 +10,16 @@ colour:
   washDark: "#2e2724"
   stroke: "#57443a"
   strokeDark: "#d8c7bc"
-# A placeholder until the reviewed image arrives.
 image:
   file: hoisin.png
-  alt: A placeholder, the drawing of a bottle of thick dark sauce on its pale brown.
+  alt: A small dish of thick, dark hoisin sauce.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small shallow plain ceramic dish of hoisin sauce, thick, glossy and very dark reddish-brown, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Hoisin is a thick, dark sauce made from fermented soybeans, sweet and salty at once. It's glossy and strong, so it's used by the spoonful.

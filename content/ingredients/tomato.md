@@ -10,12 +10,16 @@ colour:
   washDark: "#40261a"
   stroke: "#8f3b12"
   strokeDark: "#f4b892"
-# A placeholder until the reviewed image arrives.
 image:
   file: tomato.png
-  alt: A placeholder, the drawing of a tomato on its pale red.
+  alt: Ripe tomatoes on the vine, one halved.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few ripe red tomatoes on the vine, one cut in half to show its seeds and juicy flesh, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Ripe tomatoes bring sweetness and acidity in one ingredient, raw in salads or cooked down into a sauce. Out of season, canned whole tomatoes are usually a better choice for cooking than pale fresh ones.

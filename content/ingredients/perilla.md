@@ -10,12 +10,16 @@ colour:
   washDark: "#25301f"
   stroke: "#3d5a29"
   strokeDark: "#bcd6a6"
-# A placeholder until the reviewed image arrives.
 image:
   file: perilla.png
-  alt: A placeholder, the drawing of a broad perilla leaf on its pale green.
+  alt: A small stack of large, round perilla leaves with toothed edges.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small loose stack of fresh Korean perilla leaves, large, flat and round with toothed edges, green on top, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Korean perilla leaves, kkaennip, are large and thick, with an intense, peppery, earthy flavour; the plant is in the mint family. They're a close relative of Japanese shiso, but they taste different and are used differently, so one doesn't stand in for the other.

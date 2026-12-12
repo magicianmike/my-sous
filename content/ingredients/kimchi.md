@@ -10,12 +10,16 @@ colour:
   washDark: "#3d261c"
   stroke: "#8a4524"
   strokeDark: "#efb99c"
-# A placeholder until the reviewed image arrives.
 image:
   file: kimchi.png
-  alt: A placeholder, the drawing of a jar of kimchi on its pale orange.
+  alt: A small bowl of napa cabbage kimchi, red with chile.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic bowl of napa cabbage kimchi, the pale cabbage coated in red chile and glistening, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Kimchi is vegetables salted and fermented with seasonings such as gochugaru, garlic and fish sauce. As it ferments it turns steadily more sour, and that sourness is what you want when you cook with it: it seasons a stew or fried rice the way a squeeze of acid would.

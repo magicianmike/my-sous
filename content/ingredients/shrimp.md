@@ -21,12 +21,16 @@ colour:
   washDark: "#41241d"
   stroke: "#93402a"
   strokeDark: "#f5b19e"
-# A placeholder until the reviewed image arrives.
 image:
   file: shrimp.png
-  alt: A placeholder, the drawing of a curled shrimp on its pale coral.
+  alt: A few raw peeled shrimp in a small dish.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few raw, peeled and deveined shrimp, translucent and grey-pink, in a small plain ceramic dish, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Shrimp are sweet and lean, and they cook in a few minutes, turning from grey and translucent to pink, firm and opaque. Past that point they soon toughen, so take them off the heat as soon as they're done.

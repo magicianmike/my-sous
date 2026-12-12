@@ -10,12 +10,16 @@ colour:
   washDark: "#232f20"
   stroke: "#33602f"
   strokeDark: "#b8d8ad"
-# A placeholder until the reviewed image arrives.
 image:
   file: chard.png
-  alt: A placeholder, the drawing of a chard leaf on its pale green.
+  alt: A few large chard leaves on thick white stems.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few leaves of Swiss chard, large and dark green, on thick, crisp white stems, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Chard has large, dark green leaves on thick, crisp stems. The stems need a few minutes longer than the leaves, so cook them first, and like spinach it shrinks a lot as it wilts.

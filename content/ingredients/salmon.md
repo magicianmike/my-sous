@@ -21,12 +21,16 @@ colour:
   washDark: "#40261c"
   stroke: "#8d3d1c"
   strokeDark: "#f6b493"
-# A placeholder until the reviewed image arrives.
 image:
   file: salmon.png
-  alt: A placeholder, the drawing of a salmon fillet on its pale peach.
+  alt: A raw salmon fillet on a plate.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a raw skin-on salmon fillet, deep orange-pink with pale lines of fat, on a plain grey ceramic plate with nothing else on it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Salmon is a rich, oily fish, so it stays moist through grilling and roasting and suits sharp, salty or herbal partners. Its fat carries the flavour of a marinade, and the thin belly cooks faster than the thick end of a fillet.

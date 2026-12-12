@@ -25,12 +25,16 @@ colour:
   washDark: "#392d1d"
   stroke: "#76501a"
   strokeDark: "#eccb98"
-# A placeholder until the reviewed image arrives.
 image:
   file: chicken-breast.png
-  alt: A placeholder, the drawing of a chicken breast on its pale tan.
+  alt: Two raw chicken breasts on a plate.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of two raw boneless, skinless chicken breasts on a plain grey ceramic plate with nothing else on it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Chicken breast is lean, with less fat and collagen than thigh, so it dries out if it's cooked much past done. Sichuan cooks usually cut it small and even and coat it before a fast stir-fry, or cook it gently, cool it and dress it.

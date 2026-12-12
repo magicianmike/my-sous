@@ -23,12 +23,16 @@ colour:
   washDark: "#252c31"
   stroke: "#3f5565"
   strokeDark: "#c0d2de"
-# A placeholder until the reviewed image arrives.
 image:
   file: cod.png
-  alt: A placeholder, the drawing of a cod fillet on its pale blue-grey.
+  alt: Two thick raw cod fillets on a plate.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of two thick raw cod fillets, pearly white with large flakes, on a plain grey ceramic plate with nothing else on it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Cod is a lean, mild white fish with large, tender flakes. It takes on the flavour of a broth or a marinade, and because it falls apart if it's stirred, it's best cooked gently in thick pieces.

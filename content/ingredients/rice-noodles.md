@@ -9,12 +9,16 @@ colour:
   washDark: "#322e22"
   stroke: "#5e5530"
   strokeDark: "#ddd3ae"
-# A placeholder until the reviewed image arrives.
 image:
   file: rice-noodles.png
-  alt: A placeholder, the drawing of a nest of rice noodles on its pale cream.
+  alt: A bundle of dried flat rice noodles.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a loose bundle of dried flat rice noodles, translucent and off-white, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Rice noodles are made from rice flour and water. Dried, they're brittle and translucent; soaked or boiled, they turn soft, white and slippery, and they take up a sauce well.

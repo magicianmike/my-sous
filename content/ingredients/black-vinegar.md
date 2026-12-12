@@ -10,12 +10,16 @@ colour:
   washDark: "#2e2724"
   stroke: "#57443a"
   strokeDark: "#d8c7bc"
-# A placeholder until the reviewed image arrives.
 image:
   file: black-vinegar.png
-  alt: A placeholder, the drawing of a bottle of black vinegar on its pale grey-brown.
+  alt: A small glass dish of dark, glossy black vinegar.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small shallow plain glass dish of Chinese black vinegar, very dark brown and glossy, light catching its edge, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Black vinegar is brewed from glutinous rice, sometimes with sorghum or wheat, and aged until it's dark and malty. It's softer and rounder than white vinegar, with a faint sweetness, so it sharpens a sauce without making it harsh.

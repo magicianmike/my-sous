@@ -1,13 +1,17 @@
 ---
 serves: 2
 time: { prep: 10, cook: 20 }
-# A placeholder until the reviewed image arrives.
 image:
   file: curry.png
-  alt: A placeholder, the drawings of green curry paste, coconut milk, chicken thigh, eggplant and Thai basil in a row.
+  alt: Green curry with chicken, eggplant and Thai basil, with a bowl of rice beside it.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of Thai green curry with chicken for two in a plain shallow bowl, seen from about 45 degrees: a pale green coconut curry with thin slices of chicken thigh and pieces of eggplant, a few torn makrut lime leaves, topped with fresh Thai basil leaves, with a plain bowl of steamed jasmine rice beside it, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects. Then: Move the bowl of rice down and in a little so it sits well inside the frame, with the top corners left clear; keep everything else exactly the same."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   sauce: [green-curry-paste, coconut-milk]
   protein: chicken-thigh

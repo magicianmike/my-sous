@@ -11,12 +11,16 @@ colour:
   washDark: "#1d331a"
   stroke: "#29591f"
   strokeDark: "#a8d998"
-# A placeholder until the reviewed image arrives.
 image:
   file: green-curry-paste.png
-  alt: A placeholder, the drawing of a mortar and pestle on its pale green.
+  alt: A small mortar of coarse green curry paste, with green chiles beside it.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain stone mortar holding thick, coarse green curry paste, with a few fresh green chiles beside it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Green curry paste is fresh green chiles pounded with garlic, shallot, galangal, lemongrass, makrut lime peel, cilantro root, spices and shrimp paste. It's the chiles that turn it green, not basil, and it's hot.

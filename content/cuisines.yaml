@@ -290,3 +290,9 @@
           url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
         - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
           url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/
+- id: spanish
+  name: Spanish
+  description: The cooking of Spain, built on olive oil, garlic and smoked paprika, with tapas such as garlic shrimp and patatas bravas, and sauces such as romesco and alioli.
+- id: peruvian
+  name: Peruvian
+  description: The cooking of Peru, built on its chiles, ají amarillo and ají panca, on potatoes, rice and lime, and on stir-fries from the Cantonese settlers who brought the wok and soy sauce.

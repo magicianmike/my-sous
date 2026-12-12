@@ -118,16 +118,20 @@
       url: https://rachelcooksthai.com/tom-yum-chicken-soup/
 
 - ingredients: [cilantro, chicken-thigh]
-  cuisines: [oaxacan, punjabi]
+  cuisines: [oaxacan, punjabi, peruvian]
   reasons:
     - category: tradition
       note: Cilantro goes into Oaxacan mole verde with chicken, and it's scattered over tandoori chicken.
-      detail: "As a garnish, scatter the leaves and tender stems over the chicken after cooking."
+      detail: "As a garnish, scatter the leaves and tender stems over the chicken after cooking. Peruvian arroz con pollo cooks chicken legs in blended cilantro, which turns the rice green."
   citations:
     - title: Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
       url: https://laroussecocina.mx/palabra/mole-verde/
     - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
       url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+    - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
+      url: https://www.eatperu.com/peruvian-herbs/
 
 - ingredients: [ginger, scallion]
   cuisines: [cantonese]
@@ -186,16 +190,18 @@
       url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
 
 - ingredients: [chile, lime]
-  cuisines: [oaxacan, thai]
+  cuisines: [oaxacan, thai, peruvian]
   reasons:
     - category: contrast
       note: Lime's acid sharpens and balances the heat of fresh chile.
-      detail: "In Oaxaca, strips of fresh chile de agua are often cured in lime juice and served over moles. Fresh Thai chiles and lime juice give tom yum much of its heat and sourness."
+      detail: "In Oaxaca, strips of fresh chile de agua are often cured in lime juice and served over moles. Fresh Thai chiles and lime juice give tom yum much of its heat and sourness. A little chopped chile and lime juice dress the onion for salsa criolla."
   citations:
     - title: "Chile de agua, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/chile-de-agua/
     - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
       url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
 
 - ingredients: [chile, garlic]
   cuisines: [southern-italian, punjabi]
@@ -672,13 +678,16 @@
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
 
 - ingredients: [parsley, onion]
-  cuisines: [levantine]
+  cuisines: [levantine, peruvian]
   reasons:
     - category: tradition
       note: "Chopped onion and parsley season Palestinian kafta together."
+      detail: "Onion and parsley go into salsa criolla, the Peruvian onion and lime relish."
   citations:
     - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
 
 - ingredients: [parsley, sumac]
   cuisines: [levantine]
@@ -1024,22 +1033,27 @@
       url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
 
 - ingredients: [cumin, chicken-thigh]
-  cuisines: [punjabi, levantine]
+  cuisines: [punjabi, levantine, peruvian]
   reasons:
     - category: aromatic bridge
       note: "Cumin gives earthiness to tandoori chicken and to musakhan's chicken."
+      detail: "Cumin seasons both Peruvian roast chicken and arroz con pollo."
   citations:
     - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/tandoori-chicken/
     - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
       url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
 
 - ingredients: [cumin, garlic]
-  cuisines: [levantine, moroccan]
+  cuisines: [levantine, moroccan, peruvian]
   reasons:
     - category: aromatic bridge
       note: "Garlic and cumin season Palestinian falafel together."
-      detail: "Cumin and garlic, with paprika and fresh herbs, are the traditional seasoning of Moroccan chermoula and zaalouk."
+      detail: "Cumin and garlic, with paprika and fresh herbs, are the traditional seasoning of Moroccan chermoula and zaalouk. Garlic and cumin are fried with the chile pastes for Peruvian arroz con pollo."
   citations:
     - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
       url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
@@ -1047,6 +1061,8 @@
       url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
     - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
 
 - ingredients: [cumin, dried-chile]
   cuisines: [punjabi]
@@ -1498,10 +1514,11 @@
       url: https://www.dissapore.com/ricette/pasta-alla-norma/
 
 - ingredients: [parsley, garlic]
-  cuisines: [southern-italian]
+  cuisines: [southern-italian, spanish]
   reasons:
     - category: tradition
       note: "In Naples, pasta with garlic and oil is often finished with chopped parsley."
+      detail: "Parsley goes over Spanish garlic shrimp as they're served."
   citations:
     - title: "Spaghetti aglio, olio e peperoncino, Portanapoli"
       url: https://www.portanapoli.com/Ita/Cucina/spaghetti_aglio_e_olio.html
@@ -1509,6 +1526,8 @@
       url: https://www.turismoroma.it/it/page/spaghetti-aglio-olio-e-peperoncino-0
     - title: "Spaghetti con le vongole, Portanapoli"
       url: https://www.portanapoli.com/Ita/Cucina/spaghetti-vongole.html
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
 
 # Batch 2: Sichuan and Japanese home cooking (#18; research in docs/research/0018-sichuan-japanese.md)
 
@@ -1627,11 +1646,11 @@
       url: https://thewoksoflife.com/sichuan-boiled-beef/
 
 - ingredients: [beef, potato]
-  cuisines: [japanese, levantine, persian]
+  cuisines: [japanese, levantine, persian, peruvian]
   reasons:
     - category: tradition
       note: "Beef and potato simmer together in Japanese nikujaga, and Palestinian kafta is baked between thin rounds of potato."
-      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth. Persian khoresh gheymeh, beef and split peas, is topped with potatoes roasted crisp with turmeric."
+      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth. Persian khoresh gheymeh, beef and split peas, is topped with potatoes roasted crisp with turmeric. Thick French fries are tossed into lomo saltado, and considered essential to it."
   citations:
     - title: "肉じゃが (nikujaga), Ministry of Agriculture, Forestry and Fisheries of Japan"
       url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe112.html
@@ -1643,13 +1662,15 @@
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
     - title: "Khoresh Gheymeh – Beef and yellow split pea stew, Omid Roustaei, The Caspian Chef"
       url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [beef, onion]
-  cuisines: [japanese, levantine, southern-italian, korean, cantonese, moroccan]
+  cuisines: [japanese, levantine, southern-italian, korean, cantonese, moroccan, peruvian]
   reasons:
     - category: tradition
       note: "Onion sweetens beef: simmered in nikujaga and gyudon, mixed into Levantine kafta and kibbeh, and cooked for hours with it in Neapolitan genovese."
-      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun. Finely chopped or grated onion goes into Moroccan kefta with paprika and cumin."
+      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun. Finely chopped or grated onion goes into Moroccan kefta with paprika and cumin. Chunky red onion is stir-fried with the beef in lomo saltado."
   citations:
     - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
       url: https://www.justonecookbook.com/gyudon/
@@ -1671,6 +1692,8 @@
       url: https://www.madewithlau.com/recipes/beef-chow-fun
     - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [beef, scallion]
   cuisines: [sichuan, japanese, korean]
@@ -1727,15 +1750,20 @@
       url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe124.html
 
 - ingredients: [potato, onion]
-  cuisines: [japanese]
+  cuisines: [japanese, spanish, peruvian]
   reasons:
     - category: tradition
       note: "Onion melts into the broth around simmered potatoes in nikujaga."
+      detail: "Onion and potatoes go into patatas a la riojana; in Peru, red onion and fries go into lomo saltado."
   citations:
     - title: "肉じゃが (nikujaga), Ministry of Agriculture, Forestry and Fisheries of Japan"
       url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe112.html
     - title: "鯨じゃが (Nagasaki kujira-jaga), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
       url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/46_19_nagasaki.html
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [potato, black-vinegar]
   cuisines: [sichuan]
@@ -2141,13 +2169,16 @@
       url: https://laroussecocina.mx/palabra/chichilo/
 
 - ingredients: [beef, garlic]
-  cuisines: [levantine]
+  cuisines: [levantine, peruvian]
   reasons:
     - category: tradition
       note: "Garlic seasons beef kafta, and the tahini sauce poured over it."
+      detail: "Garlic goes into lomo saltado with the onion and ají amarillo."
   citations:
     - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [potato, cauliflower]
   cuisines: [punjabi]
@@ -2173,13 +2204,16 @@
       url: https://www.teaforturmeric.com/aloo-tikki/
 
 - ingredients: [potato, garlic]
-  cuisines: [levantine]
+  cuisines: [levantine, spanish]
   reasons:
     - category: tradition
       note: "Fried potatoes are tossed with garlic and olive oil for Lebanese batata harra."
+      detail: "Garlic warmed in olive oil with smoked paprika dresses Spanish patatas bravas."
   citations:
     - title: "Batata Harra (Lebanese Fried Potato Chunks), Mariam Nabbout, The Matbakh"
       url: https://thematbakh.com/batata-harra-lebanese-spicy-potatoes-with-cilantro/
+    - title: "Classic Patatas Bravas with Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-patatas-bravas/
 
 - ingredients: [potato, cumin]
   cuisines: [punjabi]
@@ -2489,15 +2523,18 @@
       url: https://laroussecocina.mx/palabra/mole-verde/
 
 - ingredients: [beef, tomato]
-  cuisines: [southern-italian, oaxacan]
+  cuisines: [southern-italian, oaxacan, peruvian]
   reasons:
     - category: tradition
       note: "A large piece of beef simmers for hours in Neapolitan ragù, and beef cooks with tomato in Oaxacan chichilo."
+      detail: "Tomato goes in near the end of lomo saltado, for only half a minute."
   citations:
     - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
     - title: "Chichilo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/chichilo/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [beef, dried-chile]
   cuisines: [oaxacan]
@@ -3611,16 +3648,18 @@
       url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/
 
 - ingredients: [beef, soy-sauce]
-  cuisines: [korean]
+  cuisines: [korean, peruvian]
   reasons:
     - category: tradition
       note: "Korean bulgogi is traditionally marinated in a soy sauce-based sauce with sugar, garlic and sesame oil."
-      detail: "Many cooks add grated Asian pear, to sweeten and tenderise the meat. Marinate it for 30 minutes to an hour, or overnight."
+      detail: "Many cooks add grated Asian pear, to sweeten and tenderise the meat. Marinate it for 30 minutes to an hour, or overnight. In Peru, soy sauce, brought by Cantonese immigrants, seasons lomo saltado."
   citations:
     - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
       url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
     - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
       url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [potato, soy-sauce]
   cuisines: [korean]
@@ -3751,14 +3790,16 @@
       url: https://thewoksoflife.com/oyster-sauce/
 
 - ingredients: [shrimp, garlic]
-  cuisines: [cantonese]
+  cuisines: [cantonese, spanish]
   reasons:
     - category: tradition
       note: "Shrimp steamed under a garlic paste is a Cantonese dish often served for Lunar New Year."
-      detail: "Hot oil is poured over the garlic, scallion whites and ginger to make the paste. Steam on high for 6 to 7 minutes, until the shrimp are firm and opaque."
+      detail: "Hot oil is poured over the garlic, scallion whites and ginger to make the paste. Steam on high for 6 to 7 minutes, until the shrimp are firm and opaque. In Spain, shrimp seared in olive oil with a great deal of sliced garlic are gambas al ajillo."
   citations:
     - title: "Steamed Garlic Shrimp on Vermicelli, Daddy Lau, Made With Lau"
       url: https://www.madewithlau.com/recipes/steamed-garlic-shrimp
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
 
 - ingredients: [squid, garlic]
   cuisines: [cantonese, ligurian]
@@ -4747,13 +4788,16 @@
       url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
 
 - ingredients: [cumin, beef]
-  cuisines: [moroccan]
+  cuisines: [moroccan, peruvian]
   reasons:
     - category: tradition
       note: "Cumin, with paprika, seasons Moroccan kefta."
+      detail: "Cumin, vinegar and soy sauce marinate the beef for lomo saltado."
   citations:
     - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [cumin, tomato]
   cuisines: [moroccan]
@@ -4767,13 +4811,18 @@
       url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
 
 - ingredients: [cilantro, beef]
-  cuisines: [moroccan]
+  cuisines: [moroccan, peruvian]
   reasons:
     - category: tradition
       note: "Cilantro and parsley are mixed into Moroccan kefta."
+      detail: "Lomo saltado is served with white rice and a few cilantro leaves."
   citations:
     - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
+      url: https://www.eatperu.com/peruvian-herbs/
 
 # Round 5: Vietnamese and Greek (research in docs/research/round-5-*.md)
 
@@ -5366,15 +5415,18 @@
       url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
 
 - ingredients: [bell-pepper, onion]
-  cuisines: [greek]
+  cuisines: [greek, spanish]
   reasons:
     - category: tradition
       note: "Thin slices of green pepper and red onion go into horiatiki."
+      detail: "Onion, garlic and green pepper are softened first for patatas a la riojana, a Spanish chorizo and potato stew."
   citations:
     - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
       url: https://www.mygreekdish.com/recipe/greek-feta-salad/
     - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
       url: https://realgreekrecipes.com/best-greek-salad-recipe/
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
 
 - ingredients: [bell-pepper, cucumber]
   cuisines: [greek]
@@ -5530,3 +5582,484 @@
   citations:
     - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
       url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+
+# Round 6: Spanish and Peruvian (research in docs/research/round-6-*.md)
+
+- ingredients: [shrimp, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Hot smoked paprika gives Spanish garlic shrimp their kick."
+      detail: "Chile or chile flakes can stand in, but the smoked paprika is what makes them Spanish."
+  citations:
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
+
+- ingredients: [shrimp, parsley]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley goes over Spanish garlic shrimp, served with bread for the garlicky oil."
+  citations:
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
+
+- ingredients: [garlic, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Sliced garlic and smoked paprika in olive oil make the sauce for Spanish garlic shrimp, and for one way of dressing patatas bravas."
+  citations:
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
+    - title: "Classic Patatas Bravas with Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-patatas-bravas/
+
+- ingredients: [potato, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Potatoes tossed in garlic and smoked paprika warmed in olive oil are classic patatas bravas, and sweet smoked paprika flavours patatas a la riojana."
+  citations:
+    - title: "Classic Patatas Bravas with Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-patatas-bravas/
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [potato, brava-sauce]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Brava sauce over fried or roasted potatoes, with alioli, makes patatas bravas, Spain's most popular tapa."
+  citations:
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+    - title: "Classic Patatas Bravas with Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-patatas-bravas/
+
+- ingredients: [potato, alioli]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "A dollop of garlic alioli goes on patatas bravas."
+  citations:
+    - title: "Country-Style Patatas Bravas with Peppers, Onions & Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/country-style-patatas-bravas-with-peppers-onions-aioli/
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+
+- ingredients: [brava-sauce, alioli]
+  cuisines: [spanish]
+  reasons:
+    - category: contrast
+      note: "Barcelona's patatas bravas get both a spicy smoked paprika sauce and a garlic alioli."
+  citations:
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+
+- ingredients: [potato, parsley]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley finishes patatas bravas, and the potatoes baked with romesco and Manchego."
+  citations:
+    - title: "Country-Style Patatas Bravas with Peppers, Onions & Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/country-style-patatas-bravas-with-peppers-onions-aioli/
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [chorizo, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Patatas a la riojana is a stew of potatoes and firm Spanish chorizo, from La Rioja."
+      detail: "Mash a couple of the potatoes into the stew to thicken it."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [chorizo, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Sweet smoked paprika and chorizo are what flavour patatas a la riojana."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [chorizo, bell-pepper]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Green pepper, onion and garlic are softened before the chorizo goes into patatas a la riojana."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [chorizo, garlic]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Garlic and chorizo go into the pot together for patatas a la riojana."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [romesco, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Sliced potatoes baked under romesco and grated cheese are a dish from Catalunya."
+  citations:
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [romesco, manchego]
+  cuisines: [spanish]
+  reasons:
+    - category: contrast
+      note: "Fried Manchego is served with a bowl of romesco as a tapa, and Manchego is grated over potatoes baked with romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [romesco, chicken-thigh]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Romesco goes with grilled chicken."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+
+- ingredients: [romesco, cod]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Romesco goes with grilled fish."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+
+- ingredients: [romesco, almonds]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Toasted almonds, with hazelnuts, thicken romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+
+- ingredients: [romesco, hazelnuts]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Toasted hazelnuts, with almonds, thicken romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+
+- ingredients: [almonds, hazelnuts]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Almonds and hazelnuts are toasted together in a dry pan for romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+
+- ingredients: [romesco, bell-pepper]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Roasted red peppers are the base of romesco."
+  citations:
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [romesco, red-wine-vinegar]
+  cuisines: [spanish]
+  reasons:
+    - category: contrast
+      note: "A little red wine vinegar sharpens romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+
+- ingredients: [manchego, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Grated Manchego is baked golden over potatoes and romesco."
+  citations:
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [aji-amarillo, beef]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo goes into lomo saltado, beef stir-fried with onion, tomato and soy sauce; the dish is flavourful but not spicy."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [aji-amarillo, soy-sauce]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Lomo saltado brings Peru's ají amarillo together with the soy sauce Cantonese immigrants brought to Peru."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [aji-amarillo, potato]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo and potato are the Peruvian part of lomo saltado and of ají de gallina."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, onion]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo, onion and garlic go into the pan together for lomo saltado, and for ají de gallina."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, garlic]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo and garlic are blended for the sauce of ají de gallina, and fried together for arroz con pollo."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [aji-amarillo, chicken-breast]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is shredded chicken breast in a creamy ají amarillo sauce."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, pecans]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo, onion, garlic and pecans are fried together and blended for ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, parmesan]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Parmesan and evaporated milk, stirred in at the end, round out the ají amarillo sauce of ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, eggs]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is served with slices of hard-boiled egg."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, olives]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Black olives are served with ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is served with rice and slices of boiled potato."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, huacatay]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "A little huacatay paste goes into the ají amarillo sauce served with Peruvian roast chicken."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-amarillo, lime]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Lime juice sharpens ají amarillo sauce."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-amarillo, aji-panca]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo and ají panca pastes are fried with onion, garlic and cumin for Peruvian arroz con pollo."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [aji-panca, garlic]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ground ají panca and garlic paste, with vinegar and soy sauce, marinate Peruvian roast chicken overnight."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-panca, soy-sauce]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Soy sauce and ají panca go into the marinade for pollo a la brasa."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-panca, cumin]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Cumin goes with ají panca in the marinade for pollo a la brasa, and in arroz con pollo."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [aji-panca, chicken-thigh]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají panca marinates Peruvian roast chicken, and more of it turns arroz con pollo red."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [beef, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Lomo saltado is served with white rice on the side; Chinese settlers popularised rice in Peru."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [cilantro, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Generous amounts of cilantro turn Peruvian arroz con pollo green."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+    - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
+      url: https://www.eatperu.com/peruvian-herbs/
+
+- ingredients: [salsa-criolla, chicken-thigh]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Arroz con pollo is served topped with salsa criolla, the onion and lime relish."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [salsa-criolla, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Salsa criolla goes on top of Peruvian arroz con pollo."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [onion, lime]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Thinly sliced onion dressed with lime juice is salsa criolla, the Peruvian relish."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [chicken-breast, pecans]
+  cuisines: [peruvian]
+  reasons:
+    - category: texture
+      note: "Blended pecans thicken the sauce around the shredded chicken of ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [chicken-breast, parmesan]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Grated Parmesan is stirred into ají de gallina, shredded chicken in a creamy chile sauce."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [chicken-breast, potato]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is served over slices of boiled potato, with rice."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [eggs, olives]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Slices of hard-boiled egg and black olives garnish ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/

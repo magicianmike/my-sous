@@ -1,7 +1,7 @@
 ---
 name: Almonds
 category: nut
-cuisines: [moroccan]
+cuisines: [moroccan, spanish]
 slotTypes: [garnish]
 tip: Fry or roast blanched almonds slowly until golden, and add them at the end so they stay crisp.
 culturalContext: Moroccan cooks fry blanched almonds to scatter over sweet tagines such as mrouzia; not long ago they cooked in the sauce instead.

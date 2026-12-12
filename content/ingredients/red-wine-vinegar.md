@@ -1,7 +1,7 @@
 ---
 name: Red wine vinegar
 category: condiment
-cuisines: [greek]
+cuisines: [greek, spanish]
 slotTypes: [acid]
 tip: "Use a splash: a classic Greek salad takes about a tablespoon to a quarter cup of olive oil."
 culturalContext: In Greece, red wine vinegar dresses horiatiki with olive oil, sharpens tzatziki, and goes into keftedes, the Greek meatballs.

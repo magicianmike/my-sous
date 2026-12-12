@@ -1,7 +1,7 @@
 ---
 name: Chicken breast
 category: meat
-cuisines: [sichuan]
+cuisines: [sichuan, peruvian]
 slotTypes: [protein]
 tip: Cut it into even cubes so every piece cooks through at the same time.
 culturalContext: In Sichuan cooking, breast is common in gong bao chicken, stir-fried with dried chiles, Sichuan pepper and peanuts, and in mouthwatering chicken (kou shui ji), cold steamed chicken under chile oil and black vinegar. Many other Sichuan chicken dishes use thigh or a whole bird.

@@ -10,12 +10,16 @@ colour:
   washDark: "#40261c"
   stroke: "#8d3d1c"
   strokeDark: "#f6b493"
-# A placeholder until the reviewed image arrives.
 image:
   file: carrot.png
-  alt: A placeholder, the drawing of a carrot with its leaves on its pale orange.
+  alt: A few carrots with their green tops.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few fresh carrots with their feathery green tops, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects. Then: Zoom out a little so the carrots and their green tops sit well inside the frame, with clear space at the top and the top corners left clear; keep everything else exactly the same."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Carrots are sweet and firm, and they keep their shape through long cooking. Raw, they're crisp; cooked, their sweetness deepens.

@@ -1,13 +1,17 @@
 ---
 serves: 2
 time: { prep: 20, cook: 15 }
-# A placeholder until the reviewed image arrives.
 image:
   file: stir-fried-noodles.png
-  alt: A placeholder, the drawings of rice noodles, tamarind, fish sauce, shrimp and peanuts in a row.
+  alt: Pad Thai with shrimp, with chopped peanuts, lime wedges and chile flakes on the side.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of pad Thai with shrimp for two on a plain plate, seen from about 45 degrees: flat rice noodles glazed reddish-brown with tamarind sauce, pink shrimp, scrambled egg, small pieces of fried tofu, bean sprouts and garlic chives, with chopped roasted peanuts, lime wedges and a small pile of dried chile flakes on the side of the plate, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects. Then: Move the chopped peanuts off the noodles into a small pile on the side of the plate, beside the chile flakes; keep everything else exactly the same."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   noodles: rice-noodles
   sauce: [tamarind, fish-sauce]

@@ -10,12 +10,16 @@ colour:
   washDark: "#253222"
   stroke: "#3d6633"
   strokeDark: "#bcdcb0"
-# A placeholder until the reviewed image arrives.
 image:
   file: dill.png
-  alt: A placeholder, the drawing of a feathery sprig of dill on its pale green.
+  alt: A loose bunch of fresh dill.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a loose bunch of fresh dill with fine, feathery green fronds, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Dill has soft, feathery fronds and a fresh, grassy aroma. Persian cooks often use it by the cupful rather than the pinch, mixed through rice with other green herbs.

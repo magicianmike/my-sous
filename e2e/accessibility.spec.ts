@@ -92,7 +92,7 @@ for (const colorScheme of ["light", "dark"] as const) {
         .filter({ has: page.getByRole("heading", { level: 3, name: "an aromatic" }) });
       await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
       // Taking out its only Ingredient leaves the part empty.
-      await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
+      await aromatic.getByRole("checkbox", { name: "Garlic", exact: true }).uncheck();
       await expect(aromatic).toContainText("Empty for now.");
       await expectNoViolations(page);
       await aromatic.getByRole("checkbox", { name: "Ginger" }).check();

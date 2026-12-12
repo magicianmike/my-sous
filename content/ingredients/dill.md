@@ -1,7 +1,7 @@
 ---
 name: Dill
 category: herb
-cuisines: [persian]
+cuisines: [persian, greek]
 slotTypes: [soft herb, garnish]
 tip: Chop the fronds and leave out the thick stems; dried dill works too, scattered between the layers of rice before it steams.
 culturalContext: Dill is one of the herbs of sabzi polo, Persian rice steamed with dill, cilantro, parsley and garlic chives, which, served with fish, is a favourite for Nowruz, the Persian New Year.

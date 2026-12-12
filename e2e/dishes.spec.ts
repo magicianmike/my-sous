@@ -19,7 +19,7 @@ test("from Home, a Cook browses dishes, turns one over and opens its recipe, kee
 test("each dish's face gives its time and the parts it needs; its back says what it is and lists each part", async ({ page }) => {
   await page.goto("/dishes");
   const dishes = page.getByRole("list", { name: "Dishes" });
-  await expect(dishes.locator(":scope > li")).toHaveCount(18);
+  await expect(dishes.locator(":scope > li")).toHaveCount(22);
 
   const face = dishes.getByRole("button", { name: /^Pan sauce/ });
   await expect(face).toContainText("40 min · 3 parts needed");

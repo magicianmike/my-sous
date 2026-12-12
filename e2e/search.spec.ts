@@ -8,8 +8,8 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
   await page.goto("/");
   await search(page).fill("lem");
   await expect(page.getByRole("listbox")).toBeVisible();
-  await expect(page.getByRole("option")).toHaveText(["Lemon", "Lemongrass", "Preserved lemon"]);
-  await expect(page.getByRole("status").first()).toHaveText("3 ingredients found.");
+  await expect(page.getByRole("option")).toHaveText(["Lemon", "Lemongrass", "Preserved lemon", "Avgolemono"]);
+  await expect(page.getByRole("status").first()).toHaveText("4 ingredients found.");
 
   await search(page).press("ArrowDown");
   await expect(page.getByRole("option", { name: "Lemon", exact: true })).toHaveAttribute("aria-selected", "true");
@@ -18,7 +18,7 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
   await expect(page).toHaveURL(/\/ingredients\/lemon$/);
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
   const cuisines = page.getByRole("list", { name: "Common in" });
-  await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese", "Persian", "Moroccan"]);
+  await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese", "Persian", "Moroccan", "Greek"]);
   await expect(page.getByText("Zest before you juice")).toBeVisible();
 
   // Turned over, a Pairing says why the two go together, and how.
@@ -32,9 +32,9 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
 test("arrow keys move through matches, and Escape closes then clears", async ({ page }) => {
   await page.goto("/");
   await search(page).fill("li");
-  await expect(page.getByRole("option")).toHaveText(["Lime", "Dried lime", "Makrut lime leaves", "Cauliflower", "Colatura di alici", "Garlic", "Olives", "Salmoriglio", "Scallion"]);
+  await expect(page.getByRole("option")).toHaveText(["Lime", "Dried lime", "Makrut lime leaves", "Cauliflower", "Colatura di alici", "Garlic", "Garlic chives", "Olives", "Salmoriglio", "Scallion"]);
   for (let i = 0; i < 6; i++) await search(page).press("ArrowDown");
-  const garlic = page.getByRole("option", { name: "Garlic" });
+  const garlic = page.getByRole("option", { name: "Garlic", exact: true });
   await expect(garlic).toHaveAttribute("aria-selected", "true");
   await expect(search(page)).toHaveAttribute(
     "aria-activedescendant",

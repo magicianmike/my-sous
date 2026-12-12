@@ -1,7 +1,7 @@
 ---
 name: Carrot
 category: produce
-cuisines: [moroccan]
+cuisines: [moroccan, vietnamese]
 slotTypes: [vegetable]
 tip: For a cooked salad, parboil or steam carrots only until they're tender but still have some bite, then finish them in the dressing.
 culturalContext: "Carrots are widely used in Moroccan cooking, from starters to juices to main dishes: cooked with chermoula as a salad, layered under fish in a tagine, and among the seven vegetables of couscous."

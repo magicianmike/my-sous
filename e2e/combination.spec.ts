@@ -153,14 +153,14 @@ test("a Cook can take out a part's only Ingredient, and the part says it needs o
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = slotItem(page, "an aromatic");
   await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
-  await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
+  await aromatic.getByRole("checkbox", { name: "Garlic", exact: true }).uncheck();
 
   await expect(slot(page, "an aromatic")).toHaveCount(0);
   await expect(aromatic.getByRole("heading", { level: 3 })).toHaveAccessibleName(/^Choose one ?, an aromatic$/);
   await expect(aromatic).toContainText("Empty for now. Garlic pairs best with the rest of the dish.");
   await expect(page.getByRole("status")).toHaveText("Garlic taken out of an aromatic. Undo puts it back.");
   await expect(page.locator(".formula-readiness")).toContainText("Also needs an aromatic (garlic pairs best) and an acid");
-  await expect(aromatic.getByRole("checkbox", { name: "Garlic" })).toBeFocused();
+  await expect(aromatic.getByRole("checkbox", { name: "Garlic", exact: true })).toBeFocused();
 
   await aromatic.getByRole("checkbox", { name: "Ginger" }).check();
   await expect(slot(page, "an aromatic")).toHaveText("Ginger");

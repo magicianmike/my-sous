@@ -1,7 +1,7 @@
 ---
 name: Tomato
 category: produce
-cuisines: [southern-italian, oaxacan, levantine, punjabi, ligurian, persian, thai, moroccan]
+cuisines: [southern-italian, oaxacan, levantine, punjabi, ligurian, persian, thai, moroccan, greek]
 slotTypes: [vegetable]
 tip: When fresh tomatoes are pale and out of season, use canned whole tomatoes; they're reliably sweet all year.
 culturalContext: Tomatoes were domesticated in Mesoamerica, and in central and southern Mexico red tomatoes are called jitomate, while tomate often means tomatillo. In Campania, San Marzano tomatoes are prized for sauce, and tomato goes into Levantine salads and many Punjabi curries.

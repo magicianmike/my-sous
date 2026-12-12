@@ -85,7 +85,7 @@ test("the Ingredients page lists every Ingredient by kind", async ({ page }) => 
   const main = page.getByRole("main");
   await expect(main.locator(".ingredient-shelf-section h2").first()).toHaveText("Herbs");
   const herbs = main.getByRole("region", { name: "Herbs" });
-  await expect(herbs.getByRole("link")).toHaveText(["Basil", "Cilantro", "Dill", "Epazote", "Marjoram", "Mint", "Parsley", "Perilla", "Shiso", "Thai basil"]);
+  await expect(herbs.getByRole("link")).toHaveText(["Basil", "Cilantro", "Culantro", "Dill", "Epazote", "Marjoram", "Mint", "Parsley", "Perilla", "Shiso", "Thai basil"]);
 });
 
 test("the top nav reaches Ingredients, Cuisines and Dishes on app screens, marks the current one, keeps the basket", async ({

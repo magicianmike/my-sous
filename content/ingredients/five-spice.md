@@ -1,7 +1,7 @@
 ---
 name: Five-spice
 category: blend
-typicallyIncludes: [cassia cinnamon, fennel seeds, star anise, cloves, sichuan-pepper]
+typicallyIncludes: [cassia cinnamon, fennel seeds, star-anise, cloves, sichuan-pepper]
 cuisines: [cantonese]
 slotTypes: [aromatic]
 tip: Use it by the half-teaspoon; in char siu, half a teaspoon seasons a 3 lb / 1.4 kg pork shoulder.

@@ -1,7 +1,7 @@
 ---
 name: Fish sauce
 category: condiment
-cuisines: [thai]
+cuisines: [thai, vietnamese]
 slotTypes: [sauce]
 tip: "Add it a little at a time and taste as you go: brands differ in saltiness, and so do the curry pastes it often seasons."
 culturalContext: "Fish sauce, nam pla, seasons much of Thai cooking: the minced pork of larb, the broth of tom yum, the dressing pounded into som tam, and, with tamarind and palm sugar, the sauce for pad Thai. It's usually balanced with lime juice and a little sugar."

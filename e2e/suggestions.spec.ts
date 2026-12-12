@@ -287,7 +287,7 @@ test("an emptied part offers what pairs best back, one tap away", async ({ page 
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = slotItem(page, "an aromatic");
   await aromatic.getByRole("heading", { level: 3 }).getByRole("button").click();
-  await aromatic.getByRole("checkbox", { name: "Garlic" }).uncheck();
+  await aromatic.getByRole("checkbox", { name: "Garlic", exact: true }).uncheck();
   // Garlic still pairs best, so it's offered back.
   await expect(page.getByRole("list", { name: "To make it, add" }).getByRole("listitem")).toHaveText([
     /^\+Add Garlic to your basket\s*for an aromatic$/,

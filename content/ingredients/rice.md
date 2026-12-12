@@ -1,7 +1,7 @@
 ---
 name: Rice
 category: grain
-cuisines: [japanese, cantonese, sichuan, oaxacan, levantine, punjabi, southern-italian]
+cuisines: [japanese, cantonese, sichuan, oaxacan, levantine, punjabi, southern-italian, greek]
 tip: Wash the rice until the water runs mostly clear before you cook it.
 culturalContext: Rice is the staple of a Japanese meal, set beside soup and a few side dishes, and it comes with most Cantonese and Sichuan home dishes. Oaxacan cooks often serve it red or scented with chepil, Punjabi cooks make it into pulao, though bread usually leads there, and in Naples many cooks still treat rice with suspicion, while Sicily is known for arancine.
 safety:

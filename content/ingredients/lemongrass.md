@@ -1,7 +1,7 @@
 ---
 name: Lemongrass
 category: aromatic
-cuisines: [thai]
+cuisines: [thai, vietnamese]
 slotTypes: [aromatic]
 tip: Use the bottom two-thirds of the stalk. Bruise it and cut it into lengths to flavour a broth, or slice it very thinly for a paste.
 culturalContext: Lemongrass is one of the three herbs, with galangal and makrut lime leaves, that give Thai tom yum its flavour, and it's pounded into Thai curry pastes.

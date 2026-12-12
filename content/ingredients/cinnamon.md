@@ -1,7 +1,7 @@
 ---
 name: Cinnamon
 category: spice
-cuisines: [moroccan]
+cuisines: [moroccan, vietnamese, greek]
 slotTypes: [aromatic]
 tip: A stick in a braise gives a gentle warmth; ground cinnamon is stronger, so start with a pinch.
 culturalContext: In Morocco, cinnamon seasons sweet and savoury tagines such as mrouzia, a pinch can go into kefta, and in Rabat cooks finish carrot salad with a sprinkle of sugar and cinnamon.

@@ -1,7 +1,7 @@
 ---
 name: Garlic
 category: allium
-cuisines: [southern-italian, ligurian, cantonese, oaxacan, levantine, punjabi, sichuan, japanese, korean, persian, thai, moroccan]
+cuisines: [southern-italian, ligurian, cantonese, oaxacan, levantine, punjabi, sichuan, japanese, korean, persian, thai, moroccan, vietnamese, greek]
 slotTypes: [aromatic]
 tip: Cook garlic gently, until it colours lightly; browned at high heat, it turns bitter.
 culturalContext: "Garlic is common in nearly every kitchen MySous covers: warmed in oil for Neapolitan aglio e olio, pounded into Ligurian pesto, ground into Oaxacan salsas, and fried with ginger at the start of many Cantonese and Punjabi dishes."

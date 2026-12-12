@@ -126,7 +126,7 @@
   slots:
     - id: grain
       role: a grain
-      ingredients: [rice, bulgur, couscous]
+      ingredients: [rice, bulgur, couscous, orzo]
     - id: protein
       role: something savoury on top
       accepts: protein
@@ -522,3 +522,133 @@
     - Add {protein} and simmer it in the sauce until cooked through (ground meat to 160°F / 71°C; poultry to 165°F / 74°C).
     - Make hollows in the sauce, crack {eggs} into them, cover, and cook until the whites are firm and the yolks are as set as you like them (for a runny yolk, use pasteurized eggs).
     - Finish with {herb} and serve it straight away, with bread.
+
+- id: fresh-rolls
+  name: Fresh rolls
+  description: Cooked meat or seafood, soft greens and herbs rolled up in rice paper softened in water, and eaten with a dipping sauce.
+  slots:
+    - id: wrapper
+      role: rice paper
+      ingredients: [rice-paper]
+    - id: protein
+      role: something cooked and sliced
+      accepts: protein
+    - id: vegetable
+      role: soft greens
+      accepts: vegetable
+    - id: sauce
+      role: a sauce to dip them in
+      accepts: sauce
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+    - id: garnish
+      role: something to scatter on the sauce
+      accepts: garnish
+      required: false
+  method:
+    - Simmer {protein} gently until cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; seafood to 145°F / 63°C, until opaque), let it cool, and slice it thinly.
+    - Dip a sheet of {wrapper} in warm water for a second or two and lay it on a flat surface; it softens as you work.
+    - Lay {vegetable} and {herb} across the lower third, then {protein}, fold in the sides and roll it up tightly. Keep finished rolls apart, or they stick together.
+    - Serve them soon after rolling, with {sauce} topped with {garnish}.
+
+- id: noodle-salad
+  name: Noodle salad
+  description: Cool rice noodles with lettuce and herbs, topped with something hot from the grill or pan, and dressed at the table with a sauce.
+  slots:
+    - id: noodles
+      role: rice noodles
+      ingredients: [rice-noodles]
+    - id: protein
+      role: something to marinate and grill
+      accepts: protein
+    - id: aromatic
+      role: an aromatic for the marinade
+      accepts: aromatic
+    - id: vegetable
+      role: fresh greens
+      accepts: vegetable
+    - id: sauce
+      role: a sauce to dress it
+      accepts: sauce
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+    - id: acid
+      role: a pickle or something sour
+      accepts: acid
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Marinate {protein}, sliced thinly, with {aromatic}, salt and a little sugar for at least 30 minutes.
+    - Cook {noodles} until tender, then rinse them under cold water and drain them well.
+    - Grill or pan-fry {protein} over high heat until caramelised and cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; beef, lamb and seafood to 145°F / 63°C).
+    - Fill bowls with {noodles}, {vegetable} and {herb}, top them with {protein}, {acid} and {garnish}, and dress them with {sauce} at the table.
+
+- id: stuffed-vegetables
+  name: Stuffed vegetables
+  description: Hollowed vegetables filled with rice, herbs and aromatics, then baked in their own juices and olive oil until the rice is tender.
+  slots:
+    - id: vegetable
+      role: vegetables to hollow and fill
+      accepts: vegetable
+    - id: rice
+      role: short-grain rice
+      ingredients: [rice]
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+    - id: protein
+      role: a little ground meat
+      accepts: protein
+      required: false
+    - id: garnish
+      role: something to finish
+      accepts: garnish
+      required: false
+  method:
+    - Cut the tops off {vegetable}, scoop out the insides of any tomatoes and keep the pulp, and stand them in a baking dish.
+    - Cook {aromatic} in olive oil until soft, add {protein} and cook it until browned, then stir in {rice} and the chopped pulp and simmer for a few minutes.
+    - Off the heat, stir in {herb} and season the filling well.
+    - Fill {vegetable} about three-quarters full, since the rice swells, and put the tops back on. Spoon the rest of the pulp and plenty of olive oil around them and bake at 350°F / 180°C until the rice is tender and any meat is cooked through (ground meat to 160°F / 71°C), about an hour and a quarter.
+    - Let them settle for a while, and serve them warm with {garnish}.
+
+- id: fritters
+  name: Fritters
+  description: A grated vegetable squeezed dry, bound with egg and crumbs, flavoured with herbs, and fried in olive oil until golden.
+  slots:
+    - id: vegetable
+      role: a vegetable to grate
+      accepts: vegetable
+    - id: eggs
+      role: eggs
+      ingredients: [eggs]
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+    - id: aromatic
+      role: something oniony
+      accepts: aromatic
+      required: false
+    - id: garnish
+      role: a salty cheese to mix in
+      accepts: garnish
+      required: false
+    - id: sauce
+      role: a sauce on the side
+      accepts: sauce
+      required: false
+  method:
+    - Grate {vegetable}, salt it, and leave it in a colander for about 30 minutes, then squeeze out as much water as you can.
+    - Mix it with {aromatic}, {herb}, {garnish}, beaten {eggs}, pepper, and enough breadcrumbs or flour to hold it together.
+    - Shape it into small patties and fry them in olive oil over medium-high heat until golden outside and set in the middle (165°F / 74°C), a few minutes a side.
+    - Serve them hot, with {sauce} on the side.

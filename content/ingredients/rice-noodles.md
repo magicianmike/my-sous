@@ -1,7 +1,7 @@
 ---
 name: Rice noodles
 category: grain
-cuisines: [thai]
+cuisines: [thai, vietnamese]
 tip: Cook flat dried rice noodles only until they're pliable and still a little firm, because they'll soften more in the pan.
 culturalContext: Medium dried rice noodles are the noodles of pad Thai, a popular street food in Thailand, stir-fried with tamarind, fish sauce and palm sugar.
 colour:

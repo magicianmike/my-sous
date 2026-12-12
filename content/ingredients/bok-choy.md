@@ -10,12 +10,16 @@ colour:
   washDark: "#22311f"
   stroke: "#2f6328"
   strokeDark: "#b5dcaa"
-# A placeholder until the reviewed image arrives.
 image:
   file: bok-choy.png
-  alt: A placeholder, the drawing of a head of bok choy on its pale green.
+  alt: A few heads of baby bok choy, one halved lengthways.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few heads of baby bok choy with pale green stems and dark green leaves, one halved lengthways, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Bok choy has crisp white stems and tender dark green leaves, and it's mild. It's most often stir-fried, though it can be blanched, roasted or eaten raw. Grit collects between its stems, so wash it well.

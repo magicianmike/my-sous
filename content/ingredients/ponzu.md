@@ -10,12 +10,16 @@ colour:
   washDark: "#33301c"
   stroke: "#625a1b"
   strokeDark: "#e2d68f"
-# A placeholder until the reviewed image arrives.
 image:
   file: ponzu.png
-  alt: A placeholder, the drawing of a dish of ponzu and a citrus on their pale yellow.
+  alt: A small dish of amber ponzu, with a halved lemon.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small shallow plain ceramic dish of ponzu, a thin, translucent amber-brown citrus soy sauce, with a halved lemon beside it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Ponzu is a citrus seasoning, today usually citrus juice such as yuzu, sudachi or lemon mixed with soy sauce, vinegar and dashi. Its sourness and aroma brighten mild, rich food, which is why it's the usual dip for hot pots, grilled fish and sashimi, and its citrus can stand in for some of the salt.

@@ -10,12 +10,16 @@ colour:
   washDark: "#1f331b"
   stroke: "#2c5a21"
   strokeDark: "#acd99c"
-# A placeholder until the reviewed image arrives.
 image:
   file: green-beans.png
-  alt: A placeholder, the drawing of two green beans on their pale green.
+  alt: A handful of fresh green beans.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a loose handful of fresh green beans, slim and bright green, a few with their stem ends still on, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Green beans are crisp and grassy, and they change with how they're cooked: blanched briefly, they stay bright and snappy; fried hard, they blister and wrinkle, with scorched spots.

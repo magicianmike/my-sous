@@ -10,12 +10,16 @@ colour:
   washDark: "#352c1c"
   stroke: "#6e5220"
   strokeDark: "#e3c993"
-# A placeholder until the reviewed image arrives.
 image:
   file: fish-sauce.png
-  alt: A placeholder, the drawing of a bottle of fish sauce on its pale amber.
+  alt: A small dish of clear, amber fish sauce.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small shallow plain ceramic dish of fish sauce, clear and amber, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Fish sauce is the clear, amber liquid drained from small fish fermented with salt. It smells strong from the bottle, but in a dish it tastes of salt and deep savouriness rather than of fish.

@@ -125,7 +125,7 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
   await acid.getByRole("checkbox", { name: "Lime", exact: true }).check();
   await expect(page.getByRole("status")).toHaveText("Lime is now also an acid. Undo takes it out.");
   await expect(acid.getByRole("checkbox", { name: "Lime", exact: true })).toBeFocused();
-  await acid.getByRole("checkbox", { name: "Lemon" }).uncheck();
+  await acid.getByRole("checkbox", { name: "Lemon", exact: true }).uncheck();
 
   await expect(slot(page, "an acid")).toHaveText("Lime");
   await expect(acid.locator(".tag")).toHaveText(["Added"]);
@@ -134,7 +134,7 @@ test("a Cook swaps a Slot by ticking one Ingredient and unticking another, sees 
   await expect(page.locator(".formula-readiness")).toContainText("Also needs an acid (you chose lime).");
   // The list stays open, in the same order, for the next change.
   await expect(acid.getByRole("checkbox")).toHaveCount(choices);
-  await expect(acid.getByRole("checkbox", { name: "Lemon" })).toBeFocused();
+  await expect(acid.getByRole("checkbox", { name: "Lemon", exact: true })).toBeFocused();
 
   const undo = acid.getByRole("button", { name: "Undo change to an acid" });
   await undo.click();

@@ -191,3 +191,56 @@
           url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/
         - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
           url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+
+- id: thai
+  name: Thai
+  description: The cooking of Thailand, which often balances sour, salty, sweet and hot in a single dish, with fresh herbs and pastes pounded in a mortar.
+  slotExceptions:
+    - slotType: acid
+      reason: "Thai sourness comes mostly from fresh lime juice and tamarind, as in tom yum, som tam and pad Thai."
+      citations:
+        - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+          url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+        - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+          url: https://rachelcooksthai.com/pad-thai/
+        - title: "Som Tum, ImportFood"
+          url: https://importfood.com/recipes/recipe/1298-som-tum
+
+- id: moroccan
+  name: Moroccan
+  description: The cooking of Morocco, known for slow-cooked tagines, couscous, cooked salads, and chermoula, a marinade of herbs and spices.
+  slotExceptions:
+    - slotType: acid
+      reason: "Moroccan sourness comes mostly from lemon, fresh or preserved; chermoula takes lemon juice or vinegar."
+      citations:
+        - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+        - title: "How to Make Moroccan Preserved Lemons, Christine Benlafquih, Taste of Maroc"
+          url: https://tasteofmaroc.com/how-to-make-preserved-lemons/
+        - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+    - slotType: soft herb
+      reason: "Moroccan cooking leans on two fresh herbs, cilantro and parsley, usually together, as in chermoula and kefta."
+      citations:
+        - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+        - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - slotType: heat
+      reason: "Moroccan dishes are seldom hot: cayenne or a fresh chile is an optional extra in kefta tagine and zaalouk, and a chile on a fish tagine is eaten as a condiment."
+      citations:
+        - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+        - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+        - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+    - slotType: sauce
+      reason: "A Moroccan tagine makes its own sauce in the pot, and chermoula does the work of a sauce, as a marinade or a condiment on the side."
+      citations:
+        - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+        - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+        - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+          url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/

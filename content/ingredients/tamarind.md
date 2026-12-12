@@ -1,7 +1,7 @@
 ---
 name: Tamarind
 category: condiment
-cuisines: [punjabi]
+cuisines: [punjabi, thai]
 slotTypes: [acid, sauce]
 tip: Balance it with something sweet; on its own tamarind is very sour, which is why Punjabi chutneys add sugar or jaggery.
 culturalContext: In Punjabi and Pakistani cooking, tamarind is mostly met as imli chutney, an essential topping for chaat and dahi bhalla and a side for tandoori chicken. In Aleppo it's been called the sour secret of Syrian cooking, especially in the city's Jewish community.

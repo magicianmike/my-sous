@@ -86,7 +86,7 @@ test("the recipe follows the basket and every change, amounts included", async (
 
   const acid = part(page, "an acid");
   await acid.getByRole("heading", { level: 3 }).getByRole("button").click();
-  await acid.getByRole("checkbox", { name: "Lemon" }).check();
+  await acid.getByRole("checkbox", { name: "Lemon", exact: true }).check();
   await acid.getByRole("checkbox", { name: "Lime", exact: true }).uncheck();
 
   await expect(acidLine).toHaveText(/^1 lemon, juiced/);

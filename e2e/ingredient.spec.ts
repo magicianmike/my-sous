@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("a Cook opens an Ingredient, turns a Pairing over and follows it to the other Ingredient", async ({ page }) => {
   await page.goto("/ingredients");
-  await page.getByRole("main").getByRole("link", { name: "Lemon" }).click();
+  await page.getByRole("main").getByRole("link", { name: "Lemon", exact: true }).click();
 
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "What goes with lemon?" })).toBeVisible();

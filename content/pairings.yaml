@@ -16,11 +16,11 @@
       url: https://www.dissapore.com/ricette/pasta-alla-norma/
 
 - ingredients: [tomato, garlic]
-  cuisines: [southern-italian, punjabi]
+  cuisines: [southern-italian, punjabi, moroccan]
   reasons:
     - category: tradition
       note: Garlic softened in oil is a common base for a quick tomato sauce, and garlic cooks with tomato in many Punjabi curries.
-      detail: "Cook the garlic gently in oil until it's pale gold, then add the tomatoes; garlic browned at high heat turns bitter, and that bitterness can run through the whole sauce."
+      detail: "Cook the garlic gently in oil until it's pale gold, then add the tomatoes; garlic browned at high heat turns bitter, and that bitterness can run through the whole sauce. The tomato sauce for Moroccan kefta tagine starts with garlic cooked until fragrant, taking care not to burn it."
   citations:
     - title: Spaghetti al pomodoro fresco e basilico, Portanapoli
       url: https://www.portanapoli.com/Ita/Cucina/spaghetti_pomodoro_fresco.html
@@ -30,6 +30,8 @@
       url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
     - title: Dhaba Style Baingan Ka Bharta, Kunal Kapur
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
 
 - ingredients: [basil, garlic]
   cuisines: [ligurian]
@@ -42,10 +44,11 @@
       url: https://www.mangiareinliguria.it/pesto-genovese/ricetta-pesto-genovese
 
 - ingredients: [garlic, lemon]
-  cuisines: [levantine]
+  cuisines: [levantine, moroccan]
   reasons:
     - category: tradition
       note: Garlic and lemon juice season the tahini sauces served with Levantine kafta, fried cauliflower and mutabbal.
+      detail: "Garlic and lemon juice go into Moroccan chermoula with fresh herbs and spices."
   citations:
     - title: Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
@@ -53,6 +56,8 @@
       url: https://hadiaslebanesecuisine.com/newsite/recipe-items/fried-cauliflower-tahini-sauce/
     - title: Mutabbal Beitinjan (Eggplant Mutabal), Dima Sharif
       url: https://www.dimasharif.com/recipes/eggplant-mutabal/
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
 
 - ingredients: [lemon, chicken-thigh]
   cuisines: [punjabi, japanese]
@@ -67,11 +72,11 @@
       url: https://www.justonecookbook.com/karaage/
 
 - ingredients: [garlic, chicken-thigh]
-  cuisines: [punjabi, japanese]
+  cuisines: [punjabi, japanese, moroccan]
   reasons:
     - category: tradition
       note: Garlic seasons chicken thigh in Punjabi tandoori marinades and Japanese karaage, and whole cloves roast soft beside it.
-      detail: "Unpeeled cloves can roast with the chicken for the whole time and turn soft and sweet; chopped garlic burns faster, so add it in the last few minutes."
+      detail: "Unpeeled cloves can roast with the chicken for the whole time and turn soft and sweet; chopped garlic burns faster, so add it in the last few minutes. Moroccan chicken with preserved lemon uses only a little garlic, grated into the onion sauce."
   citations:
     - title: Chicken Vesuvio, America's Test Kitchen
       url: https://www.americastestkitchen.com/recipes/11170-chicken-vesuvio
@@ -79,24 +84,29 @@
       url: https://www.teaforturmeric.com/tandoori-chicken/
     - title: Karaage, Just One Cookbook
       url: https://www.justonecookbook.com/karaage/
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
 
 - ingredients: [lime, cilantro]
+  cuisines: [thai]
   reasons:
     - category: tradition
       note: Usually added together at the end, as in many Mexican salsas and ceviches, to brighten a dish.
-      detail: "Both are usually added raw, off the heat. Many Mexican salsas take a squeeze of lime only sometimes, so taste first."
+      detail: "Both are usually added raw, off the heat. Many Mexican salsas take a squeeze of lime only sometimes, so taste first. In Thai tom yum, both go in after the heat is off, so they taste fresher."
   citations:
     - title: Salsa mexicana, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
       url: https://laroussecocina.mx/palabra/salsa-mexicana/
     - title: Cilantro, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
       url: https://laroussecocina.mx/palabra/cilantro/
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
 
 - ingredients: [lime, chicken-thigh]
-  cuisines: [punjabi, persian]
+  cuisines: [punjabi, persian, thai]
   reasons:
     - category: contrast
       note: Lime's acid sharpens rich, browned chicken thigh.
-      detail: "Lime wedges are often served with tandoori chicken and with braised Mexican chicken, to squeeze on at the table. In Persian joojeh kabab, lime juice goes into the yogurt marinade and the saffron baste."
+      detail: "Lime wedges are often served with tandoori chicken and with braised Mexican chicken, to squeeze on at the table. In Persian joojeh kabab, lime juice goes into the yogurt marinade and the saffron baste. Thai tom yum gai, made with chicken thigh or breast, gets its sourness from fresh lime juice."
   citations:
     - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
       url: https://www.teaforturmeric.com/tandoori-chicken/
@@ -104,6 +114,8 @@
       url: https://www.rickbayless.com/recipe/oregano-chicken/
     - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
       url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
 
 - ingredients: [cilantro, chicken-thigh]
   cuisines: [oaxacan, punjabi]
@@ -158,11 +170,11 @@
       url: https://thewoksoflife.com/cantonese-poached-chicken-w-ginger-scallion-oil-bai-qie-ji/
 
 - ingredients: [ginger, chicken-thigh]
-  cuisines: [cantonese, punjabi, japanese]
+  cuisines: [cantonese, punjabi, japanese, moroccan]
   reasons:
     - category: tradition
       note: Ginger seasons chicken in Cantonese poached chicken, Punjabi tandoori marinades and Japanese karaage.
-      detail: "Sliced ginger can simmer with the chicken and be lifted out; grated ginger in a marinade gives a sharper, fresher heat."
+      detail: "Sliced ginger can simmer with the chicken and be lifted out; grated ginger in a marinade gives a sharper, fresher heat. Ginger and saffron season Moroccan chicken with preserved lemon and olives."
   citations:
     - title: Cantonese Poached Chicken (Bai Qie Ji), The Woks of Life
       url: https://thewoksoflife.com/cantonese-poached-chicken-w-ginger-scallion-oil-bai-qie-ji/
@@ -170,16 +182,20 @@
       url: https://www.teaforturmeric.com/tandoori-chicken/
     - title: Karaage, Just One Cookbook
       url: https://www.justonecookbook.com/karaage/
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
 
 - ingredients: [chile, lime]
-  cuisines: [oaxacan]
+  cuisines: [oaxacan, thai]
   reasons:
     - category: contrast
       note: Lime's acid sharpens and balances the heat of fresh chile.
-      detail: "In Oaxaca, strips of fresh chile de agua are often cured in lime juice and served over moles."
+      detail: "In Oaxaca, strips of fresh chile de agua are often cured in lime juice and served over moles. Fresh Thai chiles and lime juice give tom yum much of its heat and sourness."
   citations:
     - title: "Chile de agua, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/chile-de-agua/
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
 
 - ingredients: [chile, garlic]
   cuisines: [southern-italian, punjabi]
@@ -355,11 +371,11 @@
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
 
 - ingredients: [eggplant, garlic]
-  cuisines: [sichuan, levantine, punjabi, persian]
+  cuisines: [sichuan, levantine, punjabi, persian, moroccan]
   reasons:
     - category: tradition
       note: Garlic seasons eggplant in Sichuan fish-fragrant eggplant, Levantine mutabbal and Punjabi baingan bharta.
-      detail: "\"Fish-fragrant\" names the seasonings once used for fish (pickled chiles, ginger, garlic and scallions), not fish itself. In Persian mirza ghasemi, charred eggplant is cooked with garlic fried in butter, then tomato and eggs."
+      detail: "\"Fish-fragrant\" names the seasonings once used for fish (pickled chiles, ginger, garlic and scallions), not fish itself. In Persian mirza ghasemi, charred eggplant is cooked with garlic fried in butter, then tomato and eggs. Garlic, with cumin and paprika, is part of the traditional seasoning of Moroccan zaalouk."
   citations:
     - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
@@ -369,6 +385,8 @@
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
     - title: "Mirza Ghasemi, Homa, Persian Mama"
       url: https://persianmama.com/mirza-ghasemi-eggplant-tomato-dip/
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
 
 - ingredients: [eggplant, ginger]
   cuisines: [japanese, sichuan, punjabi, cantonese]
@@ -601,28 +619,32 @@
       url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
 
 - ingredients: [parsley, tomato]
-  cuisines: [levantine]
+  cuisines: [levantine, moroccan]
   reasons:
     - category: tradition
       note: "Diced firm tomatoes and parsley form the body of tabbouleh."
-      detail: "Dice the tomatoes into small cubes without crushing them, so they stay firm and don't flood the salad."
+      detail: "Dice the tomatoes into small cubes without crushing them, so they stay firm and don't flood the salad. Parsley dresses Morocco's everyday salad of tomato, cucumber and onion."
   citations:
     - title: "Tabbouleh, Anissa Helou, Pilot Guides"
       url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
     - title: "Chopping parsley for tabbuleh, Anissa Helou"
       url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
 
 - ingredients: [parsley, lemon]
-  cuisines: [levantine]
+  cuisines: [levantine, moroccan]
   reasons:
     - category: contrast
       note: "Lemon juice dresses tabbouleh and sharpens the green, peppery parsley."
-      detail: "Dress it close to serving, with good olive oil; the lemon softens the herbs as it sits."
+      detail: "Dress it close to serving, with good olive oil; the lemon softens the herbs as it sits. Lemon juice and parsley dress Morocco's everyday tomato and cucumber salad."
   citations:
     - title: "Chopping parsley for tabbuleh, Anissa Helou"
       url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
     - title: "Tabbouleh, Anissa Helou, Pilot Guides"
       url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
 
 - ingredients: [parsley, scallion]
   cuisines: [levantine]
@@ -808,11 +830,11 @@
       url: https://palestineinadish.com/recipes/eggplant-fateh-fatet-batenjan-%D9%81%D8%AA%D8%A9-%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86/
 
 - ingredients: [lamb, onion]
-  cuisines: [levantine, punjabi, southern-italian, persian]
+  cuisines: [levantine, punjabi, southern-italian, persian, moroccan]
   reasons:
     - category: tradition
       note: "Onion is chopped into Levantine kafta, cooked down with the meat in Punjabi gobi gosht, and softened first for Neapolitan lamb with peas."
-      detail: "For Persian kabob koobideh, the onion is chopped to a pulp and its juice squeezed out before it's kneaded into the meat."
+      detail: "For Persian kabob koobideh, the onion is chopped to a pulp and its juice squeezed out before it's kneaded into the meat. Moroccan kebab maghdour cooks cubed lamb in a thick onion sauce until it's very tender."
   citations:
     - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
@@ -824,6 +846,8 @@
       url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
     - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
       url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+    - title: "Kebab Maghdour – Moroccan Tagine of Cubed Meat, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/kebab-maghdour/
 
 - ingredients: [lamb, cauliflower]
   cuisines: [punjabi]
@@ -836,13 +860,16 @@
       url: https://www.teaforturmeric.com/gobi-gosht/
 
 - ingredients: [lamb, ginger]
-  cuisines: [punjabi]
+  cuisines: [punjabi, moroccan]
   reasons:
     - category: contrast
       note: "Ginger's fresh heat cuts the richness of mutton karahi, cooked in and scattered over in fine strips."
+      detail: "Ginger seasons Moroccan mrouzia generously, with ras el hanout, saffron and cinnamon."
   citations:
     - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
 
 - ingredients: [lamb, tomato]
   cuisines: [punjabi]
@@ -897,11 +924,11 @@
       url: https://www.teaforturmeric.com/baingan-bharta/
 
 - ingredients: [eggplant, tomato]
-  cuisines: [punjabi, southern-italian, persian]
+  cuisines: [punjabi, southern-italian, persian, moroccan]
   reasons:
     - category: tradition
       note: "Eggplant cooks down with tomato in Punjabi baingan bharta, and fried eggplant meets tomato sauce in Sicilian pasta alla Norma."
-      detail: "In Persian mirza ghasemi, smoky charred eggplant is cooked with fresh tomatoes and eggs."
+      detail: "In Persian mirza ghasemi, smoky charred eggplant is cooked with fresh tomatoes and eggs. Moroccan zaalouk cooks eggplant down with soft, ripe tomatoes; some cooks use two or three to each eggplant."
   citations:
     - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
@@ -913,12 +940,15 @@
       url: https://www.italymagazine.com/dual-language/essence-sicily-dish-pasta-alla-norma
     - title: "Mirza Ghasemi, Homa, Persian Mama"
       url: https://persianmama.com/mirza-ghasemi-eggplant-tomato-dip/
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
 
 - ingredients: [eggplant, cumin]
-  cuisines: [punjabi, levantine]
+  cuisines: [punjabi, levantine, moroccan]
   reasons:
     - category: aromatic bridge
       note: "Cumin's toasty warmth suits smoky eggplant, sizzled for baingan bharta or sprinkled over mutabbal."
+      detail: "Cumin and paprika season Moroccan zaalouk, the cooked salad of eggplant and tomato."
   citations:
     - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
@@ -926,6 +956,8 @@
       url: https://www.teaforturmeric.com/baingan-bharta/
     - title: "Mutabbal Beitinjan (Eggplant Mutabal), Dima Sharif"
       url: https://www.dimasharif.com/recipes/eggplant-mutabal/
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
 
 - ingredients: [eggplant, cilantro]
   cuisines: [punjabi]
@@ -994,13 +1026,18 @@
       url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
 
 - ingredients: [cumin, garlic]
-  cuisines: [levantine]
+  cuisines: [levantine, moroccan]
   reasons:
     - category: aromatic bridge
       note: "Garlic and cumin season Palestinian falafel together."
+      detail: "Cumin and garlic, with paprika and fresh herbs, are the traditional seasoning of Moroccan chermoula and zaalouk."
   citations:
     - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
       url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
 
 - ingredients: [cumin, dried-chile]
   cuisines: [punjabi]
@@ -1026,10 +1063,11 @@
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
 
 - ingredients: [onion, tomato]
-  cuisines: [punjabi, oaxacan, southern-italian]
+  cuisines: [punjabi, oaxacan, southern-italian, moroccan]
   reasons:
     - category: tradition
       note: "Onion and tomato cooked down together are the base of many Punjabi curries and of Oaxacan mole coloradito."
+      detail: "Chopped onion, tomato and cucumber make Morocco's most common everyday salad."
   citations:
     - title: "Traditional Punjabi Recipes, Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/punjabi-recipes/
@@ -1043,6 +1081,8 @@
       url: https://www.portanapoli.com/Ita/Cucina/ricetta_ragu.html
     - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
 
 - ingredients: [onion, chicken-thigh]
   cuisines: [levantine, punjabi]
@@ -1168,10 +1208,11 @@
       url: https://www.teaforturmeric.com/tandoori-chicken/
 
 - ingredients: [tomato, chile]
-  cuisines: [levantine, punjabi, oaxacan]
+  cuisines: [levantine, punjabi, oaxacan, moroccan]
   reasons:
     - category: contrast
       note: "Fresh chile's heat sharpens sweet, ripe tomato, in Palestinian bread salads, Punjabi karahi and Oaxacan chile de agua in tomato broth."
+      detail: "Some Moroccan cooks add fresh chiles or cayenne to the tomato sauce of kefta tagine for heat."
   citations:
     - title: "Palestinian Table recipes (pomegranate chicken, tomato and za'atar bread salad), Reem Kassis, East Fork"
       url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
@@ -1179,6 +1220,8 @@
       url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
     - title: "Chile de agua, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/chile-de-agua/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
 
 - ingredients: [ginger, tomato]
   cuisines: [punjabi]
@@ -1355,10 +1398,11 @@
       url: https://hadiaslebanesecuisine.com/blog/kousa-bil-laban/
 
 - ingredients: [pork, dried-chile]
-  cuisines: [oaxacan]
+  cuisines: [oaxacan, thai]
   reasons:
     - category: tradition
       note: "Oaxacan cecina is thin-sliced pork coated in a dried-chile paste and grilled."
+      detail: "Thai larb seasons minced pork with dried chile flakes rather than fresh chiles."
   citations:
     - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
@@ -1366,6 +1410,8 @@
       url: https://laroussecocina.mx/palabra/chileajo/
     - title: "Oaxacan Pork Picadillo, Rick Bayless"
       url: https://www.rickbayless.com/recipe/oaxacan-pork-picadillo/
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
 
 - ingredients: [pork, tomato]
   cuisines: [oaxacan, southern-italian]
@@ -1383,13 +1429,16 @@
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
 
 - ingredients: [pork, lime]
-  cuisines: [oaxacan]
+  cuisines: [oaxacan, thai]
   reasons:
     - category: contrast
       note: "Lime is squeezed over grilled Oaxacan cecina at the table, cutting its richness."
+      detail: "Thai larb dresses minced pork with lime juice once it's off the heat."
   citations:
     - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
 
 - ingredients: [pork, cilantro]
   cuisines: [oaxacan]
@@ -1581,11 +1630,11 @@
       url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
 
 - ingredients: [beef, onion]
-  cuisines: [japanese, levantine, southern-italian, korean, cantonese]
+  cuisines: [japanese, levantine, southern-italian, korean, cantonese, moroccan]
   reasons:
     - category: tradition
       note: "Onion sweetens beef: simmered in nikujaga and gyudon, mixed into Levantine kafta and kibbeh, and cooked for hours with it in Neapolitan genovese."
-      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun."
+      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun. Finely chopped or grated onion goes into Moroccan kefta with paprika and cumin."
   citations:
     - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
       url: https://www.justonecookbook.com/gyudon/
@@ -1605,6 +1654,8 @@
       url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
     - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
       url: https://www.madewithlau.com/recipes/beef-chow-fun
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
 
 - ingredients: [beef, scallion]
   cuisines: [sichuan, japanese, korean]
@@ -1956,10 +2007,11 @@
       url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
 
 - ingredients: [black-pepper, beef]
-  cuisines: [levantine, southern-italian]
+  cuisines: [levantine, southern-italian, moroccan]
   reasons:
     - category: tradition
       note: "Black pepper seasons the beef in Lebanese kibbeh and in Neapolitan braciole and genovese."
+      detail: "Black pepper is part of the usual Moroccan seasoning for kefta."
   citations:
     - title: "Kibbeh Mishwieh (Grilled Kibbeh), Hadia Zebib, Hadia's Lebanese Cuisine"
       url: https://hadiaslebanesecuisine.com/blog/kibbeh-mishwieh-grilled-kibbeh/
@@ -1967,6 +2019,8 @@
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
     - title: "Portanapoli, La genovese (napoletana) – Storia e ricetta"
       url: https://www.portanapoli.com/Ita/Cucina/la_genovese.html
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
 
 - ingredients: [black-pepper, chicken-thigh]
   cuisines: [punjabi]
@@ -2043,15 +2097,18 @@
       url: https://www.teaforturmeric.com/dahi-bhalla/
 
 - ingredients: [beef, parsley]
-  cuisines: [levantine, southern-italian]
+  cuisines: [levantine, southern-italian, moroccan]
   reasons:
     - category: contrast
       note: "Chopped parsley freshens beef, mixed into Palestinian kafta or rolled inside Neapolitan braciole."
+      detail: "Parsley and cilantro season Moroccan kefta, ground beef or lamb shaped into small meatballs."
   citations:
     - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
     - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
 
 - ingredients: [beef, green-beans]
   cuisines: [levantine, oaxacan]
@@ -2141,11 +2198,11 @@
       url: https://www.teaforturmeric.com/punjabi-recipes/
 
 - ingredients: [green-beans, tomato]
-  cuisines: [levantine, southern-italian]
+  cuisines: [levantine, southern-italian, thai]
   reasons:
     - category: tradition
       note: "Green beans cook in tomato for Levantine fasolia and loubieh and for a Sicilian side dish."
-      detail: "They're cooked until fully tender and soaked in the tomato, not crisp."
+      detail: "They're cooked until fully tender and soaked in the tomato, not crisp. In som tam, green beans and tomato are pounded lightly together in a mortar."
   citations:
     - title: "Fasolia (green bean stew), Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/fasolia-green-bean-stew/
@@ -2153,6 +2210,8 @@
       url: https://www.simplyleb.com/recipe/loubye-bzeit/
     - title: "Maria Bonaccorso, Fagiolini al pomodoro, Il Cuore in Pentola (Ricette siciliane)"
       url: https://www.ilcuoreinpentola.it/ricette/ricette-siciliane/contorni-siciliani/fagiolini-al-pomodoro/
+    - title: "Som Tum, ImportFood"
+      url: https://importfood.com/recipes/recipe/1298-som-tum
 
 - ingredients: [green-beans, onion]
   cuisines: [levantine]
@@ -2177,11 +2236,11 @@
       url: https://www.omayahcooks.com/blog/2019/1/30/fosolia-syrian-braised-green-beans-with-lamb
 
 - ingredients: [cod, lemon]
-  cuisines: [punjabi]
+  cuisines: [punjabi, moroccan]
   reasons:
     - category: contrast
       note: "Lemon sharpens fried white fish such as cod in Punjabi fish curry, and in Amritsari fish, which is traditionally made with river fish."
-      detail: "In Amritsari fish, lemon goes into the marinade and is squeezed over at the table; outside Punjab, cod is a common stand-in."
+      detail: "In Amritsari fish, lemon goes into the marinade and is squeezed over at the table; outside Punjab, cod is a common stand-in. Moroccan fish tagine is marinated in a chermoula sharpened with lemon juice, and garnished with lemon slices."
   citations:
     - title: "Amritsari Fish Fry, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/amritsari-fish-fry/
@@ -2189,6 +2248,8 @@
       url: https://www.sanjeevkapoor.com/Recipe/Amritsari-Fish-Khazana-of-Indian-Recipes.html
     - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
 
 - ingredients: [cod, ginger]
   cuisines: [punjabi]
@@ -2514,15 +2575,18 @@
       url: https://www.lacucinapugliese.org/baccala-al-forno-con-patate-alla-salentina/
 
 - ingredients: [potato, tomato]
-  cuisines: [southern-italian]
+  cuisines: [southern-italian, moroccan]
   reasons:
     - category: tradition
       note: "Potato gnocchi are baked with tomato and mozzarella alla sorrentina, and Neapolitan pasta e patate cooks potatoes with tomato."
+      detail: "In a Moroccan fish tagine, sliced tomatoes are laid over sliced potatoes, under the fish."
   citations:
     - title: "Portanapoli, Ricetta gnocchi di patate"
       url: https://www.portanapoli.com/Ita/Cucina/ricetta_gnocchi_patate.html
     - title: "Chiara Cajelli, Pasta e patate, Dissapore (2019)"
       url: https://www.dissapore.com/ricette/pasta-e-patate/
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
 
 - ingredients: [potato, basil]
   cuisines: [southern-italian]
@@ -2878,11 +2942,11 @@
 # Staples, sauces and garnishes (#19; research in docs/research/0019-staples-garnish-sauce.md)
 
 - ingredients: [eggs, tomato]
-  cuisines: [southern-italian, oaxacan, sichuan]
+  cuisines: [southern-italian, oaxacan, sichuan, moroccan]
   reasons:
     - category: tradition
       note: "Eggs are often cooked in tomato sauce, as Neapolitan uova in purgatorio, Oaxacan huevos en salsa and stir-fried tomato and egg."
-      detail: "Many of these dishes keep the yolk soft; for a runny yolk, use pasteurized eggs."
+      detail: "Many of these dishes keep the yolk soft; for a runny yolk, use pasteurized eggs. Many Moroccan cooks poach eggs in the tomato sauce of kefta tagine, covered until the whites set."
   citations:
     - title: "Uova in purgatorio: ricetta napoletana col tuorlo morbido, Sonia Peronaci"
       url: https://www.soniaperonaci.it/uova-in-purgatorio/
@@ -2892,6 +2956,10 @@
       url: https://laroussecocina.mx/palabra/huevos-en-salsa/
     - title: "Tomato Egg Recipe, Yi, Yi's Sichuan Kitchen"
       url: https://sichuankitchenrecipes.com/2022/07/20/tomato-egg-recipe/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
 
 - ingredients: [eggs, epazote]
   cuisines: [oaxacan]
@@ -3807,14 +3875,16 @@
       url: https://blog.giallozafferano.it/renatabriano/ricetta-polpettone-di-zucchine/
 
 - ingredients: [saffron, chicken-thigh]
-  cuisines: [persian]
+  cuisines: [persian, moroccan]
   reasons:
     - category: tradition
       note: "Persian joojeh kabab takes its colour and much of its flavour from chicken marinated in bloomed saffron."
-      detail: "Grind the threads and steep them in water, then use some of the saffron water in the marinade and some, with melted butter and lime juice, to baste the skewers."
+      detail: "Grind the threads and steep them in water, then use some of the saffron water in the marinade and some, with melted butter and lime juice, to baste the skewers. Saffron, ginger and pepper are the spices of a Moroccan m'qualli, such as chicken with preserved lemon and olives."
   citations:
     - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
       url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
 
 - ingredients: [dried-lime, beef]
   cuisines: [persian]
@@ -3892,3 +3962,762 @@
   citations:
     - title: "Borani Esfenaj, Homa, Persian Mama"
       url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/
+
+# Round 4: Thai and Moroccan (research in docs/research/round-4-*.md)
+
+- ingredients: [fish-sauce, lime]
+  cuisines: [thai]
+  reasons:
+    - category: contrast
+      note: "Lime's sourness and fish sauce's salt are balanced against each other in larb, som tam and tom yum."
+      detail: "Add both a spoonful at a time and taste as you go; limes and fish sauces both vary."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+    - title: "Som Tum, ImportFood"
+      url: https://importfood.com/recipes/recipe/1298-som-tum
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+
+- ingredients: [fish-sauce, tamarind]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With palm sugar, they make the sauce for pad Thai: sour from tamarind, salty from fish sauce."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+
+- ingredients: [fish-sauce, pork]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Fish sauce seasons the minced pork of Thai larb, with lime juice and dried chile."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [fish-sauce, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Fish sauce seasons a Thai curry, but how much it needs depends on how salty its paste is."
+      detail: "Taste the curry before you add any."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Gai Pad Prik Gaeng Recipe, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-gai-pad-prik-gaeng-recipe-%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%97%E0%B8%B3-%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%81/
+
+- ingredients: [lemongrass, galangal]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With makrut lime leaves, they're the three herbs that give Thai tom yum its flavour."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [lemongrass, makrut-lime-leaves]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With galangal, they're the three herbs that give Thai tom yum its flavour."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [galangal, makrut-lime-leaves]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With lemongrass, they're the three herbs that give Thai tom yum its flavour."
+      detail: "Don't use ginger for the galangal; it tastes quite different."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [lemongrass, shrimp]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Shrimp are one of the most popular choices for tom yum, simmered in a broth fragrant with lemongrass."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+
+- ingredients: [lemongrass, squid]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Tom yum is also made with mixed seafood, such as squid, in its lemongrass broth."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+
+- ingredients: [galangal, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Tom yum gai simmers chicken thigh or breast in a broth of galangal, lemongrass and makrut lime leaves."
+  citations:
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [makrut-lime-leaves, lime]
+  cuisines: [thai]
+  reasons:
+    - category: aromatic bridge
+      note: "The leaves bring a citrus fragrance without sourness, and lime juice the sourness, as in tom yum."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [makrut-lime-leaves, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Makrut lime leaves go into Thai green curry towards the end of cooking, for their fragrance."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [makrut-lime-leaves, green-beans]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Green beans and makrut lime leaves go into a Thai red curry stir-fry at the very end, for about 30 seconds."
+  citations:
+    - title: "Gai Pad Prik Gaeng Recipe, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-gai-pad-prik-gaeng-recipe-%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%97%E0%B8%B3-%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%81/
+
+- ingredients: [thai-basil, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "A handful of Thai basil goes into green curry as the heat goes off."
+      detail: "The curry's green comes from green chiles in the paste, not from the basil."
+  citations:
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+
+- ingredients: [thai-basil, eggplant]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Eggplant and Thai basil go into Thai green curry together, the basil at the end."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [thai-basil, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Thai green curry with chicken is finished with Thai basil."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+
+- ingredients: [thai-basil, mint]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Mint and Thai sweet basil are scattered together over larb."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [coconut-milk, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Green curry paste is cooked in coconut milk until it's fragrant, and the coconut softens its heat."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [coconut-milk, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Chicken simmers in coconut milk for Thai green curry, and coconut milk is the base of the marinade for Thai satay."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [coconut-milk, peanuts]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "In Thailand, the sauce for satay is curry paste cooked in coconut milk, with crushed roasted peanuts."
+  citations:
+    - title: "Thai Satay Sauce, Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/thai-peanut-sauce/
+
+- ingredients: [coconut-milk, eggplant]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Eggplant simmers in the coconut milk of Thai green curry for only a few minutes."
+  citations:
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [shallot, pork]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Thin slices of raw shallot go into Thai larb with the warm minced pork."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [shallot, mint]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Shallot and mint are mixed into larb off the heat."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [shallot, garlic]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Chopped finely, they're the aromatics of pad Thai, and both are pounded into Thai curry pastes."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [shallot, cucumber]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Sliced cucumber and shallot in sweetened vinegar make ajaad, the relish served with Thai satay."
+  citations:
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [green-curry-paste, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Chicken is one of the most common meats for green curry in Thailand, and boneless thighs work well."
+  citations:
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+
+- ingredients: [green-curry-paste, eggplant]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Small round Thai eggplants are often cooked in green curry; long purple ones work too."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [peanuts, rice-noodles]
+  cuisines: [thai]
+  reasons:
+    - category: texture
+      note: "Chopped roasted peanuts are scattered over pad Thai for crunch."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+
+- ingredients: [peanuts, green-beans]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Som tam Thai, the version with peanuts, pounds them with green beans, tomato and green papaya."
+  citations:
+    - title: "Som Tum, ImportFood"
+      url: https://importfood.com/recipes/recipe/1298-som-tum
+
+- ingredients: [peanuts, lime]
+  cuisines: [thai]
+  reasons:
+    - category: contrast
+      note: "Pad Thai comes with lime and chopped peanuts, so each person can adjust it."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [cucumber, chile]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Thai ajaad is cucumber with chile and shallot in a sweetened vinegar."
+  citations:
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [cucumber, peanuts]
+  cuisines: [thai]
+  reasons:
+    - category: contrast
+      note: "Vinegary cucumber relish cuts the richness of Thai satay and its peanut sauce."
+  citations:
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [rice-noodles, tamarind]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Pad Thai's characteristic flavour is tamarind's sourness against palm sugar and fish sauce."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+
+- ingredients: [rice-noodles, shrimp]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Shrimp are a classic in pad Thai: tiny dried ones in Thailand, fresh ones in many Thai restaurants abroad."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+
+- ingredients: [rice-noodles, eggs]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "An egg is scrambled into pad Thai; push the noodles aside first, so it cooks before it coats them."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [mint, scallion]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Mint and spring onions are among the fresh herbs mixed into Thai larb."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [cilantro, lemongrass]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Cilantro is more than a garnish in tom yum: it's a necessary flavour against the lemongrass and galangal."
+  citations:
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [preserved-lemon, chicken-thigh]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chicken with preserved lemon and olives is one of the most famous dishes in Moroccan cooking."
+      detail: "The chopped pulp can go into the sauce, and the rind on top to serve."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [preserved-lemon, olives]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Preserved lemon and olives finish Moroccan chicken and fish tagines, added at the end or laid on top."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [preserved-lemon, chermoula]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Preserved lemon goes into the extended version of chermoula, for a lemony marinade."
+  citations:
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+
+- ingredients: [preserved-lemon, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: contrast
+      note: "Moroccan carrot salad with chermoula is often garnished with preserved lemon."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [preserved-lemon, cod]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Preserved lemon garnishes Moroccan fish tagine; added at the start, it salts the sauce."
+      detail: "In Morocco, the fish is any firm, thick one, such as sea bass or sea bream."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [olives, chicken-thigh]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Olives go into Moroccan chicken with preserved lemon in the last minutes of cooking, or only on top."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [olives, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Green olives are sometimes added to Moroccan kefta tagine."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [olives, cod]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Olives are an optional finish for Moroccan fish tagine with chermoula."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [chermoula, cod]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Fish marinated in chermoula and braised over vegetables is one of the most popular ways to cook fresh fish in Morocco."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [chermoula, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Carrots cooked with chermoula are a common Moroccan salad, often set out with other salads."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [chermoula, eggplant]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Zaalouk, the Moroccan salad of eggplant and tomato, has the same flavours as chermoula."
+  citations:
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+
+- ingredients: [chermoula, potato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "In Moroccan fish tagine, sliced potatoes lie under the fish marinated in chermoula."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [chermoula, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chermoula kept back from the marinade is spread over the sliced tomatoes of a Moroccan fish tagine."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [ras-el-hanout, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Ras el hanout seasons mrouzia, the sweet Moroccan lamb tagine made for Eid al-Adha."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [ras-el-hanout, cinnamon]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Moroccan mrouzia is seasoned with ras el hanout, ginger, saffron and cinnamon."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [ras-el-hanout, almonds]
+  cuisines: [moroccan]
+  reasons:
+    - category: texture
+      note: "Fried almonds are scattered over mrouzia, spiced with ras el hanout, for crunch."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [cinnamon, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "A cinnamon stick simmers with lamb in mrouzia, and can go into kebab maghdour."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+    - title: "Kebab Maghdour – Moroccan Tagine of Cubed Meat, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/kebab-maghdour/
+
+- ingredients: [cinnamon, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "In Rabat, sugar and cinnamon are added to cooked carrot salad shortly before it's done."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [cinnamon, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "A little cinnamon is an optional addition to Moroccan kefta."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [almonds, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: texture
+      note: "Fried almonds are the crunchy garnish for mrouzia, the sweet Moroccan lamb tagine."
+      detail: "Fry them slowly in oil that's warm, not hot."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [paprika, cumin]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Sweet paprika and cumin are the traditional Moroccan seasoning for zaalouk, kefta and chermoula."
+  citations:
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+
+- ingredients: [paprika, eggplant]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Paprika seasons Moroccan zaalouk of eggplant and tomato."
+  citations:
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+
+- ingredients: [paprika, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Paprika and cumin season Moroccan kefta."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
+
+- ingredients: [paprika, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Paprika seasons and colours the tomato sauce of Moroccan kefta tagine."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
+
+- ingredients: [paprika, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Sweet paprika seasons Moroccan carrot salad with chermoula."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [carrot, cumin]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Cumin seasons Moroccan carrot salad, cooked with chermoula."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [carrot, garlic]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Garlic is cooked with the carrots for a Moroccan carrot salad."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [carrot, lemon]
+  cuisines: [moroccan]
+  reasons:
+    - category: contrast
+      note: "Lemon juice goes into Moroccan carrot salad once it has cooled."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [couscous, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Couscous with seven vegetables is topped with braised beef or lamb and spoonfuls of its broth."
+  citations:
+    - title: "7 Vegetables Couscous, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous
+
+- ingredients: [couscous, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Carrots are among the seven vegetables of Morocco's best-known couscous."
+  citations:
+    - title: "7 Vegetables Couscous, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous
+
+- ingredients: [couscous, zucchini]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Zucchini is among the seven vegetables of Moroccan couscous; it's cooked separately so it doesn't break up."
+  citations:
+    - title: "7 Vegetables Couscous, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous
+
+- ingredients: [cucumber, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Tomato and cucumber, chopped small, make the most common everyday salad in Morocco."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [cucumber, onion]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chopped onion goes into Morocco's everyday salad of tomato and cucumber."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [cucumber, parsley]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley dresses Morocco's everyday salad of tomato and cucumber."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [cucumber, lemon]
+  cuisines: [moroccan]
+  reasons:
+    - category: contrast
+      note: "A little lemon juice and olive oil dress Morocco's tomato and cucumber salad."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [cilantro, parsley]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Moroccan cooks often use cilantro and parsley together, in chermoula and in kefta."
+      detail: "In chermoula, families use anywhere from four parts cilantro to one of parsley, to four to three."
+  citations:
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [ginger, saffron]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Saffron and ginger are among the spices of every Moroccan m'qualli, and of mrouzia."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [cumin, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Cumin, with paprika, seasons Moroccan kefta."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [cumin, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Cumin seasons the tomato sauce of Moroccan kefta tagine."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
+
+- ingredients: [cilantro, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Cilantro and parsley are mixed into Moroccan kefta."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/

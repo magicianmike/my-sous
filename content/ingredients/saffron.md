@@ -1,7 +1,7 @@
 ---
 name: Saffron
 category: spice
-cuisines: [persian]
+cuisines: [persian, moroccan]
 slotTypes: [aromatic]
 tip: Grind the threads to a powder in a mortar, then steep it in a few spoonfuls of water before it goes in, so its colour and aroma spread through the dish.
 culturalContext: "Iran is one of the world's largest saffron producers, and saffron runs through Persian cooking: it colours joojeh kabab, chicken marinated with yogurt, onion and lime, and the rice served with it. Many cooks use turmeric for the colour where saffron is out of reach."

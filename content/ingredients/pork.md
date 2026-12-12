@@ -1,7 +1,7 @@
 ---
 name: Pork
 category: meat
-cuisines: [sichuan, japanese, cantonese, oaxacan, southern-italian, korean]
+cuisines: [sichuan, japanese, cantonese, oaxacan, southern-italian, korean, thai]
 slotTypes: [protein]
 tip: For thin slices, nick the connective tissue between the meat and the fat in a few places so the slices stay flat in the pan.
 culturalContext: Pork is everyday meat in many of the kitchens MySous covers. Twice-cooked pork is a dish of home for many Sichuanese cooks, ginger pork (shogayaki) is a common Japanese home dinner, and char siu and sweet and sour pork are common in Cantonese cooking. In Oaxaca, cecina is pork marinated in chile, and Neapolitan ragù often includes pork ribs alongside the beef.

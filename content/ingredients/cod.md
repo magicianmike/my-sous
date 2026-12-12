@@ -1,7 +1,7 @@
 ---
 name: Cod
 category: seafood
-cuisines: [japanese, punjabi, southern-italian]
+cuisines: [japanese, punjabi, southern-italian, moroccan]
 slotTypes: [protein]
 tip: If you marinate cod in sweet white miso, wipe off as much of the miso as you can before you grill it; the sugar in it burns quickly.
 culturalContext: In Japan, cod is a winter fish, simmered in hot pots such as Akita's tarajiru, cod and leek in a miso broth, and served with ponzu and grated daikon. Many Japanese recipes, such as miso-marinated saikyo-yaki, use black cod (sablefish), which isn't a true cod. In Punjabi fish curry, firm white fish such as cod is fried first, then finished in the masala. In Southern Italy, cod mostly arrives as baccalà, salt cod soaked for two days, then fried for the Neapolitan Christmas Eve table or baked with potatoes.

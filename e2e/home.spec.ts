@@ -67,7 +67,7 @@ test("from Home, a Cook browses ingredients, fills the basket and sees what to m
   await page.goto("/");
   await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Ingredients" }).click();
   await expect(page).toHaveURL(/\/ingredients$/);
-  await page.getByRole("main").getByRole("link", { name: "Lemon" }).click();
+  await page.getByRole("main").getByRole("link", { name: "Lemon", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
 
   await page.getByRole("button", { name: "Add Lemon to your basket" }).click();
@@ -85,7 +85,7 @@ test("the Ingredients page lists every Ingredient by kind", async ({ page }) => 
   const main = page.getByRole("main");
   await expect(main.locator(".ingredient-shelf-section h2").first()).toHaveText("Herbs");
   const herbs = main.getByRole("region", { name: "Herbs" });
-  await expect(herbs.getByRole("link")).toHaveText(["Basil", "Cilantro", "Dill", "Epazote", "Marjoram", "Mint", "Parsley", "Perilla", "Shiso"]);
+  await expect(herbs.getByRole("link")).toHaveText(["Basil", "Cilantro", "Dill", "Epazote", "Marjoram", "Mint", "Parsley", "Perilla", "Shiso", "Thai basil"]);
 });
 
 test("the top nav reaches Ingredients, Cuisines and Dishes on app screens, marks the current one, keeps the basket", async ({

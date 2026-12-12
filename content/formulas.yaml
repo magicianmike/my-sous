@@ -126,7 +126,7 @@
   slots:
     - id: grain
       role: a grain
-      ingredients: [rice, bulgur]
+      ingredients: [rice, bulgur, couscous]
     - id: protein
       role: something savoury on top
       accepts: protein
@@ -401,3 +401,124 @@
     - Cut {protein} into even pieces and toss it with {aromatic}, {acid}, {sauce}, oil and salt. Cover it and marinate it in the fridge for at least an hour.
     - Thread it onto skewers with a little room between the pieces, and grill or broil it over high heat, turning, until browned and cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; beef, lamb and fish to 145°F / 63°C).
     - Rest the skewers for a few minutes, then finish with {herb} and {garnish}.
+
+- id: curry
+  name: Curry
+  description: A curry paste fried until fragrant, then simmered with coconut milk or water around meat and a vegetable, and finished with fresh herbs.
+  slots:
+    - id: sauce
+      role: a curry paste and its liquid
+      accepts: sauce
+    - id: protein
+      role: something to simmer
+      accepts: protein
+    - id: vegetable
+      role: a vegetable
+      accepts: vegetable
+    - id: aromatic
+      role: an aromatic to add late
+      accepts: aromatic
+      required: false
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+  method:
+    - Fry {sauce} over medium-low heat, starting with the paste and a little of the liquid, and stir until it smells fragrant; keep the heat low, because curry paste burns quickly.
+    - Add {protein}, cut into bite-sized pieces, and stir until it's coated, then add the rest of the liquid and bring it to a simmer.
+    - Add {vegetable} and {aromatic} and simmer until the vegetable is tender and {protein} is cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; beef, lamb and seafood to 145°F / 63°C).
+    - Taste it, season it with salt only if it needs it, and stir in {herb} as the heat goes off. Serve it with rice.
+
+- id: stir-fried-noodles
+  name: Stir-fried noodles
+  description: Rice noodles softened in water, then stir-fried hot with aromatics and a sweet, sour and salty sauce, and finished with something crunchy.
+  slots:
+    - id: noodles
+      role: dried rice noodles
+      ingredients: [rice-noodles]
+    - id: sauce
+      role: a sauce to season them
+      accepts: sauce
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: protein
+      role: something to stir-fry
+      accepts: protein
+      required: false
+    - id: acid
+      role: something sour to squeeze over
+      accepts: acid
+      required: false
+    - id: heat
+      role: some heat
+      accepts: heat
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Boil {noodles} until they're pliable but still a little firm, about 6 minutes for medium rice noodles, then drain them well.
+    - Stir-fry {protein} in a little oil in a very hot wok or skillet until cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; seafood to 145°F / 63°C), and set it aside.
+    - Stir-fry {aromatic} for a few seconds until fragrant, then add {noodles} and {sauce} with a splash of water, and toss until the noodles are soft and have taken up the sauce.
+    - Return {protein}, toss until everything is hot, and serve it with {acid}, {heat} and {garnish} on top or on the side.
+
+- id: chopped-salad
+  name: Chopped salad
+  description: Raw vegetables cut small and dressed with an acid, olive oil and herbs, served cold beside grilled or slow-cooked dishes.
+  slots:
+    - id: vegetable
+      role: vegetables to chop
+      accepts: vegetable
+    - id: acid
+      role: an acid
+      accepts: acid
+    - id: aromatic
+      role: something sharp, chopped fine
+      accepts: aromatic
+      required: false
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Cut {vegetable} into small, even dice, seeding watery ones such as tomatoes and cucumbers first.
+    - Toss them with {aromatic}, {herb}, olive oil, salt and {acid}.
+    - Chill it until you serve it, and finish with {garnish}. It's best the day it's made.
+
+- id: eggs-in-sauce
+  name: Eggs in sauce
+  description: A vegetable cooked down into a thick, spiced sauce in a wide pan, with eggs cracked into it and covered until they set.
+  slots:
+    - id: eggs
+      role: eggs
+      ingredients: [eggs]
+    - id: vegetable
+      role: a vegetable to cook into a sauce
+      accepts: vegetable
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: protein
+      role: some meat, such as small meatballs
+      accepts: protein
+      required: false
+    - id: heat
+      role: some heat
+      accepts: heat
+      required: false
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+  method:
+    - Cook {aromatic} in olive oil over medium heat until soft and fragrant, without letting garlic burn.
+    - Add {vegetable}, chopped or grated, with {heat} and salt, and simmer, crushing it with a spoon, until it's a thick sauce.
+    - Add {protein} and simmer it in the sauce until cooked through (ground meat to 160°F / 71°C; poultry to 165°F / 74°C).
+    - Make hollows in the sauce, crack {eggs} into them, cover, and cook until the whites are firm and the yolks are as set as you like them (for a runny yolk, use pasteurized eggs).
+    - Finish with {herb} and serve it straight away, with bread.

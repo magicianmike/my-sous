@@ -1,7 +1,7 @@
 ---
 name: Squid
 category: seafood
-cuisines: [cantonese, ligurian, korean]
+cuisines: [cantonese, ligurian, korean, thai]
 slotTypes: [protein]
 tip: Score the inside of the body in a crosshatch before you stir-fry or fry it; it helps keep it tender.
 culturalContext: Salt and pepper squid, battered, fried and tossed with garlic, chile and white pepper, is a well-known Cantonese dish. Genoese cooks stuff squid with bread soaked in milk, egg, parmigiano, pine nuts and marjoram, then cook it in tomato sauce with a splash of vinegar, and Korean cooks add it to haemul doenjang jjigae.

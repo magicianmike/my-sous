@@ -1,7 +1,7 @@
 ---
 name: Eggs
 category: egg
-cuisines: [southern-italian, oaxacan, levantine, sichuan, punjabi, japanese, ligurian, cantonese]
+cuisines: [southern-italian, oaxacan, levantine, sichuan, punjabi, japanese, ligurian, cantonese, thai, moroccan]
 tip: Take the pan off the heat a moment before the eggs look done; the heat in the pan finishes them.
 culturalContext: Eggs are an everyday staple in many kitchens. Neapolitan cooks fry leftover pasta with them into a frittata, Oaxacan cooks bathe an omelette in chile and tomato sauce with epazote, Punjabi cooks scramble them with onion, chile and cilantro as anda bhurji, and Japanese cooks roll them into tamagoyaki for bento.
 safety:

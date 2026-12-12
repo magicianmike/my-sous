@@ -1,7 +1,7 @@
 ---
 name: Dried chile
 category: spice
-cuisines: [sichuan, oaxacan, punjabi, southern-italian]
+cuisines: [sichuan, oaxacan, punjabi, southern-italian, thai]
 slotTypes: [heat]
 tip: Fry dried chiles only until they darken; if they burn, start again.
 culturalContext: Dried chiles are the backbone of much Sichuan cooking, fried by the handful for dishes such as gong bao chicken. In Oaxaca, dried chilhuacle, pasilla and guajillo colour the moles and adobos. Punjabi cooks sizzle whole dried chiles in a tadka and use Kashmiri powder for colour, and in Calabria and Naples dried peperoncino is crumbled into the oil.

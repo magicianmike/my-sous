@@ -10,12 +10,16 @@ colour:
   washDark: "#272b31"
   stroke: "#455364"
   strokeDark: "#c4cedb"
-# A placeholder until the reviewed image arrives.
 image:
   file: anchovy.png
-  alt: A placeholder, the drawing of an anchovy on its pale blue-grey.
+  alt: Salted anchovy fillets glistening with oil in a small dish.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few salted anchovy fillets laid in a small plain ceramic dish, silvery-brown and glistening with olive oil, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Salted anchovies are strong and salty, and they behave more like a seasoning than a fish: warmed gently in oil, they dissolve completely, leaving a deep savoury base with no fishiness. Taste before you salt anything they're in.

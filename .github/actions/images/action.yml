@@ -8,8 +8,6 @@ runs:
     # The fallback restores the latest run's images, so a change to one image makes only that one again.
     - uses: actions/cache@v4
       with:
-        path: |
-          public/images
-          node_modules/.cache/images
+        path: node_modules/.cache/images
         key: images-${{ hashFiles('content/images/**', 'src/images/**', 'package-lock.json') }}
         restore-keys: images-

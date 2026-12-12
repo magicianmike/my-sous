@@ -10,12 +10,16 @@ colour:
   washDark: "#33231e"
   stroke: "#6b3d2c"
   strokeDark: "#dfb9a8"
-# A placeholder until the reviewed image arrives.
 image:
   file: soy-sauce.png
-  alt: A placeholder, the drawing of a bottle of soy sauce on its pale brown.
+  alt: A small dish of glossy soy sauce.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small shallow plain ceramic dish of soy sauce, glossy and reddish-black, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Soy sauce is made by fermenting soybeans and wheat with koji and salt water, which gives it its savoury depth. Styles differ, from Japanese koikuchi and lighter usukuchi to Chinese light and dark soy, and it works both ways: a splash cooks in, a drizzle finishes.

@@ -39,7 +39,14 @@ export const chile = ingredient("chile", chileMarkdown, chileDrawing);
 export const tomato = ingredient("tomato", tomatoMarkdown, tomatoDrawing);
 export const cumin = ingredient("cumin", cuminMarkdown, cuminDrawing);
 
-/** A placeholder, rendered from the drawings until a reviewed image arrives. The last Ingredient in the image loop, so it stays one longest. */
-export const avgolemonoImage = image(avgolemonoMarkdown, 1600, 1067);
+/**
+ * A placeholder, rendered from the drawings until a reviewed image arrives. Every Ingredient has its reviewed image
+ * now, so this is avgolemono's file marked as one, with the placeholder's alt.
+ */
+export const avgolemonoImage: Image = {
+  ...image(avgolemonoMarkdown, 1536, 1024),
+  made: "placeholder",
+  alt: "A placeholder, the drawing of a bowl of pale yellow sauce and a lemon on its pale yellow.",
+};
 /** A reviewed, AI-generated image. */
 export const panSauceImage = image(panSauceMarkdown, 1536, 1024);

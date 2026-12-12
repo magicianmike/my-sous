@@ -1,13 +1,17 @@
 ---
 serves: 2
 time: { prep: 10, cook: 20 }
-# A placeholder until the reviewed image arrives.
 image:
   file: seared-plate.png
-  alt: A placeholder, the drawings of beef, pasilla salsa, onion and lime in a row.
+  alt: Sliced seared steak with charred onion wedges, a bowl of dark pasilla salsa, lime wedges and cilantro.
   provenance:
-    made: placeholder
-    date: "2026-11-12"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of seared skirt steak for two, sliced across the grain, browned outside and cooked through, a little pink at the centre, on a plain plate with charred white onion wedges, a small plain bowl of dark, smoky pasilla salsa beside it, two lime wedges, and chopped cilantro scattered over, seen from overhead, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   protein: beef
   sauce: pasilla-salsa

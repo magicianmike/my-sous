@@ -1,13 +1,17 @@
 ---
 serves: 2
 time: { prep: 10, cook: 30 }
-# A placeholder until the reviewed image arrives.
 image:
   file: roasted-vegetables.png
-  alt: A placeholder, the drawings of cauliflower, tahini, lemon and parsley in a row.
+  alt: Roasted cauliflower drizzled with tahini sauce, scattered with chopped parsley and red sumac.
   provenance:
-    made: placeholder
-    date: "2026-11-12"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of roasted cauliflower florets for two on a plain platter, deep golden and browned at the edges, drizzled with a pale, creamy tahini sauce, scattered with chopped parsley and a pinch of deep red sumac, seen from overhead, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   vegetable: cauliflower
   sauce: tahini

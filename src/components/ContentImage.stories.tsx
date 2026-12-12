@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { expect, waitFor } from "storybook/test";
-import { whiteWineVinegarImage, panSauceImage } from "../../.storybook/fixtures";
+import { avgolemonoImage, panSauceImage } from "../../.storybook/fixtures";
 import { BANNER_SIZES, ContentImage } from "./ContentImage";
 
 const meta = {
@@ -35,9 +35,9 @@ export const DishHeader: Story = {
 
 /** An Ingredient's banner, still a placeholder: the note sits on the image's top corner. */
 export const Placeholder: Story = {
-  args: { image: whiteWineVinegarImage, priority: true, noteOnImage: true },
+  args: { image: avgolemonoImage, priority: true, noteOnImage: true },
   play: async ({ canvas }) => {
-    const image = canvas.getByRole<HTMLImageElement>("img", { name: whiteWineVinegarImage.alt });
+    const image = canvas.getByRole<HTMLImageElement>("img", { name: avgolemonoImage.alt });
     await expect(canvas.getByText("Placeholder image")).toBeVisible();
     await loaded(image);
   },

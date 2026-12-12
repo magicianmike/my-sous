@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { expect, fn, waitFor, within } from "storybook/test";
-import { panSauceImage, whiteWineVinegarImage } from "../../.storybook/fixtures";
+import { panSauceImage, avgolemonoImage } from "../../.storybook/fixtures";
 import { linenClass } from "./BasketSpread";
 import { DishTable, type DishLook } from "./DishTable";
 import { cardActionClass, CardBack } from "./FlipCard";
@@ -19,7 +19,7 @@ const dishes: DishLook[] = [
   {
     id: "quick-pickle",
     name: "Quick pickle",
-    image: whiteWineVinegarImage,
+    image: avgolemonoImage,
     facts: [
       { key: "time", text: "15 min" },
       { key: "parts", text: "needs 2 more" },

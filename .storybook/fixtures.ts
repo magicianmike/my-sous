@@ -4,7 +4,7 @@ import { parse } from "yaml";
 import type { IngredientLook } from "@/components/IngredientMark";
 import type { Image } from "@/kitchen/kitchen";
 import panSauceMarkdown from "../content/recipes/pan-sauce.md?raw";
-import whiteWineVinegarMarkdown from "../content/ingredients/white-wine-vinegar.md?raw";
+import avgolemonoMarkdown from "../content/ingredients/avgolemono.md?raw";
 import basilDrawing from "../content/ingredients/basil.svg?raw";
 import basilMarkdown from "../content/ingredients/basil.md?raw";
 import chileDrawing from "../content/ingredients/chile.svg?raw";
@@ -40,6 +40,6 @@ export const tomato = ingredient("tomato", tomatoMarkdown, tomatoDrawing);
 export const cumin = ingredient("cumin", cuminMarkdown, cuminDrawing);
 
 /** A placeholder, rendered from the drawings until a reviewed image arrives. The last Ingredient in the image loop, so it stays one longest. */
-export const whiteWineVinegarImage = image(whiteWineVinegarMarkdown, 1600, 1067);
+export const avgolemonoImage = image(avgolemonoMarkdown, 1600, 1067);
 /** A reviewed, AI-generated image. */
 export const panSauceImage = image(panSauceMarkdown, 1536, 1024);

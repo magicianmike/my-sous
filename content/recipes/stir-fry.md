@@ -1,13 +1,17 @@
 ---
 serves: 2
 time: { prep: 15, cook: 15 }
-# A placeholder until the reviewed image arrives.
 image:
   file: stir-fry.png
-  alt: A placeholder, the drawings of pork, green beans, garlic and soy sauce in a row.
+  alt: A pork and green bean stir-fry in a wok, with dried chile and sliced scallions, and a bowl of rice beside it.
   provenance:
-    made: placeholder
-    date: "2026-11-12"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a pork and green bean stir-fry for two in a plain carbon-steel wok, seen from about 45 degrees: green beans cut into short lengths and blistered in places, thin strips of browned pork glazed with soy sauce, thin slices of garlic and a few pieces of dark red dried chile, scattered with thinly sliced scallions, with a plain bowl of steamed white rice beside the wok, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   protein: pork
   vegetable: green-beans

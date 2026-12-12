@@ -10,12 +10,16 @@ colour:
   washDark: "#33231e"
   stroke: "#6b3d2c"
   strokeDark: "#dfb9a8"
-# A placeholder until the reviewed image arrives.
 image:
   file: star-anise.png
-  alt: A placeholder, the drawing of a star anise pod on its pale brown.
+  alt: A few whole star anise pods.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few whole star anise pods, dark reddish-brown and star-shaped, some showing their glossy seeds, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Star anise is the dried, star-shaped fruit of an evergreen tree, each point holding a glossy seed. It tastes of liquorice, warm and sweet, and it's strong, so a pod or two goes a long way.

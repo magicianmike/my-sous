@@ -1,13 +1,17 @@
 ---
 serves: 4
 time: { prep: 40, cook: 30 }
-# A placeholder until the reviewed image arrives.
 image:
   file: fresh-rolls.png
-  alt: A placeholder, the drawings of rice paper, shrimp, lettuce, mint and hoisin in a row.
+  alt: Fresh spring rolls showing shrimp, pork and herbs through the rice paper, with a bowl of peanut dipping sauce.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of Vietnamese fresh spring rolls for four on a plain plate, seen from about 45 degrees: translucent rice paper rolls showing pink halved shrimp, thin slices of pork, green lettuce, mint and Thai basil inside, a few garlic chives poking out of one end, with a small bowl of thick brown hoisin and peanut dipping sauce topped with ground peanuts beside them, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   wrapper: rice-paper
   protein: [pork, shrimp]

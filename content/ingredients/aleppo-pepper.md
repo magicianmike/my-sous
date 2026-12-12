@@ -10,12 +10,16 @@ colour:
   washDark: "#3e1f1c"
   stroke: "#8a2a22"
   strokeDark: "#f2a8a0"
-# A placeholder until the reviewed image arrives.
 image:
   file: aleppo-pepper.png
-  alt: A placeholder, the drawing of a dried chile with flakes on its pale red.
+  alt: A small bowl of coarse, brick-red Aleppo pepper flakes.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic bowl of coarsely ground Aleppo pepper, deep brick-red, slightly oily flakes, a few flakes spilled beside it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Aleppo pepper is a dried red chile, seeded, sun-dried and coarsely ground with salt and a little oil. Its heat is mild and its flavour fruity and slightly salty, so it seasons a dish as much as it heats it.

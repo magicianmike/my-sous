@@ -24,12 +24,16 @@ colour:
   washDark: "#36301e"
   stroke: "#6d5a20"
   strokeDark: "#e9d6a0"
-# A placeholder until the reviewed image arrives.
 image:
   file: eggs.png
-  alt: A placeholder, the drawing of two eggs on their pale cream.
+  alt: Brown eggs in a bowl, one cracked into a second bowl.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few brown eggs in a small plain ceramic bowl, and one egg cracked into a second small bowl with its orange yolk whole, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Eggs set as they heat, which is why they bind whatever cooks with them, from a frittata's vegetables to the chicken and onion of oyakodon. Gentle heat keeps them tender, and the pan keeps cooking them after it leaves the flame.

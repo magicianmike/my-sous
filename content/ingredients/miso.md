@@ -10,12 +10,16 @@ colour:
   washDark: "#382b1a"
   stroke: "#744a12"
   strokeDark: "#ebc68b"
-# A placeholder until the reviewed image arrives.
 image:
   file: miso.png
-  alt: A placeholder, the drawing of a tub of miso on its pale amber.
+  alt: Two small bowls of miso, one pale and one dark.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of two small plain ceramic bowls of miso side by side, one pale golden white miso and one dark reddish-brown red miso, both thick and smooth, a small wooden spoon in one, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Miso is soybeans fermented with koji and salt, for anything from a few days to two years. Young white miso is light and sweet; longer-aged red miso is darker, saltier and deeper. Either brings savoury depth to soups, glazes and marinades.

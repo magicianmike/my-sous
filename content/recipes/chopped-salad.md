@@ -1,13 +1,17 @@
 ---
 serves: 4
 time: { prep: 15, cook: 0 }
-# A placeholder until the reviewed image arrives.
 image:
   file: chopped-salad.png
-  alt: A placeholder, the drawings of tomato, cucumber, onion, parsley and lemon in a row.
+  alt: A bowl of finely diced tomato and cucumber salad with onion and parsley.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a Moroccan tomato and cucumber salad for four in a plain shallow bowl, seen from about 45 degrees: small, even dice of red tomato and green-skinned cucumber with finely chopped onion and chopped parsley, glistening with olive oil and lemon juice, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   vegetable: [tomato, cucumber]
   aromatic: onion

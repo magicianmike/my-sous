@@ -11,12 +11,16 @@ colour:
   washDark: "#372e21"
   stroke: "#7a5c2a"
   strokeDark: "#e8d0a4"
-# A placeholder until the reviewed image arrives.
 image:
   file: nuoc-cham.png
-  alt: A placeholder, the drawing of a small bowl of dipping sauce on its pale amber.
+  alt: A small bowl of pale amber dipping sauce with garlic and red chile.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small shallow plain ceramic bowl of Vietnamese nước chấm dipping sauce, clear and pale amber, with flecks of minced garlic and thin slices of red chile floating in it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Nước chấm is bottled fish sauce mellowed with water, sugar and lime juice, with garlic and chile. It's sweet, sour, salty and a little hot at once, and it seasons noodles and vegetables that have no sauce of their own.

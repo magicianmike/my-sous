@@ -1,13 +1,17 @@
 ---
 serves: 4
 time: { prep: 20, cook: 40 }
-# A placeholder until the reviewed image arrives.
 image:
   file: eggs-in-sauce.png
-  alt: A placeholder, the drawings of eggs, tomato, beef, cumin, paprika and parsley in a row.
+  alt: Small meatballs and four poached eggs in a thick tomato sauce, scattered with herbs, with bread beside the pan.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a Moroccan kefta and egg tagine for four in a wide plain pan, seen from overhead: small beef meatballs in a thick red tomato sauce, four eggs poached in hollows with set whites and soft yolks, scattered with chopped parsley and cilantro, with a round loaf of bread beside the pan, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects. Then: Zoom out a little and turn the pan so its handle points to the right and stays inside the frame, with clear space around the pan and the top corners left clear; keep everything else exactly the same."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   eggs: eggs
   vegetable: tomato

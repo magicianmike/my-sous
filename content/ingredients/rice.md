@@ -24,12 +24,16 @@ colour:
   washDark: "#2c2b27"
   stroke: "#55524a"
   strokeDark: "#d8d4c8"
-# A placeholder until the reviewed image arrives.
 image:
   file: rice.png
-  alt: A placeholder, the drawing of a bowl of rice on its pale grey.
+  alt: A small bowl of cooked long-grain rice.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic bowl of cooked long-grain white rice with fluffy, separate grains, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Rice is mild, so it carries well-seasoned dishes beside it. Washing it changes the texture, and for fried rice, cooks disagree: many home cooks use rice cooked the day before, while many Cantonese chefs fry fresh rice cooked with a little less water.

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { expect } from "storybook/test";
-import { lemon, panSauceImage, whiteWineVinegarImage } from "../../.storybook/fixtures";
+import { lemon, panSauceImage, avgolemonoImage } from "../../.storybook/fixtures";
 import { IngredientPhoto, Photo } from "./Photo";
 
 const meta = {
@@ -28,7 +28,7 @@ export const Noted: Story = {
 };
 
 /** A placeholder says so in words. */
-export const Placeholder: Story = { args: { image: whiteWineVinegarImage, noted: true } };
+export const Placeholder: Story = { args: { image: avgolemonoImage, noted: true } };
 
 /** No photo yet: its fallback, or an empty frame. */
 export const NoPhoto: Story = { args: { image: undefined } };

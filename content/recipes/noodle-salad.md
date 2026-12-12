@@ -1,13 +1,17 @@
 ---
 serves: 4
 time: { prep: 30, cook: 15 }
-# A placeholder until the reviewed image arrives.
 image:
   file: noodle-salad.png
-  alt: A placeholder, the drawings of rice noodles, pork, lettuce, nước chấm and peanuts in a row.
+  alt: A bowl of rice noodles with grilled pork, herbs, pickles and peanuts, with a small bowl of dipping sauce.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a Vietnamese bowl of grilled pork with rice noodles for one, seen from about 45 degrees: thin white rice vermicelli, shredded lettuce, sliced cucumber, mint and perilla leaves, topped with caramelised grilled pork slices, pickled daikon and carrot, crushed peanuts and scallions in oil, with a small bowl of pale amber dipping sauce beside it, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   noodles: rice-noodles
   protein: pork

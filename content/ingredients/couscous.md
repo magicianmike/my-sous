@@ -9,12 +9,16 @@ colour:
   washDark: "#352b1c"
   stroke: "#6c5225"
   strokeDark: "#e0c79c"
-# A placeholder until the reviewed image arrives.
 image:
   file: couscous.png
-  alt: A placeholder, the drawing of a mounded bowl of couscous on its pale gold.
+  alt: A small bowl of fluffy cooked couscous.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic bowl of cooked couscous, fluffy, pale gold and separate, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Couscous is tiny grains of rolled semolina. Steamed or soaked until fluffy, it's served as a bed for meat, vegetables and broth.

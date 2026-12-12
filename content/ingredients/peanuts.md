@@ -10,12 +10,16 @@ colour:
   washDark: "#342b20"
   stroke: "#6f5230"
   strokeDark: "#e3c9a6"
-# A placeholder until the reviewed image arrives.
 image:
   file: peanuts.png
-  alt: A placeholder, the drawing of a peanut in its shell on its pale tan.
+  alt: A small dish of roasted peanuts, a few chopped beside it.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic dish of roasted peanuts, golden and skinned, a few coarsely chopped beside it, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Peanuts are legumes, though they cook like nuts: rich in oil, they turn golden and fragrant when roasted, and they add crunch and richness wherever they're scattered.

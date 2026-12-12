@@ -10,12 +10,16 @@ colour:
   washDark: "#2f2d22"
   stroke: "#555032"
   strokeDark: "#d9d4b0"
-# A placeholder until the reviewed image arrives.
 image:
   file: daikon.png
-  alt: A placeholder, the drawing of a long white radish on its pale cream.
+  alt: A long white daikon radish, with a few slices beside it.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a long white daikon radish, smooth and firm, with a few thin rounds cut beside it, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Daikon is a mild, crisp white radish that looks like a giant, pale carrot. Raw, it's juicy with a little peppery bite; cooked, it turns soft, sweet and translucent.

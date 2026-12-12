@@ -10,12 +10,16 @@ colour:
   washDark: "#3e1e19"
   stroke: "#88281b"
   strokeDark: "#f0a597"
-# A placeholder until the reviewed image arrives.
 image:
   file: dried-chile.png
-  alt: A placeholder, the drawing of a dried chile on its pale red.
+  alt: A small pile of whole dried chiles, deep red to near black.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small loose pile of whole dried chiles, wrinkled and deep red to near black, with a couple of dark smoked pasilla chiles among them, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Drying changes a chile, and some are smoked as they dry, like Oaxaca's pasilla. Dried chiles are usually woken with heat, fried in oil, or toasted, soaked and blended, and their heat varies widely: Kashmiri powder is mostly for colour, plain red chile powder for heat.

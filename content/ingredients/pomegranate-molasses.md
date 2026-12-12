@@ -10,12 +10,16 @@ colour:
   washDark: "#3c1f26"
   stroke: "#82283f"
   strokeDark: "#efacbd"
-# A placeholder until the reviewed image arrives.
 image:
   file: pomegranate-molasses.png
-  alt: A placeholder, the drawing of a pomegranate with a drip of molasses on its pale pink.
+  alt: A small dish of dark, glossy pomegranate molasses, with half a pomegranate.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain glass dish of pomegranate molasses, a thick, glossy, very dark red-brown syrup, a spoon lifting a slow drip, with half a pomegranate beside it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Pomegranate molasses is juice from sour pomegranates boiled down to a thick, dark syrup. It's sour but carries sugar, so it sharpens a dish and helps it brown where lemon doesn't, and it often goes in alongside lemon and sumac rather than instead of them.

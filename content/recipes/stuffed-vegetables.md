@@ -1,13 +1,17 @@
 ---
 serves: 4
 time: { prep: 30, cook: 80 }
-# A placeholder until the reviewed image arrives.
 image:
   file: stuffed-vegetables.png
-  alt: A placeholder, the drawings of tomato, bell pepper, rice, mint and feta in a row.
+  alt: Baked stuffed tomatoes and peppers with potato wedges in a baking dish, with a slab of feta.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of Greek gemista for four in a plain baking dish, seen from overhead: baked tomatoes and green peppers stuffed with herby rice, their tops browned and set back on like lids, with potato wedges between them in a red, olive-oily sauce, and a slab of feta on the side, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects. Then: Zoom out a little so the baking dish sits well inside the frame with the top corners left clear, and set the browned tops back on the stuffed tomatoes and peppers like lids; keep everything else exactly the same."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   vegetable: [tomato, bell-pepper]
   rice: rice

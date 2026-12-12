@@ -1,13 +1,17 @@
 ---
 serves: 2
 time: { prep: 10, cook: 25 }
-# A placeholder until the reviewed image arrives.
 image:
   file: soup.png
-  alt: A placeholder, the drawings of doenjang, zucchini, garlic, gochugaru and scallion in a row.
+  alt: Soybean-paste stew with zucchini and tofu in an earthenware pot, topped with chile and scallion, with a bowl of rice beside it.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of doenjang jjigae for two in a small plain earthenware pot, seen from about 45 degrees: a cloudy, golden-brown soybean-paste broth with pieces of zucchini and soft cubes of white tofu, topped with a pinch of red chile flakes, a few slices of green chile and sliced scallion, with no meat or seafood, and a plain bowl of steamed white rice beside it, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   sauce: doenjang
   vegetable: zucchini

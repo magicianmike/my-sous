@@ -27,12 +27,16 @@ colour:
   washDark: "#3d2522"
   stroke: "#843a30"
   strokeDark: "#f2b7ad"
-# A placeholder until the reviewed image arrives.
 image:
   file: pork.png
-  alt: A placeholder, the drawing of a slab of pork belly on its pale pink.
+  alt: A raw piece of pork shoulder and a few thin slices on a board.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a raw piece of boneless pork shoulder with a layer of fat, and a few thin slices cut from it, on a plain wooden board with nothing else on it, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Fatty cuts such as belly and shoulder carry much of pork's flavour, and their fat renders into whatever cooks with them. Cut thin and cooked fast, pork takes on a sauce in minutes; in a larger piece, it rewards long, gentle cooking or a hot roast.

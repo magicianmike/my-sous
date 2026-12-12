@@ -24,6 +24,7 @@ export const INGREDIENT_CATEGORIES = [
   "egg",
   "dairy",
   "grain",
+  "nut",
   "condiment",
   "blend",
 ] as const;
@@ -43,6 +44,7 @@ export const INGREDIENT_CATEGORY_HEADINGS: Record<IngredientCategory, string> = 
   egg: "Eggs",
   dairy: "Dairy",
   grain: "Grains and bread",
+  nut: "Nuts and seeds",
   condiment: "Condiments",
   blend: "Blends",
 };
@@ -60,6 +62,7 @@ export const INGREDIENT_CATEGORY_ROLES: Record<IngredientCategory, string> = {
   egg: "Richness that binds",
   dairy: "Cream and tang",
   grain: "Something to soak it up",
+  nut: "Crunch and richness",
   condiment: "Salt, sour and sweet",
   blend: "Many flavours at once",
 };

@@ -290,3 +290,114 @@
     - Lower the heat and cook {aromatic} in the fat until soft and fragrant.
     - Return {protein} with {vegetable}, {heat} and enough water or stock to come a third of the way up. Bring it to a simmer, cover, and cook gently until {protein} is tender and cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; beef and lamb to at least 145°F / 63°C, though tough cuts need much longer to turn tender).
     - Taste for salt, brighten it with {acid}, and finish with {herb}.
+
+- id: pasta-with-sauce
+  name: Pasta with a sauce
+  description: Pasta and a vegetable boiled in the same pot, then tossed off the heat with a sauce loosened by the cooking water.
+  slots:
+    - id: sauce
+      role: a sauce to dress it
+      accepts: sauce
+    - id: vegetable
+      role: a vegetable to cook with it
+      accepts: vegetable
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Bring a large pot of well-salted water to the boil and cook {vegetable}, cut small, with the pasta, starting the firmest first so everything is tender together.
+    - Loosen {sauce} in a warm bowl with a few spoonfuls of the cooking water.
+    - Drain the pasta and {vegetable}, toss them with {sauce} off the heat, adding more water until it coats everything, and finish with {herb} and {garnish}.
+
+- id: soup
+  name: Soup
+  description: Water or stock seasoned with a paste or sauce, with a vegetable simmered in it until tender, and served with rice or bread.
+  slots:
+    - id: sauce
+      role: a paste or sauce to season it
+      accepts: sauce
+    - id: vegetable
+      role: a vegetable
+      accepts: vegetable
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: protein
+      role: some meat or seafood
+      accepts: protein
+      required: false
+    - id: heat
+      role: some heat
+      accepts: heat
+      required: false
+    - id: garnish
+      role: something fresh to finish
+      accepts: garnish
+      required: false
+  method:
+    - Bring water or stock to a simmer. Take it off the heat, stir in {sauce} until it dissolves, then bring it back to a simmer.
+    - Add {protein} and {vegetable}, the firmest first, and simmer until tender and cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; beef, lamb and seafood to 145°F / 63°C).
+    - Add {aromatic} for the last few minutes, so it stays fresh.
+    - Taste for salt, and finish with {heat} and {garnish}.
+
+- id: dressed-greens
+  name: Dressed greens
+  description: A vegetable blanched until tender, drained well, then dressed while it's warm with a sauce and a little hot oil.
+  slots:
+    - id: vegetable
+      role: a vegetable to blanch
+      accepts: vegetable
+    - id: sauce
+      role: a sauce to dress it
+      accepts: sauce
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+      required: false
+    - id: acid
+      role: an acid
+      accepts: acid
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Blanch {vegetable} in salted boiling water until tender, from 30 seconds for leaves to a few minutes for stems, then drain it well; squeeze leafy greens dry.
+    - Warm {aromatic} gently in a little oil until fragrant, without letting it brown.
+    - Dress {vegetable} with {sauce}, {aromatic} and its oil, and {acid}, then finish with {garnish}.
+
+- id: skewers
+  name: Skewers
+  description: Pieces marinated with an aromatic and an acid, threaded on skewers and grilled hot, then finished with something sharp.
+  slots:
+    - id: protein
+      role: something to grill
+      accepts: protein
+    - id: aromatic
+      role: an aromatic for the marinade
+      accepts: aromatic
+    - id: acid
+      role: an acid
+      accepts: acid
+    - id: sauce
+      role: a sauce for the marinade
+      accepts: sauce
+      required: false
+    - id: herb
+      role: a soft herb
+      accepts: soft herb
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Cut {protein} into even pieces and toss it with {aromatic}, {acid}, {sauce}, oil and salt. Cover it and marinate it in the fridge for at least an hour.
+    - Thread it onto skewers with a little room between the pieces, and grill or broil it over high heat, turning, until browned and cooked through (poultry to 165°F / 74°C; pork to 160°F / 71°C; beef, lamb and fish to 145°F / 63°C).
+    - Rest the skewers for a few minutes, then finish with {herb} and {garnish}.

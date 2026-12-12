@@ -1,7 +1,7 @@
 ---
 name: Soy sauce
 category: condiment
-cuisines: [japanese, sichuan, cantonese]
+cuisines: [japanese, sichuan, cantonese, korean]
 slotTypes: [sauce]
 tip: Check which soy a recipe means; Chinese recipes usually mean light soy, and dark soy is mostly for colour.
 culturalContext: Fermented seasonings such as soy sauce and miso form the basis of Japanese cooking. Cantonese cooks spoon seasoned soy over steamed fish, and Sichuan cooks mix it with black vinegar and chile oil to dress cold chicken.

@@ -18,10 +18,64 @@
 - id: ligurian
   name: Ligurian
   description: The cooking of Italy's north-west coast around Genoa, the home of pesto.
+  slotExceptions:
+    - slotType: protein
+      reason: "Ligurian cooking is more of the land than of the sea, built on vegetables, herbs, eggs and fresh cheese; squid and other fish appear, but many dishes are meatless, from pansoti to the chard tart torta pasqualina."
+      citations:
+        - title: "Polpettone di zucchine, ricetta ligure, Renata Briano"
+          url: https://blog.giallozafferano.it/renatabriano/ricetta-polpettone-di-zucchine/
+        - title: "Calamari ripieni alla genovese, Renata Briano"
+          url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+        - title: "Pansoti al sugo di noci, Dissapore"
+          url: https://www.dissapore.com/ricette/pansoti-al-sugo-di-noci/
+    - slotType: acid
+      reason: "Ligurian dishes seldom finish with an acid; a splash of white wine vinegar sharpens a few, such as stuffed squid, and prescinsêua, a fresh, slightly sour curd, brings a mild tang to fillings."
+      citations:
+        - title: "Calamari ripieni alla genovese, Renata Briano"
+          url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+        - title: "Torta pasqualina, Dissapore"
+          url: https://www.dissapore.com/ricette/torta-pasqualina-ligure-la-ricetta/
+        - title: "Torta pasqualina di bietole alla genovese, Renata Briano"
+          url: https://blog.giallozafferano.it/renatabriano/torta-pasqualina-di-bietole-alla-genovese/
+    - slotType: heat
+      reason: "Ligurian cooking is seldom hot; black pepper seasons its fillings and tarts, and chile is rare."
+      citations:
+        - title: "Torta pasqualina di bietole alla genovese, Renata Briano"
+          url: https://blog.giallozafferano.it/renatabriano/torta-pasqualina-di-bietole-alla-genovese/
+        - title: "Torta pasqualina, Dissapore"
+          url: https://www.dissapore.com/ricette/torta-pasqualina-ligure-la-ricetta/
+        - title: "Calamari ripieni alla genovese, Renata Briano"
+          url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
 
 - id: cantonese
   name: Cantonese
   description: The cooking of Guangdong and Hong Kong, usually built on fresh ingredients and light seasoning.
+  slotExceptions:
+    - slotType: acid
+      reason: "Cantonese cooking uses sourness sparingly: a teaspoon of black vinegar balances a braise such as eggplant casserole, and many dishes, such as beef chow fun and steamed spare ribs, use none."
+      citations:
+        - title: "Cantonese Eggplant Casserole, Judy Leung, The Woks of Life"
+          url: https://thewoksoflife.com/cantonese-eggplant-casserole/
+        - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
+          url: https://www.madewithlau.com/recipes/beef-chow-fun
+        - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+          url: https://www.madewithlau.com/recipes/steamed-spare-ribs
+    - slotType: soft herb
+      reason: "Cantonese cooks finish dishes with scallion and ginger more often than with leafy herbs; cilantro is the one soft herb in common use."
+      citations:
+        - title: "Steamed Garlic Shrimp on Vermicelli, Daddy Lau, Made With Lau"
+          url: https://www.madewithlau.com/recipes/steamed-garlic-shrimp
+        - title: "Salt and Pepper Squid, Daddy Lau, Made With Lau"
+          url: https://www.madewithlau.com/recipes/salt-pepper-squid
+    - slotType: heat
+      reason: "Cantonese cooking is seldom hot; white pepper is the everyday seasoning, and fresh chile goes in a little at a time, as on salt and pepper squid."
+      citations:
+        - title: "Salt and Pepper Squid, Daddy Lau, Made With Lau"
+          url: https://www.madewithlau.com/recipes/salt-pepper-squid
+        - title: "Dim Sum Steamed Spare Ribs with Black Beans, Bill Leung, The Woks of Life"
+          url: https://thewoksoflife.com/dim-sum-spare-ribs-w-black-beans/
+        - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
+          url: https://www.madewithlau.com/recipes/beef-chow-fun
 
 - id: oaxacan
   name: Oaxacan
@@ -93,3 +147,47 @@
           url: https://www.maff.go.jp/j/pr/aff/2108/spe1_03.html
         - title: "京七味（きょうしちみ）, にっぽん伝統食図鑑, MAFF"
           url: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/kyo_sitimi.html
+
+- id: korean
+  name: Korean
+  description: Everyday cooking in Korean homes, built on rice, side dishes and the fermented sauces and pastes called jang.
+  slotExceptions:
+    - slotType: acid
+      reason: "Korean sourness most often comes from well-fermented kimchi, and from vinegar in sweet-and-sour sauces and dressings."
+      citations:
+        - title: "Kimchi Jjigae (Kimchi Stew), Korean Bapsang"
+          url: https://www.koreanbapsang.com/kimchi-jjigae-kimchi-stew/
+        - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+          url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+    - slotType: soft herb
+      reason: "Korean cooking eats its leafy greens as vegetables, as wraps, namul or pickles, rather than as a handful of herbs to finish; perilla is the exception, and scallion does most of the finishing."
+      citations:
+        - title: "Kkaennip Kimchi (Perilla Kimchi), Korean Bapsang"
+          url: https://www.koreanbapsang.com/kkaennip-kimchi-perilla-kimchi/
+        - title: "Sigeumchi Namul (Korean Spinach Side Dish), Korean Bapsang"
+          url: https://www.koreanbapsang.com/sigeumchi-namul-korean-spinach-side/
+        - title: "Shiso (Green and Red Perilla), Namiko Hirasawa Chen, Just One Cookbook"
+          url: https://www.justonecookbook.com/shiso-perilla/
+
+- id: persian
+  name: Persian
+  description: The cooking of Iran, known for its rice, slow-cooked stews called khoresh, fresh herbs, saffron and sour notes from dried lime and pomegranate.
+  slotExceptions:
+    - slotType: heat
+      reason: "Persian cooking is seldom chile-hot; in many stews and kebabs, black pepper is the only heat."
+      citations:
+        - title: "Khoresh Gheymeh – Beef and yellow split pea stew, Omid Roustaei, The Caspian Chef"
+          url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
+        - title: "Kabob Koobideh, Homa, Persian Mama"
+          url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
+        - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+          url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+    - slotType: sauce
+      reason: "Persian dishes seldom take a separate sauce: a khoresh makes its own in the pot, and yogurt is served alongside, plain or mixed with cucumber and mint."
+      citations:
+        - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+          url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+        - title: "Khoresh Fesenjan, Homa, Persian Mama"
+          url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/
+        - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+          url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/

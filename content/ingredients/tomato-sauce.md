@@ -2,7 +2,7 @@
 name: Tomato sauce
 category: blend
 typicallyIncludes: [tomato, garlic, basil]
-cuisines: [southern-italian]
+cuisines: [southern-italian, ligurian]
 slotTypes: [sauce]
 tip: Let the garlic turn pale gold, not brown, before the tomatoes go in.
 culturalContext: Tomato sauce is common across Southern Italy; many Neapolitan cooks make it with San Marzano tomatoes for Sunday pasta, and in Catania it's the base of pasta alla Norma.

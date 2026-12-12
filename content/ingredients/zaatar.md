@@ -1,7 +1,7 @@
 ---
 name: Za'atar
 category: blend
-typicallyIncludes: [dried za'atar leaves, sesame seeds, sumac, salt]
+typicallyIncludes: [dried za'atar leaves, sesame-seeds, sumac, salt]
 cuisines: [levantine]
 slotTypes: [garnish]
 tip: Stir it into olive oil right before you use it, then spoon it over bread, eggs or labneh.

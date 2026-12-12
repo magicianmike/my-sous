@@ -1,7 +1,7 @@
 ---
 name: Shichimi togarashi
 category: blend
-typicallyIncludes: [chile, sansho, sesame seeds, dried citrus peel, nori, hemp seeds]
+typicallyIncludes: [chile, sansho, sesame-seeds, dried citrus peel, nori, hemp seeds]
 cuisines: [japanese]
 slotTypes: [heat, garnish]
 tip: Sprinkle it on at the table rather than into the pot, so the citrus peel and sansho keep their aroma; once it's open, keep it in the fridge.

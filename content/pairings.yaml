@@ -92,16 +92,18 @@
       url: https://laroussecocina.mx/palabra/cilantro/
 
 - ingredients: [lime, chicken-thigh]
-  cuisines: [punjabi]
+  cuisines: [punjabi, persian]
   reasons:
     - category: contrast
       note: Lime's acid sharpens rich, browned chicken thigh.
-      detail: "Lime wedges are often served with tandoori chicken and with braised Mexican chicken, to squeeze on at the table."
+      detail: "Lime wedges are often served with tandoori chicken and with braised Mexican chicken, to squeeze on at the table. In Persian joojeh kabab, lime juice goes into the yogurt marinade and the saffron baste."
   citations:
     - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
       url: https://www.teaforturmeric.com/tandoori-chicken/
     - title: Braised Oregano Chicken, Rick Bayless
       url: https://www.rickbayless.com/recipe/oregano-chicken/
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
 
 - ingredients: [cilantro, chicken-thigh]
   cuisines: [oaxacan, punjabi]
@@ -320,14 +322,16 @@
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
 
 - ingredients: [black-vinegar, eggplant]
-  cuisines: [sichuan]
+  cuisines: [sichuan, cantonese]
   reasons:
     - category: contrast
       note: A splash of black vinegar at the end sharpens rich, oil-soft eggplant.
-      detail: "Stir it in briefly and take the pan off the heat; cooked longer, the vinegar's edge fades."
+      detail: "Stir it in briefly and take the pan off the heat; cooked longer, the vinegar's edge fades. Cantonese eggplant casserole takes a teaspoon of it, with ginger, garlic and salted fish."
   citations:
     - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+    - title: "Cantonese Eggplant Casserole, Judy Leung, The Woks of Life"
+      url: https://thewoksoflife.com/cantonese-eggplant-casserole/
 
 - ingredients: [black-vinegar, dried-chile]
   cuisines: [sichuan]
@@ -351,11 +355,11 @@
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
 
 - ingredients: [eggplant, garlic]
-  cuisines: [sichuan, levantine, punjabi]
+  cuisines: [sichuan, levantine, punjabi, persian]
   reasons:
     - category: tradition
       note: Garlic seasons eggplant in Sichuan fish-fragrant eggplant, Levantine mutabbal and Punjabi baingan bharta.
-      detail: "\"Fish-fragrant\" names the seasonings once used for fish (pickled chiles, ginger, garlic and scallions), not fish itself."
+      detail: "\"Fish-fragrant\" names the seasonings once used for fish (pickled chiles, ginger, garlic and scallions), not fish itself. In Persian mirza ghasemi, charred eggplant is cooked with garlic fried in butter, then tomato and eggs."
   citations:
     - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
@@ -363,13 +367,15 @@
       url: https://www.dimasharif.com/recipes/eggplant-mutabal/
     - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+    - title: "Mirza Ghasemi, Homa, Persian Mama"
+      url: https://persianmama.com/mirza-ghasemi-eggplant-tomato-dip/
 
 - ingredients: [eggplant, ginger]
-  cuisines: [japanese, sichuan, punjabi]
+  cuisines: [japanese, sichuan, punjabi, cantonese]
   reasons:
     - category: tradition
       note: Grilled, peeled eggplant (yaki nasu) is usually eaten with grated ginger, bonito flakes and soy sauce.
-      detail: "Ginger's fresh heat lifts the soft, smoky flesh. Peel the eggplant while it's hot, and add the ginger raw at the table."
+      detail: "Ginger's fresh heat lifts the soft, smoky flesh. Peel the eggplant while it's hot, and add the ginger raw at the table. In Cantonese eggplant casserole, fried eggplant is braised with ginger, garlic and salted fish."
   citations:
     - title: Grilled Japanese Eggplant (Yaki Nasu), RecipeTin Japan
       url: https://japan.recipetineats.com/grilled-japanese-eggplant-yaki-nasu/
@@ -377,6 +383,8 @@
       url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
     - title: "Baingan Bharta, Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/baingan-bharta/
+    - title: "Cantonese Eggplant Casserole, Judy Leung, The Woks of Life"
+      url: https://thewoksoflife.com/cantonese-eggplant-casserole/
 
 - ingredients: [miso, eggplant]
   cuisines: [japanese]
@@ -441,14 +449,16 @@
       url: https://www.justonecookbook.com/asparagus-with-miso-dressing/
 
 - ingredients: [pork, ginger]
-  cuisines: [japanese]
+  cuisines: [japanese, korean]
   reasons:
     - category: tradition
       note: In shogayaki, a common Japanese home dish, thin slices of pork are pan-fried in a ginger and soy sauce.
-      detail: "Ginger's warmth cuts through the pork's fat. Grate it fresh, and add the sauce once the pork has browned."
+      detail: "Ginger's warmth cuts through the pork's fat. Grate it fresh, and add the sauce once the pork has browned. Korean cooks put plenty of ginger and garlic in the gochujang marinade for jeyuk bokkeum; many say they tame pork's smell."
   citations:
     - title: Ginger Pork (Shogayaki), Just One Cookbook
       url: https://www.justonecookbook.com/ginger-pork-shogayaki/
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
 
 - ingredients: [pork, shiso]
   cuisines: [japanese]
@@ -697,13 +707,16 @@
       url: https://tastecooking.com/recipes/shish-barak-lamb-dumplings-in-yogurt-sauce-with-mint-oil/
 
 - ingredients: [mint, eggplant]
-  cuisines: [levantine]
+  cuisines: [levantine, persian]
   reasons:
     - category: contrast
       note: "Fresh mint brightens fried eggplant, as when it's scattered over eggplant and meatballs on hummus."
+      detail: "In Persian kashke bademjan, crushed dried mint fried with onion is stirred into the eggplant, and fresh mint can go on top."
   citations:
     - title: "Sami Tamimi's 'Falastin' Is an Ode to the Complex Food and History of Palestine, Mother Jones"
       url: https://www.motherjones.com/food/2020/08/sami-tamimis-falastin-is-an-ode-to-the-complex-food-and-history-of-palestine/
+    - title: "Kashke Bademjan, Homa, Persian Mama"
+      url: https://persianmama.com/eggplant-and-walnut-dip-kashke-bedemjan/
 
 - ingredients: [mint, chile]
   cuisines: [punjabi]
@@ -729,16 +742,18 @@
       url: https://www.motherjones.com/food/2020/08/sami-tamimis-falastin-is-an-ode-to-the-complex-food-and-history-of-palestine/
 
 - ingredients: [sumac, chicken-thigh]
-  cuisines: [levantine]
+  cuisines: [levantine, persian]
   reasons:
     - category: contrast
       note: "Sumac's tart, fruity sourness cuts the richness of roast chicken in musakhan."
-      detail: "Rub the chicken with sumac before roasting, and sprinkle more over it to serve."
+      detail: "Rub the chicken with sumac before roasting, and sprinkle more over it to serve. Sumac is sprinkled over Persian joojeh kabab, saffron chicken, to finish it."
   citations:
     - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
       url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
     - title: "Palestinian cookbook celebrates a culture without a country, PBS NewsHour"
       url: https://www.pbs.org/newshour/show/palestinian-cookbook-celebrates-a-culture-without-a-country
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
 
 - ingredients: [sumac, cumin]
   cuisines: [levantine]
@@ -793,10 +808,11 @@
       url: https://palestineinadish.com/recipes/eggplant-fateh-fatet-batenjan-%D9%81%D8%AA%D8%A9-%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86/
 
 - ingredients: [lamb, onion]
-  cuisines: [levantine, punjabi, southern-italian]
+  cuisines: [levantine, punjabi, southern-italian, persian]
   reasons:
     - category: tradition
       note: "Onion is chopped into Levantine kafta, cooked down with the meat in Punjabi gobi gosht, and softened first for Neapolitan lamb with peas."
+      detail: "For Persian kabob koobideh, the onion is chopped to a pulp and its juice squeezed out before it's kneaded into the meat."
   citations:
     - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
@@ -804,6 +820,10 @@
       url: https://www.teaforturmeric.com/gobi-gosht/
     - title: "Daniela Persico, Agnello a Pasqua: la ricetta migliore è con i piselli alla pasqualina, Scatti di Gusto (2012, updated 2026)"
       url: https://www.scattidigusto.it/agnello-a-pasqua-la-ricetta-migliore-e-con-i-piselli-alla-pasqualina
+    - title: "Kabob Koobideh, Homa, Persian Mama"
+      url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
+    - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+      url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
 
 - ingredients: [lamb, cauliflower]
   cuisines: [punjabi]
@@ -877,10 +897,11 @@
       url: https://www.teaforturmeric.com/baingan-bharta/
 
 - ingredients: [eggplant, tomato]
-  cuisines: [punjabi, southern-italian]
+  cuisines: [punjabi, southern-italian, persian]
   reasons:
     - category: tradition
       note: "Eggplant cooks down with tomato in Punjabi baingan bharta, and fried eggplant meets tomato sauce in Sicilian pasta alla Norma."
+      detail: "In Persian mirza ghasemi, smoky charred eggplant is cooked with fresh tomatoes and eggs."
   citations:
     - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
@@ -890,6 +911,8 @@
       url: https://www.dissapore.com/ricette/pasta-alla-norma/
     - title: "The Essence of Sicily in a Dish: Pasta alla Norma, ITALY Magazine"
       url: https://www.italymagazine.com/dual-language/essence-sicily-dish-pasta-alla-norma
+    - title: "Mirza Ghasemi, Homa, Persian Mama"
+      url: https://persianmama.com/mirza-ghasemi-eggplant-tomato-dip/
 
 - ingredients: [eggplant, cumin]
   cuisines: [punjabi, levantine]
@@ -1104,14 +1127,16 @@
       url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
 
 - ingredients: [yogurt, chicken-thigh]
-  cuisines: [punjabi]
+  cuisines: [punjabi, persian]
   reasons:
     - category: tradition
       note: "Thick yogurt is the base of the tandoori marinade for chicken thighs and legs."
-      detail: "Thick yogurt coats the meat better. Marinate in the fridge, and don't reuse the marinade."
+      detail: "Thick yogurt coats the meat better. Marinate in the fridge, and don't reuse the marinade. Persian joojeh kabab marinates chicken in yogurt with onion, lime juice and saffron."
   citations:
     - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
 
 - ingredients: [yogurt, cilantro]
   cuisines: [punjabi]
@@ -1538,11 +1563,11 @@
       url: https://thewoksoflife.com/sichuan-boiled-beef/
 
 - ingredients: [beef, potato]
-  cuisines: [japanese, levantine]
+  cuisines: [japanese, levantine, persian]
   reasons:
     - category: tradition
       note: "Beef and potato simmer together in Japanese nikujaga, and Palestinian kafta is baked between thin rounds of potato."
-      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth."
+      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth. Persian khoresh gheymeh, beef and split peas, is topped with potatoes roasted crisp with turmeric."
   citations:
     - title: "肉じゃが (nikujaga), Ministry of Agriculture, Forestry and Fisheries of Japan"
       url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe112.html
@@ -1552,13 +1577,15 @@
       url: https://www.justonecookbook.com/nikujaga/
     - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Khoresh Gheymeh – Beef and yellow split pea stew, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
 
 - ingredients: [beef, onion]
-  cuisines: [japanese, levantine, southern-italian]
+  cuisines: [japanese, levantine, southern-italian, korean, cantonese]
   reasons:
     - category: tradition
       note: "Onion sweetens beef: simmered in nikujaga and gyudon, mixed into Levantine kafta and kibbeh, and cooked for hours with it in Neapolitan genovese."
-      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes."
+      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun."
   citations:
     - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
       url: https://www.justonecookbook.com/gyudon/
@@ -1574,12 +1601,17 @@
       url: https://www.dissapore.com/ricette/pasta-alla-genovese-ricetta-originale/
     - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
+      url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
+    - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/beef-chow-fun
 
 - ingredients: [beef, scallion]
-  cuisines: [sichuan, japanese]
+  cuisines: [sichuan, japanese, korean]
   reasons:
     - category: tradition
       note: "Scallion simmers with beef in mapo tofu and is scattered over gyudon."
+      detail: "Scallions are marinated with the beef for Korean bulgogi, often with onion."
   citations:
     - title: "Fuchsia Dunlop's mapo tofu, SBS Food"
       url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
@@ -1587,6 +1619,8 @@
       url: https://www.justonecookbook.com/gyudon/
     - title: "Sichuan Boiled Beef (Shuizhu Niurou), Judy Leung, The Woks of Life"
       url: https://thewoksoflife.com/sichuan-boiled-beef/
+    - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
+      url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
 
 - ingredients: [beef, ginger]
   cuisines: [sichuan, japanese]
@@ -1910,14 +1944,16 @@
       url: https://www.wral.com/the-long-journey-of-the-aleppo-pepper/17904371/
 
 - ingredients: [black-pepper, lamb]
-  cuisines: [punjabi]
+  cuisines: [punjabi, persian]
   reasons:
     - category: tradition
       note: "Freshly ground black pepper finishes mutton karahi, with butter and lemon."
-      detail: "Grind whole peppercorns for the finish rather than using pre-ground pepper."
+      detail: "Grind whole peppercorns for the finish rather than using pre-ground pepper. Black pepper, turmeric and sumac season Persian kabob koobideh, of lamb and beef."
   citations:
     - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Kabob Koobideh, Homa, Persian Mama"
+      url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
 
 - ingredients: [black-pepper, beef]
   cuisines: [levantine, southern-italian]
@@ -2230,16 +2266,22 @@
       url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
 
 - ingredients: [anchovy, tomato]
-  cuisines: [southern-italian]
+  cuisines: [southern-italian, ligurian]
   reasons:
     - category: contrast
       note: "Salty anchovy deepens a quick tomato sauce such as puttanesca."
-      detail: "Not every Neapolitan cook puts anchovy in puttanesca; it's strong, and some leave it out."
+      detail: "Not every Neapolitan cook puts anchovy in puttanesca; it's strong, and some leave it out. On sardenaira, the focaccia of Sanremo, salted anchovies took the place of the salted sardines it's named for, over tomato and garlic."
   citations:
     - title: "Dissapore, Spaghetti alla puttanesca (2022)"
       url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
     - title: "Portanapoli, Spaghetti alla puttanesca: storia e leggenda della ricetta"
       url: https://www.portanapoli.com/Ita/Cucina/ga_puttanesca.html
+    - title: "Sardenaira: la ricetta. A Sanremo la focaccia del ponente ligure, Mentelocale"
+      url: https://www.mentelocale.it/imperia/118719-sardenaira-la-ricetta-a-sanremo-la-focaccia-del-ponente-ligure.htm
+    - title: "Sardenaira, la ricetta originale di Sanremo, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/sardenaira-ricetta-originale/
+    - title: "Italian flavors: Salted anchovies from the Ligurian sea, We the Italians"
+      url: https://wetheitalians.com/news/italian-flavors-salted-anchovies-from-the-ligurian-sea
 
 - ingredients: [anchovy, parsley]
   cuisines: [southern-italian]
@@ -2634,13 +2676,16 @@
       url: https://palestineinadish.com/recipes/fattoush-salad-a-fantastic-meal-on-its-own/
 
 - ingredients: [pomegranate-molasses, chicken-thigh]
-  cuisines: [levantine]
+  cuisines: [levantine, persian]
   reasons:
     - category: tradition
       note: "A spoonful in the marinade gives Palestinian roast chicken a tart edge, and its sugars help the skin brown."
+      detail: "In Persian fesenjan, chicken slow-cooks in pomegranate and ground walnuts with no other liquid; molasses is sourer than pomegranate concentrate, so some cooks add a little sugar."
   citations:
     - title: "Palestinian Table recipes (pomegranate chicken, tomato and za'atar bread salad), Reem Kassis, East Fork"
       url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+    - title: "Khoresh Fesenjan, Homa, Persian Mama"
+      url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/
 
 - ingredients: [pomegranate-molasses, lamb]
   cuisines: [levantine]
@@ -3361,3 +3406,489 @@
   citations:
     - title: "Oaxacan Piedrazo Bar Snack or Salad, Rick Bayless"
       url: https://www.rickbayless.com/recipe/oaxacan-piedrazo-bar-snack-or-salad/
+
+# Round 3: Ligurian, Cantonese, Korean and Persian (research in docs/research/round-3-*.md)
+
+- ingredients: [gochujang, pork]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Pork is more often marinated in spicy gochujang than in soy sauce, with plenty of garlic and ginger, as for jeyuk bokkeum."
+      detail: "Fatty cuts such as shoulder or belly suit the spicy sauce."
+  citations:
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+
+- ingredients: [gochujang, gochugaru]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Many Korean dishes use both: the paste for sweet, savoury depth and the flakes for more heat without more salt."
+      detail: "Jeyuk bokkeum usually takes both; leave out the gochugaru for a milder dish, or add more for a hotter one."
+  citations:
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+
+- ingredients: [doenjang, zucchini]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Zucchini is a usual vegetable in doenjang jjigae, simmering in the stew until tender."
+      detail: "Add it once the paste has dissolved and give it about five minutes before the tofu goes in. Korean cooks often use aehobak, a paler, thinner-skinned zucchini, but any zucchini works."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+    - title: "Hobak Bokkeum (Stir-fried Zucchini), Korean Bapsang"
+      url: https://www.koreanbapsang.com/hobak-bokkeum-stir-fried-zucchini/
+
+- ingredients: [doenjang, garlic]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Garlic goes into doenjang jjigae, but late; many cooks find that added too early it turns the stew bitter."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [doenjang, chile]
+  cuisines: [korean]
+  reasons:
+    - category: contrast
+      note: "A sliced green chile gives doenjang jjigae a fresh heat against the paste's deep, salty savour."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [kimchi, pork]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Fatty pork is the favourite partner for kimchi in kimchi jjigae."
+      detail: "Cook the two together until the kimchi softens and the pork is cooked through before any liquid goes in; it builds flavour. Then add water, ideally the water used to rinse rice."
+  citations:
+    - title: "Kimchi Jjigae (Kimchi Stew), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kimchi-jjigae-kimchi-stew/
+
+- ingredients: [kimchi, rice-vinegar]
+  cuisines: [korean]
+  reasons:
+    - category: contrast
+      note: "A splash of vinegar stands in for the sourness of kimchi that hasn't fermented long enough."
+      detail: "It isn't as good as kimchi that's turned sour on its own, but it helps. Korean cooks often use brown rice vinegar."
+  citations:
+    - title: "Kimchi Jjigae (Kimchi Stew), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kimchi-jjigae-kimchi-stew/
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+
+- ingredients: [kimchi, gochugaru]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Gochugaru is the chile most closely tied to kimchi, which takes its colour and heat from the coarse flakes."
+  citations:
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+    - title: "Kkaennip Kimchi (Perilla Kimchi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kkaennip-kimchi-perilla-kimchi/
+
+- ingredients: [spinach, sesame-seeds]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Blanched spinach dressed with sesame oil and sesame seeds is sigeumchi namul, a Korean side dish."
+      detail: "Season it with salt or soup soy sauce, garlic and scallion too, and mix it by hand to separate the clumps. If you make it ahead, add the sesame oil when you serve it."
+  citations:
+    - title: "Sigeumchi Namul (Korean Spinach Side Dish), Korean Bapsang"
+      url: https://www.koreanbapsang.com/sigeumchi-namul-korean-spinach-side/
+
+- ingredients: [spinach, garlic]
+  cuisines: [korean, persian]
+  reasons:
+    - category: tradition
+      note: "Garlic seasons spinach in Korean namul and in Persian borani, where the spinach is folded into yogurt."
+  citations:
+    - title: "Sigeumchi Namul (Korean Spinach Side Dish), Korean Bapsang"
+      url: https://www.koreanbapsang.com/sigeumchi-namul-korean-spinach-side/
+    - title: "Borani Esfenaj, Homa, Persian Mama"
+      url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/
+
+- ingredients: [beef, soy-sauce]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Korean bulgogi is traditionally marinated in a soy sauce-based sauce with sugar, garlic and sesame oil."
+      detail: "Many cooks add grated Asian pear, to sweeten and tenderise the meat. Marinate it for 30 minutes to an hour, or overnight."
+  citations:
+    - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
+      url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+
+- ingredients: [potato, soy-sauce]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Gamja jorim simmers potatoes in a slightly sweet soy sauce until it reduces to a glaze."
+      detail: "Waxy potatoes such as Yukon Gold hold their shape better; rinse and soak starchy ones after cutting. They keep soaking up the sauce after cooking."
+  citations:
+    - title: "Gamja Jorim (Korean Braised Potatoes), Korean Bapsang"
+      url: https://www.koreanbapsang.com/gamja-jorim-braised-potatoes/
+
+- ingredients: [zucchini, sesame-seeds]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Stir-fried zucchini, hobak bokkeum, is finished with scallion, sesame oil and sesame seeds."
+  citations:
+    - title: "Hobak Bokkeum (Stir-fried Zucchini), Korean Bapsang"
+      url: https://www.koreanbapsang.com/hobak-bokkeum-stir-fried-zucchini/
+
+- ingredients: [perilla, pork]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Peppery perilla leaves are a common wrap for spicy stir-fried or grilled pork, with rice and ssamjang."
+  citations:
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Shiso (Green and Red Perilla), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/shiso-perilla/
+    - title: "Kkaennip Kimchi (Perilla Kimchi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kkaennip-kimchi-perilla-kimchi/
+
+- ingredients: [shrimp, doenjang]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Shrimp and other seafood turn doenjang jjigae into haemul doenjang jjigae."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [squid, doenjang]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Squid is one of the seafoods in haemul doenjang jjigae, the soybean paste stew made with seafood."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [oyster-sauce, bok-choy]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Blanched leafy greens dressed with oil and oyster sauce are a common side dish in Cantonese restaurants."
+      detail: "Wash the bok choy well, blanch it until the stems are tender, drain it, then drizzle over oil, a dash of sesame oil if you like, and the oyster sauce."
+  citations:
+    - title: "Oyster Sauce, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/oyster-sauce/
+    - title: "Bok Choy: Different Types & How to Cook it, The Woks of Life"
+      url: https://thewoksoflife.com/bok-choy/
+
+- ingredients: [bok-choy, garlic]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Bok choy is most often stir-fried, and garlic, salt and oil are all it needs."
+  citations:
+    - title: "Bok Choy: Different Types & How to Cook it, The Woks of Life"
+      url: https://thewoksoflife.com/bok-choy/
+
+- ingredients: [fermented-black-beans, pork]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Pork spare ribs steamed with fermented black beans are a dim sum classic."
+      detail: "Daddy Lau rinses the beans under running water for 15 to 20 seconds and mixes them into the marinade with garlic and ginger; others scatter them over the ribs with chopped hot peppers before steaming."
+  citations:
+    - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-spare-ribs
+    - title: "Dim Sum Steamed Spare Ribs with Black Beans, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/dim-sum-spare-ribs-w-black-beans/
+
+- ingredients: [fermented-black-beans, garlic]
+  cuisines: [cantonese, sichuan]
+  reasons:
+    - category: contrast
+      note: "Salty, pungent black beans are usually paired with strong flavours that stand up to them, such as garlic."
+  citations:
+    - title: "Fermented Black Beans, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/fermented-black-beans/
+    - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-spare-ribs
+
+- ingredients: [fermented-black-beans, ginger]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: "Ginger's fresh heat stands up to the salty funk of fermented black beans."
+  citations:
+    - title: "Fermented Black Beans, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/fermented-black-beans/
+    - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-spare-ribs
+
+- ingredients: [fermented-black-beans, chile]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: "Fresh hot peppers and fermented black beans are scattered together over dim sum spare ribs, heat against salt."
+  citations:
+    - title: "Dim Sum Steamed Spare Ribs with Black Beans, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/dim-sum-spare-ribs-w-black-beans/
+    - title: "Fermented Black Beans, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/fermented-black-beans/
+
+- ingredients: [oyster-sauce, beef]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Oyster sauce goes into both the marinade and the sauce for Cantonese beef chow fun."
+      detail: "A teaspoon or two in a marinade for stir-fried meat is common; it adds savouriness and a gloss without tasting of oysters."
+  citations:
+    - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/beef-chow-fun
+    - title: "Oyster Sauce, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/oyster-sauce/
+
+- ingredients: [shrimp, garlic]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Shrimp steamed under a garlic paste is a Cantonese dish often served for Lunar New Year."
+      detail: "Hot oil is poured over the garlic, scallion whites and ginger to make the paste. Steam on high for 6 to 7 minutes, until the shrimp are firm and opaque."
+  citations:
+    - title: "Steamed Garlic Shrimp on Vermicelli, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-garlic-shrimp
+
+- ingredients: [squid, garlic]
+  cuisines: [cantonese, ligurian]
+  reasons:
+    - category: tradition
+      note: "Garlic seasons squid both in Cantonese salt and pepper squid and in Genoese stuffed squid."
+  citations:
+    - title: "Salt and Pepper Squid, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/salt-pepper-squid
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+
+- ingredients: [squid, chile]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: "Fried salt and pepper squid is tossed at the end with garlic, scallion and diced fresh chile, heat against its crisp batter."
+  citations:
+    - title: "Salt and Pepper Squid, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/salt-pepper-squid
+
+- ingredients: [pesto, potato]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "In Liguria, potatoes are often boiled with the pasta that pesto dresses, as for trenette or trofie."
+      detail: "Cut them small so they cook in the pasta's time. Some cooks leave them out for a lighter dish with a cleaner taste."
+  citations:
+    - title: "Trenette al pesto, la ricetta originale con patate e fagiolini, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/trenette-al-pesto/
+
+- ingredients: [pesto, green-beans]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Green beans are often boiled in the same pot as the pasta for trenette with pesto."
+      detail: "Add them partway through, so they're tender when the pasta is."
+  citations:
+    - title: "Trenette al pesto, la ricetta originale con patate e fagiolini, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/trenette-al-pesto/
+
+- ingredients: [basil, pine-nuts]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Pine nuts are pounded with basil, garlic and cheese for pesto genovese."
+  citations:
+    - title: "Trenette al pesto, la ricetta originale con patate e fagiolini, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/trenette-al-pesto/
+
+- ingredients: [walnut-sauce, chard]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Walnut sauce dresses pansoti, pasta filled with wild greens, for which chard is the usual stand-in."
+      detail: "Genoese cooks are firm that pansoti take walnut sauce, not pesto; thin it with a little of the cooking water."
+  citations:
+    - title: "Pansoti al sugo di noci, Dissapore"
+      url: https://www.dissapore.com/ricette/pansoti-al-sugo-di-noci/
+    - title: "I pansoti: storia e ricetta del piatto tipico ligure, Marianna Mancini, Mentelocale"
+      url: https://www.mentelocale.it/genova/7767-pansoti-storia-ricetta-piatto-tipico-ligure.htm
+
+- ingredients: [walnut-sauce, marjoram]
+  cuisines: [ligurian]
+  reasons:
+    - category: aromatic bridge
+      note: "Marjoram flavours Genoese walnut sauce, as it does the pansoti filling the sauce dresses."
+  citations:
+    - title: "Vera salsa di noci genovese senza panna, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/vera-salsa-di-noci-genovese-senza-panna/
+    - title: "I pansoti: storia e ricetta del piatto tipico ligure, Marianna Mancini, Mentelocale"
+      url: https://www.mentelocale.it/genova/7767-pansoti-storia-ricetta-piatto-tipico-ligure.htm
+
+- ingredients: [marjoram, chard]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Marjoram is the herb torta pasqualina, the Genoese chard tart, is never without."
+  citations:
+    - title: "Torta pasqualina di bietole alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/torta-pasqualina-di-bietole-alla-genovese/
+    - title: "Torta pasqualina, Dissapore"
+      url: https://www.dissapore.com/ricette/torta-pasqualina-ligure-la-ricetta/
+
+- ingredients: [chard, onion]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "For the chard tart's filling, chard is softened in olive oil with finely chopped onion."
+  citations:
+    - title: "Torta pasqualina, Dissapore"
+      url: https://www.dissapore.com/ricette/torta-pasqualina-ligure-la-ricetta/
+
+- ingredients: [squid, marjoram]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Genoese cooks stuff squid with bread soaked in milk, egg, parmigiano, pine nuts and marjoram."
+  citations:
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+
+- ingredients: [squid, white-wine-vinegar]
+  cuisines: [ligurian]
+  reasons:
+    - category: contrast
+      note: "A splash of white wine vinegar deglazes the pan for Genoese stuffed squid, sharpening its rich filling."
+  citations:
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+
+- ingredients: [squid, tomato-sauce]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Genoese stuffed squid finishes cooking in tomato sauce."
+  citations:
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+
+- ingredients: [zucchini, marjoram]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Marjoram flavours Ligurian stuffed zucchini and zucchini polpettone, a baked loaf of zucchini, potato and egg."
+  citations:
+    - title: "Polpettone di zucchine, ricetta ligure, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/ricetta-polpettone-di-zucchine/
+    - title: "Verdure ripiene alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/verdure-ripiene-alla-genovese/
+
+- ingredients: [zucchini, parsley]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Ligurian cooks soften zucchini with onion and garlic, then scatter over chopped parsley off the heat, as for zucchini polpettone."
+  citations:
+    - title: "Polpettone di zucchine, ricetta ligure, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/ricetta-polpettone-di-zucchine/
+
+- ingredients: [saffron, chicken-thigh]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Persian joojeh kabab takes its colour and much of its flavour from chicken marinated in bloomed saffron."
+      detail: "Grind the threads and steep them in water, then use some of the saffron water in the marinade and some, with melted butter and lime juice, to baste the skewers."
+  citations:
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+
+- ingredients: [dried-lime, beef]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Dried limes sour khoresh gheymeh, a Persian stew of beef and yellow split peas."
+      detail: "Pierce them and add them for the last part of the simmering, and lift them out before serving."
+  citations:
+    - title: "Khoresh Gheymeh – Beef and yellow split pea stew, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
+    - title: "Khoresh Gheymeh (Persian Split Pea Stew), Nicole Enayati, Jewish Food Society"
+      url: https://www.jewishfoodsociety.org/recipes/khoresh-gheymeh
+
+- ingredients: [dried-lime, lamb]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Dried limes simmer with lamb in ghormeh sabzi, the herb stew often called Iran's national dish."
+      detail: "Add them only in the second half of the cooking time; cooked too long, they can turn the stew bitter."
+  citations:
+    - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+      url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+
+- ingredients: [dried-lime, parsley]
+  cuisines: [persian]
+  reasons:
+    - category: contrast
+      note: "Ghormeh sabzi sets slowly fried parsley and other green herbs against the sourness of dried lime."
+  citations:
+    - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+      url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+
+- ingredients: [dill, salmon]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Sabzi polo ba mahi, rice steamed with dill and other herbs and served with fish, is a Nowruz favourite in Iran."
+  citations:
+    - title: "Sabzi Polo ba Mahi, Homa, Persian Mama"
+      url: https://persianmama.com/sabzi-polo-ba-mahi/
+
+- ingredients: [dill, cilantro]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Dill, cilantro, parsley and garlic chives are the traditional herbs of sabzi polo, Persian herbed rice."
+  citations:
+    - title: "Sabzi Polo ba Mahi, Homa, Persian Mama"
+      url: https://persianmama.com/sabzi-polo-ba-mahi/
+
+- ingredients: [salmon, lemon]
+  cuisines: [persian]
+  reasons:
+    - category: contrast
+      note: "Seville orange or lemon is squeezed over the fish served with Persian herbed rice, to cut its richness."
+  citations:
+    - title: "Sabzi Polo ba Mahi, Homa, Persian Mama"
+      url: https://persianmama.com/sabzi-polo-ba-mahi/
+
+- ingredients: [spinach, yogurt]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Spinach cooked dry and folded into yogurt is borani esfenaj; every Persian borani is served with yogurt."
+      detail: "Some cooks use two yogurts, a plain one for tang and a strained one for creaminess. Cook the spinach until its liquid has gone, and let it cool before the yogurt goes in."
+  citations:
+    - title: "Borani Esfenaj, Homa, Persian Mama"
+      url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/
+
+- ingredients: [spinach, onion]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Fried onions give Persian spinach borani much of its flavour."
+  citations:
+    - title: "Borani Esfenaj, Homa, Persian Mama"
+      url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/

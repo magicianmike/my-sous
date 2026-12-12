@@ -19,7 +19,7 @@ test("from Home, a Cook browses dishes, turns one over and opens its recipe, kee
 test("each dish's face gives its time and the parts it needs; its back says what it is and lists each part", async ({ page }) => {
   await page.goto("/dishes");
   const dishes = page.getByRole("list", { name: "Dishes" });
-  await expect(dishes.locator(":scope > li")).toHaveCount(10);
+  await expect(dishes.locator(":scope > li")).toHaveCount(14);
 
   const face = dishes.getByRole("button", { name: /^Pan sauce/ });
   await expect(face).toContainText("40 min · 3 parts needed");
@@ -58,12 +58,13 @@ test("the Cook sorts the dishes by time or by parts needed, and hears the new or
   await expect(first()).toHaveAccessibleName(/^Pan sauce/);
 
   await sort.getByRole("radio", { name: "Quickest" }).check();
-  await expect(first()).toHaveAccessibleName(/^Quick pickle.*15 min/);
+  await expect(first()).toHaveAccessibleName(/^Dressed greens.*10 min/);
   await expect(page.getByText("Dishes sorted quickest first.").first()).toBeAttached();
 
   await sort.getByRole("radio", { name: "Fewest parts" }).check();
-  await expect(first()).toHaveAccessibleName(/^Pan sauce.*Ready/);
-  await expect(dishes.locator(":scope > li").nth(1).getByRole("button").first()).toHaveAccessibleName(/needs 1 more/);
+  await expect(first()).toHaveAccessibleName(/^Skewers.*Ready/);
+  await expect(dishes.locator(":scope > li").nth(1).getByRole("button").first()).toHaveAccessibleName(/^Pan sauce.*Ready/);
+  await expect(dishes.locator(":scope > li").nth(2).getByRole("button").first()).toHaveAccessibleName(/needs 1 more/);
 });
 
 test("Escape on a dish's back turns it face up, with focus back on it", async ({ page }) => {

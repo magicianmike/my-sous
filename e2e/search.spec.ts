@@ -18,7 +18,7 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
   await expect(page).toHaveURL(/\/ingredients\/lemon$/);
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
   const cuisines = page.getByRole("list", { name: "Common in" });
-  await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese"]);
+  await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese", "Persian"]);
   await expect(page.getByText("Zest before you juice")).toBeVisible();
 
   // Turned over, a Pairing says why the two go together, and how.
@@ -32,8 +32,8 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
 test("arrow keys move through matches, and Escape closes then clears", async ({ page }) => {
   await page.goto("/");
   await search(page).fill("li");
-  await expect(page.getByRole("option")).toHaveText(["Lime", "Cauliflower", "Colatura di alici", "Garlic", "Salmoriglio", "Scallion"]);
-  for (let i = 0; i < 4; i++) await search(page).press("ArrowDown");
+  await expect(page.getByRole("option")).toHaveText(["Lime", "Dried lime", "Cauliflower", "Colatura di alici", "Garlic", "Salmoriglio", "Scallion"]);
+  for (let i = 0; i < 5; i++) await search(page).press("ArrowDown");
   const garlic = page.getByRole("option", { name: "Garlic" });
   await expect(garlic).toHaveAttribute("aria-selected", "true");
   await expect(search(page)).toHaveAttribute(
@@ -45,7 +45,9 @@ test("arrow keys move through matches, and Escape closes then clears", async ({ 
   await search(page).press("ArrowUp");
   await expect(page.getByRole("option", { name: "Cauliflower" })).toHaveAttribute("aria-selected", "true");
   await search(page).press("ArrowUp");
-  await expect(page.getByRole("option", { name: "Lime" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByRole("option", { name: "Dried lime" })).toHaveAttribute("aria-selected", "true");
+  await search(page).press("ArrowUp");
+  await expect(page.getByRole("option", { name: "Lime", exact: true })).toHaveAttribute("aria-selected", "true");
   // Up from the first match wraps to the last.
   await search(page).press("ArrowUp");
   await expect(page.getByRole("option", { name: "Scallion" })).toHaveAttribute(

@@ -1,13 +1,17 @@
 ---
 serves: 4
 time: { prep: 45, cook: 20 }
-# A placeholder until the reviewed image arrives.
 image:
   file: fritters.png
-  alt: A placeholder, the drawings of zucchini, eggs, mint, feta and tzatziki in a row.
+  alt: Golden zucchini fritters with a bowl of tzatziki.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of Greek zucchini and feta fritters for four on a plain plate, seen from about 45 degrees: small golden-brown patties flecked with green zucchini and herbs, with a small bowl of thick white tzatziki beside them, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, slightly imperfect, home-cooked. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 fills:
   vegetable: zucchini
   eggs: eggs

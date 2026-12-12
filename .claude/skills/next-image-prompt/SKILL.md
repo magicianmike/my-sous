@@ -1,11 +1,11 @@
 ---
 name: next-image-prompt
-description: The image loop for #64, replacing placeholders with reviewed AI-generated images. Use when the user asks for the next image prompt, or hands back a generated image file.
+description: The image loop for #64 and #196, replacing placeholders with reviewed AI-generated images. Use when the user asks for the next image prompt, or hands back a generated image file.
 ---
 
 # Next image prompt
 
-The author generates each image by hand with GPT-6, in ChatGPT; you hand them the prompt, then take the image back in. The model is always GPT-6: never ask which one made an image. The sub-issues' settings lines still name a free Gemini model, from before the switch; ignore that part. Each image is one sub-issue of #64, and its body holds the **prompt**, the reference images to attach, and the alt text. The rules are ADR 0005 and `docs/image-style-guide.md`.
+The author generates each image by hand with GPT-6, in ChatGPT; you hand them the prompt, then take the image back in. The model is always GPT-6: never ask which one made an image. The sub-issues' settings lines still name a free Gemini model, from before the switch; ignore that part. Each image is one sub-issue of #64, or of #196 once #64 reached GitHub's limit of 100 sub-issues, and its body holds the **prompt**, the reference images to attach, and the alt text. The rules are ADR 0005 and `docs/image-style-guide.md`.
 
 All work happens on the `real-images` branch. Switch to it first; create it from `main` if it's missing.
 
@@ -14,8 +14,10 @@ All work happens on the `real-images` branch. Switch to it first; create it from
 1. Find the **frontier**, the lowest-numbered open sub-issue with no open blocker:
 
    ```sh
-   gh api repos/{owner}/{repo}/issues/64/sub_issues --paginate \
-     --jq '.[] | select(.state=="open" and .issue_dependencies_summary.blocked_by==0) | .number' | sort -n | head -1
+   for parent in 64 196; do
+     gh api repos/{owner}/{repo}/issues/$parent/sub_issues --paginate \
+       --jq '.[] | select(.state=="open" and .issue_dependencies_summary.blocked_by==0) | .number'
+   done | sort -n | head -1
    ```
 
    No number back means either every sub-issue is closed (say so, and offer the PR below) or the rest are blocked by an open anchor (name it).
@@ -68,4 +70,4 @@ Whatever they send becomes the prompt as sent, so carry it into the provenance w
 
 ## When every sub-issue is closed
 
-Offer to push `real-images` and open the PR that closes #64.
+Offer to push `real-images` and open the PR that closes #64 and #196.

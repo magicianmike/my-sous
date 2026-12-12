@@ -10,12 +10,16 @@ colour:
   washDark: "#322e22"
   stroke: "#5e5530"
   strokeDark: "#ddd3ae"
-# A placeholder until the reviewed image arrives.
 image:
   file: bean-sprouts.png
-  alt: A placeholder, the drawing of a few bean sprouts on their pale cream.
+  alt: A small pile of fresh bean sprouts.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small loose pile of fresh mung bean sprouts, crisp white shoots with small pale yellow heads, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Bean sprouts are mung beans sprouted into crisp, white shoots, each with a small yellow head. They're mostly water, sweet and crunchy, and they wilt in moments in heat.

@@ -10,12 +10,16 @@ colour:
   washDark: "#2b3120"
   stroke: "#4d5a26"
   strokeDark: "#cfd9a6"
-# A placeholder until the reviewed image arrives.
 image:
   file: capers.png
-  alt: A placeholder, the drawing of a few capers on their pale olive green.
+  alt: A small dish of capers.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic dish of capers in brine, small, round and olive green, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Capers are the unopened flower buds of a Mediterranean shrub, preserved in brine or salt. They're small, sharp and salty, and a few go a long way.

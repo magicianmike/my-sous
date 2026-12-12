@@ -1,7 +1,7 @@
 ---
 name: Oyster sauce
 category: condiment
-cuisines: [cantonese]
+cuisines: [cantonese, vietnamese]
 slotTypes: [sauce]
 tip: Use a teaspoon or two in a marinade for stir-fried meat, or a tablespoon in a sauce or braise; it's salty, so taste before you add more salt.
 culturalContext: Oyster sauce was used mostly in Cantonese and southern Chinese cooking, near the oyster beds off Hong Kong and Guangdong. A common side dish in Cantonese restaurants is blanched leafy greens drizzled with oil and oyster sauce, and it seasons the beef in chow fun.

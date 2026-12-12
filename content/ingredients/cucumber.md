@@ -1,7 +1,7 @@
 ---
 name: Cucumber
 category: produce
-cuisines: [thai, moroccan]
+cuisines: [thai, moroccan, vietnamese, greek]
 slotTypes: [vegetable]
 tip: Seed it if it's going into a salad that will sit for a while, so its water doesn't dilute the dressing.
 culturalContext: In Morocco, chopped tomato, cucumber and onion with parsley and lemon is the most common everyday salad, served beside tagines and grilled food. In Thailand, cucumber, shallot and chile in sweetened vinegar make ajaad, the relish that cuts the richness of satay.

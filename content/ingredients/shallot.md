@@ -1,7 +1,7 @@
 ---
 name: Shallot
 category: allium
-cuisines: [thai]
+cuisines: [thai, vietnamese]
 slotTypes: [aromatic, garnish]
 tip: "Thai shallots are small, about the size of a grape: use one ordinary shallot for three or four of them, or a little red onion."
 culturalContext: In Thai cooking, thin slices of raw shallot go into larb and into ajaad, the cucumber relish served with satay; shallots are pounded into curry pastes and chopped with garlic for pad Thai.

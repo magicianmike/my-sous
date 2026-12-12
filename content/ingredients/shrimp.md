@@ -1,7 +1,7 @@
 ---
 name: Shrimp
 category: seafood
-cuisines: [cantonese, korean, thai]
+cuisines: [cantonese, korean, thai, vietnamese]
 slotTypes: [protein]
 tip: Frozen shrimp are often the better buy, because they're frozen soon after they're caught; thaw them overnight in the fridge.
 culturalContext: Shrimp steamed with garlic on mung bean vermicelli is a Cantonese dish often served for Lunar New Year; cooks use shrimp with their heads on, so the juices soak into the noodles. In Korea, shrimp go into haemul doenjang jjigae, the soybean paste stew made with seafood.

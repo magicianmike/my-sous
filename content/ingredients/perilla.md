@@ -1,7 +1,7 @@
 ---
 name: Perilla
 category: herb
-cuisines: [korean]
+cuisines: [korean, vietnamese]
 slotTypes: [soft herb, garnish]
 tip: Use whole leaves as wraps for grilled or stir-fried pork, with rice and a dab of ssamjang.
 culturalContext: "Perilla is widely eaten as a vegetable in Korea: fresh leaves wrap grilled meat or fish as ssam, or go into pancakes, stews and bibim guksu, and many cooks pickle them, as jangajji or kimchi, to keep them through the year."

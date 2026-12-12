@@ -1,7 +1,7 @@
 ---
 name: Thai basil
 category: herb
-cuisines: [thai]
+cuisines: [thai, vietnamese]
 slotTypes: [soft herb, garnish]
 tip: Add it at the very end, as the heat goes off, so it keeps its fragrance. Italian basil will do if you can't find it.
 culturalContext: Thai sweet basil, horapha, is tossed into green curry as the heat goes off, and it's scattered over larb with mint.

@@ -607,23 +607,25 @@
 # Levantine and Punjabi (#17; research in docs/research/0017-levantine-punjabi.md)
 
 - ingredients: [parsley, mint]
-  cuisines: [levantine]
+  cuisines: [levantine, greek]
   reasons:
     - category: tradition
       note: "Finely cut parsley and mint together make up most of Lebanese tabbouleh, with only a little bulgur."
-      detail: "Cut both gently with a sharp knife rather than chopping them to a pulp; bruised herbs darken as soon as the dressing goes on."
+      detail: "Cut both gently with a sharp knife rather than chopping them to a pulp; bruised herbs darken as soon as the dressing goes on. Parsley and mint season the rice filling of Greek gemista, stirred in off the heat."
   citations:
     - title: "Tabbouleh, Anissa Helou, Pilot Guides"
       url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
     - title: "Chopping parsley for tabbuleh, Anissa Helou"
       url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
 
 - ingredients: [parsley, tomato]
-  cuisines: [levantine, moroccan]
+  cuisines: [levantine, moroccan, greek]
   reasons:
     - category: tradition
       note: "Diced firm tomatoes and parsley form the body of tabbouleh."
-      detail: "Dice the tomatoes into small cubes without crushing them, so they stay firm and don't flood the salad. Parsley dresses Morocco's everyday salad of tomato, cucumber and onion."
+      detail: "Dice the tomatoes into small cubes without crushing them, so they stay firm and don't flood the salad. Parsley dresses Morocco's everyday salad of tomato, cucumber and onion. Parsley goes into the rice filling for Greek stuffed tomatoes."
   citations:
     - title: "Tabbouleh, Anissa Helou, Pilot Guides"
       url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
@@ -631,6 +633,8 @@
       url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
     - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
       url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
 
 - ingredients: [parsley, lemon]
   cuisines: [levantine, moroccan]
@@ -720,13 +724,16 @@
       url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
 
 - ingredients: [mint, lamb]
-  cuisines: [levantine]
+  cuisines: [levantine, greek]
   reasons:
     - category: contrast
       note: "Mint's cool sharpness cuts the richness of lamb, as in mint oil over lamb dumplings in yogurt."
+      detail: "Greek lettuce salad, with dill or mint, is a usual side for lamb."
   citations:
     - title: "Shish Barak: Lamb Dumplings in Yogurt Sauce with Mint Oil, Reem Assil, TASTE"
       url: https://tastecooking.com/recipes/shish-barak-lamb-dumplings-in-yogurt-sauce-with-mint-oil/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
 
 - ingredients: [mint, eggplant]
   cuisines: [levantine, persian]
@@ -924,11 +931,11 @@
       url: https://www.teaforturmeric.com/baingan-bharta/
 
 - ingredients: [eggplant, tomato]
-  cuisines: [punjabi, southern-italian, persian, moroccan]
+  cuisines: [punjabi, southern-italian, persian, moroccan, greek]
   reasons:
     - category: tradition
       note: "Eggplant cooks down with tomato in Punjabi baingan bharta, and fried eggplant meets tomato sauce in Sicilian pasta alla Norma."
-      detail: "In Persian mirza ghasemi, smoky charred eggplant is cooked with fresh tomatoes and eggs. Moroccan zaalouk cooks eggplant down with soft, ripe tomatoes; some cooks use two or three to each eggplant."
+      detail: "In Persian mirza ghasemi, smoky charred eggplant is cooked with fresh tomatoes and eggs. Moroccan zaalouk cooks eggplant down with soft, ripe tomatoes; some cooks use two or three to each eggplant. Eggplant cooks into the rice filling of Greek gemista, stuffed into tomatoes."
   citations:
     - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
@@ -942,6 +949,8 @@
       url: https://persianmama.com/mirza-ghasemi-eggplant-tomato-dip/
     - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
 
 - ingredients: [eggplant, cumin]
   cuisines: [punjabi, levantine, moroccan]
@@ -1063,11 +1072,11 @@
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
 
 - ingredients: [onion, tomato]
-  cuisines: [punjabi, oaxacan, southern-italian, moroccan]
+  cuisines: [punjabi, oaxacan, southern-italian, moroccan, greek]
   reasons:
     - category: tradition
       note: "Onion and tomato cooked down together are the base of many Punjabi curries and of Oaxacan mole coloradito."
-      detail: "Chopped onion, tomato and cucumber make Morocco's most common everyday salad."
+      detail: "Chopped onion, tomato and cucumber make Morocco's most common everyday salad. Red onion, sliced into rings, goes into horiatiki with the tomatoes."
   citations:
     - title: "Traditional Punjabi Recipes, Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/punjabi-recipes/
@@ -1083,6 +1092,8 @@
       url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
     - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
       url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
 
 - ingredients: [onion, chicken-thigh]
   cuisines: [levantine, punjabi]
@@ -1153,11 +1164,11 @@
       url: https://chefindisguise.com/2016/09/22/maqluba-palestinian-one-pot-layered-rice-and-vegetable-torte/
 
 - ingredients: [yogurt, garlic]
-  cuisines: [levantine, punjabi]
+  cuisines: [levantine, punjabi, greek]
   reasons:
     - category: tradition
       note: "Garlic is stirred into yogurt for Levantine sauces and Punjabi raita."
-      detail: "Raw garlic is sharp in yogurt, so start with a little; grated or crushed, it spreads evenly."
+      detail: "Raw garlic is sharp in yogurt, so start with a little; grated or crushed, it spreads evenly. Greek tzatziki is strained yogurt with plenty of raw garlic, left in the fridge for a couple of hours to mellow."
   citations:
     - title: "Shish Barak: Lamb Dumplings in Yogurt Sauce with Mint Oil, Reem Assil, TASTE"
       url: https://tastecooking.com/recipes/shish-barak-lamb-dumplings-in-yogurt-sauce-with-mint-oil/
@@ -1165,6 +1176,8 @@
       url: https://palestineinadish.com/recipes/eggplant-fateh-fatet-batenjan-%D9%81%D8%AA%D8%A9-%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86/
     - title: "Mint Raita, Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
 
 - ingredients: [yogurt, chicken-thigh]
   cuisines: [punjabi, persian]
@@ -1355,16 +1368,18 @@
       url: https://www.napolike.it/spaghetti-alla-nerano-storia-ricetta-falsi-miti
 
 - ingredients: [zucchini, mint]
-  cuisines: [southern-italian]
+  cuisines: [southern-italian, greek]
   reasons:
     - category: contrast
       note: "Fried zucchini are marinated with fresh mint and vinegar in Neapolitan zucchine alla scapece."
-      detail: "Slice them thin, dry them well and fry a few at a time, so they don't turn greasy."
+      detail: "Slice them thin, dry them well and fry a few at a time, so they don't turn greasy. Mint goes into Cretan kolokithokeftedes, fried zucchini fritters."
   citations:
     - title: "Zucchine alla Scapece, Edward Behr, The Art of Eating"
       url: https://artofeating.substack.com/p/zucchine-alla-scapece-summer-squash
     - title: "Zucchine alla scapece: la ricetta napoletana, Fine Dining Lovers"
       url: https://www.finedininglovers.it/esplora/ricette/zucchine-alla-scapece
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
 
 - ingredients: [zucchini, garlic]
   cuisines: [southern-italian]
@@ -2007,11 +2022,11 @@
       url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
 
 - ingredients: [black-pepper, beef]
-  cuisines: [levantine, southern-italian, moroccan]
+  cuisines: [levantine, southern-italian, moroccan, greek]
   reasons:
     - category: tradition
       note: "Black pepper seasons the beef in Lebanese kibbeh and in Neapolitan braciole and genovese."
-      detail: "Black pepper is part of the usual Moroccan seasoning for kefta."
+      detail: "Black pepper is part of the usual Moroccan seasoning for kefta. Pepper seasons Greek keftedes with oregano, parsley and mint."
   citations:
     - title: "Kibbeh Mishwieh (Grilled Kibbeh), Hadia Zebib, Hadia's Lebanese Cuisine"
       url: https://hadiaslebanesecuisine.com/blog/kibbeh-mishwieh-grilled-kibbeh/
@@ -2021,6 +2036,8 @@
       url: https://www.portanapoli.com/Ita/Cucina/la_genovese.html
     - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
 
 - ingredients: [black-pepper, chicken-thigh]
   cuisines: [punjabi]
@@ -2575,11 +2592,11 @@
       url: https://www.lacucinapugliese.org/baccala-al-forno-con-patate-alla-salentina/
 
 - ingredients: [potato, tomato]
-  cuisines: [southern-italian, moroccan]
+  cuisines: [southern-italian, moroccan, greek]
   reasons:
     - category: tradition
       note: "Potato gnocchi are baked with tomato and mozzarella alla sorrentina, and Neapolitan pasta e patate cooks potatoes with tomato."
-      detail: "In a Moroccan fish tagine, sliced tomatoes are laid over sliced potatoes, under the fish."
+      detail: "In a Moroccan fish tagine, sliced tomatoes are laid over sliced potatoes, under the fish. Potato wedges bake between the stuffed tomatoes of Greek gemista, in their juices."
   citations:
     - title: "Portanapoli, Ricetta gnocchi di patate"
       url: https://www.portanapoli.com/Ita/Cucina/ricetta_gnocchi_patate.html
@@ -2587,6 +2604,8 @@
       url: https://www.dissapore.com/ricette/pasta-e-patate/
     - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
 
 - ingredients: [potato, basil]
   cuisines: [southern-italian]
@@ -3031,14 +3050,18 @@
       url: https://thehappyfoodie.co.uk/recipes/bulgur-mejadra-mjaddarat-el-burgul/
 
 - ingredients: [rice, tomato]
+  cuisines: [greek]
   reasons:
     - category: tradition
       note: "Mexican cooks fry rice, then season and colour it with ground tomato."
+      detail: "In Greek gemista, raw rice is stuffed into hollowed tomatoes and cooks in their juices in the oven."
   citations:
     - title: "Arroz a la mexicana, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/arroz-a-la-mexicana/
     - title: "Arroz, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/arroz/
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
 
 - ingredients: [rice, cumin]
   cuisines: [punjabi]
@@ -3436,16 +3459,18 @@
 # For the Recipes as written (#19; research in docs/research/0019-formulas-recipes-safety.md)
 
 - ingredients: [eggs, zucchini]
-  cuisines: [southern-italian]
+  cuisines: [southern-italian, greek]
   reasons:
     - category: tradition
       note: "Zucchini fried golden are folded into eggs for frittata di zucchine."
-      detail: "Cook the zucchini first, until golden and tender, and let it cool a little before it meets the eggs."
+      detail: "Cook the zucchini first, until golden and tender, and let it cool a little before it meets the eggs. Eggs bind grated zucchini for Greek kolokithokeftedes."
   citations:
     - title: "Ricette del Convento: frittata di zucchine napoletane (Don Salvatore, San Martino delle Scale), La Cucina in TV"
       url: https://lacucinaintv.it/ricette-del-convento-frittata-di-zucchine-napoletane/
     - title: "Frittata di Zucchine, Stefano Barbato"
       url: https://www.chefstefanobarbato.com/ita/ricette/frittata-di-zucchine-la-ricetta-originale-italiana/
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
 
 - ingredients: [eggs, mint]
   reasons:
@@ -3966,11 +3991,11 @@
 # Round 4: Thai and Moroccan (research in docs/research/round-4-*.md)
 
 - ingredients: [fish-sauce, lime]
-  cuisines: [thai]
+  cuisines: [thai, vietnamese]
   reasons:
     - category: contrast
       note: "Lime's sourness and fish sauce's salt are balanced against each other in larb, som tam and tom yum."
-      detail: "Add both a spoonful at a time and taste as you go; limes and fish sauces both vary."
+      detail: "Add both a spoonful at a time and taste as you go; limes and fish sauces both vary. Vietnamese nước chấm mellows fish sauce with lime juice, sugar and water."
   citations:
     - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
       url: https://www.eatingthaifood.com/thai-larb-recipe/
@@ -3978,6 +4003,8 @@
       url: https://importfood.com/recipes/recipe/1298-som-tum
     - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
       url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Vietnamese Dipping Sauce (Nước Mắm Chấm), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-fish-sauce-dipping-sauce-nuoc-mam-cham/
 
 - ingredients: [fish-sauce, tamarind]
   cuisines: [thai]
@@ -4185,13 +4212,16 @@
       url: https://www.eatingthaifood.com/thai-green-curry-recipe/
 
 - ingredients: [shallot, pork]
-  cuisines: [thai]
+  cuisines: [thai, vietnamese]
   reasons:
     - category: tradition
       note: "Thin slices of raw shallot go into Thai larb with the warm minced pork."
+      detail: "In Vietnam, minced shallot and garlic go into the marinade for bún thịt nướng, grilled pork with noodles."
   citations:
     - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
       url: https://www.eatingthaifood.com/thai-larb-recipe/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
 
 - ingredients: [shallot, mint]
   cuisines: [thai]
@@ -4203,15 +4233,18 @@
       url: https://www.eatingthaifood.com/thai-larb-recipe/
 
 - ingredients: [shallot, garlic]
-  cuisines: [thai]
+  cuisines: [thai, vietnamese]
   reasons:
     - category: tradition
       note: "Chopped finely, they're the aromatics of pad Thai, and both are pounded into Thai curry pastes."
+      detail: "With lemongrass, they're the aromatics of Vietnamese grilled pork."
   citations:
     - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
       url: https://rachelcooksthai.com/pad-thai/
     - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
       url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+    - title: "Bun Cha Hanoi, Vicky Pham"
+      url: https://vickypham.com/blog/bun-cha-hanoi/
 
 - ingredients: [shallot, cucumber]
   cuisines: [thai]
@@ -4245,15 +4278,18 @@
       url: https://www.eatingthaifood.com/thai-green-curry-recipe/
 
 - ingredients: [peanuts, rice-noodles]
-  cuisines: [thai]
+  cuisines: [thai, vietnamese]
   reasons:
     - category: texture
       note: "Chopped roasted peanuts are scattered over pad Thai for crunch."
+      detail: "Crushed peanuts also finish a Vietnamese bowl of grilled pork and rice noodles."
   citations:
     - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
       url: https://rachelcooksthai.com/pad-thai/
     - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
       url: https://thewoksoflife.com/shrimp-pad-thai/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
 
 - ingredients: [peanuts, green-beans]
   cuisines: [thai]
@@ -4274,13 +4310,16 @@
       url: https://rachelcooksthai.com/pad-thai/
 
 - ingredients: [cucumber, chile]
-  cuisines: [thai]
+  cuisines: [thai, vietnamese]
   reasons:
     - category: tradition
       note: "Thai ajaad is cucumber with chile and shallot in a sweetened vinegar."
+      detail: "Sliced chile and cucumber go into bánh mì together, for heat and freshness."
   citations:
     - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
       url: https://rachelcooksthai.com/easy-chicken-satay/
+    - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
+      url: https://vickypham.com/blog/banh-mi/
 
 - ingredients: [cucumber, peanuts]
   cuisines: [thai]
@@ -4489,15 +4528,18 @@
       url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
 
 - ingredients: [cinnamon, lamb]
-  cuisines: [moroccan]
+  cuisines: [moroccan, greek]
   reasons:
     - category: tradition
       note: "A cinnamon stick simmers with lamb in mrouzia, and can go into kebab maghdour."
+      detail: "Greek giouvetsi, most often made with lamb, simmers the meat with a cinnamon stick."
   citations:
     - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
       url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
     - title: "Kebab Maghdour – Moroccan Tagine of Cubed Meat, Nada Kiffa, Taste of Maroc"
       url: https://tasteofmaroc.com/kebab-maghdour/
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
 
 - ingredients: [cinnamon, carrot]
   cuisines: [moroccan]
@@ -4509,13 +4551,18 @@
       url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
 
 - ingredients: [cinnamon, beef]
-  cuisines: [moroccan]
+  cuisines: [moroccan, vietnamese, greek]
   reasons:
     - category: tradition
       note: "A little cinnamon is an optional addition to Moroccan kefta."
+      detail: "Cinnamon is one of the spices of Vietnamese beef phở, and a cinnamon stick simmers in Greek giouvetsi."
   citations:
     - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
 
 - ingredients: [almonds, lamb]
   cuisines: [moroccan]
@@ -4635,22 +4682,28 @@
       url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous
 
 - ingredients: [cucumber, tomato]
-  cuisines: [moroccan]
+  cuisines: [moroccan, greek]
   reasons:
     - category: tradition
       note: "Tomato and cucumber, chopped small, make the most common everyday salad in Morocco."
+      detail: "With green pepper, red onion, olives and feta, they make horiatiki, the Greek village salad."
   citations:
     - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
       url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
 
 - ingredients: [cucumber, onion]
-  cuisines: [moroccan]
+  cuisines: [moroccan, greek]
   reasons:
     - category: tradition
       note: "Chopped onion goes into Morocco's everyday salad of tomato and cucumber."
+      detail: "Sliced red onion and cucumber both go into horiatiki, the Greek salad."
   citations:
     - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
       url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
 
 - ingredients: [cucumber, parsley]
   cuisines: [moroccan]
@@ -4721,3 +4774,759 @@
   citations:
     - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+# Round 5: Vietnamese and Greek (research in docs/research/round-5-*.md)
+
+- ingredients: [nuoc-cham, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm is drizzled over bún thịt nướng, grilled pork with rice noodles; without it, the dish is underseasoned."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [nuoc-cham, rice-noodles]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm seasons the plain noodles and vegetables of a Vietnamese noodle bowl."
+      detail: "Drizzle it on as you eat, so you can adjust it."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [nuoc-cham, do-chua]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Fine shreds of đồ chua go into nước chấm."
+  citations:
+    - title: "Vietnamese Pickled Carrots & Daikon Radish (Đồ Chua), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+
+- ingredients: [nuoc-cham, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm is one of the dips for Vietnamese fresh spring rolls; peanut sauce is the other."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+
+- ingredients: [nuoc-cham, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm dresses bún gà nướng, caramelised chicken thigh over rice noodles."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [do-chua, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: contrast
+      note: "Đồ chua's crunch and sourness cut the richness of Vietnamese grilled pork."
+  citations:
+    - title: "Vietnamese Pickled Carrots & Daikon Radish (Đồ Chua), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+    - title: "Vietnamese Pickled Daikon & Carrots for Bánh Mì (Đồ Chua), Vicky Pham"
+      url: https://vickypham.com/blog/pickled-daikon-carrot-for-banh-mi/
+
+- ingredients: [do-chua, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: contrast
+      note: "Pickled daikon and carrot go into a Vietnamese bowl of caramelised chicken and noodles."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [do-chua, cucumber]
+  cuisines: [vietnamese]
+  reasons:
+    - category: contrast
+      note: "Tangy pickles and cool fresh cucumber go into bánh mì together."
+  citations:
+    - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
+      url: https://vickypham.com/blog/banh-mi/
+
+- ingredients: [daikon, carrot]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Daikon and carrot, cut into matchsticks, are pickled together as đồ chua."
+      detail: "In Vietnam it was mostly daikon; carrot was added for colour."
+  citations:
+    - title: "Vietnamese Pickled Daikon & Carrots for Bánh Mì (Đồ Chua), Vicky Pham"
+      url: https://vickypham.com/blog/pickled-daikon-carrot-for-banh-mi/
+    - title: "Vietnamese Pickled Carrots & Daikon Radish (Đồ Chua), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+
+- ingredients: [bean-sprouts, thai-basil]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Bean sprouts and Thai basil are piled onto phở at the table."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [bean-sprouts, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: texture
+      note: "A handful of raw or blanched bean sprouts adds crunch to beef phở."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [bean-sprouts, rice-noodles]
+  cuisines: [thai]
+  reasons:
+    - category: texture
+      note: "Bean sprouts go into pad Thai right before it comes off the heat, so they stay crunchy."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [star-anise, cinnamon]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Star anise, cloves and cinnamon are the minimum spices for the aroma of phở broth."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [star-anise, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Star anise gives beef phở its light liquorice note."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [star-anise, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Star anise is the main spice of chicken phở too, and any cut of chicken will do."
+  citations:
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [star-anise, ginger]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Ginger, charred or roasted, simmers with star anise in phở broth."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [star-anise, onion]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Onion, charred or roasted, simmers with star anise in phở broth."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [rice-paper, shrimp]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Shrimp and pork are the most common fillings for gỏi cuốn, fresh spring rolls."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+
+- ingredients: [rice-paper, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Thin slices of boiled pork, often belly, go into gỏi cuốn with shrimp."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+
+- ingredients: [rice-paper, lettuce]
+  cuisines: [vietnamese]
+  reasons:
+    - category: texture
+      note: "Soft leaf lettuce goes into fresh spring rolls; crisp leaves tear the wrapper."
+  citations:
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [rice-paper, mint]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Mint is one of the most common herbs in Vietnamese fresh spring rolls."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [lettuce, mint]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Green leaf lettuce and mint are the most common greens in Vietnamese fresh spring rolls."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [lettuce, perilla]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Lettuce, perilla and mint go under the grilled pork in bún thịt nướng."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [lettuce, cucumber]
+  cuisines: [vietnamese, greek]
+  reasons:
+    - category: texture
+      note: "Lettuce and cucumber add a cool crunch to a Vietnamese noodle bowl, and cucumber goes into Greek lettuce salad."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+
+- ingredients: [culantro, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Culantro, the sawtooth herb, is served on the side of beef phở."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [culantro, thai-basil]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Culantro and Thai basil are among the herbs served beside phở."
+  citations:
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [garlic-chives, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Garlic chives are laid into fresh spring rolls last."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+
+- ingredients: [garlic-chives, rice-noodles]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Garlic chives go into pad Thai with the bean sprouts."
+      detail: "They taste different from scallions, so one doesn't stand in for the other."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [hoisin, peanuts]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Hoisin and peanut butter, warmed with garlic, make the dipping sauce for spring rolls, topped with ground peanuts."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [hoisin, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "A hoisin and peanut sauce is a traditional dip for Vietnamese fresh spring rolls."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [hoisin, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Many people add a squirt of hoisin to beef phở at the table."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [hoisin, garlic]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Garlic fried in oil is the base of the hoisin dipping sauce for spring rolls."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [lemongrass, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Lemongrass, garlic and shallot flavour Vietnamese grilled pork; in the south it goes into the marinade for bún thịt nướng."
+  citations:
+    - title: "Bun Cha Hanoi, Vicky Pham"
+      url: https://vickypham.com/blog/bun-cha-hanoi/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [perilla, mint]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Perilla and mint are among the herbs for Vietnamese spring rolls and noodle bowls."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [scallion, peanuts]
+  cuisines: [vietnamese]
+  reasons:
+    - category: texture
+      note: "Scallions in oil and crushed peanuts finish bún thịt nướng."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [cilantro, cucumber]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Cilantro and cucumber add freshness to bánh mì."
+  citations:
+    - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
+      url: https://vickypham.com/blog/banh-mi/
+
+- ingredients: [oyster-sauce, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Oyster sauce, with fish sauce and soy sauce, marinates the chicken for bún gà nướng."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [thai-basil, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Thai basil and chives are the usual herbs in southern Vietnamese spring rolls."
+  citations:
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+
+- ingredients: [feta, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "A slab of salty feta tops horiatiki, the Greek salad of tomato, cucumber, pepper, onion and olives."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [feta, olives]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Feta and olives both go into horiatiki; they're salty enough that the salad needs little salt."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [feta, oregano]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek salad is always served with feta on top, a drizzle of olive oil and dried oregano."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [feta, zucchini]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Feta goes into Cretan kolokithokeftedes, fried zucchini fritters."
+  citations:
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
+
+- ingredients: [feta, orzo]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Crumbled feta or grated kefalotyri tops Greek giouvetsi, meat baked with orzo."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [feta, lettuce]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Crumbled feta turns Greek lettuce salad into its fuller version."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [oregano, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Dried oregano seasons horiatiki, the Greek tomato salad."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [oregano, red-wine-vinegar]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Dried oregano goes into the olive oil and red wine vinegar that dress Greek salads."
+  citations:
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [oregano, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Oregano, parsley and spearmint flavour Greek keftedes."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+
+- ingredients: [red-wine-vinegar, cucumber]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "A splash of red wine vinegar dresses the cucumber and tomato of a Greek salad."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [red-wine-vinegar, lettuce]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Red wine vinegar or lemon juice, with olive oil, dresses Greek lettuce salad."
+  citations:
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [red-wine-vinegar, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "A little red wine vinegar goes into Greek keftedes with garlic and red onion."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+
+- ingredients: [tzatziki, zucchini]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Cool tzatziki or plain yogurt is served with hot zucchini fritters."
+  citations:
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
+    - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/
+
+- ingredients: [tzatziki, lamb]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Tzatziki goes beside lamb souvlaki and any grilled meat, and with Easter roast lamb."
+  citations:
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
+
+- ingredients: [tzatziki, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek keftedes are commonly served with tzatziki and pita as part of a meze."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+    - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/
+
+- ingredients: [tzatziki, pork]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Tzatziki goes into pork gyros and beside pork souvlaki."
+  citations:
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
+
+- ingredients: [capers, olives]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Capers aren't in the classic horiatiki, but many cooks add them with the olives."
+  citations:
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [capers, feta]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Capers, olives and feta go into Greek salads together; they bring enough salt between them."
+  citations:
+    - title: "Classic Greek Pasta Salad, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/greek-pasta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [capers, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "A few capers sharpen a Greek tomato salad."
+  citations:
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [bell-pepper, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Peppers and tomatoes are stuffed together for Greek gemista, and both go into horiatiki."
+  citations:
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [bell-pepper, rice]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Peppers are stuffed with herby rice for gemista; spoon some extra tomato juice over them, since they're drier than tomatoes."
+  citations:
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+
+- ingredients: [bell-pepper, onion]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Thin slices of green pepper and red onion go into horiatiki."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [bell-pepper, cucumber]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Green pepper and cucumber are two of the six things in a traditional Greek salad."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [orzo, lamb]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek giouvetsi, meat baked with orzo in a tomato broth, is most often made with lamb."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [orzo, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Giouvetsi is also made with beef or veal, stewed first, then baked with orzo."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [orzo, cinnamon]
+  cuisines: [greek]
+  reasons:
+    - category: aromatic bridge
+      note: "A cinnamon stick scents the tomato broth that the orzo bakes in for giouvetsi."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [orzo, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Orzo bakes in a tomato broth for giouvetsi; toast it golden first, so it doesn't turn gluey."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [avgolemono, zucchini]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek stuffed zucchini, simmered with meat and rice, is finished with avgolemono."
+  citations:
+    - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/
+
+- ingredients: [avgolemono, dill]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "A little dill or parsley can go into avgolemono."
+  citations:
+    - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/
+
+- ingredients: [avgolemono, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Avgolemono finishes zucchini stuffed with ground beef and rice."
+  citations:
+    - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/
+
+- ingredients: [lettuce, dill]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Thinly sliced romaine with spring onion and dill makes maroulosalata, Greek lettuce salad."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [lettuce, scallion]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Spring onion is essential to Greek lettuce salad; don't use ordinary onion instead."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [lettuce, lamb]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Greek lettuce salad is mostly served beside meat, especially fatty lamb, and sits next to the lamb at Easter."
+  citations:
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [lemon, lettuce]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Lemon juice or red wine vinegar, with olive oil, dresses Greek lettuce salad."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [dill, scallion]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Spring onion and dill together are what make Greek lettuce salad special."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+
+- ingredients: [yogurt, cucumber]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Strained yogurt and squeezed grated cucumber are the base of tzatziki."
+      detail: "Squeeze the cucumber hard, or the tzatziki turns watery."
+  citations:
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
+    - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/
+
+- ingredients: [olives, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Kalamata or green olives go into horiatiki with tomatoes and feta."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [mint, pork]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Spearmint flavours Greek keftedes, made with beef and pork."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/

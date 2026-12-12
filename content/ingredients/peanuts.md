@@ -1,7 +1,7 @@
 ---
 name: Peanuts
 category: nut
-cuisines: [thai]
+cuisines: [thai, vietnamese]
 slotTypes: [garnish]
 tip: Roast raw peanuts in a dry pan, stirring, until golden and fragrant, then let them cool and chop them coarsely.
 culturalContext: Chopped roasted peanuts finish pad Thai and are pounded into som tam Thai, and in Thailand the sauce for satay is made with crushed roasted peanuts.

@@ -244,3 +244,49 @@
           url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
         - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
           url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- id: vietnamese
+  name: Vietnamese
+  description: The cooking of Vietnam, built on rice and rice noodles, plates of fresh herbs and lettuce, and fish sauce made into nước chấm.
+  slotExceptions:
+    - slotType: acid
+      reason: "Vietnamese sourness comes mostly from lime juice in nước chấm, and from the vinegar of đồ chua, the pickled daikon and carrot."
+      citations:
+        - title: "Vietnamese Dipping Sauce (Nước Mắm Chấm), Vicky Pham"
+          url: https://vickypham.com/blog/vietnamese-fish-sauce-dipping-sauce-nuoc-mam-cham/
+        - title: "Vietnamese Pickled Daikon & Carrots for Bánh Mì (Đồ Chua), Vicky Pham"
+          url: https://vickypham.com/blog/pickled-daikon-carrot-for-banh-mi/
+        - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+          url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+    - slotType: heat
+      reason: "Vietnamese heat is fresh chile, and it's often served on the side, sliced for phở or kept out of the nước chấm, so each person can add their own."
+      citations:
+        - title: "Vietnamese Dipping Sauce (Nước Mắm Chấm), Vicky Pham"
+          url: https://vickypham.com/blog/vietnamese-fish-sauce-dipping-sauce-nuoc-mam-cham/
+        - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+          url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+        - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+          url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- id: greek
+  name: Greek
+  description: The cooking of Greece, built on olive oil, lemon, oregano and feta, with vegetables stewed or baked in tomato and salads of whatever is in season.
+  slotExceptions:
+    - slotType: acid
+      reason: "Greek dishes are sharpened with lemon juice or red wine vinegar, and many cooks use either one in the same dressing."
+      citations:
+        - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+          url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+        - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+          url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+        - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+          url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - slotType: heat
+      reason: "Greek dishes are seasoned with black pepper and seldom with chile, from stuffed vegetables to meatballs and egg and lemon stews."
+      citations:
+        - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+          url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+        - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+          url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+        - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+          url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/

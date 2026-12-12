@@ -1,7 +1,7 @@
 ---
 name: Beef
 category: meat
-cuisines: [japanese, sichuan, levantine, southern-italian, oaxacan, korean, cantonese, persian, moroccan]
+cuisines: [japanese, sichuan, levantine, southern-italian, oaxacan, korean, cantonese, persian, moroccan, vietnamese, greek]
 slotTypes: [protein]
 tip: Slice it thinly across the grain and cook it briefly; thin beef turns chewy if it's simmered too long.
 culturalContext: Nikujaga, beef and potato simmered in a sweet soy broth, is often called the taste of a mother's cooking in Japan; western Japan usually makes it with beef, the east with pork. In Sichuan cooking, beef goes into mapo tofu as mince and into water-boiled beef as thin slices. In Naples, a large piece of beef cooks for hours in genovese, with half again its weight in onions, and in ragù; in Oaxaca, thin salted tasajo is grilled for tlayudas, and chichilo is usually made with beef. Levantine kafta and kibbeh often use beef or lamb.

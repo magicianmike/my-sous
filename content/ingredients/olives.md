@@ -1,7 +1,7 @@
 ---
 name: Olives
 category: condiment
-cuisines: [moroccan]
+cuisines: [moroccan, greek]
 slotTypes: [garnish]
 tip: Add them in the last few minutes of cooking, or only on top, so they stay firm.
 culturalContext: "Olives finish some of Morocco's best-known dishes: chicken with preserved lemon, fish tagine with chermoula, and kefta tagine."

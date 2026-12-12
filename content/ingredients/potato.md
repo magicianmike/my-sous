@@ -10,12 +10,16 @@ colour:
   washDark: "#352d20"
   stroke: "#6a5429"
   strokeDark: "#dfcb9f"
-# A placeholder until the reviewed image arrives.
 image:
   file: potato.png
-  alt: A placeholder, the drawing of a potato on its pale tan.
+  alt: A few potatoes, one halved.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a few whole potatoes with thin golden skins and a little earth on them, one halved to show its pale yellow flesh, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Potatoes are mild and starchy, so they soak up a broth or carry strong seasoning. Waxy potatoes hold their shape when they're simmered or stir-fried; floury ones break down and turn fluffy.

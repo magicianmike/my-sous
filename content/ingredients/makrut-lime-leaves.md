@@ -10,12 +10,16 @@ colour:
   washDark: "#26361a"
   stroke: "#2f5714"
   strokeDark: "#c3e39a"
-# A placeholder until the reviewed image arrives.
 image:
   file: makrut-lime-leaves.png
-  alt: A placeholder, the drawing of a double makrut lime leaf on its pale green.
+  alt: A small pile of glossy, double makrut lime leaves.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small pile of fresh makrut lime leaves, glossy and dark green, each shaped like two leaves joined end to end, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Makrut lime leaves, sometimes sold as kaffir lime leaves, are the glossy leaves of a knobbly Southeast Asian lime, shaped like two leaves joined end to end. They give a strong citrus fragrance with no sourness, and they stay tough when cooked, so they're cut into very fine threads if they're to be eaten.

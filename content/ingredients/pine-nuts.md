@@ -10,12 +10,16 @@ colour:
   washDark: "#372e21"
   stroke: "#7a5c2a"
   strokeDark: "#e8d0a4"
-# A placeholder until the reviewed image arrives.
 image:
   file: pine-nuts.png
-  alt: A placeholder, the drawing of a few pine nuts on their pale cream.
+  alt: A small dish of ivory pine nuts.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a small plain ceramic dish of pine nuts, small, ivory and teardrop-shaped, with a few beside it, seen from about 45 degrees, on a matte worn wood surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Pine nuts are the small, pale seeds of some pine trees. They're rich in oil, so they toast quickly in a dry pan and burn soon after.

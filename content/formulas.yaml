@@ -652,3 +652,108 @@
     - Mix it with {aromatic}, {herb}, {garnish}, beaten {eggs}, pepper, and enough breadcrumbs or flour to hold it together.
     - Shape it into small patties and fry them in olive oil over medium-high heat until golden outside and set in the middle (165°F / 74°C), a few minutes a side.
     - Serve them hot, with {sauce} on the side.
+- id: sizzling-garlic
+  name: Sizzling garlic
+  description: A protein seared fast in olive oil, tossed in a great deal of garlic cooked gently in the same oil with a pinch of heat, and served with bread for the oil.
+  slots:
+    - id: protein
+      role: a protein that cooks fast
+      accepts: protein
+    - id: aromatic
+      role: plenty of garlic
+      ingredients: [garlic]
+    - id: heat
+      role: something hot
+      accepts: heat
+    - id: herb
+      role: a soft herb to finish
+      accepts: soft herb
+      required: false
+  method:
+    - Pat {protein} dry, season it, and sear it in plenty of olive oil over medium-high heat until cooked through, then lift it out.
+    - Lower the heat and cook sliced {aromatic} gently in the same oil until pale gold.
+    - Take the pan off the heat, stir in {heat}, return {protein}, and toss.
+    - Scatter over {herb} and serve straight away, with bread for the oil.
+- id: crispy-potatoes
+  name: Crispy potatoes
+  description: Potatoes fried or roasted until golden outside and soft inside, sauced while they're hot, and finished with a herb.
+  slots:
+    - id: potatoes
+      role: potatoes
+      ingredients: [potato]
+    - id: sauce
+      role: a spicy sauce
+      accepts: sauce
+    - id: cooling
+      role: a rich, cooling sauce
+      accepts: sauce
+      required: false
+    - id: herb
+      role: a soft herb to finish
+      accepts: soft herb
+      required: false
+  method:
+    - Cut {potatoes} into bite-sized pieces and fry them in olive oil over medium heat, or roast them in a hot oven, until golden outside and soft inside.
+    - Salt them while they're hot and pile them on a plate.
+    - Spoon over {sauce}, add a dollop of {cooling}, and scatter over {herb}.
+- id: saltado
+  name: Saltado
+  description: Strips of meat seared over very high heat, tossed with chunky onion, chile, tomato and a salty sauce, then with fries, and served with rice.
+  slots:
+    - id: protein
+      role: meat to cut into strips
+      accepts: protein
+    - id: aromatic
+      role: something oniony
+      accepts: aromatic
+    - id: heat
+      role: a fruity chile
+      accepts: heat
+    - id: vegetable
+      role: a vegetable that softens fast
+      accepts: vegetable
+    - id: sauce
+      role: a salty sauce
+      accepts: sauce
+    - id: potatoes
+      role: potatoes for fries
+      ingredients: [potato]
+    - id: herb
+      role: a soft herb to finish
+      accepts: soft herb
+      required: false
+  method:
+    - Cut {potatoes} into thick fries and fry them until crisp.
+    - Marinate {protein} with {sauce}, vinegar, cumin and pepper for 10 minutes.
+    - Sear it over very high heat, in batches, until browned.
+    - Add {aromatic} and {heat} for a minute, then a splash of stock, then {vegetable} for half a minute.
+    - Toss in the fries and serve at once, with rice and {herb}.
+- id: creamy-chile-stew
+  name: Creamy chile stew
+  description: Poached, shredded meat in a sauce of chile, onion and garlic blended with nuts and soaked bread, finished with cheese and milk, and served with potatoes and rice.
+  slots:
+    - id: protein
+      role: a protein to poach and shred
+      accepts: protein
+    - id: heat
+      role: a mild, fruity chile
+      accepts: heat
+    - id: aromatic
+      role: something oniony
+      accepts: aromatic
+    - id: nuts
+      role: nuts to thicken the sauce
+      ingredients: [pecans, almonds]
+    - id: cheese
+      role: a hard cheese to finish
+      ingredients: [parmesan, manchego]
+      required: false
+    - id: garnish
+      role: something salty on top
+      accepts: garnish
+      required: false
+  method:
+    - Poach {protein} until cooked through, keep the broth, and shred it.
+    - Fry {heat}, {aromatic} and {nuts} lightly, then blend them with bread soaked in the broth until smooth.
+    - Simmer the sauce with the shredded {protein} until thick, and stir in {cheese} and a splash of milk at the end.
+    - Serve it over boiled potatoes, with rice, hard-boiled egg and {garnish}.

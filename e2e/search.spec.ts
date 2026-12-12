@@ -32,8 +32,8 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
 test("arrow keys move through matches, and Escape closes then clears", async ({ page }) => {
   await page.goto("/");
   await search(page).fill("li");
-  await expect(page.getByRole("option")).toHaveText(["Lime", "Dried lime", "Makrut lime leaves", "Cauliflower", "Colatura di alici", "Garlic", "Garlic chives", "Olives", "Salmoriglio", "Scallion"]);
-  for (let i = 0; i < 6; i++) await search(page).press("ArrowDown");
+  await expect(page.getByRole("option")).toHaveText(["Lime", "Dried lime", "Makrut lime leaves", "Alioli", "Cauliflower", "Colatura di alici", "Garlic", "Garlic chives", "Olives", "Salmoriglio", "Scallion"]);
+  for (let i = 0; i < 7; i++) await search(page).press("ArrowDown");
   const garlic = page.getByRole("option", { name: "Garlic", exact: true });
   await expect(garlic).toHaveAttribute("aria-selected", "true");
   await expect(search(page)).toHaveAttribute(
@@ -44,6 +44,8 @@ test("arrow keys move through matches, and Escape closes then clears", async ({ 
   await expect(page.getByRole("option", { name: "Colatura di alici" })).toHaveAttribute("aria-selected", "true");
   await search(page).press("ArrowUp");
   await expect(page.getByRole("option", { name: "Cauliflower" })).toHaveAttribute("aria-selected", "true");
+  await search(page).press("ArrowUp");
+  await expect(page.getByRole("option", { name: "Alioli" })).toHaveAttribute("aria-selected", "true");
   await search(page).press("ArrowUp");
   await expect(page.getByRole("option", { name: "Makrut lime leaves" })).toHaveAttribute("aria-selected", "true");
   await search(page).press("ArrowUp");

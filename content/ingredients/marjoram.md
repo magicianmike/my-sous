@@ -10,12 +10,16 @@ colour:
   washDark: "#283025"
   stroke: "#4a5d3e"
   strokeDark: "#c3d4b6"
-# A placeholder until the reviewed image arrives.
 image:
   file: marjoram.png
-  alt: A placeholder, the drawing of a sprig of marjoram on its pale grey-green.
+  alt: A loose bunch of fresh marjoram with small oval leaves.
   provenance:
-    made: placeholder
-    date: "2026-12-11"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of a loose bunch of fresh marjoram, small, soft, grey-green oval leaves on thin stems, seen from about 45 degrees, on a matte linen surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-12"
+    review:
+      date: "2026-12-12"
+      matches: true
 ---
 Marjoram is a soft-leaved, very fragrant herb. Its leaves are at their most aromatic shortly before the plant flowers, and they're stripped from the stems and used whole or chopped.

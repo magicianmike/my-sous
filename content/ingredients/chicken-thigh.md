@@ -25,12 +25,16 @@ colour:
   washDark: "#3b2d18"
   stroke: "#7a4b10"
   strokeDark: "#f1c98a"
-# A placeholder until the reviewed image arrives.
 image:
   file: chicken-thigh.png
-  alt: A placeholder, the drawing of a chicken thigh on its pale tan.
+  alt: Four raw boneless chicken thighs on a plate, two with skin.
   provenance:
-    made: placeholder
-    date: "2026-11-06"
+    made: ai-generated
+    model: GPT-6 (OpenAI)
+    prompt: "A natural, editorial food photograph of four raw boneless chicken thighs, two skin-on and two skinless, on a plain grey ceramic plate with nothing else on it, seen from about 45 degrees, on a matte stone surface, soft daylight from the left, shallow depth of field, muted natural colours, true to life, fresh and in prime condition: unblemished, unbruised and at its best, as if just bought from a good market. No people, no hands, no text, no packaging, no brand names. 3:2 landscape, subject centred with space around it, the top corners left clear. Match the light, surface, colour and style of the two attached reference images, but don't copy their subjects."
+    date: "2026-12-11"
+    review:
+      date: "2026-12-11"
+      matches: true
 ---
 Thighs have more fat and collagen than breast meat, so they stay tender and moist and forgive a few extra minutes of cooking; they're often better cooked past the safe minimum, to about 175°F / 79°C. Boneless thighs cook faster than bone-in.

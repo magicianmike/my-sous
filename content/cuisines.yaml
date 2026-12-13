@@ -296,3 +296,9 @@
 - id: peruvian
   name: Peruvian
   description: The cooking of Peru, built on its chiles, ají amarillo and ají panca, on potatoes, rice and lime, and on stir-fries from the Cantonese settlers who brought the wok and soy sauce.
+- id: southern-us
+  name: Southern US
+  description: The home cooking of the American South, built on buttermilk, cornmeal, bacon and cast iron, with fried chicken, baked mac and cheese and skillet cornbread for Sunday supper.
+- id: midwestern
+  name: Midwestern
+  description: The home cooking of the American Midwest, built on ground beef, sweet corn, potatoes and cheddar, with hotdish, the Upper Midwest's casserole, at potlucks and church suppers.

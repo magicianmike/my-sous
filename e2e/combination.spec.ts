@@ -215,7 +215,7 @@ test("removing an Ingredient updates the Combination and announces it", async ({
 });
 
 async function tabTo(page: Page, target: Locator) {
-  for (let i = 0; i < 80; i++) {
+  for (let i = 0; i < 160; i++) {
     await page.keyboard.press("Tab");
     if (await target.evaluate((el) => el === document.activeElement)) return;
   }

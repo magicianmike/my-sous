@@ -1,7 +1,7 @@
 ---
 name: Bell pepper
 category: produce
-cuisines: [greek, spanish]
+cuisines: [greek, spanish, southern-us]
 slotTypes: [vegetable]
 tip: Green peppers bring a slight tang and bitterness; red, yellow or orange ones are sweeter.
 culturalContext: Green pepper is one of the six things in a traditional Greek salad, and peppers are stuffed alongside tomatoes for gemista, one of the most popular dishes in Greek tavernas and homes.

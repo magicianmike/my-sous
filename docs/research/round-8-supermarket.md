@@ -1,0 +1,108 @@
+# Research for round 8: US supermarket staples
+
+New Ingredients common in US supermarkets that MySous didn't have: broccoli, mushrooms, asparagus, pumpkin, butternut squash, smoked sausage, mozzarella, beets, turnips, rutabaga, sweet potato, Brussels sprouts, leeks, cabbage, celery and parsnips. No new Formulas: they fill the Slots of the existing ones.
+
+## Method
+
+- Every URL cited here was fetched and read during this research. Quotes are verbatim, as the fetch tool returned them. "(paraphrase)" marks text that isn't.
+- Most of these are everyday vegetables, so most Pairings carry no Cuisine. A Pairing names a Cuisine only where its source ties it to one: Southern US (South Your Mouth, Berly's Kitchen, Southern Bite, and Louisiana's holy trinity), Midwestern (Upper Peninsula pasties, Minnesota wild rice soup) and Southern Italian (caprese, from Campania).
+- Turkey and kale were considered and left out. The turkey pages read refused the fetch (403); kale's only source was a page titled with a word the copy test bans.
+- Refused or empty: Foodie with Family and Michigan State University on pasties, The Forked Spoon on the holy trinity, Grilled Cheese Social on turkey.
+- No *Flavour Thesaurus*, *Flavor Bible* or compound data (ADR 0001).
+
+## Sources
+
+- **[SYM-cabbage]** Southern Cooked Cabbage, Mandy Rivers, South Your Mouth. https://www.southyourmouth.com/2012/10/fried-cabbage.html
+  - "Cabbage cooked the Southern way by sauteing in bacon grease then slowly cooking until tender."
+  - "This “frying” method is really just sautéing it in a little fat then covering with a lid so the water that’s released from the cabbage can steam it."
+  - "This is also exactly how I cook collard greens (and mustard or turnip greens)."
+- **[SYM-sprouts]** Roasted Brussels Sprouts, Mandy Rivers, South Your Mouth. https://www.southyourmouth.com/2015/03/roasted-brussels-sprouts.html
+  - Brussels sprouts, olive oil, sea salt, garlic; 400°F for 18 to 20 minutes (paraphrase).
+  - "You want a nice roasted char on the bottom but there’s a fine line between charred and burned."
+  - "Cut them in half. Opening sprouts releases the acidic compound in them that can make them taste bitter."
+  - "These are excellent served with freshly grated parmesan cheese."
+- **[SYM-sprouts-bacon]** Shredded Brussels Sprouts with Bacon, Pecans & Dried Cranberries, Mandy Rivers, South Your Mouth. https://www.southyourmouth.com/2021/11/craisin-bacon-shredded-brussels-sprouts.html
+  - "Thinly sliced brussels sprouts sautéed with crispy bacon, toasted crunchy pecans and sweet, tangy dried cranberries makes a perfect side dish recipe for Thanksgiving or Christmas dinner!"
+- **[SYM-sweetpotato]** Sweet Potato Casserole with Pecan Topping, Mandy Rivers, South Your Mouth. https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
+  - Sweet potatoes, sugar, milk, egg, butter, vanilla, salt; topping of brown sugar, pecans, flour and butter.
+  - "We make this everything Thanksgiving and also any time we're serving baked ham (almost always at Christmas and Easter dinners!)."
+  - "Baking them concentrates the delicious flavor and keeps the potatoes from being water-logged."
+- **[BK-asparagus]** Roasted Asparagus, Kimberly Vargo, Berly's Kitchen. https://www.berlyskitchen.com/roasted-asparagus/
+  - "Or, jazz it up with a spritz of lemon juice, minced garlic, and some shredded parmesan cheese."
+  - "When cooking asparagus in oven, you’ll want to wait until just before the asparagus finishes roasting before adding it." "Otherwise, the minced garlic may burn."
+  - "It’s important to dry the asparagus well, so it doesn’t steam."
+  - "Crumbled bacon adds extra flavor and texture to this simple asparagus recipe."
+- **[BK-sprouts-asparagus]** Roasted Brussels Sprouts Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen. https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+  - "This dish brings together two of my favorites—roasted brussels sprouts and roasted asparagus."
+  - "It’s the perfect blend of savory and sweet, making it a great side for Thanksgiving, Christmas, or weeknight dinners."
+- **[BK-cabbage]** Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen. https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+  - Bacon, white onion, garlic, green cabbage, salt, black pepper, Cajun seasoning, smoked paprika.
+  - "Don’t drain the bacon grease! We use that to cook the cabbage and it adds so much flavor."
+- **[BK-sweetpotato]** Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen. https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/
+  - Sweet potatoes, brown sugar, butter, salt, cinnamon, nutmeg, eggs; streusel of butter, brown sugar, flour, cinnamon and pecans.
+  - "Sweet Potato Casserole is a must make side dish for any Thanksgiving feast!"
+  - "We’ve found that cinnamon adds just the right amount of fall flavor."
+- **[PE-squash]** Butternut Squash Soup With Cream Cheese, Megan Porta, Pip and Ebby. https://pipandebby.com/pip-ebby/butternut-squash-soup/
+  - Butter, onion, butternut squash, water, chicken bouillon, salt, pepper, cayenne, cream cheese.
+  - "Try adding an extra 1/4 teaspoon cayenne pepper and a few cloves of garlic."
+  - "Use your favorite combination of the following seasonings: cayenne pepper, salt, black pepper, marjoram, allspice, paprika, nutmeg and ginger."
+- **[PE-sprouts]** Oven Roasted Brussels Sprouts Recipe, Megan Porta, Pip and Ebby. https://pipandebby.com/pip-ebby/roasted-brussels-sprouts/
+  - "Add minced garlic to the pan for an extra boost of flavor OR a sprinkling of garlic powder!"
+  - "Add chopped (uncooked) bacon for a meaty, even more delicious side."
+- **[PE-wildrice]** Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby. https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+  - Olive oil, garlic, onion, celery, carrots, mushrooms, seasoned salt, wild rice, chicken broth, cream of potato soup, chicken, half and half, parsley.
+  - "The wild rice adds a Minnesota touch to this creamy chicken wild rice soup, but!"
+  - "Fresh mushrooms taste amazing in this nutty wild rice soup!"
+- **[EL-trinity]** The Holy Trinity of Cajun Cooking, Explore Louisiana (Louisiana Office of Tourism). https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+  - "These three simple ingredients form the base of most Cajun and Creole dishes."
+  - "They all begin with these three finely chopped vegetables sautéed in a small amount of oil or fat – often drippings left in the pan from browning the hot, smoked or andouille sausages that make their way to the finished dish as well."
+  - "Given Cajun cooking’s French-derived beginnings, its Holy Trinity is very similar to that country’s classic culinary trio, the French mirepoix, a traditional blend of onion, carrots and celery that is ground zero for most French cuisine."
+  - "But unlike mirepoix’s ratio of two parts onion to one part carrot and celery, the Cajun Trinity can be a simple one-one-one ratio — although some Louisiana chefs like shake up that mix and throw in a bit more onion for kick."
+- **[OUAC-gumbo]** Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef. https://www.onceuponachef.com/recipes/gumbo.html
+  - "Gumbo is one of Louisiana’s most iconic dishes, and there are countless ways to make it."
+  - "But no matter the variation, two things are essential: a rich, deeply browned roux (pronounced “roo”)—a mixture of fat and flour cooked until it’s the color of chocolate—and the holy trinity of onions, bell peppers, and celery."
+  - "Andouille is a seasoned and smoked sausage made from pork, most often associated with Louisiana Creole cuisine."
+  - "Spoon the gumbo over hot white rice and dig in."
+- **[NB-caprese]** Caprese Salad Recipe, Guido Pedrelli, Nonna Box. https://nonnabox.com/caprese-salad
+  - "Very typical of Campania cuisine, Caprese salad is composed of slices of plump ripe tomatoes, fresh buffalo mozzarella cheese, and leaves of aromatic basil that are seasoned with a bit of olive oil, salt, fresh ground black pepper, and a pinch of oregano."
+  - "And one can not help but notice that its bright colors resemble the Italian flag!"
+- **[RFI-caprese]** Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy. https://www.recipesfromitaly.com/?p=5052
+  - "Many others prefer to use Fior di latte mozzarella, a whole cow's milk mozzarella typical of Campania."
+  - "Buffalo mozzarella is saltier and firmer." "Fior di latte mozzarella is more delicate."
+  - "Our tip is to choose, according to your taste, whether to use basil OR oregano."
+- **[LL-leek]** Potato Leek Soup, Jeanine Donofrio and Phoebe Moore, Love and Lemons. https://www.loveandlemons.com/potato-leek-soup/
+  - "Leeks have a dirty secret: even if they look clean on the outside, their inner layers can hold a LOT of grit and sand."
+  - "Add the potatoes, garlic, broth, and thyme and simmer until the potatoes are tender, about 20 minutes."
+  - "Stir in the milk or cream and lemon juice, if using."
+- **[OUAC-leek]** Potato Leek Soup, Jennifer Segal, Once Upon a Chef. https://www.onceuponachef.com/recipes/potato-leek-soup.html
+  - "This potato leek soup recipe, or potage parmentier, is a French classic."
+  - "Use only the white and light green parts, and wash them thoroughly to remove any hidden grit."
+- **[LL-beets]** Roasted Beets, Jeanine Donofrio and Phoebe Moore, Love and Lemons. https://www.loveandlemons.com/roasted-beets/
+  - The garnishes it suggests: sherry or balsamic vinegar, lemon or orange juice, thyme, parsley or chives, feta or goat cheese (paraphrase).
+  - "I add drizzles of fresh orange and lemon juice, olive oil, and balsamic vinegar and top it all off with goat cheese and toasted walnuts."
+- **[LL-pumpkin]** Pumpkin Soup, Jeanine Donofrio and Phoebe Moore, Love and Lemons. https://www.loveandlemons.com/pumpkin-soup-recipe/
+  - "Curry spices – Ginger, turmeric, cumin, cardamom, and coriander add warm, aromatic flavor."
+  - "It makes this soup rich and creamy without any heavy cream or dairy." (of coconut milk)
+  - "Apple cider vinegar – Its tangy flavor balances the squash’s sweetness."
+- **[LL-broccoli]** Roasted Broccoli, Jeanine Donofrio and Phoebe Moore, Love and Lemons. https://www.loveandlemons.com/roasted-broccoli/
+  - "You can also roast lemon halves along with the broccoli. Right when they come out of the oven, squeeze the roasted lemon juice over the florets. Then, finish them with a big sprinkle of red pepper flakes."
+  - "If the florets are too close together on the sheet pan, they will steam in the oven, and they won't get brown and crisp."
+  - "In the final few minutes of baking, sprinkle florets with grated Parmesan cheese and minced garlic."
+- **[LL-roots]** Roasted Root Vegetables, Jeanine Donofrio and Phoebe Moore, Love and Lemons. https://www.loveandlemons.com/roasted-root-vegetables/
+  - Beets, carrot, parsnips, sweet potato, turnip; rosemary, sage, thyme; olive oil; 425°F (paraphrase).
+  - "I recommend using two baking sheets in this recipe and grouping vegetables with similar cooking times together."
+  - "Place the beets and carrots on one baking sheet and the sweet potatoes, parsnips, and turnips on the other."
+- **[LL-mushrooms]** Sauteed Mushrooms, Jeanine Donofrio and Phoebe Moore, Love and Lemons. https://www.loveandlemons.com/sauteed-mushrooms/
+  - "The secret is cooking the mushrooms with a little soy sauce, which deepens their umami flavor."
+  - "Fresh garlic, herbs, and a splash of white wine vinegar round out their rich, savory taste."
+  - "The salt draws moisture out of the mushrooms, which fills the pan with steam that stops them from browning."
+- **[SB-turnips]** Southern Turnip Greens, Stacey Little, Southern Bite. https://southernbite.com/southern-turnip-greens/
+  - "Cooked up slow with smoked meat, they’re tender, packed with flavor, and have just the right hint of earthiness."
+  - "Ham hocks are the classic go-to and my personal favorite."
+  - "They pair perfectly with cornbread (you gotta have cornbread), fried chicken, pork chops, or a big ol’ pot of beans."
+  - The roots can be peeled, cubed and added with the greens (paraphrase).
+- **[TOH-pasty]** Upper Peninsula Pasties, Val Goodrich, Taste of Home (recipe by Carole Derifield). https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+  - Red potatoes, rutabagas, ground beef, ground pork, onions, salt, pepper, garlic powder, butter, in a shortening dough.
+  - "Once the Cornish mining industry collapsed in the 1800s, the workers emigrated all over the world (including to Michigan's upper peninsula) for a new start, bearing the recipe for their national dish."
+  - "This root vegetable is similar to turnips, cabbages and radishes. It adds a nice textural contrast to the softer filling ingredients."
+  - "It's traditional to stuff the dough with the uncooked filling and let it all bake together in order to create a gravy inside the pasty."

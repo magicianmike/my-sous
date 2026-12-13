@@ -6298,3 +6298,583 @@
   citations:
     - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
       url: https://tastecooking.com/never-late-make-first-hotdish/
+
+# Round 8: US supermarket staples (research in docs/research/round-8-supermarket.md)
+
+- ingredients: [cabbage, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern cooked cabbage is sautéed in bacon grease, then covered so the water it gives off steams it tender."
+  citations:
+    - title: "Southern Cooked Cabbage, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/fried-cabbage.html
+    - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+
+- ingredients: [cabbage, onion]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern fried cabbage starts with onion and garlic softened in bacon fat."
+  citations:
+    - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+
+- ingredients: [cabbage, smoked-paprika]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "A little Cajun seasoning and smoked paprika season Southern fried cabbage."
+  citations:
+    - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+
+- ingredients: [sweet-potato, pecans]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Whipped sweet potatoes under a crumbly pecan topping make sweet potato casserole, a Thanksgiving side."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Topping, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
+    - title: "Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/
+
+- ingredients: [sweet-potato, cinnamon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Cinnamon, with a little nutmeg, gives sweet potato casserole its fall flavour."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/
+
+- ingredients: [sweet-potato, eggs]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Beaten egg sets the whipped sweet potato filling of a casserole as it bakes."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Topping, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
+    - title: "Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/
+
+- ingredients: [sweet-potato, pork]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Sweet potato casserole is served with baked ham at Christmas and Easter."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Topping, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
+
+- ingredients: [turnips, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern turnip greens, often with the roots, simmer slowly with smoked meat such as ham hock or bacon."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [turnips, onion]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Onion and garlic go into the pot with Southern turnip greens and smoked meat."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [turnips, cornmeal]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Turnip greens are served with cornbread in the South."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [turnips, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Southern turnip greens are served alongside fried chicken or pork chops."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [brussels-sprouts, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Shredded Brussels sprouts are sautéed in bacon drippings for a Thanksgiving or Christmas side."
+  citations:
+    - title: "Shredded Brussels Sprouts with Bacon, Pecans & Dried Cranberries, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2021/11/craisin-bacon-shredded-brussels-sprouts.html
+    - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+
+- ingredients: [brussels-sprouts, pecans]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Toasted pecans and dried cranberries go into shredded Brussels sprouts with bacon."
+  citations:
+    - title: "Shredded Brussels Sprouts with Bacon, Pecans & Dried Cranberries, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2021/11/craisin-bacon-shredded-brussels-sprouts.html
+
+- ingredients: [brussels-sprouts, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Brussels sprouts are tossed with olive oil and garlic and roasted at 400°F until charred on the bottom."
+  citations:
+    - title: "Roasted Brussels Sprouts, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2015/03/roasted-brussels-sprouts.html
+    - title: "Oven Roasted Brussels Sprouts, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/roasted-brussels-sprouts/
+
+- ingredients: [brussels-sprouts, parmesan]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Freshly grated Parmesan goes over roasted Brussels sprouts."
+  citations:
+    - title: "Roasted Brussels Sprouts, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2015/03/roasted-brussels-sprouts.html
+
+- ingredients: [celery, onion]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Onion, celery and green bell pepper are the holy trinity of Cajun and Creole cooking, the base of gumbo."
+      detail: "Many Louisiana cooks use a little more onion than celery and pepper."
+  citations:
+    - title: "The Holy Trinity of Cajun Cooking, Explore Louisiana"
+      url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [celery, bell-pepper]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Celery and green bell pepper, with onion, start most Cajun and Creole dishes."
+  citations:
+    - title: "The Holy Trinity of Cajun Cooking, Explore Louisiana"
+      url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [smoked-sausage, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Smoked andouille and shrimp go into Louisiana gumbo."
+  citations:
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [smoked-sausage, celery]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "The holy trinity is often softened in the drippings from browning smoked or andouille sausage."
+  citations:
+    - title: "The Holy Trinity of Cajun Cooking, Explore Louisiana"
+      url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+
+- ingredients: [smoked-sausage, rice]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Gumbo with andouille is served around white rice."
+  citations:
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [rutabaga, beef]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Upper Peninsula pasties are filled with raw beef, pork, potato, rutabaga and onion, which bake together into their own gravy."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+
+- ingredients: [rutabaga, potato]
+  cuisines: [midwestern]
+  reasons:
+    - category: texture
+      note: "Rutabaga gives a pasty's softer potato filling a textural contrast."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+
+- ingredients: [rutabaga, onion]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Chopped onion goes into the rutabaga and potato filling of an Upper Peninsula pasty."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+
+- ingredients: [rutabaga, pork]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Ground pork and beef together fill some Upper Peninsula pasties with the rutabaga."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+
+- ingredients: [celery, mushrooms]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Celery, carrots, onion and mushrooms go into Minnesota chicken wild rice soup."
+  citations:
+    - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+
+- ingredients: [mushrooms, carrot]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Mushrooms and carrots are softened together for Minnesota chicken wild rice soup."
+  citations:
+    - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+
+- ingredients: [celery, carrot]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Sliced celery and carrots go into Minnesota chicken wild rice soup in equal measure."
+  citations:
+    - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+
+- ingredients: [mozzarella, tomato]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Caprese salad, typical of Campania, is sliced ripe tomato and fresh mozzarella with basil and olive oil, in the colours of Italy's flag."
+  citations:
+    - title: "Caprese Salad Recipe, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/caprese-salad
+    - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/?p=5052
+
+- ingredients: [mozzarella, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Fresh basil leaves are layered with mozzarella and tomato for caprese salad."
+  citations:
+    - title: "Caprese Salad Recipe, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/caprese-salad
+    - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/?p=5052
+
+- ingredients: [mozzarella, oregano]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "A pinch of dried oregano finishes one Campanian caprese; another Italian cook uses oregano or basil, never both."
+  citations:
+    - title: "Caprese Salad Recipe, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/caprese-salad
+    - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/?p=5052
+
+- ingredients: [asparagus, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A spritz of lemon juice brightens roasted asparagus."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+
+- ingredients: [asparagus, parmesan]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Shredded Parmesan goes over roasted asparagus with lemon and garlic."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+
+- ingredients: [asparagus, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Minced garlic goes onto roasting asparagus near the end, so it doesn't burn."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+
+- ingredients: [asparagus, bacon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Crumbled bacon adds flavour and crunch to roasted asparagus."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+    - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+
+- ingredients: [asparagus, brussels-sprouts]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Brussels sprouts and asparagus roast together on one sheet, then get bacon and dried cranberries."
+  citations:
+    - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+
+- ingredients: [leeks, potato]
+  cuisines: []
+  reasons:
+    - category: texture
+      note: "Leeks and potatoes, simmered and blended, make potato leek soup, the French potage parmentier."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/
+    - title: "Potato Leek Soup, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/potato-leek-soup.html
+
+- ingredients: [leeks, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Fresh thyme sprigs simmer with leeks and potatoes in potato leek soup."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/
+    - title: "Potato Leek Soup, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/potato-leek-soup.html
+
+- ingredients: [leeks, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Garlic softens with the leeks in butter for potato leek soup."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/
+    - title: "Potato Leek Soup, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/potato-leek-soup.html
+
+- ingredients: [leeks, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A little fresh lemon juice brightens creamy potato leek soup."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/
+
+- ingredients: [beets, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Roasted beets are dressed with fresh lemon or orange juice."
+  citations:
+    - title: "Roasted Beets, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-beets/
+
+- ingredients: [beets, feta]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Crumbled feta or goat cheese goes over roasted beets."
+  citations:
+    - title: "Roasted Beets, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-beets/
+
+- ingredients: [beets, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Chopped fresh thyme, parsley or chives finish roasted beets."
+  citations:
+    - title: "Roasted Beets, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-beets/
+
+- ingredients: [beets, parsnips]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Beets and parsnips roast together with rosemary, sage and thyme as roasted root vegetables."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/
+
+- ingredients: [parsnips, sweet-potato]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Parsnips, sweet potato and turnip roast on one sheet, since they take about the same time."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/
+
+- ingredients: [parsnips, turnips]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Parsnips and turnips roast together, tossed in olive oil and herbs."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/
+
+- ingredients: [parsnips, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Thyme, rosemary and sage are roasted with parsnips and other roots."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/
+
+- ingredients: [pumpkin, ginger]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Ginger, cumin, turmeric, cardamom and coriander warm pumpkin soup."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/
+
+- ingredients: [pumpkin, coconut-milk]
+  cuisines: []
+  reasons:
+    - category: texture
+      note: "Coconut milk makes pumpkin soup rich and creamy without cream."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/
+
+- ingredients: [pumpkin, cumin]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Ground cumin goes into curried pumpkin soup with ginger and coriander."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/
+
+- ingredients: [pumpkin, cider-vinegar]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A tablespoon of apple cider vinegar balances pumpkin soup's sweetness."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/
+
+- ingredients: [butternut-squash, onion]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Onion softened in butter starts a butternut squash soup."
+  citations:
+    - title: "Butternut Squash Soup with Cream Cheese, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/butternut-squash-soup/
+
+- ingredients: [butternut-squash, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "A few cloves of garlic can go into butternut squash soup."
+  citations:
+    - title: "Butternut Squash Soup with Cream Cheese, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/butternut-squash-soup/
+
+- ingredients: [butternut-squash, marjoram]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Marjoram, nutmeg, allspice, paprika or ginger can season butternut squash soup."
+  citations:
+    - title: "Butternut Squash Soup with Cream Cheese, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/butternut-squash-soup/
+
+- ingredients: [broccoli, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Fresh or roasted lemon juice is squeezed over roasted broccoli."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [broccoli, parmesan]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Grated Parmesan and garlic go onto roasting broccoli for its last few minutes."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [broccoli, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Minced garlic goes onto broccoli near the end of roasting."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [broccoli, dried-chile]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Red pepper flakes finish roasted broccoli."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [mushrooms, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Fresh thyme goes into sautéed mushrooms at the end, with garlic."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [mushrooms, soy-sauce]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "A little soy sauce deepens the savoury flavour of sautéed mushrooms."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [mushrooms, white-wine-vinegar]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A splash of white wine vinegar deglazes the pan and brightens browned mushrooms."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [mushrooms, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Garlic goes into browned mushrooms once their moisture has cooked off."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/

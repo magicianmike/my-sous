@@ -1646,11 +1646,11 @@
       url: https://thewoksoflife.com/sichuan-boiled-beef/
 
 - ingredients: [beef, potato]
-  cuisines: [japanese, levantine, persian, peruvian]
+  cuisines: [japanese, levantine, persian, peruvian, midwestern]
   reasons:
     - category: tradition
       note: "Beef and potato simmer together in Japanese nikujaga, and Palestinian kafta is baked between thin rounds of potato."
-      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth. Persian khoresh gheymeh, beef and split peas, is topped with potatoes roasted crisp with turmeric. Thick French fries are tossed into lomo saltado, and considered essential to it."
+      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth. Persian khoresh gheymeh, beef and split peas, is topped with potatoes roasted crisp with turmeric. Thick French fries are tossed into lomo saltado, and considered essential to it. Ground beef under a crown of tater tots is Minnesota hotdish."
   citations:
     - title: "肉じゃが (nikujaga), Ministry of Agriculture, Forestry and Fisheries of Japan"
       url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe112.html
@@ -1664,13 +1664,17 @@
       url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
     - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
       url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
 
 - ingredients: [beef, onion]
-  cuisines: [japanese, levantine, southern-italian, korean, cantonese, moroccan, peruvian]
+  cuisines: [japanese, levantine, southern-italian, korean, cantonese, moroccan, peruvian, midwestern]
   reasons:
     - category: tradition
       note: "Onion sweetens beef: simmered in nikujaga and gyudon, mixed into Levantine kafta and kibbeh, and cooked for hours with it in Neapolitan genovese."
-      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun. Finely chopped or grated onion goes into Moroccan kefta with paprika and cumin. Chunky red onion is stir-fried with the beef in lomo saltado."
+      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun. Finely chopped or grated onion goes into Moroccan kefta with paprika and cumin. Chunky red onion is stir-fried with the beef in lomo saltado. Onion is softened before the ground beef goes in for a Minnesota hotdish."
   citations:
     - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
       url: https://www.justonecookbook.com/gyudon/
@@ -1694,6 +1698,8 @@
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
     - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
       url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
 
 - ingredients: [beef, scallion]
   cuisines: [sichuan, japanese, korean]
@@ -1800,11 +1806,11 @@
       url: https://www.chinasichuanfood.com/spicy-and-sour-potato/
 
 - ingredients: [potato, green-beans]
-  cuisines: [japanese, southern-italian]
+  cuisines: [japanese, southern-italian, midwestern]
   reasons:
     - category: tradition
       note: "Green beans are a common last-minute green in nikujaga, and boiled with potatoes for a Pugliese summer salad."
-      detail: "Blanch them briefly and add them right at the end, so they stay bright."
+      detail: "Blanch them briefly and add them right at the end, so they stay bright. Green beans go under the tater tots of a Minnesota hotdish."
   citations:
     - title: "Nikujaga (Japanese Meat and Potato Stew), Namiko Hirasawa Chen, Just One Cookbook"
       url: https://www.justonecookbook.com/nikujaga/
@@ -1814,6 +1820,8 @@
       url: https://www.sedicipuglia.it/2016/07/insalata-di-ortaggi-fagiolini-e-patate.html
     - title: "Graziella Giannuzzi, Insalata di fagiolini e patate alla pugliese, Cucina con me Graziella"
       url: https://www.cucinaconmegraziellaeraffaele.it/insalata-di-fagiolini-e-patate-alla-pugliese/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
 
 - ingredients: [green-beans, pork]
   cuisines: [sichuan, oaxacan]
@@ -2156,10 +2164,11 @@
       url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
 
 - ingredients: [beef, green-beans]
-  cuisines: [levantine, oaxacan]
+  cuisines: [levantine, oaxacan, midwestern]
   reasons:
     - category: tradition
       note: "Beef and green beans stew together in Palestinian fasolia and in Oaxacan chichilo."
+      detail: "Green beans and corn go into the beef filling of a Minnesota hotdish."
   citations:
     - title: "Fasolia (green bean stew), Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/fasolia-green-bean-stew/
@@ -2167,6 +2176,8 @@
       url: https://www.omayahcooks.com/blog/2019/1/30/fosolia-syrian-braised-green-beans-with-lamb
     - title: "Chichilo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
       url: https://laroussecocina.mx/palabra/chichilo/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
 
 - ingredients: [beef, garlic]
   cuisines: [levantine, peruvian]
@@ -6063,3 +6074,227 @@
   citations:
     - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
       url: https://www.eatperu.com/aji-de-gallina/
+
+# Round 7: Southern US and Midwestern (research in docs/research/round-7-*.md)
+
+- ingredients: [buttermilk, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern fried chicken soaks in buttermilk for hours before it's dredged and fried; its tangy acidity tenderizes the meat."
+      detail: "Soak it at least 4 hours, or overnight, in the fridge."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [buttermilk, hot-sauce]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Hot sauce goes into the buttermilk that Southern fried chicken soaks in."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [thyme, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Dried thyme always goes into the seasoned flour for Southern fried chicken, and sprigs into the buttermilk."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [smoked-paprika, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Smoked paprika seasons both the buttermilk and the flour for Southern fried chicken."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [hot-sauce, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Southern fried chicken is served hot with flaky salt and a drizzle of hot sauce."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [buttermilk, cornmeal]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Plain cornmeal and buttermilk make classic Southern skillet cornbread."
+  citations:
+    - title: "Skillet Buttermilk Cornbread, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2014/03/skillet-cornbread.html
+
+- ingredients: [cornmeal, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern cornbread bakes in a cast iron skillet sizzling with bacon grease, for a crisp crust."
+  citations:
+    - title: "Skillet Buttermilk Cornbread, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2014/03/skillet-cornbread.html
+
+- ingredients: [buttermilk, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Buttermilk, a hot cast iron skillet and bacon grease are the three things one Southern cook says great cornbread needs."
+  citations:
+    - title: "Skillet Buttermilk Cornbread, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2014/03/skillet-cornbread.html
+
+- ingredients: [cheddar, eggs]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Eggs and evaporated milk make the custard that sets Southern baked mac and cheese, with no roux."
+      detail: "Let it rest 10 minutes after baking, so it sets but stays creamy."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, paprika]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Paprika, ground mustard and black pepper season the cheesy custard of Southern baked mac and cheese."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, hot-sauce]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "A dash of hot sauce goes into the custard for Southern baked mac and cheese."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Baked mac and cheese is served with Southern fried chicken."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [cheddar, pork]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Baked mac and cheese is served with barbecue ribs."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [beef, sweet-corn]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Ground beef, sweet corn and green beans fill a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [sweet-corn, green-beans]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Corn and green beans are the classic vegetables of a Minnesota tater tot hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, cheddar]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Shredded cheddar melts over the beef and tater tots of a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [cheddar, potato]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Cheddar is baked melted and bubbly over the tater tots on a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, worcestershire-sauce]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "A tablespoon of Worcestershire sauce seasons the beef filling of a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, ketchup]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "A little ketchup goes into the beef filling of a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [worcestershire-sauce, ketchup]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Ketchup and Worcestershire sauce together season a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [sweet-corn, bacon]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "A Minnesota cook caramelises sweet corn in bacon fat for her hotdish."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [bacon, onion]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Onion is softened and lightly caramelised in bacon fat for a Minnesota hotdish."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [sweet-corn, onion]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Onion and sweet corn caramelise together in bacon fat for a Minnesota hotdish."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [bacon, beef]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Bacon and ground beef go into one Minnesota cook's hotdish, which skips the creamy binder for bacon fat."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/

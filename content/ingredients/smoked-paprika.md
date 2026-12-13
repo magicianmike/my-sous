@@ -1,7 +1,7 @@
 ---
 name: Smoked paprika
 category: spice
-cuisines: [spanish]
+cuisines: [spanish, southern-us]
 slotTypes: [heat, aromatic]
 tip: "Stir it in off the heat or over low heat, for a moment, at the end: it scorches quickly and turns bitter."
 culturalContext: In Spain, hot smoked paprika gives gambas al ajillo picantes, garlic shrimp, their kick, and sweet smoked paprika flavours patatas a la riojana, a chorizo and potato stew from La Rioja.

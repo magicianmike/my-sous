@@ -757,3 +757,95 @@
     - Fry {heat}, {aromatic} and {nuts} lightly, then blend them with bread soaked in the broth until smooth.
     - Simmer the sauce with the shredded {protein} until thick, and stir in {cheese} and a splash of milk at the end.
     - Serve it over boiled potatoes, with rice, hard-boiled egg and {garnish}.
+- id: buttermilk-fried
+  name: Buttermilk fried
+  description: Pieces soaked for hours in seasoned buttermilk, dredged in seasoned flour and fried until golden, crisp and cooked through.
+  slots:
+    - id: protein
+      role: something to fry
+      accepts: protein
+    - id: soak
+      role: buttermilk to soak it in
+      ingredients: [buttermilk]
+    - id: heat
+      role: something hot for the soak and the flour
+      accepts: heat
+    - id: aromatic
+      role: a dried herb or spice for the flour
+      accepts: aromatic
+      required: false
+  method:
+    - Whisk {heat} into {soak} with salt and pepper, add {protein}, and leave it in the fridge for at least 4 hours.
+    - Season flour with {aromatic}, salt and pepper, and stir in a few spoonfuls of the soak for a craggy crust.
+    - Dredge each piece, rest it a few minutes, and fry it in oil at 325 to 350°F until golden and cooked through.
+- id: baked-mac
+  name: Baked mac and cheese
+  description: Macaroni tossed with butter and cheese, bound with a custard of eggs and milk, topped with more cheese and baked until set in the middle and bubbling at the edges.
+  slots:
+    - id: cheese
+      role: a cheese that melts
+      ingredients: [cheddar, parmesan, manchego]
+    - id: eggs
+      role: eggs for the custard
+      ingredients: [eggs]
+    - id: aromatic
+      role: a spice for the custard
+      accepts: aromatic
+      required: false
+    - id: heat
+      role: a dash of heat
+      accepts: heat
+      required: false
+  method:
+    - Boil macaroni until a little underdone, drain it, and toss it with butter and most of {cheese}.
+    - Whisk {eggs} with evaporated milk, milk, {aromatic}, {heat} and salt, and stir it through.
+    - Top it with the rest of {cheese} and bake until set in the middle and bubbling at the edges, then let it rest.
+- id: skillet-cornbread
+  name: Skillet cornbread
+  description: A thin batter of cornmeal, buttermilk and egg poured into a cast iron skillet sizzling with hot fat, and baked until browned at the edges.
+  slots:
+    - id: cornmeal
+      role: cornmeal
+      ingredients: [cornmeal]
+    - id: buttermilk
+      role: buttermilk
+      ingredients: [buttermilk]
+    - id: eggs
+      role: an egg
+      ingredients: [eggs]
+    - id: fat
+      role: a smoky fat for the skillet
+      ingredients: [bacon]
+      required: false
+  method:
+    - Heat the oven and a cast iron skillet to 450°F, then coat the skillet with fat from {fat} and put it back in.
+    - Whisk {cornmeal} with flour, baking powder and salt, and stir in {buttermilk}, {eggs} and oil, leaving a few lumps.
+    - Pour it into the sizzling skillet and bake until browned at the edges.
+- id: hotdish
+  name: Hotdish
+  description: Browned meat and vegetables in a creamy, savoury filling, crowned with tater tots and cheese, and baked until crisp and bubbling; the Upper Midwest's casserole.
+  slots:
+    - id: protein
+      role: meat to brown
+      accepts: protein
+    - id: aromatic
+      role: something oniony
+      accepts: aromatic
+    - id: vegetable
+      role: a vegetable or two
+      accepts: vegetable
+    - id: sauce
+      role: something savoury for the filling
+      accepts: sauce
+      required: false
+    - id: potatoes
+      role: potatoes for the top
+      ingredients: [potato]
+    - id: cheese
+      role: a cheese to melt on top
+      ingredients: [cheddar, parmesan, manchego]
+      required: false
+  method:
+    - Soften {aromatic} in a skillet, brown {protein}, and drain off the fat.
+    - Stir in {vegetable}, a can of creamy soup and {sauce}, and spread it in a baking dish.
+    - Cover it with {potatoes} as tater tots, scatter over {cheese}, and bake until crisp and bubbling.

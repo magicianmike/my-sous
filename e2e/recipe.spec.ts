@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 /** A dish's part, found by the heading that names its role. */
 function part(page: Page, role: string) {
@@ -169,6 +169,15 @@ test("the way back is named in words alone; its arrow is for the eye", async ({ 
   await expect(page).toHaveURL(/\/suggestions\?with=chicken-thigh,garlic$/);
 });
 
+/**
+ * Clicks a link scrolled to the middle of the screen. Playwright scrolls a link only as far as it must, which can
+ * leave it under the sticky bar at the top of a phone screen on a long dish page.
+ */
+async function clickCentred(link: Locator) {
+  await link.evaluate((el) => el.scrollIntoView({ block: "center" }));
+  await link.click();
+}
+
 test("the next dish is the one after it on What to make, and after the last comes the first", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,garlic");
   await expect(page.getByRole("main").locator("a[href^='/formulas/']").first()).toBeAttached();
@@ -180,11 +189,11 @@ test("the next dish is the one after it on What to make, and after the last come
 
   await page.goto(hrefs[0]);
   const next = page.getByRole("main").getByRole("link", { name: /^Next / });
-  await next.click();
+  await clickCentred(next);
   await expect(page).toHaveURL(hrefs[1]);
 
   await page.goto(hrefs.at(-1)!);
-  await next.click();
+  await clickCentred(next);
   await expect(page).toHaveURL(hrefs[0]);
 });
 
@@ -199,10 +208,10 @@ test("the previous dish is the one before it on What to make, and before the fir
 
   await page.goto(hrefs[1]);
   const previous = page.getByRole("main").getByRole("link", { name: /^Previous / });
-  await previous.click();
+  await clickCentred(previous);
   await expect(page).toHaveURL(hrefs[0]);
 
-  await previous.click();
+  await clickCentred(previous);
   await expect(page).toHaveURL(hrefs.at(-1)!);
 });
 

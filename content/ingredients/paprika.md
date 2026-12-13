@@ -1,7 +1,7 @@
 ---
 name: Paprika
 category: spice
-cuisines: [moroccan]
+cuisines: [moroccan, southern-us]
 slotTypes: [aromatic]
 tip: Stir it into the warm oil with the other spices and keep the heat moderate; it scorches quickly and turns bitter.
 culturalContext: Sweet paprika and cumin, with garlic and fresh herbs, are the traditional seasoning of Moroccan zaalouk, kefta and chermoula. Smoked paprika isn't a traditional Moroccan ingredient.

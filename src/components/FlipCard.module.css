@@ -47,6 +47,16 @@
   cursor: pointer;
 }
 
+/*
+ * The photo fills its row by stretching, not by a height of 100%: Safari measures a percentage inside a button
+ * against the whole button, so the photo ran under the name below it.
+ */
+.front > :first-child {
+  height: auto;
+  min-height: 0;
+  align-self: stretch;
+}
+
 /* The words scroll if they must; what's at the foot always shows. */
 .back {
   grid-template-rows: auto auto minmax(0, 1fr) auto;

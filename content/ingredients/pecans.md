@@ -1,7 +1,7 @@
 ---
 name: Pecans
 category: nut
-cuisines: [peruvian]
+cuisines: [peruvian, southern-us]
 slotTypes: [garnish]
 tip: Fry them lightly with the onion and garlic before you blend them into a sauce, so they taste toasted.
 culturalContext: Pecans are the nut most Peruvian cooks use in ají de gallina, though some use almonds or walnuts.

@@ -124,5 +124,5 @@ test("a Cuisine's Pairings are each listed once, under the first of the two it l
   const groups = page.locator(".cuisine-group");
   await expect(groups.first().getByRole("heading")).toHaveText(/^With garlic\s*13$/);
   const partners = await groups.locator("li").count();
-  expect(partners).toBe(52);
+  expect(partners).toBe(55);
 });

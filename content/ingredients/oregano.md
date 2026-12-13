@@ -1,7 +1,7 @@
 ---
 name: Oregano
 category: spice
-cuisines: [greek]
+cuisines: [greek, southern-italian]
 slotTypes: [aromatic, garnish]
 tip: Use dried Greek oregano, and crumble it between your fingers over the dish to wake it up.
 culturalContext: In Greece, dried oregano is sprinkled over horiatiki with olive oil, goes into keftedes with parsley and mint, and seasons the dressing for lettuce salad.

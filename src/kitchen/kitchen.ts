@@ -411,11 +411,6 @@ function byAttestation<T extends { cuisines: unknown[] }>(tie: (a: T, b: T) => n
   return (a: T, b: T) => b.cuisines.length - a.cuisines.length || tie(a, b);
 }
 
-/** The same key for a Pairing whichever order its Ingredients come in. */
-function pairingKey(a: string, b: string): string {
-  return [a, b].sort().join("+");
-}
-
 /** Builds a Kitchen from content that `loadKitchen` has already validated. Pure: no I/O. */
 export function createKitchen(content: KitchenContent): Kitchen {
   const cuisines = new Map(content.cuisines.map((cuisine) => [cuisine.id, cuisine]));
@@ -428,8 +423,17 @@ export function createKitchen(content: KitchenContent): Kitchen {
     ]),
   );
 
-  const pairingKeys = new Set(content.pairings.map(({ ingredients: [a, b] }) => pairingKey(a, b)));
-  const arePaired = (a: Ingredient, b: Ingredient) => pairingKeys.has(pairingKey(a.id, b.id));
+  // Each Ingredient's partners, by id, so whether two are paired is one lookup: suggesting a dish asks it of
+  // every Ingredient against every other, many times over for what the basket could add.
+  const partners = new Map<string, Set<string>>();
+  for (const { ingredients: [a, b] } of content.pairings) {
+    for (const [from, to] of [[a, b], [b, a]] as const) {
+      const set = partners.get(from) ?? new Set();
+      set.add(to);
+      partners.set(from, set);
+    }
+  }
+  const arePaired = (a: Ingredient, b: Ingredient) => partners.get(a.id)?.has(b.id) ?? false;
 
   const pairingsByIngredient = new Map<string, PairingView[]>();
   for (const { ingredients: [a, b], reasons, cuisines, citations } of content.pairings) {
@@ -453,9 +457,17 @@ export function createKitchen(content: KitchenContent): Kitchen {
     others.filter((other) => arePaired(ingredient, other)).length;
 
   /** Ingredients that fit a Slot and aren't in `outside` (the rest of the dish), best-pairing with it first; ties in content order. */
+  const fittingBySlot = new Map<Slot, Ingredient[]>();
+  /** The Ingredients that fit a Slot, in content order; worked out once per Slot. */
+  function fitting(slot: Slot): Ingredient[] {
+    let found = fittingBySlot.get(slot);
+    if (!found) fittingBySlot.set(slot, (found = [...ingredients.values()].filter(fits(slot))));
+    return found;
+  }
+
   const rankByPairing = (slot: Slot, outside: Ingredient[]) =>
-    [...ingredients.values()]
-      .filter((i) => fits(slot)(i) && !outside.includes(i))
+    fitting(slot)
+      .filter((i) => !outside.includes(i))
       .map((ingredient) => ({ ingredient, score: pairsWithCount(ingredient, outside) }))
       .sort((a, b) => b.score - a.score);
 
@@ -588,15 +600,28 @@ export function createKitchen(content: KitchenContent): Kitchen {
   }
 
   /** Every Formula filled for a Combination: nearest to fitting first, then as `suggest` ranks. */
+  /**
+   * Every Formula filled for a basket, kept by the basket in order (its order decides the fills). Filling
+   * every Formula is the costliest thing the Kitchen does, and it's asked again on each render and, for what the
+   * basket could add, once per Ingredient it could add. Content doesn't change, so neither does the answer.
+   */
+  const rankedByBasket = new Map<string, Suggestion[]>();
   function ranked(combination: Ingredient[]): Suggestion[] {
+    const key = combination.map(({ id }) => id).join(",");
+    const kept = rankedByBasket.get(key);
+    if (kept) return kept;
     // A stable sort, so ties keep the order Formulas appear in the content.
-    return content.formulas
+    const found = content.formulas
       .map((formula) => fillFormula(formula, combination))
       .sort(
         ({ suggestion: a, coherence: x }, { suggestion: b, coherence: y }) =>
           a.toFit - b.toFit || a.needs.length - b.needs.length || y - x,
       )
       .map(({ suggestion }) => suggestion);
+    // Kept for a few baskets' worth of what they could add, so a long visit doesn't hold every basket.
+    if (rankedByBasket.size >= 500) rankedByBasket.clear();
+    rankedByBasket.set(key, found);
+    return found;
   }
 
   const kitchen: Kitchen = {

@@ -1,0 +1,9 @@
+- ingredients: [shiso, salmon]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: Shiso's bright, herbal edge cuts the richness of fatty salmon.
+      detail: "Shred it over grilled salmon or tuck it into salmon onigiri; it's best raw, added at the end."
+  citations:
+    - title: What Is Shiso And How Is It Used?, Just One Cookbook
+      url: https://www.justonecookbook.com/shiso-perilla/

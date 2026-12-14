@@ -1,0 +1,28 @@
+- ingredients: [brussels-sprouts, pecans]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Toasted pecans and dried cranberries go into shredded Brussels sprouts with bacon."
+  citations:
+    - title: "Shredded Brussels Sprouts with Bacon, Pecans & Dried Cranberries, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2021/11/craisin-bacon-shredded-brussels-sprouts.html
+
+- ingredients: [brussels-sprouts, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Brussels sprouts are tossed with olive oil and garlic and roasted at 400°F until charred on the bottom."
+  citations:
+    - title: "Roasted Brussels Sprouts, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2015/03/roasted-brussels-sprouts.html
+    - title: "Oven Roasted Brussels Sprouts, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/roasted-brussels-sprouts/
+
+- ingredients: [brussels-sprouts, parmesan]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Freshly grated Parmesan goes over roasted Brussels sprouts."
+  citations:
+    - title: "Roasted Brussels Sprouts, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2015/03/roasted-brussels-sprouts.html

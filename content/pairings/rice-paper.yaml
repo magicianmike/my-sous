@@ -1,0 +1,19 @@
+- ingredients: [rice-paper, shrimp]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Shrimp and pork are the most common fillings for gỏi cuốn, fresh spring rolls."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+
+- ingredients: [thai-basil, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Thai basil and chives are the usual herbs in southern Vietnamese spring rolls."
+  citations:
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/

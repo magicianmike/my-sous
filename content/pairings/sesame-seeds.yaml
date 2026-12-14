@@ -1,0 +1,18 @@
+- ingredients: [spinach, sesame-seeds]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Blanched spinach dressed with sesame oil and sesame seeds is sigeumchi namul, a Korean side dish."
+      detail: "Season it with salt or soup soy sauce, garlic and scallion too, and mix it by hand to separate the clumps. If you make it ahead, add the sesame oil when you serve it."
+  citations:
+    - title: "Sigeumchi Namul (Korean Spinach Side Dish), Korean Bapsang"
+      url: https://www.koreanbapsang.com/sigeumchi-namul-korean-spinach-side/
+
+- ingredients: [zucchini, sesame-seeds]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Stir-fried zucchini, hobak bokkeum, is finished with scallion, sesame oil and sesame seeds."
+  citations:
+    - title: "Hobak Bokkeum (Stir-fried Zucchini), Korean Bapsang"
+      url: https://www.koreanbapsang.com/hobak-bokkeum-stir-fried-zucchini/

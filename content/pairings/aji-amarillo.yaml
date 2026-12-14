@@ -1,0 +1,131 @@
+- ingredients: [aji-amarillo, beef]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo goes into lomo saltado, beef stir-fried with onion, tomato and soy sauce; the dish is flavourful but not spicy."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [aji-amarillo, soy-sauce]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Lomo saltado brings Peru's ají amarillo together with the soy sauce Cantonese immigrants brought to Peru."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [aji-amarillo, potato]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo and potato are the Peruvian part of lomo saltado and of ají de gallina."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, onion]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo, onion and garlic go into the pan together for lomo saltado, and for ají de gallina."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, garlic]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo and garlic are blended for the sauce of ají de gallina, and fried together for arroz con pollo."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [aji-amarillo, chicken-breast]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is shredded chicken breast in a creamy ají amarillo sauce."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, pecans]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo, onion, garlic and pecans are fried together and blended for ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, parmesan]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Parmesan and evaporated milk, stirred in at the end, round out the ají amarillo sauce of ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, eggs]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is served with slices of hard-boiled egg."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, olives]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Black olives are served with ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is served with rice and slices of boiled potato."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [aji-amarillo, huacatay]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "A little huacatay paste goes into the ají amarillo sauce served with Peruvian roast chicken."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-amarillo, lime]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Lime juice sharpens ají amarillo sauce."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-amarillo, aji-panca]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají amarillo and ají panca pastes are fried with onion, garlic and cumin for Peruvian arroz con pollo."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/

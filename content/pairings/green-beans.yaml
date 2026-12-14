@@ -1,0 +1,137 @@
+- ingredients: [potato, green-beans]
+  cuisines: [japanese, southern-italian, midwestern]
+  reasons:
+    - category: tradition
+      note: "Green beans are a common last-minute green in nikujaga, and boiled with potatoes for a Pugliese summer salad."
+      detail: "Blanch them briefly and add them right at the end, so they stay bright. Green beans go under the tater tots of a Minnesota hotdish."
+  citations:
+    - title: "Nikujaga (Japanese Meat and Potato Stew), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/nikujaga/
+    - title: "鯨じゃが (Nagasaki kujira-jaga), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/46_19_nagasaki.html
+    - title: "Clementina Urbano, Insalata di fagiolini e patate – ricetta pugliese, Sedicipuglia (2016)"
+      url: https://www.sedicipuglia.it/2016/07/insalata-di-ortaggi-fagiolini-e-patate.html
+    - title: "Graziella Giannuzzi, Insalata di fagiolini e patate alla pugliese, Cucina con me Graziella"
+      url: https://www.cucinaconmegraziellaeraffaele.it/insalata-di-fagiolini-e-patate-alla-pugliese/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [green-beans, pork]
+  cuisines: [sichuan, oaxacan]
+  reasons:
+    - category: tradition
+      note: "Minced pork fried crisp is the usual partner for Sichuan dry-fried green beans, and green beans cook with pork in Oaxacan mole verde."
+      detail: "Many cooks leave the pork out and use more preserved vegetable instead."
+  citations:
+    - title: "Sichuan Dry Fried Green Beans, The Woks of Life"
+      url: https://thewoksoflife.com/sichuan-dry-fried-green-beans/
+    - title: "Szechuan Dry Fried Green Beans (Simplified version), Elaine, China Sichuan Food"
+      url: https://www.chinasichuanfood.com/szechuan-green-beans/
+    - title: "Secretaría de Agricultura y Desarrollo Rural, Mole verde estilo Oaxaca (from INPI's Mulli)"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+
+- ingredients: [green-beans, sichuan-pepper]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Some cooks fry Sichuan peppercorns with the aromatics for dry-fried green beans."
+  citations:
+    - title: "Szechuan Dry Fried Green Beans (Simplified version), Elaine, China Sichuan Food"
+      url: https://www.chinasichuanfood.com/szechuan-green-beans/
+
+- ingredients: [green-beans, miso]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Blanched green beans are dressed in sesame and miso in Nara's seven-colour aemono, an Obon offering dish."
+  citations:
+    - title: "七色お和え (Nara seven-colour aemono), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/nana_iro_oae_nara.html
+
+- ingredients: [green-beans, tomato]
+  cuisines: [levantine, southern-italian, thai]
+  reasons:
+    - category: tradition
+      note: "Green beans cook in tomato for Levantine fasolia and loubieh and for a Sicilian side dish."
+      detail: "They're cooked until fully tender and soaked in the tomato, not crisp. In som tam, green beans and tomato are pounded lightly together in a mortar."
+  citations:
+    - title: "Fasolia (green bean stew), Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/fasolia-green-bean-stew/
+    - title: "Loubye Bzeit, Iman, Simply Lebanese (supporting only)"
+      url: https://www.simplyleb.com/recipe/loubye-bzeit/
+    - title: "Maria Bonaccorso, Fagiolini al pomodoro, Il Cuore in Pentola (Ricette siciliane)"
+      url: https://www.ilcuoreinpentola.it/ricette/ricette-siciliane/contorni-siciliani/fagiolini-al-pomodoro/
+    - title: "Som Tum, ImportFood"
+      url: https://importfood.com/recipes/recipe/1298-som-tum
+
+- ingredients: [green-beans, onion]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Onion softened in oil is the base of Levantine green-bean stews."
+  citations:
+    - title: "Fasolia (green bean stew), Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/fasolia-green-bean-stew/
+    - title: "Loubye Bzeit, Iman, Simply Lebanese (supporting only)"
+      url: https://www.simplyleb.com/recipe/loubye-bzeit/
+
+- ingredients: [green-beans, lamb]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Palestinian fasolia is often made with lamb as well as beef."
+  citations:
+    - title: "Fasolia (green bean stew), Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/fasolia-green-bean-stew/
+    - title: "Fasolia (Syrian Green Beans with Beef and Tomato), Omayah Cooks (supporting only)"
+      url: https://www.omayahcooks.com/blog/2019/1/30/fosolia-syrian-braised-green-beans-with-lamb
+
+- ingredients: [green-beans, mint]
+  cuisines: [southern-italian]
+  reasons:
+    - category: aromatic bridge
+      note: "Mint dresses Pugliese green-bean salad."
+  citations:
+    - title: "Clementina Urbano, Insalata di fagiolini e patate – ricetta pugliese, Sedicipuglia (2016)"
+      url: https://www.sedicipuglia.it/2016/07/insalata-di-ortaggi-fagiolini-e-patate.html
+    - title: "Graziella Giannuzzi, Insalata di fagiolini e patate alla pugliese, Cucina con me Graziella"
+      url: https://www.cucinaconmegraziellaeraffaele.it/insalata-di-fagiolini-e-patate-alla-pugliese/
+
+- ingredients: [pesto, green-beans]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Green beans are often boiled in the same pot as the pasta for trenette with pesto."
+      detail: "Add them partway through, so they're tender when the pasta is."
+  citations:
+    - title: "Trenette al pesto, la ricetta originale con patate e fagiolini, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/trenette-al-pesto/
+
+- ingredients: [makrut-lime-leaves, green-beans]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Green beans and makrut lime leaves go into a Thai red curry stir-fry at the very end, for about 30 seconds."
+  citations:
+    - title: "Gai Pad Prik Gaeng Recipe, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-gai-pad-prik-gaeng-recipe-%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%97%E0%B8%B3-%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%81/
+
+- ingredients: [peanuts, green-beans]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Som tam Thai, the version with peanuts, pounds them with green beans, tomato and green papaya."
+  citations:
+    - title: "Som Tum, ImportFood"
+      url: https://importfood.com/recipes/recipe/1298-som-tum
+
+- ingredients: [sweet-corn, green-beans]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Corn and green beans are the classic vegetables of a Minnesota tater tot hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/

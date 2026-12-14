@@ -1,0 +1,47 @@
+- ingredients: [fish-sauce, lime]
+  cuisines: [thai, vietnamese]
+  reasons:
+    - category: contrast
+      note: "Lime's sourness and fish sauce's salt are balanced against each other in larb, som tam and tom yum."
+      detail: "Add both a spoonful at a time and taste as you go; limes and fish sauces both vary. Vietnamese nước chấm mellows fish sauce with lime juice, sugar and water."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+    - title: "Som Tum, ImportFood"
+      url: https://importfood.com/recipes/recipe/1298-som-tum
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Vietnamese Dipping Sauce (Nước Mắm Chấm), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-fish-sauce-dipping-sauce-nuoc-mam-cham/
+
+- ingredients: [fish-sauce, tamarind]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With palm sugar, they make the sauce for pad Thai: sour from tamarind, salty from fish sauce."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+
+- ingredients: [fish-sauce, pork]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Fish sauce seasons the minced pork of Thai larb, with lime juice and dried chile."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [fish-sauce, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Fish sauce seasons a Thai curry, but how much it needs depends on how salty its paste is."
+      detail: "Taste the curry before you add any."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Gai Pad Prik Gaeng Recipe, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-gai-pad-prik-gaeng-recipe-%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%97%E0%B8%B3-%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%81/

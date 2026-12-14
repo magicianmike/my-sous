@@ -1,0 +1,37 @@
+- ingredients: [coconut-milk, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Green curry paste is cooked in coconut milk until it's fragrant, and the coconut softens its heat."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [coconut-milk, peanuts]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "In Thailand, the sauce for satay is curry paste cooked in coconut milk, with crushed roasted peanuts."
+  citations:
+    - title: "Thai Satay Sauce, Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/thai-peanut-sauce/
+
+- ingredients: [coconut-milk, eggplant]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Eggplant simmers in the coconut milk of Thai green curry for only a few minutes."
+  citations:
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [pumpkin, coconut-milk]
+  cuisines: []
+  reasons:
+    - category: texture
+      note: "Coconut milk makes pumpkin soup rich and creamy without cream."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/

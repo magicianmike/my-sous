@@ -1,8 +1,9 @@
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
+import { stringify } from "yaml";
 import { loadKitchen, type Kitchen, type Suggestion } from "./index";
-import { defaultColour, defaultDrawing, expectErrors, expectKitchen, reason, writeContent } from "./test-content";
+import { defaultCitation, defaultColour, defaultDrawing, expectErrors, expectKitchen, reason, writeContent } from "./test-content";
 
 /** The Cook swaps one Ingredient for another as they do on the page: tick the new one, untick the old. */
 const swap = (kitchen: Kitchen, suggestion: Suggestion, slotId: string, out: string, chosen: string) =>
@@ -135,8 +136,8 @@ describe("loadKitchen", () => {
       [
         "contrast",
         [
-          ["garlic", ["Lemon cuts garlic."]],
           ["basil", ["Lemon lifts basil."]],
+          ["garlic", ["Lemon cuts garlic."]],
         ],
       ],
       ["aromatic bridge", [["thyme", ["Thyme and lemon share a resinous note."]]]],
@@ -253,11 +254,37 @@ describe("loadKitchen", () => {
       const others = (id: string, cuisine?: string) =>
         kitchen.pairingsFor(id, cuisine).map(({ ingredient }) => ingredient.id);
 
-      expect(others("garlic")).toEqual(["lemon", "chile", "thyme"]);
+      // Attested in a Cuisine each, Chile and Lemon come first, in name order; then Thyme, in none.
+      expect(others("garlic")).toEqual(["chile", "lemon", "thyme"]);
       expect(others("garlic", "sichuan")).toEqual(["chile"]);
       expect(others("garlic", "levantine")).toEqual(["lemon"]);
       expect(kitchen.pairingCuisines("garlic").map(({ id }) => id)).toEqual(["levantine", "sichuan"]);
       expect(kitchen.pairingCuisines("thyme")).toEqual([]);
+    });
+
+    it("lists Pairings attested in the most Cuisines first, then in name order, wherever they're stored", async () => {
+      const kitchen = await expectKitchen(
+        writeContent({
+          ...fixture,
+          pairings: [
+            { ingredients: ["garlic", "thyme"], reasons: [reason("Herbal and sweet.")], cuisines: ["levantine"] },
+            { ingredients: ["lemon", "garlic"], reasons: [reason("Lemon cuts garlic.")], cuisines: ["levantine"] },
+            {
+              ingredients: ["garlic", "chile"],
+              reasons: [reason("Heat and pungency.")],
+              cuisines: ["sichuan", "levantine"],
+            },
+          ],
+        }),
+      );
+
+      expect(kitchen.pairingsFor("garlic").map(({ ingredient }) => ingredient.id)).toEqual(["chile", "lemon", "thyme"]);
+      // Each Pairing keeps its Ingredients in the order they're written.
+      expect(kitchen.cuisine("levantine")!.pairings.map(({ ingredients }) => ingredients.map(({ id }) => id))).toEqual([
+        ["garlic", "chile"],
+        ["lemon", "garlic"],
+        ["garlic", "thyme"],
+      ]);
     });
 
     it("gives a Cuisine's Ingredients, in name order, and the Pairings common in it", async () => {
@@ -1486,11 +1513,11 @@ describe("loadKitchen", () => {
       const errors = await expectErrors(
         writeContent({
           ingredients: { lemon },
-          pairings: [{ ingredients: ["lemon", "garlick"], reasons: [reason("A note.")] }],
+          pairings: [{ ingredients: ["lemon", "parsely"], reasons: [reason("A note.")] }],
         }),
       );
 
-      expect(errors).toEqual(['Pairing lemon + garlick refers to unknown Ingredient "garlick".']);
+      expect(errors).toEqual(['Pairing lemon + parsely refers to unknown Ingredient "parsely".']);
     });
 
     it("when a Pairing refers to an unknown Cuisine", async () => {
@@ -1642,14 +1669,14 @@ describe("loadKitchen", () => {
 
     it("when a YAML file can't be read, naming the file and line", async () => {
       const dir = writeContent({ ingredients: { lemon }, pairings: [] });
-      writeFileSync(join(dir, "pairings.yaml"), "- ingredients: [lemon, garlic]\n  note: a: b\n");
+      writeFileSync(join(dir, "pairings", "garlic.yaml"), "- ingredients: [lemon, garlic]\n  note: a: b\n");
 
       const result = await loadKitchen(dir);
 
       expect(result.ok).toBe(false);
       if (result.ok) return;
       expect(result.errors).toEqual([
-        { file: expect.stringMatching(/pairings\.yaml$/), message: expect.stringMatching(/line 2/) },
+        { file: expect.stringMatching(/pairings\/garlic\.yaml$/), message: expect.stringMatching(/line 2/) },
       ]);
     });
 
@@ -1725,6 +1752,52 @@ describe("loadKitchen", () => {
       );
 
       expect(errors).toEqual(["Pairing garlic + lemon is duplicated; store each Pairing once."]);
+    });
+
+    it("when a Pairing is stored twice, in two files", async () => {
+      const dir = writeContent({ ingredients: { lemon, garlic }, pairings: [] });
+      const pairing = { ingredients: ["garlic", "lemon"], reasons: [reason("A note.")], citations: [defaultCitation] };
+      writeFileSync(join(dir, "pairings", "garlic.yaml"), stringify([pairing]));
+      writeFileSync(join(dir, "pairings", "lemon.yaml"), stringify([pairing]));
+
+      expect(await expectErrors(dir)).toEqual([
+        "Pairing garlic + lemon is duplicated; store each Pairing once.",
+        "Pairing garlic + lemon is in pairings/lemon.yaml; store it in pairings/garlic.yaml, the file of its first Ingredient by id.",
+      ]);
+    });
+
+    it("when a Pairing isn't in the file of its first Ingredient by id", async () => {
+      const dir = writeContent({ ingredients: { lemon, garlic }, pairings: [] });
+      writeFileSync(
+        join(dir, "pairings", "lemon.yaml"),
+        stringify([{ ingredients: ["lemon", "garlic"], reasons: [reason("A note.")], citations: [defaultCitation] }]),
+      );
+
+      expect(await expectErrors(dir)).toEqual([
+        "Pairing lemon + garlic is in pairings/lemon.yaml; store it in pairings/garlic.yaml, the file of its first Ingredient by id.",
+      ]);
+    });
+
+    it("when a Pairings file isn't named for an Ingredient", async () => {
+      const dir = writeContent({ ingredients: { lemon, garlic }, pairings: [] });
+      writeFileSync(
+        join(dir, "pairings", "alliums.yaml"),
+        stringify([{ ingredients: ["garlic", "lemon"], reasons: [reason("A note.")], citations: [defaultCitation] }]),
+      );
+
+      expect(await expectErrors(dir)).toEqual([
+        '"pairings/alliums.yaml" isn\'t named for an Ingredient; store each Pairing in the file of its first Ingredient by id.',
+      ]);
+    });
+
+    it("when a file among the Pairings isn't YAML, so its Pairings would go unread", async () => {
+      const dir = writeContent({ ingredients: { lemon, garlic }, pairings: [] });
+      writeFileSync(join(dir, "pairings", "garlic.yml"), "[]");
+      writeFileSync(join(dir, "pairings", ".DS_Store"), "");
+
+      expect(await expectErrors(dir)).toEqual([
+        '"pairings/garlic.yml" isn\'t a .yaml file; store Pairings in pairings/<ingredient id>.yaml.',
+      ]);
     });
 
     it("when a Pairing has no Pairing Reason", async () => {
@@ -1854,7 +1927,7 @@ describe("loadKitchen", () => {
       expect(result.errors).toEqual([
         { file: expect.stringMatching(/ingredients\/lemon\.md$/), message: expect.stringMatching(/^name: /) },
         {
-          file: expect.stringMatching(/pairings\.yaml$/),
+          file: expect.stringMatching(/pairings\/garlic\.yaml$/),
           message: expect.stringMatching(/^0\.reasons\.0\.category: /),
         },
       ]);

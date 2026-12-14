@@ -1,0 +1,163 @@
+- ingredients: [shichimi, cod]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Shichimi is a usual table condiment for Japanese cod hot pot, alongside ponzu and grated daikon."
+  citations:
+    - title: "鱈の寄せ鍋 (cod hot pot), Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe124.html
+
+- ingredients: [ponzu, cod]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "Citrusy ponzu sharpens mild, lean cod from the hot pot."
+  citations:
+    - title: "鱈の寄せ鍋 (cod hot pot), Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe124.html
+    - title: "柚子ポン酢 (yuzu ponzu), Traditional Foods of Japan, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/yuzuponzu.html
+
+- ingredients: [cod, miso]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Cod is simmered in a miso broth in Akita's tarajiru, or marinated in sweet white miso and grilled."
+      detail: "For grilling, marinate the fillets for a day or more, then wipe the miso off before they go under the heat."
+  citations:
+    - title: "鱈汁 (Akita cod soup), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_17_akita.html
+    - title: "Saikyo Yaki Fish (Saikyo Miso Marinated Grilled Fish), Yumiko, RecipeTin Japan"
+      url: https://japan.recipetineats.com/saikyo-yaki-fish-saikyo-miso-marinated-grilled-fish/
+    - title: "Miso Cod (Black Cod with Miso), Namiko Hirasawa Chen, Just One Cookbook (fetched in batch 1)"
+      url: https://www.justonecookbook.com/black-cod-with-miso/
+
+- ingredients: [cod, scallion]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Leeks and scallions simmer with cod in Japanese winter hot pots."
+  citations:
+    - title: "鱈汁 (Akita cod soup), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_17_akita.html
+    - title: "鱈の寄せ鍋 (cod hot pot), Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe124.html
+
+- ingredients: [cod, lemon]
+  cuisines: [punjabi, moroccan]
+  reasons:
+    - category: contrast
+      note: "Lemon sharpens fried white fish such as cod in Punjabi fish curry, and in Amritsari fish, which is traditionally made with river fish."
+      detail: "In Amritsari fish, lemon goes into the marinade and is squeezed over at the table; outside Punjab, cod is a common stand-in. Moroccan fish tagine is marinated in a chermoula sharpened with lemon juice, and garnished with lemon slices."
+  citations:
+    - title: "Amritsari Fish Fry, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/amritsari-fish-fry/
+    - title: "Amritsari Fish, Sanjeev Kapoor"
+      url: https://www.sanjeevkapoor.com/Recipe/Amritsari-Fish-Khazana-of-Indian-Recipes.html
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [cod, ginger]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Ginger-garlic paste seasons Amritsari fish, and ginger cooks into Punjabi fish curry."
+  citations:
+    - title: "Amritsari Fish Fry, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/amritsari-fish-fry/
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+
+- ingredients: [cod, tomato]
+  cuisines: [punjabi, southern-italian]
+  reasons:
+    - category: tradition
+      note: "Fried cod finishes in tomato, in a Punjabi fish curry masala or in Neapolitan baccalà with olives and capers."
+      detail: "Fry the fish first so it holds together, then add it to the sauce at the end."
+  citations:
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+    - title: "Giuliana Manca, Baccalà alla napoletana, La Cucina Imperfetta"
+      url: https://www.lacucinaimperfetta.com/baccala-alla-napoletana/
+    - title: "Rita Caputo, Baccalà al forno con patate alla salentina, La Cucina Pugliese"
+      url: https://www.lacucinapugliese.org/baccala-al-forno-con-patate-alla-salentina/
+
+- ingredients: [cod, onion]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Onion is the base of Punjabi fish curry."
+  citations:
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+
+- ingredients: [cod, cumin]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin seasons Punjabi fish curry."
+  citations:
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+
+- ingredients: [cod, potato]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Salt cod is baked on sliced potatoes across southern Italy."
+      detail: "Soak salt cod in cold water for about two days, changing the water often, before it's cooked."
+  citations:
+    - title: "Rita Caputo, Baccalà al forno con patate alla salentina, La Cucina Pugliese"
+      url: https://www.lacucinapugliese.org/baccala-al-forno-con-patate-alla-salentina/
+    - title: "Giuliana Manca, Baccalà alla napoletana, La Cucina Imperfetta"
+      url: https://www.lacucinaimperfetta.com/baccala-alla-napoletana/
+
+- ingredients: [cod, parsley]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "A coarse mix of parsley, garlic and onion tops Pugliese baked salt cod."
+  citations:
+    - title: "Rita Caputo, Baccalà al forno con patate alla salentina, La Cucina Pugliese"
+      url: https://www.lacucinapugliese.org/baccala-al-forno-con-patate-alla-salentina/
+
+- ingredients: [cod, garlic]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Garlic seasons both Neapolitan and Pugliese salt cod."
+  citations:
+    - title: "Giuliana Manca, Baccalà alla napoletana, La Cucina Imperfetta"
+      url: https://www.lacucinaimperfetta.com/baccala-alla-napoletana/
+    - title: "Rita Caputo, Baccalà al forno con patate alla salentina, La Cucina Pugliese"
+      url: https://www.lacucinapugliese.org/baccala-al-forno-con-patate-alla-salentina/
+
+- ingredients: [preserved-lemon, cod]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Preserved lemon garnishes Moroccan fish tagine; added at the start, it salts the sauce."
+      detail: "In Morocco, the fish is any firm, thick one, such as sea bass or sea bream."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [olives, cod]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Olives are an optional finish for Moroccan fish tagine with chermoula."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [romesco, cod]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Romesco goes with grilled fish."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/

@@ -1,0 +1,73 @@
+- ingredients: [bell-pepper, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Peppers and tomatoes are stuffed together for Greek gemista, and both go into horiatiki."
+  citations:
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [bell-pepper, rice]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Peppers are stuffed with herby rice for gemista; spoon some extra tomato juice over them, since they're drier than tomatoes."
+  citations:
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+
+- ingredients: [bell-pepper, onion]
+  cuisines: [greek, spanish]
+  reasons:
+    - category: tradition
+      note: "Thin slices of green pepper and red onion go into horiatiki."
+      detail: "Onion, garlic and green pepper are softened first for patatas a la riojana, a Spanish chorizo and potato stew."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [bell-pepper, cucumber]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Green pepper and cucumber are two of the six things in a traditional Greek salad."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [chorizo, bell-pepper]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Green pepper, onion and garlic are softened before the chorizo goes into patatas a la riojana."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [romesco, bell-pepper]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Roasted red peppers are the base of romesco."
+  citations:
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [celery, bell-pepper]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Celery and green bell pepper, with onion, start most Cajun and Creole dishes."
+  citations:
+    - title: "The Holy Trinity of Cajun Cooking, Explore Louisiana"
+      url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html

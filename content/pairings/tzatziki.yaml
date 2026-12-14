@@ -1,0 +1,10 @@
+- ingredients: [tzatziki, zucchini]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Cool tzatziki or plain yogurt is served with hot zucchini fritters."
+  citations:
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
+    - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/

@@ -1,0 +1,40 @@
+- ingredients: [pork, lime]
+  cuisines: [oaxacan, thai]
+  reasons:
+    - category: contrast
+      note: "Lime is squeezed over grilled Oaxacan cecina at the table, cutting its richness."
+      detail: "Thai larb dresses minced pork with lime juice once it's off the heat."
+  citations:
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [makrut-lime-leaves, lime]
+  cuisines: [thai]
+  reasons:
+    - category: aromatic bridge
+      note: "The leaves bring a citrus fragrance without sourness, and lime juice the sourness, as in tom yum."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [peanuts, lime]
+  cuisines: [thai]
+  reasons:
+    - category: contrast
+      note: "Pad Thai comes with lime and chopped peanuts, so each person can adjust it."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [onion, lime]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Thinly sliced onion dressed with lime juice is salsa criolla, the Peruvian relish."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/

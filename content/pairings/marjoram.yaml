@@ -1,0 +1,30 @@
+- ingredients: [walnut-sauce, marjoram]
+  cuisines: [ligurian]
+  reasons:
+    - category: aromatic bridge
+      note: "Marjoram flavours Genoese walnut sauce, as it does the pansoti filling the sauce dresses."
+  citations:
+    - title: "Vera salsa di noci genovese senza panna, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/vera-salsa-di-noci-genovese-senza-panna/
+    - title: "I pansoti: storia e ricetta del piatto tipico ligure, Marianna Mancini, Mentelocale"
+      url: https://www.mentelocale.it/genova/7767-pansoti-storia-ricetta-piatto-tipico-ligure.htm
+
+- ingredients: [squid, marjoram]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Genoese cooks stuff squid with bread soaked in milk, egg, parmigiano, pine nuts and marjoram."
+  citations:
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+
+- ingredients: [zucchini, marjoram]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Marjoram flavours Ligurian stuffed zucchini and zucchini polpettone, a baked loaf of zucchini, potato and egg."
+  citations:
+    - title: "Polpettone di zucchine, ricetta ligure, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/ricetta-polpettone-di-zucchine/
+    - title: "Verdure ripiene alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/verdure-ripiene-alla-genovese/

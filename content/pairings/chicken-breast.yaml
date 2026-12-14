@@ -1,0 +1,79 @@
+- ingredients: [chicken-breast, dried-chile]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "In gong bao, dried chiles are fried until they darken, then the chicken cubes go into the scorched-chile oil."
+  citations:
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+
+- ingredients: [chicken-breast, sichuan-pepper]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Sichuan pepper's tingle runs through both gong bao chicken and kou shui ji."
+  citations:
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+    - title: "Mouthwatering Sichuan Cold Chicken (Kou Shui Ji), Taylor Holliday, The Mala Market"
+      url: https://blog.themalamarket.com/mouthwatering-chicken-kou-shui-ji/
+
+- ingredients: [chicken-breast, scallion]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Scallion whites go into gong bao, and sliced greens finish cold Sichuan chicken."
+  citations:
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+    - title: "Mouthwatering Sichuan Cold Chicken (Kou Shui Ji), Taylor Holliday, The Mala Market"
+      url: https://blog.themalamarket.com/mouthwatering-chicken-kou-shui-ji/
+    - title: "Fuchsia Dunlop's Cold-dressed Chicken, Sous Chef"
+      url: https://www.souschef.co.uk/blogs/the-bureau-of-taste/cold-dressed-chicken
+
+- ingredients: [chicken-breast, ginger]
+  cuisines: [sichuan]
+  reasons:
+    - category: aromatic bridge
+      note: "Ginger goes into the wok for gong bao, and into the poaching water when kou shui ji is poached."
+  citations:
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+    - title: "Mouthwatering Sichuan Cold Chicken (Kou Shui Ji), Taylor Holliday, The Mala Market"
+      url: https://blog.themalamarket.com/mouthwatering-chicken-kou-shui-ji/
+
+- ingredients: [chicken-breast, garlic]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Garlic goes into the wok with ginger and scallion for gong bao chicken."
+  citations:
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+
+- ingredients: [chicken-breast, pecans]
+  cuisines: [peruvian]
+  reasons:
+    - category: texture
+      note: "Blended pecans thicken the sauce around the shredded chicken of ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [chicken-breast, parmesan]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Grated Parmesan is stirred into ají de gallina, shredded chicken in a creamy chile sauce."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [chicken-breast, potato]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají de gallina is served over slices of boiled potato, with rice."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/

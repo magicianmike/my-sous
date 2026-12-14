@@ -1,0 +1,46 @@
+- ingredients: [asparagus, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A spritz of lemon juice brightens roasted asparagus."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+
+- ingredients: [asparagus, parmesan]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Shredded Parmesan goes over roasted asparagus with lemon and garlic."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+
+- ingredients: [asparagus, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Minced garlic goes onto roasting asparagus near the end, so it doesn't burn."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+
+- ingredients: [asparagus, bacon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Crumbled bacon adds flavour and crunch to roasted asparagus."
+  citations:
+    - title: "Roasted Asparagus, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus/
+    - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+
+- ingredients: [asparagus, brussels-sprouts]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Brussels sprouts and asparagus roast together on one sheet, then get bacon and dried cranberries."
+  citations:
+    - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/

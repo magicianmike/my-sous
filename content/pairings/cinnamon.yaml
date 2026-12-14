@@ -1,0 +1,51 @@
+- ingredients: [ras-el-hanout, cinnamon]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Moroccan mrouzia is seasoned with ras el hanout, ginger, saffron and cinnamon."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [cinnamon, lamb]
+  cuisines: [moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "A cinnamon stick simmers with lamb in mrouzia, and can go into kebab maghdour."
+      detail: "Greek giouvetsi, most often made with lamb, simmers the meat with a cinnamon stick."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+    - title: "Kebab Maghdour – Moroccan Tagine of Cubed Meat, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/kebab-maghdour/
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [star-anise, cinnamon]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Star anise, cloves and cinnamon are the minimum spices for the aroma of phở broth."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [orzo, cinnamon]
+  cuisines: [greek]
+  reasons:
+    - category: aromatic bridge
+      note: "A cinnamon stick scents the tomato broth that the orzo bakes in for giouvetsi."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [sweet-potato, cinnamon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Cinnamon, with a little nutmeg, gives sweet potato casserole its fall flavour."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/

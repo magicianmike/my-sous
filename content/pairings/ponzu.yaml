@@ -1,0 +1,8 @@
+- ingredients: [ponzu, scallion]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Chopped scallion is a usual condiment stirred into ponzu for hot pots."
+  citations:
+    - title: "若鶏の水炊き (Fukuoka mizutaki), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/wakadori_no_mizutaki_fukuoka.html

@@ -1,0 +1,52 @@
+- ingredients: [cider-vinegar, pork]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Cider vinegar sours the chile adobo for Oaxacan cecina and the slow-cooked pork picadillo."
+  citations:
+    - title: "Chile-Marinated Pork, Oaxacan-Style, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+    - title: "Oaxacan Pork Picadillo, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-pork-picadillo/
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+
+- ingredients: [cider-vinegar, dried-chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "Mild cider vinegar sours the dried-chile paste of Oaxacan adobos."
+  citations:
+    - title: "Chile-Marinated Pork, Oaxacan-Style, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+    - title: "Oaxacan-Style Lamb Pit Barbeque (Barbacoa de Borrego, Estilo Oaxaqueño), Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-style-lamb-pit-barbeque/
+
+- ingredients: [cider-vinegar, garlic]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Garlic is blended with the vinegar into Oaxacan adobos, or simmered in the pickling liquid for piedrazo."
+  citations:
+    - title: "Chile-Marinated Pork, Oaxacan-Style, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+    - title: "Oaxacan Piedrazo Bar Snack or Salad, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-piedrazo-bar-snack-or-salad/
+
+- ingredients: [cider-vinegar, onion]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Sliced onion pickled in sweetened cider vinegar is part of Oaxaca's street snack piedrazo."
+  citations:
+    - title: "Oaxacan Piedrazo Bar Snack or Salad, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-piedrazo-bar-snack-or-salad/
+
+- ingredients: [pumpkin, cider-vinegar]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A tablespoon of apple cider vinegar balances pumpkin soup's sweetness."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/

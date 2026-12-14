@@ -1,0 +1,31 @@
+- ingredients: [nuoc-cham, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm is drizzled over bún thịt nướng, grilled pork with rice noodles; without it, the dish is underseasoned."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [nuoc-cham, rice-noodles]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm seasons the plain noodles and vegetables of a Vietnamese noodle bowl."
+      detail: "Drizzle it on as you eat, so you can adjust it."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [nuoc-cham, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm is one of the dips for Vietnamese fresh spring rolls; peanut sauce is the other."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/

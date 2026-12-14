@@ -1,0 +1,156 @@
+- ingredients: [chile, lime]
+  cuisines: [oaxacan, thai, peruvian]
+  reasons:
+    - category: contrast
+      note: Lime's acid sharpens and balances the heat of fresh chile.
+      detail: "In Oaxaca, strips of fresh chile de agua are often cured in lime juice and served over moles. Fresh Thai chiles and lime juice give tom yum much of its heat and sourness. A little chopped chile and lime juice dress the onion for salsa criolla."
+  citations:
+    - title: "Chile de agua, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chile-de-agua/
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [chile, garlic]
+  cuisines: [southern-italian, punjabi]
+  reasons:
+    - category: tradition
+      note: "Warmed together in oil, fresh chile and garlic start Neapolitan aglio e olio and many Punjabi dishes."
+      detail: "Warm sliced garlic and chile in olive oil over very low heat; the garlic should colour lightly, never burn. Many Neapolitan cooks prefer fresh chile here, and others use dried."
+  citations:
+    - title: "Spaghetti aglio, olio e peperoncino, Turismo Roma"
+      url: https://www.turismoroma.it/it/page/spaghetti-aglio-olio-e-peperoncino-0
+    - title: "Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie"
+      url: https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+    - title: "Baingan Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+
+- ingredients: [chile, cilantro]
+  cuisines: [oaxacan, punjabi]
+  reasons:
+    - category: tradition
+      note: Chopped fresh, they're often paired in salsas and chutneys.
+      detail: "In Oaxacan salsa verde, they're mixed with chopped onion; in Punjabi green raita, they're blended into yogurt with mint."
+  citations:
+    - title: Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+    - title: Mint Raita, Izzah Cheema, Tea for Turmeric
+      url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
+
+- ingredients: [mint, chile]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Green chile and mint season raita together, the mint cooling the chile's heat."
+  citations:
+    - title: "Mint Raita, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
+
+- ingredients: [tomato, chile]
+  cuisines: [levantine, punjabi, oaxacan, moroccan]
+  reasons:
+    - category: contrast
+      note: "Fresh chile's heat sharpens sweet, ripe tomato, in Palestinian bread salads, Punjabi karahi and Oaxacan chile de agua in tomato broth."
+      detail: "Some Moroccan cooks add fresh chiles or cayenne to the tomato sauce of kefta tagine for heat."
+  citations:
+    - title: "Palestinian Table recipes (pomegranate chicken, tomato and za'atar bread salad), Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Chile de agua, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chile-de-agua/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [chile, ginger]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Fresh chiles and ginger go into the pan together in aloo gobi and karahi."
+  citations:
+    - title: "Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie"
+      url: https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+
+- ingredients: [chile, lemon]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Palestinian shatta is sliced chiles preserved with lemon juice, served to cut through rich food."
+  citations:
+    - title: "Sami Tamimi's 'Falastin' Is an Ode to the Complex Food and History of Palestine, Mother Jones"
+      url: https://www.motherjones.com/food/2020/08/sami-tamimis-falastin-is-an-ode-to-the-complex-food-and-history-of-palestine/
+
+- ingredients: [tomatillo, chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "Tomatillo's tart acidity tames the heat of green chile in salsa verde."
+  citations:
+    - title: "Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+    - title: "Qué nos aportan los tomates verdes, CONABIO"
+      url: https://www.biodiversidad.gob.mx/diversidad/alimentos/que-nos-aportan/N_tomates
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+
+- ingredients: [epazote, chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Epazote and green chile de agua season the central valleys' mole verde."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+
+- ingredients: [parsley, chile]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley and a little chile go into the oil together for Neapolitan spaghetti alle vongole."
+  citations:
+    - title: "Portanapoli, Spaghetti con le vongole"
+      url: https://www.portanapoli.com/Ita/Cucina/spaghetti-vongole.html
+
+- ingredients: [doenjang, chile]
+  cuisines: [korean]
+  reasons:
+    - category: contrast
+      note: "A sliced green chile gives doenjang jjigae a fresh heat against the paste's deep, salty savour."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [fermented-black-beans, chile]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: "Fresh hot peppers and fermented black beans are scattered together over dim sum spare ribs, heat against salt."
+  citations:
+    - title: "Dim Sum Steamed Spare Ribs with Black Beans, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/dim-sum-spare-ribs-w-black-beans/
+    - title: "Fermented Black Beans, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/fermented-black-beans/
+
+- ingredients: [squid, chile]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: "Fried salt and pepper squid is tossed at the end with garlic, scallion and diced fresh chile, heat against its crisp batter."
+  citations:
+    - title: "Salt and Pepper Squid, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/salt-pepper-squid
+
+- ingredients: [cucumber, chile]
+  cuisines: [thai, vietnamese]
+  reasons:
+    - category: tradition
+      note: "Thai ajaad is cucumber with chile and shallot in a sweetened vinegar."
+      detail: "Sliced chile and cucumber go into bánh mì together, for heat and freshness."
+  citations:
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+    - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
+      url: https://vickypham.com/blog/banh-mi/

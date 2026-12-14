@@ -1,0 +1,102 @@
+- ingredients: [shallot, cucumber]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Sliced cucumber and shallot in sweetened vinegar make ajaad, the relish served with Thai satay."
+  citations:
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [cucumber, peanuts]
+  cuisines: [thai]
+  reasons:
+    - category: contrast
+      note: "Vinegary cucumber relish cuts the richness of Thai satay and its peanut sauce."
+  citations:
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [cucumber, tomato]
+  cuisines: [moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "Tomato and cucumber, chopped small, make the most common everyday salad in Morocco."
+      detail: "With green pepper, red onion, olives and feta, they make horiatiki, the Greek village salad."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [cucumber, onion]
+  cuisines: [moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "Chopped onion goes into Morocco's everyday salad of tomato and cucumber."
+      detail: "Sliced red onion and cucumber both go into horiatiki, the Greek salad."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [cucumber, parsley]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley dresses Morocco's everyday salad of tomato and cucumber."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [cucumber, lemon]
+  cuisines: [moroccan]
+  reasons:
+    - category: contrast
+      note: "A little lemon juice and olive oil dress Morocco's tomato and cucumber salad."
+  citations:
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [do-chua, cucumber]
+  cuisines: [vietnamese]
+  reasons:
+    - category: contrast
+      note: "Tangy pickles and cool fresh cucumber go into bánh mì together."
+  citations:
+    - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
+      url: https://vickypham.com/blog/banh-mi/
+
+- ingredients: [lettuce, cucumber]
+  cuisines: [vietnamese, greek]
+  reasons:
+    - category: texture
+      note: "Lettuce and cucumber add a cool crunch to a Vietnamese noodle bowl, and cucumber goes into Greek lettuce salad."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+
+- ingredients: [red-wine-vinegar, cucumber]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "A splash of red wine vinegar dresses the cucumber and tomato of a Greek salad."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [yogurt, cucumber]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Strained yogurt and squeezed grated cucumber are the base of tzatziki."
+      detail: "Squeeze the cucumber hard, or the tzatziki turns watery."
+  citations:
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
+    - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/

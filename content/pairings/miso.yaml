@@ -1,0 +1,49 @@
+- ingredients: [miso, salmon]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: Salmon is simmered in miso hot pot (Ishikari nabe) or marinated in miso and grilled.
+      detail: "Miso's salty depth suits the fish's richness. For grilling, a few hours in the marinade is enough; overnight makes it too salty."
+  citations:
+    - title: Ishikarinabe (Ishikari hot pot), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan
+      url: https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/565/index.html
+    - title: Miso Salmon, Just One Cookbook
+      url: https://www.justonecookbook.com/miso-salmon/
+
+- ingredients: [miso, pork]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: Tonjiru is pork and vegetables simmered in miso soup.
+      detail: "Fatty pork belly enriches the broth, and the miso goes in at the end, off the boil, so its aroma stays."
+  citations:
+    - title: Tonjiru, Just One Cookbook
+      url: https://www.justonecookbook.com/tonjiru/
+
+- ingredients: [miso, scallion]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: Fresh sliced scallion is the usual finish for a miso soup, a sharp green note over its savoury depth.
+  citations:
+    - title: Tonjiru, Just One Cookbook
+      url: https://www.justonecookbook.com/tonjiru/
+
+- ingredients: [miso, rice-vinegar]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: Mixed with a little sugar, they make sumiso, a sweet-sour dressing for vegetables and seafood.
+      detail: "The vinegar lightens the miso's weight, and the miso gives the vinegar body; whisk until smooth and adjust the sugar to taste."
+  citations:
+    - title: Asparagus with Miso Dressing, Just One Cookbook
+      url: https://www.justonecookbook.com/asparagus-with-miso-dressing/
+
+- ingredients: [shichimi, miso]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "Shichimi's citrusy heat lifts the rounded saltiness of a miso soup."
+  citations:
+    - title: "Tonjiru, Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/tonjiru/

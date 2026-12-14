@@ -1,0 +1,27 @@
+- ingredients: [chorizo, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Patatas a la riojana is a stew of potatoes and firm Spanish chorizo, from La Rioja."
+      detail: "Mash a couple of the potatoes into the stew to thicken it."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [chorizo, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Sweet smoked paprika and chorizo are what flavour patatas a la riojana."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [chorizo, garlic]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Garlic and chorizo go into the pot together for patatas a la riojana."
+  citations:
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/

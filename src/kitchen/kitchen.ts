@@ -51,7 +51,7 @@ export type CuisineView = {
   ingredients: Ingredient[];
   /** The same, those in the most of the Cuisine's Pairings first, then in name order: the ones it leans on. */
   mostPaired: Ingredient[];
-  /** In content order, each with both its Ingredients. */
+  /** Each with both its Ingredients: those attested in the most Cuisines first, then in name order. */
   pairings: { ingredients: [Ingredient, Ingredient]; reasons: PairingReason[] }[];
 };
 
@@ -200,7 +200,10 @@ export type Kitchen = {
    * every query word starts a word, then the rest; alphabetical within each.
    */
   search(query: string): Ingredient[];
-  /** An Ingredient's Pairings, or only those common in a Cuisine when one is given. */
+  /**
+   * An Ingredient's Pairings, or only those common in a Cuisine when one is given: those attested in the most
+   * Cuisines first, then in name order.
+   */
   pairingsFor(id: string, cuisineId?: string): PairingView[];
   /** The same Pairings grouped by Pairing Reason category; a Pairing with two categories is in both. */
   pairingsByReason(id: string): PairingGroup[];
@@ -393,6 +396,21 @@ function byName(a: Ingredient, b: Ingredient): number {
   return a.name < b.name ? -1 : a.name > b.name ? 1 : 0;
 }
 
+/** Two Pairings in name order, whichever order each one's Ingredients are written in. */
+function byPairName(a: [Ingredient, Ingredient], b: [Ingredient, Ingredient]): number {
+  const [a1, a2] = [...a].sort(byName);
+  const [b1, b2] = [...b].sort(byName);
+  return byName(a1, b1) || byName(a2, b2);
+}
+
+/**
+ * Pairings attested in the most Cuisines first, so the widely shared ones lead; then by `tie`. The order
+ * never depends on which file a Pairing is stored in.
+ */
+function byAttestation<T extends { cuisines: unknown[] }>(tie: (a: T, b: T) => number) {
+  return (a: T, b: T) => b.cuisines.length - a.cuisines.length || tie(a, b);
+}
+
 /** The same key for a Pairing whichever order its Ingredients come in. */
 function pairingKey(a: string, b: string): string {
   return [a, b].sort().join("+");
@@ -420,6 +438,9 @@ export function createKitchen(content: KitchenContent): Kitchen {
       views.push({ ingredient: ingredients.get(to)!, reasons, cuisines: toCuisines(cuisines), citations });
       pairingsByIngredient.set(from, views);
     }
+  }
+  for (const views of pairingsByIngredient.values()) {
+    views.sort(byAttestation((a, b) => byName(a.ingredient, b.ingredient)));
   }
 
   function pairingsFor(id: string, cuisineId?: string): PairingView[] {
@@ -632,10 +653,13 @@ export function createKitchen(content: KitchenContent): Kitchen {
       const common = [...ingredients.values()].filter((i) => i.cuisines.includes(cuisine)).sort(byName);
       const pairings = content.pairings
         .filter(({ cuisines }) => cuisines.includes(id))
-        .map(({ ingredients: [a, b], reasons }) => ({
+        .map(({ ingredients: [a, b], reasons, cuisines }) => ({
           ingredients: [ingredients.get(a)!, ingredients.get(b)!] as [Ingredient, Ingredient],
           reasons,
-        }));
+          cuisines,
+        }))
+        .sort(byAttestation((a, b) => byPairName(a.ingredients, b.ingredients)))
+        .map(({ cuisines: _cuisines, ...pairing }) => pairing);
       const pairedIn = (ingredient: Ingredient) => pairings.filter(({ ingredients }) => ingredients.includes(ingredient)).length;
       return {
         cuisine,

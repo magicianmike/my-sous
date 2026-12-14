@@ -1,0 +1,17 @@
+- ingredients: [pasilla-salsa, pork]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Pasilla salsa goes onto tlayudas topped with chorizo."
+  citations:
+    - title: "Tlayuda Oaxaqueña, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/tlayuda-oaxaquena/
+
+- ingredients: [pasilla-salsa, tomato]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "Some Oaxacan cooks add boiled or roasted tomato to soften the salsa's smoke and heat."
+  citations:
+    - title: "Salsa de chile pasilla oaxaqueño, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-de-chile-pasilla-oaxaqueno/

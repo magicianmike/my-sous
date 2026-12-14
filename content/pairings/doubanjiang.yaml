@@ -1,0 +1,65 @@
+- ingredients: [sichuan-pepper, doubanjiang]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: Mapo tofu is built on chile bean paste and finished with ground Sichuan pepper.
+      detail: "The paste goes in early, fried until the oil turns red; the pepper goes on at the end, freshly ground, so its aroma is the first thing you notice."
+  citations:
+    - title: Fuchsia Dunlop's mapo tofu, SBS Food
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+
+- ingredients: [doubanjiang, pork]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: In twice-cooked pork, boiled, sliced pork is stir-fried with chile bean paste until its fat turns the paste red and glossy.
+      detail: "Fry the pork first so some fat renders, then push it aside and fry the paste in that fat before tossing them together."
+  citations:
+    - title: Twice-Cooked Pork (Fuchsia Dunlop), NPR via VPM
+      url: https://www.vpm.org/npr-news/2008-05-02/twice-cooked-pork
+
+- ingredients: [doubanjiang, eggplant]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: In fish-fragrant eggplant, the soft fried eggplant soaks up a sauce of chile bean paste fried in oil.
+      detail: "Eggplant drinks oil and sauce like a sponge, so it carries the paste's salty heat right through. Fry the eggplant until soft before it meets the sauce."
+  citations:
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+
+- ingredients: [doubanjiang, garlic]
+  cuisines: [sichuan]
+  reasons:
+    - category: aromatic bridge
+      note: Garlic usually goes into the oil straight after the chile bean paste, deepening the base of the sauce.
+      detail: "Add the garlic once the oil has turned red, and keep the heat moderate; both burn if the pan is too hot."
+  citations:
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+    - title: Fuchsia Dunlop's mapo tofu, SBS Food
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+
+- ingredients: [doubanjiang, ginger]
+  cuisines: [sichuan]
+  reasons:
+    - category: aromatic bridge
+      note: Ginger fried in the reddened bean-paste oil adds a warm, fresh edge to its salty depth.
+      detail: "Use it finely chopped, alongside garlic, and fry only until fragrant before the liquid goes in."
+  citations:
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+    - title: Fuchsia Dunlop's mapo tofu, SBS Food
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+
+- ingredients: [doubanjiang, scallion]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: Scallions simmer in the chile bean sauce of mapo tofu, and their green tops finish fish-fragrant dishes.
+      detail: "Their mild, sweet onion flavour softens the paste's saltiness; added at the end, the greens stay bright and fresh."
+  citations:
+    - title: Fuchsia Dunlop's mapo tofu, SBS Food
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop

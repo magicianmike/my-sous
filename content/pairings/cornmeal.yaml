@@ -1,0 +1,8 @@
+- ingredients: [turnips, cornmeal]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Turnip greens are served with cornbread in the South."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/

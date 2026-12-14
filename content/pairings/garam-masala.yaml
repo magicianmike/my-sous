@@ -1,0 +1,17 @@
+- ingredients: [garam-masala, potato]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Garam masala seasons the potatoes in aloo gobi."
+  citations:
+    - title: "Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie"
+      url: https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+
+- ingredients: [garam-masala, lemon]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Lemon's sharpness lifts warm garam masala when both finish a dish."
+  citations:
+    - title: "Garam Masala Recipe, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/garam-masala-recipe/

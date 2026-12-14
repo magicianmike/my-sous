@@ -1,0 +1,125 @@
+- ingredients: [parsley, lamb]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Chopped parsley freshens rich ground lamb in Palestinian kafta."
+      detail: "Many cooks use beef, lamb or a mix; the parsley is chopped finely and worked into the meat with onion and spices."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+
+- ingredients: [mint, lamb]
+  cuisines: [levantine, greek]
+  reasons:
+    - category: contrast
+      note: "Mint's cool sharpness cuts the richness of lamb, as in mint oil over lamb dumplings in yogurt."
+      detail: "Greek lettuce salad, with dill or mint, is a usual side for lamb."
+  citations:
+    - title: "Shish Barak: Lamb Dumplings in Yogurt Sauce with Mint Oil, Reem Assil, TASTE"
+      url: https://tastecooking.com/recipes/shish-barak-lamb-dumplings-in-yogurt-sauce-with-mint-oil/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [lamb, yogurt]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Tangy yogurt balances rich spiced lamb, as in lamb dumplings simmered in garlic-yogurt sauce."
+      detail: "Stabilise the yogurt with a little cornstarch before you heat it, and keep it at a gentle simmer."
+  citations:
+    - title: "Shish Barak: Lamb Dumplings in Yogurt Sauce with Mint Oil, Reem Assil, TASTE"
+      url: https://tastecooking.com/recipes/shish-barak-lamb-dumplings-in-yogurt-sauce-with-mint-oil/
+    - title: "Eggplant Fatteh, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/eggplant-fateh-fatet-batenjan-%D9%81%D8%AA%D8%A9-%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86/
+
+- ingredients: [lamb, onion]
+  cuisines: [levantine, punjabi, southern-italian, persian, moroccan]
+  reasons:
+    - category: tradition
+      note: "Onion is chopped into Levantine kafta, cooked down with the meat in Punjabi gobi gosht, and softened first for Neapolitan lamb with peas."
+      detail: "For Persian kabob koobideh, the onion is chopped to a pulp and its juice squeezed out before it's kneaded into the meat. Moroccan kebab maghdour cooks cubed lamb in a thick onion sauce until it's very tender."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Gobi Gosht (Goat/Lamb and Cauliflower Curry), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/gobi-gosht/
+    - title: "Daniela Persico, Agnello a Pasqua: la ricetta migliore è con i piselli alla pasqualina, Scatti di Gusto (2012, updated 2026)"
+      url: https://www.scattidigusto.it/agnello-a-pasqua-la-ricetta-migliore-e-con-i-piselli-alla-pasqualina
+    - title: "Kabob Koobideh, Homa, Persian Mama"
+      url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
+    - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+      url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+    - title: "Kebab Maghdour – Moroccan Tagine of Cubed Meat, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/kebab-maghdour/
+
+- ingredients: [lamb, tomato]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Karahi cooks goat or lamb down in tomatoes until the sauce clings to the meat."
+  citations:
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+
+- ingredients: [zucchini, lamb]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Lebanese cooks stuff zucchini with rice and ground lamb or beef."
+  citations:
+    - title: "Kousa Bil Laban (Lebanese Stuffed Zucchini in Yogurt), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/blog/kousa-bil-laban/
+
+- ingredients: [potato, lamb]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Potatoes cook into lamb curry as aloo gosht."
+  citations:
+    - title: "50+ Traditional Punjabi Recipes, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/punjabi-recipes/
+
+- ingredients: [pomegranate-molasses, lamb]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Some cooks add a little to Palestinian kafta, where it sharpens the rich minced meat."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+
+- ingredients: [ras-el-hanout, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Ras el hanout seasons mrouzia, the sweet Moroccan lamb tagine made for Eid al-Adha."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [tzatziki, lamb]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Tzatziki goes beside lamb souvlaki and any grilled meat, and with Easter roast lamb."
+  citations:
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
+
+- ingredients: [orzo, lamb]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek giouvetsi, meat baked with orzo in a tomato broth, is most often made with lamb."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [lettuce, lamb]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Greek lettuce salad is mostly served beside meat, especially fatty lamb, and sits next to the lamb at Easter."
+  citations:
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/

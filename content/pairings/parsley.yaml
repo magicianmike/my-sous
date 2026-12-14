@@ -1,0 +1,87 @@
+- ingredients: [parsley, tomato]
+  cuisines: [levantine, moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "Diced firm tomatoes and parsley form the body of tabbouleh."
+      detail: "Dice the tomatoes into small cubes without crushing them, so they stay firm and don't flood the salad. Parsley dresses Morocco's everyday salad of tomato, cucumber and onion. Parsley goes into the rice filling for Greek stuffed tomatoes."
+  citations:
+    - title: "Tabbouleh, Anissa Helou, Pilot Guides"
+      url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
+    - title: "Chopping parsley for tabbuleh, Anissa Helou"
+      url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+
+- ingredients: [parsley, scallion]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Thinly sliced scallions go into tabbouleh with the parsley, keeping it crisp."
+  citations:
+    - title: "Chopping parsley for tabbuleh, Anissa Helou"
+      url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
+    - title: "Tabbouleh, Anissa Helou, Pilot Guides"
+      url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
+
+- ingredients: [parsley, sumac]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Parsley and a last sprinkle of sumac finish musakhan."
+  citations:
+    - title: "Sami Tamimi's 'Falastin' Is an Ode to the Complex Food and History of Palestine, Mother Jones"
+      url: https://www.motherjones.com/food/2020/08/sami-tamimis-falastin-is-an-ode-to-the-complex-food-and-history-of-palestine/
+
+- ingredients: [tomatillo, parsley]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Parsley is one of the herbs that turns Oaxacan tomatillo mole verde green."
+      detail: "The herbs are often blended in raw shortly before serving, so the sauce stays bright green."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+    - title: "Filete de cerdo en mole verde de Oaxaca, Larousse Cocina"
+      url: https://laroussecocina.mx/receta/filete-de-cerdo-en-mole-verde-de-oaxaca/
+    - title: "Mole verde estilo Oaxaca, Secretaría de Agricultura y Desarrollo Rural"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+
+- ingredients: [pomegranate-molasses, parsley]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "In Palestinian kafta, the molasses goes into the chopped parsley and onion before the meat."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+
+- ingredients: [zucchini, parsley]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Ligurian cooks soften zucchini with onion and garlic, then scatter over chopped parsley off the heat, as for zucchini polpettone."
+  citations:
+    - title: "Polpettone di zucchine, ricetta ligure, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/ricetta-polpettone-di-zucchine/
+
+- ingredients: [shrimp, parsley]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley goes over Spanish garlic shrimp, served with bread for the garlicky oil."
+  citations:
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
+
+- ingredients: [potato, parsley]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Chopped parsley finishes patatas bravas, and the potatoes baked with romesco and Manchego."
+  citations:
+    - title: "Country-Style Patatas Bravas with Peppers, Onions & Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/country-style-patatas-bravas-with-peppers-onions-aioli/
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/

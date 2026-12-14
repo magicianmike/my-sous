@@ -1,0 +1,130 @@
+- ingredients: [eggs, tomato]
+  cuisines: [southern-italian, oaxacan, sichuan, moroccan]
+  reasons:
+    - category: tradition
+      note: "Eggs are often cooked in tomato sauce, as Neapolitan uova in purgatorio, Oaxacan huevos en salsa and stir-fried tomato and egg."
+      detail: "Many of these dishes keep the yolk soft; for a runny yolk, use pasteurized eggs. Many Moroccan cooks poach eggs in the tomato sauce of kefta tagine, covered until the whites set."
+  citations:
+    - title: "Uova in purgatorio: ricetta napoletana col tuorlo morbido, Sonia Peronaci"
+      url: https://www.soniaperonaci.it/uova-in-purgatorio/
+    - title: "Uova in purgatorio, la ricetta napoletana delle uova al sugo, Dissapore"
+      url: https://www.dissapore.com/ricette/uova-in-purgatorio/
+    - title: "Huevos en salsa, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/huevos-en-salsa/
+    - title: "Tomato Egg Recipe, Yi, Yi's Sichuan Kitchen"
+      url: https://sichuankitchenrecipes.com/2022/07/20/tomato-egg-recipe/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
+
+- ingredients: [eggs, epazote]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Epazote scents the chile and tomato sauce poured over Oaxacan omelettes."
+  citations:
+    - title: "Huevos en salsa, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/huevos-en-salsa/
+    - title: "Oaxacan Omelette (Salsa de Huevo), Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-omelette/
+
+- ingredients: [eggs, parsley]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Lebanese cooks fold a whole bunch of parsley into eggs for ejji, an herb omelette."
+  citations:
+    - title: "Fried Parsley Omelets (Parsley Ejji), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/newsite/recipe-items/fried-parsley-omelets-parsley-ejji/
+
+- ingredients: [eggs, sumac]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "A drizzle of sumac water gives a sour lift to eggs fried in olive oil and garlic."
+  citations:
+    - title: "Lebanese Fried Eggs, Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/blog/lebanese-fried-eggs/
+
+- ingredients: [eggs, onion]
+  cuisines: [punjabi, levantine]
+  reasons:
+    - category: tradition
+      note: "Onion is softened before the eggs in Punjabi anda bhurji and grated into Lebanese ejji."
+  citations:
+    - title: "Egg Bhurji (Anda Bhurji), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/egg-bhurji/
+    - title: "Fried Parsley Omelets (Parsley Ejji), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/newsite/recipe-items/fried-parsley-omelets-parsley-ejji/
+
+- ingredients: [rice, eggs]
+  cuisines: [cantonese]
+  reasons:
+    - category: texture
+      note: "Soft-scrambled egg is tossed through hot rice for Cantonese egg fried rice."
+  citations:
+    - title: "The Fried Rice My Dad's Made 100,000 Times, Made With Lau"
+      url: https://www.madewithlau.com/recipes/egg-fried-rice
+
+- ingredients: [soy-sauce, eggs]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Rolled dashi omelette is often served with grated daikon dressed with soy sauce."
+  citations:
+    - title: "Tamagoyaki (Japanese Rolled Omelette), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/tamagoyaki/
+    - title: "玉子焼き 東京都, うちの郷土料理, MAFF"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_11_tokyo.html
+
+- ingredients: [eggs, zucchini]
+  cuisines: [southern-italian, greek]
+  reasons:
+    - category: tradition
+      note: "Zucchini fried golden are folded into eggs for frittata di zucchine."
+      detail: "Cook the zucchini first, until golden and tender, and let it cool a little before it meets the eggs. Eggs bind grated zucchini for Greek kolokithokeftedes."
+  citations:
+    - title: "Ricette del Convento: frittata di zucchine napoletane (Don Salvatore, San Martino delle Scale), La Cucina in TV"
+      url: https://lacucinaintv.it/ricette-del-convento-frittata-di-zucchine-napoletane/
+    - title: "Frittata di Zucchine, Stefano Barbato"
+      url: https://www.chefstefanobarbato.com/ita/ricette/frittata-di-zucchine-la-ricetta-originale-italiana/
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
+
+- ingredients: [eggs, mint]
+  reasons:
+    - category: contrast
+      note: "Fresh mint, one of the herbs beaten into a zucchini frittata, lifts the rich eggs."
+  citations:
+    - title: "Frittata di Zucchine, Stefano Barbato"
+      url: https://www.chefstefanobarbato.com/ita/ricette/frittata-di-zucchine-la-ricetta-originale-italiana/
+
+- ingredients: [rice-noodles, eggs]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "An egg is scrambled into pad Thai; push the noodles aside first, so it cooks before it coats them."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [eggs, olives]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Slices of hard-boiled egg and black olives garnish ají de gallina."
+  citations:
+    - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
+      url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [sweet-potato, eggs]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Beaten egg sets the whipped sweet potato filling of a casserole as it bakes."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Topping, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
+    - title: "Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/

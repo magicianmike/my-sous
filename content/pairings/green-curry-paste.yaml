@@ -1,0 +1,22 @@
+- ingredients: [makrut-lime-leaves, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Makrut lime leaves go into Thai green curry towards the end of cooking, for their fragrance."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+
+- ingredients: [thai-basil, green-curry-paste]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "A handful of Thai basil goes into green curry as the heat goes off."
+      detail: "The curry's green comes from green chiles in the paste, not from the basil."
+  citations:
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/

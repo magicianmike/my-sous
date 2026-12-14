@@ -1,0 +1,413 @@
+- ingredients: [lemon, chicken-thigh]
+  cuisines: [punjabi, japanese]
+  reasons:
+    - category: tradition
+      note: Lemon juice goes into the tandoori marinade for chicken thighs, and lemon wedges are served with Japanese karaage.
+      detail: "In a marinade, lemon is mixed with thick yogurt and spices; at the table, a squeeze over fried chicken freshens it."
+  citations:
+    - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: Karaage, Just One Cookbook
+      url: https://www.justonecookbook.com/karaage/
+
+- ingredients: [garlic, chicken-thigh]
+  cuisines: [punjabi, japanese, moroccan]
+  reasons:
+    - category: tradition
+      note: Garlic seasons chicken thigh in Punjabi tandoori marinades and Japanese karaage, and whole cloves roast soft beside it.
+      detail: "Unpeeled cloves can roast with the chicken for the whole time and turn soft and sweet; chopped garlic burns faster, so add it in the last few minutes. Moroccan chicken with preserved lemon uses only a little garlic, grated into the onion sauce."
+  citations:
+    - title: Chicken Vesuvio, America's Test Kitchen
+      url: https://www.americastestkitchen.com/recipes/11170-chicken-vesuvio
+    - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: Karaage, Just One Cookbook
+      url: https://www.justonecookbook.com/karaage/
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [lime, chicken-thigh]
+  cuisines: [punjabi, persian, thai]
+  reasons:
+    - category: contrast
+      note: Lime's acid sharpens rich, browned chicken thigh.
+      detail: "Lime wedges are often served with tandoori chicken and with braised Mexican chicken, to squeeze on at the table. In Persian joojeh kabab, lime juice goes into the yogurt marinade and the saffron baste. Thai tom yum gai, made with chicken thigh or breast, gets its sourness from fresh lime juice."
+  citations:
+    - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: Braised Oregano Chicken, Rick Bayless
+      url: https://www.rickbayless.com/recipe/oregano-chicken/
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [cilantro, chicken-thigh]
+  cuisines: [oaxacan, punjabi, peruvian]
+  reasons:
+    - category: tradition
+      note: Cilantro goes into Oaxacan mole verde with chicken, and it's scattered over tandoori chicken.
+      detail: "As a garnish, scatter the leaves and tender stems over the chicken after cooking. Peruvian arroz con pollo cooks chicken legs in blended cilantro, which turns the rice green."
+  citations:
+    - title: Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
+      url: https://laroussecocina.mx/palabra/mole-verde/
+    - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+    - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
+      url: https://www.eatperu.com/peruvian-herbs/
+
+- ingredients: [scallion, chicken-thigh]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: Scallions go into the poaching water for Cantonese poached chicken, and into the ginger-scallion sauce served with it.
+      detail: "Use the thinly sliced green tops raw over the finished chicken; the white parts can cook alongside it for a gentler onion flavour."
+  citations:
+    - title: Cantonese Poached Chicken (Bai Qie Ji), The Woks of Life
+      url: https://thewoksoflife.com/cantonese-poached-chicken-w-ginger-scallion-oil-bai-qie-ji/
+
+- ingredients: [ginger, chicken-thigh]
+  cuisines: [cantonese, punjabi, japanese, moroccan]
+  reasons:
+    - category: tradition
+      note: Ginger seasons chicken in Cantonese poached chicken, Punjabi tandoori marinades and Japanese karaage.
+      detail: "Sliced ginger can simmer with the chicken and be lifted out; grated ginger in a marinade gives a sharper, fresher heat. Ginger and saffron season Moroccan chicken with preserved lemon and olives."
+  citations:
+    - title: Cantonese Poached Chicken (Bai Qie Ji), The Woks of Life
+      url: https://thewoksoflife.com/cantonese-poached-chicken-w-ginger-scallion-oil-bai-qie-ji/
+    - title: Tandoori Chicken, Izzah Cheema, Tea for Turmeric
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: Karaage, Just One Cookbook
+      url: https://www.justonecookbook.com/karaage/
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [sichuan-pepper, chicken-thigh]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: In Chongqing chicken, crisp-fried pieces of chicken are tossed with whole Sichuan pepper and a heap of dried chiles.
+      detail: "Thigh stays juicy through the double cooking. The pepper goes into the oil with the chiles near the end, only long enough to turn fragrant."
+  citations:
+    - title: Chongqing Chicken (La Zi Ji), The Woks of Life
+      url: https://thewoksoflife.com/chongqing-chicken/
+
+- ingredients: [sumac, chicken-thigh]
+  cuisines: [levantine, persian]
+  reasons:
+    - category: contrast
+      note: "Sumac's tart, fruity sourness cuts the richness of roast chicken in musakhan."
+      detail: "Rub the chicken with sumac before roasting, and sprinkle more over it to serve. Sumac is sprinkled over Persian joojeh kabab, saffron chicken, to finish it."
+  citations:
+    - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
+      url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+    - title: "Palestinian cookbook celebrates a culture without a country, PBS NewsHour"
+      url: https://www.pbs.org/newshour/show/palestinian-cookbook-celebrates-a-culture-without-a-country
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+
+- ingredients: [cumin, chicken-thigh]
+  cuisines: [punjabi, levantine, peruvian]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin gives earthiness to tandoori chicken and to musakhan's chicken."
+      detail: "Cumin seasons both Peruvian roast chicken and arroz con pollo."
+  citations:
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
+      url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [onion, chicken-thigh]
+  cuisines: [levantine, punjabi]
+  reasons:
+    - category: tradition
+      note: "Musakhan's chicken roasts over sumac onions, and raw red onion is served with tandoori chicken."
+  citations:
+    - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
+      url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+
+- ingredients: [yogurt, chicken-thigh]
+  cuisines: [punjabi, persian]
+  reasons:
+    - category: tradition
+      note: "Thick yogurt is the base of the tandoori marinade for chicken thighs and legs."
+      detail: "Thick yogurt coats the meat better. Marinate in the fridge, and don't reuse the marinade. Persian joojeh kabab marinates chicken in yogurt with onion, lime juice and saffron."
+  citations:
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+
+- ingredients: [shichimi, chicken-thigh]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "Fried thigh karaage is often served with a sprinkle of shichimi, its heat against the rich, crisp chicken."
+  citations:
+    - title: "Karaage, Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/karaage/
+    - title: "京七味 (Kyoto shichimi), Traditional Foods of Japan, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/kyo_sitimi.html
+
+- ingredients: [zaatar, chicken-thigh]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Za'atar goes into Palestinian marinades for roast chicken."
+  citations:
+    - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+
+- ingredients: [garam-masala, chicken-thigh]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Garam masala seasons the yogurt marinade for tandoori chicken."
+  citations:
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+
+- ingredients: [tamarind, chicken-thigh]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Tamarind chutney is served beside tandoori chicken, its sweet sourness against the smoky meat."
+  citations:
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+
+- ingredients: [epazote, chicken-thigh]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "The Mixteca's mole verde, usually made with chicken, includes epazote."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+
+- ingredients: [potato, chicken-thigh]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Oaxacan mole coloradito is often served with chicken and boiled potatoes."
+  citations:
+    - title: "Mole coloradito, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-coloradito/
+
+- ingredients: [tomato, chicken-thigh]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Oaxacan mole coloradito, made with tomato, is often served with chicken."
+  citations:
+    - title: "Mole coloradito, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-coloradito/
+
+- ingredients: [parsley, chicken-thigh]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Parsley is one of the herbs in the Mixteca's chicken mole verde."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+
+- ingredients: [pomegranate-molasses, chicken-thigh]
+  cuisines: [levantine, persian]
+  reasons:
+    - category: tradition
+      note: "A spoonful in the marinade gives Palestinian roast chicken a tart edge, and its sugars help the skin brown."
+      detail: "In Persian fesenjan, chicken slow-cooks in pomegranate and ground walnuts with no other liquid; molasses is sourer than pomegranate concentrate, so some cooks add a little sugar."
+  citations:
+    - title: "Palestinian Table recipes (pomegranate chicken, tomato and za'atar bread salad), Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+    - title: "Khoresh Fesenjan, Homa, Persian Mama"
+      url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/
+
+- ingredients: [five-spice, chicken-thigh]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "A five-spice salt seasons Cantonese crispy-skin chicken, and the same salt is served for dipping."
+  citations:
+    - title: "Dad's Crispy Skin Chicken, Made With Lau"
+      url: https://www.madewithlau.com/recipes/crispy-skin-chicken
+
+- ingredients: [eggs, chicken-thigh]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "In oyakodon, egg is poured over chicken thigh simmered in dashi and soy, and binds it as it sets."
+  citations:
+    - title: "Oyakodon (Chicken and Egg Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/oyakodon/
+
+- ingredients: [saffron, chicken-thigh]
+  cuisines: [persian, moroccan]
+  reasons:
+    - category: tradition
+      note: "Persian joojeh kabab takes its colour and much of its flavour from chicken marinated in bloomed saffron."
+      detail: "Grind the threads and steep them in water, then use some of the saffron water in the marinade and some, with melted butter and lime juice, to baste the skewers. Saffron, ginger and pepper are the spices of a Moroccan m'qualli, such as chicken with preserved lemon and olives."
+  citations:
+    - title: "Joojeh Kabob – Grilled saffron chicken kebabs, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2022/06/joojeh-kabob-grilled-saffron-chicken-kebabs/
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [galangal, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Tom yum gai simmers chicken thigh or breast in a broth of galangal, lemongrass and makrut lime leaves."
+  citations:
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [thai-basil, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Thai green curry with chicken is finished with Thai basil."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+
+- ingredients: [coconut-milk, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Chicken simmers in coconut milk for Thai green curry, and coconut milk is the base of the marinade for Thai satay."
+  citations:
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+    - title: "Thai Chicken Satay (Sate Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/easy-chicken-satay/
+
+- ingredients: [green-curry-paste, chicken-thigh]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Chicken is one of the most common meats for green curry in Thailand, and boneless thighs work well."
+  citations:
+    - title: "Thai Green Curry Recipe by My Mother-In-Law, Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-green-curry-recipe/
+    - title: "Green Curry with Chicken and Eggplant (Gaeng Keow Wan Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/green-curry-with-chicken-and-eggplant/
+
+- ingredients: [preserved-lemon, chicken-thigh]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chicken with preserved lemon and olives is one of the most famous dishes in Moroccan cooking."
+      detail: "The chopped pulp can go into the sauce, and the rind on top to serve."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [olives, chicken-thigh]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Olives go into Moroccan chicken with preserved lemon in the last minutes of cooking, or only on top."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+
+- ingredients: [nuoc-cham, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Nước chấm dresses bún gà nướng, caramelised chicken thigh over rice noodles."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [do-chua, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: contrast
+      note: "Pickled daikon and carrot go into a Vietnamese bowl of caramelised chicken and noodles."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [star-anise, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Star anise is the main spice of chicken phở too, and any cut of chicken will do."
+  citations:
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [oyster-sauce, chicken-thigh]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Oyster sauce, with fish sauce and soy sauce, marinates the chicken for bún gà nướng."
+  citations:
+    - title: "Vietnamese Chicken Noodle Salad (Bun Ga Nuong), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-chicken-noodle-salad-bun-ga-nuong/
+
+- ingredients: [romesco, chicken-thigh]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Romesco goes with grilled chicken."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+
+- ingredients: [salsa-criolla, chicken-thigh]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Arroz con pollo is served topped with salsa criolla, the onion and lime relish."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [thyme, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Dried thyme always goes into the seasoned flour for Southern fried chicken, and sprigs into the buttermilk."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [smoked-paprika, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Smoked paprika seasons both the buttermilk and the flour for Southern fried chicken."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [hot-sauce, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Southern fried chicken is served hot with flaky salt and a drizzle of hot sauce."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [turnips, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Southern turnip greens are served alongside fried chicken or pork chops."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/

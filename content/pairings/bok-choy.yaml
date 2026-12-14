@@ -1,0 +1,20 @@
+- ingredients: [oyster-sauce, bok-choy]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Blanched leafy greens dressed with oil and oyster sauce are a common side dish in Cantonese restaurants."
+      detail: "Wash the bok choy well, blanch it until the stems are tender, drain it, then drizzle over oil, a dash of sesame oil if you like, and the oyster sauce."
+  citations:
+    - title: "Oyster Sauce, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/oyster-sauce/
+    - title: "Bok Choy: Different Types & How to Cook it, The Woks of Life"
+      url: https://thewoksoflife.com/bok-choy/
+
+- ingredients: [bok-choy, garlic]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Bok choy is most often stir-fried, and garlic, salt and oil are all it needs."
+  citations:
+    - title: "Bok Choy: Different Types & How to Cook it, The Woks of Life"
+      url: https://thewoksoflife.com/bok-choy/

@@ -1,0 +1,43 @@
+- ingredients: [epazote, tomatillo]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Epazote is ground with tomatillo for Oaxacan mole verde."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+    - title: "Secretaría de Agricultura y Desarrollo Rural, Mole verde estilo Oaxaca (from INPI's Mulli)"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+
+- ingredients: [epazote, pork]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "In Oaxaca's central valleys, mole verde with epazote is often made with pork."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+    - title: "Secretaría de Agricultura y Desarrollo Rural, Mole verde estilo Oaxaca (from INPI's Mulli)"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+
+- ingredients: [epazote, parsley]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Parsley and epazote are two of the herbs that turn Oaxacan mole verde green."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+    - title: "Secretaría de Agricultura y Desarrollo Rural, Mole verde estilo Oaxaca (from INPI's Mulli)"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+
+- ingredients: [epazote, green-beans]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Green beans cook in the epazote-scented Oaxacan mole verde."
+  citations:
+    - title: "Secretaría de Agricultura y Desarrollo Rural, Mole verde estilo Oaxaca (from INPI's Mulli)"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/

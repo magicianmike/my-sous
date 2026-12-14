@@ -1,0 +1,136 @@
+- ingredients: [sumac, cumin]
+  cuisines: [levantine]
+  reasons:
+    - category: aromatic bridge
+      note: "Sumac and cumin are cooked into musakhan's onions and sprinkled together over mutabbal."
+  citations:
+    - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
+      url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+    - title: "Mutabbal Beitinjan (Eggplant Mutabal), Dima Sharif"
+      url: https://www.dimasharif.com/recipes/eggplant-mutabal/
+
+- ingredients: [eggplant, cumin]
+  cuisines: [punjabi, levantine, moroccan]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin's toasty warmth suits smoky eggplant, sizzled for baingan bharta or sprinkled over mutabbal."
+      detail: "Cumin and paprika season Moroccan zaalouk, the cooked salad of eggplant and tomato."
+  citations:
+    - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+    - title: "Baingan Bharta, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/baingan-bharta/
+    - title: "Mutabbal Beitinjan (Eggplant Mutabal), Dima Sharif"
+      url: https://www.dimasharif.com/recipes/eggplant-mutabal/
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+
+- ingredients: [cumin, yogurt]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Ground cumin seasons raita, its warmth rounding out the yogurt's tang."
+  citations:
+    - title: "Mint Raita, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
+
+- ingredients: [cumin, onion]
+  cuisines: [punjabi, levantine]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin and onion cook together at the start of many Punjabi dishes, and in musakhan's onions."
+  citations:
+    - title: "Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie"
+      url: https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+    - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
+      url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+
+- ingredients: [cumin, garlic]
+  cuisines: [levantine, moroccan, peruvian]
+  reasons:
+    - category: aromatic bridge
+      note: "Garlic and cumin season Palestinian falafel together."
+      detail: "Cumin and garlic, with paprika and fresh herbs, are the traditional seasoning of Moroccan chermoula and zaalouk. Garlic and cumin are fried with the chile pastes for Peruvian arroz con pollo."
+  citations:
+    - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [cumin, dried-chile]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin seeds and dried red chiles are often sizzled together in a tadka."
+      detail: "Let the cumin splutter and darken a shade, then add the next ingredient before the chiles scorch."
+  citations:
+    - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+    - title: "Traditional Punjabi Recipes, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/punjabi-recipes/
+
+- ingredients: [garam-masala, cumin]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin is one of the essential spices in Punjabi garam masala, so the two share a warm, earthy base."
+  citations:
+    - title: "Garam Masala Recipe, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/garam-masala-recipe/
+
+- ingredients: [potato, cumin]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin seeds sizzled in oil start many Punjabi potato dishes."
+  citations:
+    - title: "Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie"
+      url: https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+    - title: "Crispy Aloo Tikki, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/aloo-tikki/
+
+- ingredients: [rice, cumin]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Whole cumin seeds bloom in the oil before the rice goes in for pulao."
+  citations:
+    - title: "Matar Pulao (Peas Pulao), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/matar-pulao/
+
+- ingredients: [paprika, cumin]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Sweet paprika and cumin are the traditional Moroccan seasoning for zaalouk, kefta and chermoula."
+  citations:
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+
+- ingredients: [cumin, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Cumin seasons the tomato sauce of Moroccan kefta tagine."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
+
+- ingredients: [pumpkin, cumin]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Ground cumin goes into curried pumpkin soup with ginger and coriander."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/

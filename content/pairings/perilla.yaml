@@ -1,0 +1,12 @@
+- ingredients: [perilla, pork]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Peppery perilla leaves are a common wrap for spicy stir-fried or grilled pork, with rice and ssamjang."
+  citations:
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Shiso (Green and Red Perilla), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/shiso-perilla/
+    - title: "Kkaennip Kimchi (Perilla Kimchi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kkaennip-kimchi-perilla-kimchi/

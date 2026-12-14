@@ -1,0 +1,75 @@
+- ingredients: [cornmeal, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern cornbread bakes in a cast iron skillet sizzling with bacon grease, for a crisp crust."
+  citations:
+    - title: "Skillet Buttermilk Cornbread, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2014/03/skillet-cornbread.html
+
+- ingredients: [buttermilk, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Buttermilk, a hot cast iron skillet and bacon grease are the three things one Southern cook says great cornbread needs."
+  citations:
+    - title: "Skillet Buttermilk Cornbread, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2014/03/skillet-cornbread.html
+
+- ingredients: [sweet-corn, bacon]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "A Minnesota cook caramelises sweet corn in bacon fat for her hotdish."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [bacon, onion]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Onion is softened and lightly caramelised in bacon fat for a Minnesota hotdish."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [bacon, beef]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Bacon and ground beef go into one Minnesota cook's hotdish, which skips the creamy binder for bacon fat."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [cabbage, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern cooked cabbage is sautéed in bacon grease, then covered so the water it gives off steams it tender."
+  citations:
+    - title: "Southern Cooked Cabbage, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/fried-cabbage.html
+    - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+
+- ingredients: [turnips, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern turnip greens, often with the roots, simmer slowly with smoked meat such as ham hock or bacon."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [brussels-sprouts, bacon]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Shredded Brussels sprouts are sautéed in bacon drippings for a Thanksgiving or Christmas side."
+  citations:
+    - title: "Shredded Brussels Sprouts with Bacon, Pecans & Dried Cranberries, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2021/11/craisin-bacon-shredded-brussels-sprouts.html
+    - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/

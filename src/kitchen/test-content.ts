@@ -41,9 +41,15 @@ export function writeContent(fixture: {
     );
     if (drawing !== null) writeFileSync(join(dir, "ingredients", `${id}.svg`), drawing);
   }
-  // Every Pairing needs a cited source; fixtures get one unless they say otherwise.
-  const pairings = fixture.pairings.map((pairing) => ({ citations: [defaultCitation], ...pairing }));
-  writeFileSync(join(dir, "pairings.yaml"), stringify(pairings));
+  // Every Pairing needs a cited source; fixtures get one unless they say otherwise. Each is stored, as content
+  // stores it, in the file of its first Ingredient by id.
+  mkdirSync(join(dir, "pairings"));
+  const pairingFiles = new Map<string, unknown[]>();
+  for (const pairing of fixture.pairings) {
+    const [first] = [...(pairing.ingredients as string[])].sort();
+    pairingFiles.set(first, [...(pairingFiles.get(first) ?? []), { citations: [defaultCitation], ...pairing }]);
+  }
+  for (const [id, pairings] of pairingFiles) writeFileSync(join(dir, "pairings", `${id}.yaml`), stringify(pairings));
   writeFileSync(join(dir, "cuisines.yaml"), stringify(fixture.cuisines ?? []));
   writeFileSync(join(dir, "formulas.yaml"), stringify(fixture.formulas ?? []));
   if (fixture.recipes) {

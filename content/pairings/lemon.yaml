@@ -1,0 +1,75 @@
+- ingredients: [parsley, lemon]
+  cuisines: [levantine, moroccan]
+  reasons:
+    - category: contrast
+      note: "Lemon juice dresses tabbouleh and sharpens the green, peppery parsley."
+      detail: "Dress it close to serving, with good olive oil; the lemon softens the herbs as it sits. Lemon juice and parsley dress Morocco's everyday tomato and cucumber salad."
+  citations:
+    - title: "Chopping parsley for tabbuleh, Anissa Helou"
+      url: https://anissahelou.substack.com/p/chopping-parsley-for-tabbuleh
+    - title: "Tabbouleh, Anissa Helou, Pilot Guides"
+      url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+
+- ingredients: [sumac, lemon]
+  cuisines: [levantine]
+  reasons:
+    - category: aromatic bridge
+      note: "Sumac and lemon juice, two kinds of sourness, dress fattoush together."
+  citations:
+    - title: "Fattoush, Eat Palestine"
+      url: https://eatpalestine.com/recipes/fattoush/
+    - title: "Mutabbal Beitinjan (Eggplant Mutabal), Dima Sharif"
+      url: https://www.dimasharif.com/recipes/eggplant-mutabal/
+
+- ingredients: [yogurt, lemon]
+  cuisines: [levantine, punjabi]
+  reasons:
+    - category: contrast
+      note: "Lemon juice sharpens yogurt in fatteh sauce and in tandoori marinade."
+  citations:
+    - title: "Eggplant Fatteh, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/eggplant-fateh-fatet-batenjan-%D9%81%D8%AA%D8%A9-%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86/
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+
+- ingredients: [tahini, lemon]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Lemon thins tahini and cuts its richness in tarator and Palestinian tahini sauce."
+  citations:
+    - title: "Fried Cauliflower with Tahini Sauce, Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/newsite/recipe-items/fried-cauliflower-tahini-sauce/
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+
+- ingredients: [salmoriglio, lemon]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Lemon juice whisked into olive oil makes the sharp salmoriglio of the Strait of Messina."
+  citations:
+    - title: "Il panino col pesce spada più famoso della Calabria si mangia a Scilla, Sonia Ricci, Gambero Rosso (8 May 2026)"
+      url: https://www.gamberorosso.it/notizie/ristoranti/panino-pesce-spada-scilla-civico-5/
+
+- ingredients: [salmon, lemon]
+  cuisines: [persian]
+  reasons:
+    - category: contrast
+      note: "Seville orange or lemon is squeezed over the fish served with Persian herbed rice, to cut its richness."
+  citations:
+    - title: "Sabzi Polo ba Mahi, Homa, Persian Mama"
+      url: https://persianmama.com/sabzi-polo-ba-mahi/
+
+- ingredients: [lemon, lettuce]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Lemon juice or red wine vinegar, with olive oil, dresses Greek lettuce salad."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/

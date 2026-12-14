@@ -1,0 +1,30 @@
+- ingredients: [dill, salmon]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Sabzi polo ba mahi, rice steamed with dill and other herbs and served with fish, is a Nowruz favourite in Iran."
+  citations:
+    - title: "Sabzi Polo ba Mahi, Homa, Persian Mama"
+      url: https://persianmama.com/sabzi-polo-ba-mahi/
+
+- ingredients: [lettuce, dill]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Thinly sliced romaine with spring onion and dill makes maroulosalata, Greek lettuce salad."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [dill, scallion]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Spring onion and dill together are what make Greek lettuce salad special."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/

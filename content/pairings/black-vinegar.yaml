@@ -1,0 +1,86 @@
+- ingredients: [sichuan-pepper, black-vinegar]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: Sichuan cold dressings often combine black vinegar's malty sourness with ground roasted Sichuan pepper.
+      detail: "There's no single recipe for these dressings, and every cook balances them differently; start with a little pepper and add more to taste."
+  citations:
+    - title: Fuchsia Dunlop's Cold-dressed Chicken, Sous Chef
+      url: https://www.souschef.co.uk/blogs/the-bureau-of-taste/cold-dressed-chicken
+    - title: "Fuchsia Dunlop: Sichuan food is all about balance, not battering your palate with heat, The Irish News"
+      url: https://www.irishnews.com/lifestyle/2019/11/09/news/fuchsia-dunlop-sichuan-food-is-all-about-balance-not-battering-your-palate-with-heat-1758271/
+
+- ingredients: [doubanjiang, black-vinegar]
+  cuisines: [sichuan]
+  reasons:
+    - category: contrast
+      note: Black vinegar's soft sourness balances the salty chile bean paste in fish-fragrant sauce.
+      detail: "Fish-fragrant sauce is a classic Sichuan balance of salty, hot, sweet and sour; the vinegar goes in last, so it stays sharp."
+  citations:
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+
+- ingredients: [black-vinegar, eggplant]
+  cuisines: [sichuan, cantonese]
+  reasons:
+    - category: contrast
+      note: A splash of black vinegar at the end sharpens rich, oil-soft eggplant.
+      detail: "Stir it in briefly and take the pan off the heat; cooked longer, the vinegar's edge fades. Cantonese eggplant casserole takes a teaspoon of it, with ginger, garlic and salted fish."
+  citations:
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+    - title: "Cantonese Eggplant Casserole, Judy Leung, The Woks of Life"
+      url: https://thewoksoflife.com/cantonese-eggplant-casserole/
+
+- ingredients: [black-vinegar, dried-chile]
+  cuisines: [sichuan]
+  reasons:
+    - category: contrast
+      note: In Sichuan dressings and gong bao sauce, black vinegar's sourness rounds out chile heat.
+      detail: "Sour and hot sharpen each other; in a dressing, chile oil and vinegar are often used in about equal measure, adjusted to taste."
+  citations:
+    - title: Gong Bao Chicken with Peanuts (Fuchsia Dunlop), The Splendid Table
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+    - title: "Fuchsia Dunlop: Sichuan food is all about balance, not battering your palate with heat, The Irish News"
+      url: https://www.irishnews.com/lifestyle/2019/11/09/news/fuchsia-dunlop-sichuan-food-is-all-about-balance-not-battering-your-palate-with-heat-1758271/
+
+- ingredients: [black-vinegar, garlic]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: Both go into fish-fragrant sauce, the garlic fried at the start and the vinegar stirred in at the end.
+  citations:
+    - title: Fish-fragrant aubergines, by Fuchsia Dunlop, The Caterer
+      url: https://www.thecaterer.com/news/fish-fragrant-aubergines-by-fuschia-dunlop
+
+- ingredients: [potato, black-vinegar]
+  cuisines: [sichuan]
+  reasons:
+    - category: contrast
+      note: "A splash of black vinegar at the end gives Sichuan shredded potato its sour edge."
+      detail: "Add it last, off the heat or nearly so; its aroma fades if it cooks."
+  citations:
+    - title: "Sichuan Hot and Sour Shredded Potato (Suanla Tudou Si), Kathy Yuan, The Mala Market"
+      url: https://blog.themalamarket.com/sichuan-hot-and-sour-shredded-potato-suanla-tudou-si/
+    - title: "Spicy and Sour Shredded Potato, Elaine, China Sichuan Food"
+      url: https://www.chinasichuanfood.com/spicy-and-sour-potato/
+
+- ingredients: [chicken-breast, black-vinegar]
+  cuisines: [sichuan]
+  reasons:
+    - category: contrast
+      note: "Black vinegar's gentle sourness gives mild white meat the sweet-sour edge of gong bao sauce and kou shui ji dressing."
+  citations:
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+    - title: "Mouthwatering Sichuan Cold Chicken (Kou Shui Ji), Taylor Holliday, The Mala Market"
+      url: https://blog.themalamarket.com/mouthwatering-chicken-kou-shui-ji/
+
+- ingredients: [soy-sauce, black-vinegar]
+  cuisines: [sichuan]
+  reasons:
+    - category: contrast
+      note: "Soy's salt and black vinegar's malty sourness together dress Sichuan cold chicken."
+  citations:
+    - title: "Mouthwatering Sichuan Cold Chicken (Kou Shui Ji), Taylor Holliday, The Mala Market"
+      url: https://blog.themalamarket.com/mouthwatering-chicken-kou-shui-ji/

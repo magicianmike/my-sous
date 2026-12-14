@@ -1,0 +1,33 @@
+- ingredients: [fermented-black-beans, pork]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Pork spare ribs steamed with fermented black beans are a dim sum classic."
+      detail: "Daddy Lau rinses the beans under running water for 15 to 20 seconds and mixes them into the marinade with garlic and ginger; others scatter them over the ribs with chopped hot peppers before steaming."
+  citations:
+    - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-spare-ribs
+    - title: "Dim Sum Steamed Spare Ribs with Black Beans, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/dim-sum-spare-ribs-w-black-beans/
+
+- ingredients: [fermented-black-beans, garlic]
+  cuisines: [cantonese, sichuan]
+  reasons:
+    - category: contrast
+      note: "Salty, pungent black beans are usually paired with strong flavours that stand up to them, such as garlic."
+  citations:
+    - title: "Fermented Black Beans, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/fermented-black-beans/
+    - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-spare-ribs
+
+- ingredients: [fermented-black-beans, ginger]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: "Ginger's fresh heat stands up to the salty funk of fermented black beans."
+  citations:
+    - title: "Fermented Black Beans, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/fermented-black-beans/
+    - title: "Steamed Spare Ribs with Black Bean Sauce, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-spare-ribs

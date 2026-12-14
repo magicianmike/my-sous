@@ -1,0 +1,57 @@
+- ingredients: [feta, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "A slab of salty feta tops horiatiki, the Greek salad of tomato, cucumber, pepper, onion and olives."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [feta, olives]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Feta and olives both go into horiatiki; they're salty enough that the salad needs little salt."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [feta, oregano]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek salad is always served with feta on top, a drizzle of olive oil and dried oregano."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [feta, zucchini]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Feta goes into Cretan kolokithokeftedes, fried zucchini fritters."
+  citations:
+    - title: "Traditional Greek Kolokithokeftedes (Fried Zucchini Balls), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/kolokithokeftedes-fried-zucchini-balls-or-courgette/
+
+- ingredients: [feta, orzo]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Crumbled feta or grated kefalotyri tops Greek giouvetsi, meat baked with orzo."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [feta, lettuce]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Crumbled feta turns Greek lettuce salad into its fuller version."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/

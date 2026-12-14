@@ -1,0 +1,17 @@
+- ingredients: [cabbage, onion]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern fried cabbage starts with onion and garlic softened in bacon fat."
+  citations:
+    - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+
+- ingredients: [cabbage, smoked-paprika]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "A little Cajun seasoning and smoked paprika season Southern fried cabbage."
+  citations:
+    - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/

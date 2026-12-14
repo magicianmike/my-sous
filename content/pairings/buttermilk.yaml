@@ -1,0 +1,27 @@
+- ingredients: [buttermilk, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Southern fried chicken soaks in buttermilk for hours before it's dredged and fried; its tangy acidity tenderizes the meat."
+      detail: "Soak it at least 4 hours, or overnight, in the fridge."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [buttermilk, hot-sauce]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Hot sauce goes into the buttermilk that Southern fried chicken soaks in."
+  citations:
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [buttermilk, cornmeal]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Plain cornmeal and buttermilk make classic Southern skillet cornbread."
+  citations:
+    - title: "Skillet Buttermilk Cornbread, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2014/03/skillet-cornbread.html

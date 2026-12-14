@@ -1,0 +1,10 @@
+- ingredients: [culantro, thai-basil]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Culantro and Thai basil are among the herbs served beside phở."
+  citations:
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/

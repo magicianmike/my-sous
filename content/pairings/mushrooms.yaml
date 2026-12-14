@@ -1,0 +1,26 @@
+- ingredients: [mushrooms, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Fresh thyme goes into sautéed mushrooms at the end, with garlic."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [mushrooms, soy-sauce]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "A little soy sauce deepens the savoury flavour of sautéed mushrooms."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [mushrooms, white-wine-vinegar]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A splash of white wine vinegar deglazes the pan and brightens browned mushrooms."
+  citations:
+    - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/sauteed-mushrooms/

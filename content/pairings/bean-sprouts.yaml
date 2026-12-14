@@ -1,0 +1,28 @@
+- ingredients: [bean-sprouts, thai-basil]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Bean sprouts and Thai basil are piled onto phở at the table."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [bean-sprouts, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: texture
+      note: "A handful of raw or blanched bean sprouts adds crunch to beef phở."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [bean-sprouts, rice-noodles]
+  cuisines: [thai]
+  reasons:
+    - category: texture
+      note: "Bean sprouts go into pad Thai right before it comes off the heat, so they stay crunchy."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/

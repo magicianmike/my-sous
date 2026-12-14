@@ -1,0 +1,31 @@
+- ingredients: [walnut-sauce, chard]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Walnut sauce dresses pansoti, pasta filled with wild greens, for which chard is the usual stand-in."
+      detail: "Genoese cooks are firm that pansoti take walnut sauce, not pesto; thin it with a little of the cooking water."
+  citations:
+    - title: "Pansoti al sugo di noci, Dissapore"
+      url: https://www.dissapore.com/ricette/pansoti-al-sugo-di-noci/
+    - title: "I pansoti: storia e ricetta del piatto tipico ligure, Marianna Mancini, Mentelocale"
+      url: https://www.mentelocale.it/genova/7767-pansoti-storia-ricetta-piatto-tipico-ligure.htm
+
+- ingredients: [marjoram, chard]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Marjoram is the herb torta pasqualina, the Genoese chard tart, is never without."
+  citations:
+    - title: "Torta pasqualina di bietole alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/torta-pasqualina-di-bietole-alla-genovese/
+    - title: "Torta pasqualina, Dissapore"
+      url: https://www.dissapore.com/ricette/torta-pasqualina-ligure-la-ricetta/
+
+- ingredients: [chard, onion]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "For the chard tart's filling, chard is softened in olive oil with finely chopped onion."
+  citations:
+    - title: "Torta pasqualina, Dissapore"
+      url: https://www.dissapore.com/ricette/torta-pasqualina-ligure-la-ricetta/

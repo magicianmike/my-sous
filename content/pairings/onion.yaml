@@ -1,0 +1,177 @@
+- ingredients: [salmon, onion]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: Onion goes into Ishikari nabe and is laid over salmon nanbanzuke.
+  citations:
+    - title: Ishikarinabe (Ishikari hot pot), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan
+      url: https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/565/index.html
+    - title: Salmon Nanbanzuke, Just One Cookbook
+      url: https://www.justonecookbook.com/salmon-nanbanzuke/
+
+- ingredients: [rice-vinegar, onion]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: Thinly sliced onion softens in a rice-vinegar marinade, which tames its bite.
+  citations:
+    - title: Salmon Nanbanzuke, Just One Cookbook
+      url: https://www.justonecookbook.com/salmon-nanbanzuke/
+
+- ingredients: [parsley, onion]
+  cuisines: [levantine, peruvian]
+  reasons:
+    - category: tradition
+      note: "Chopped onion and parsley season Palestinian kafta together."
+      detail: "Onion and parsley go into salsa criolla, the Peruvian onion and lime relish."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [sumac, onion]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Onions cooked slowly in olive oil with plenty of sumac are the heart of musakhan."
+      detail: "Cook the onions soft but pale rather than browned, then stir in the sumac so it colours them deep red."
+  citations:
+    - title: "Ramadan's nightly meals bring together friends, family, and nostalgia, Reem Kassis, The Philadelphia Inquirer"
+      url: https://www.inquirer.com/food/ramadan-recipes-reem-kassis-20220407.html
+    - title: "Palestinian cookbook celebrates a culture without a country, PBS NewsHour"
+      url: https://www.pbs.org/newshour/show/palestinian-cookbook-celebrates-a-culture-without-a-country
+    - title: "Sami Tamimi's 'Falastin' Is an Ode to the Complex Food and History of Palestine, Mother Jones"
+      url: https://www.motherjones.com/food/2020/08/sami-tamimis-falastin-is-an-ode-to-the-complex-food-and-history-of-palestine/
+
+- ingredients: [onion, tomato]
+  cuisines: [punjabi, oaxacan, southern-italian, moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "Onion and tomato cooked down together are the base of many Punjabi curries and of Oaxacan mole coloradito."
+      detail: "Chopped onion, tomato and cucumber make Morocco's most common everyday salad. Red onion, sliced into rings, goes into horiatiki with the tomatoes."
+  citations:
+    - title: "Traditional Punjabi Recipes, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/punjabi-recipes/
+    - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+    - title: "Mole coloradito, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-coloradito/
+    - title: "Mole Coloradito with Runner Beans, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/mole-coloradito-with-runner-beans/
+    - title: "Portanapoli, La ricetta del ragù napoletano"
+      url: https://www.portanapoli.com/Ita/Cucina/ricetta_ragu.html
+    - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Moroccan tomato and cucumber salad, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-tomato-and-cucumber-salad
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+
+- ingredients: [tomatillo, onion]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Raw chopped onion finishes Oaxacan salsa verde."
+      detail: "Rinse chopped raw onion under cold water before adding it, to take off its harshest edge."
+  citations:
+    - title: "Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+    - title: "Roasted Tomatillo Salsa, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/roasted-tomatillo-salsa-2/
+
+- ingredients: [pork, onion]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Pork for Oaxacan moles is often simmered first with onion and garlic, and the broth goes into the sauce."
+  citations:
+    - title: "Mole Coloradito with Runner Beans, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/mole-coloradito-with-runner-beans/
+    - title: "Oaxacan Pork Picadillo, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-pork-picadillo/
+
+- ingredients: [potato, onion]
+  cuisines: [japanese, spanish, peruvian]
+  reasons:
+    - category: tradition
+      note: "Onion melts into the broth around simmered potatoes in nikujaga."
+      detail: "Onion and potatoes go into patatas a la riojana; in Peru, red onion and fries go into lomo saltado."
+  citations:
+    - title: "肉じゃが (nikujaga), Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe112.html
+    - title: "鯨じゃが (Nagasaki kujira-jaga), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/46_19_nagasaki.html
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [salsa-verde, onion]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Chopped raw onion goes into Oaxacan green salsa with the cilantro."
+  citations:
+    - title: "Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+    - title: "Roasted Tomatillo Salsa, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/roasted-tomatillo-salsa-2/
+
+- ingredients: [toasted-breadcrumbs, onion]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Dry, toasty crumbs balance the sweetness of slow-cooked onion and raisins in Palermo's cauliflower pasta."
+  citations:
+    - title: "Pasta con vruoccoli arriminati, Sonia Peronaci"
+      url: https://www.soniaperonaci.it/pasta-con-vruoccoli-arriminati/
+    - title: "Ricetta cult siciliana: pasta chi vruoccoli arriminati, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/ricette-cult-siciliana-pasta-chi-vruoccoli-arriminati/36505/
+
+- ingredients: [spinach, onion]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Fried onions give Persian spinach borani much of its flavour."
+  citations:
+    - title: "Borani Esfenaj, Homa, Persian Mama"
+      url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/
+
+- ingredients: [star-anise, onion]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Onion, charred or roasted, simmers with star anise in phở broth."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [sweet-corn, onion]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Onion and sweet corn caramelise together in bacon fat for a Minnesota hotdish."
+  citations:
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [turnips, onion]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Onion and garlic go into the pot with Southern turnip greens and smoked meat."
+  citations:
+    - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
+      url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [rutabaga, onion]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Chopped onion goes into the rutabaga and potato filling of an Upper Peninsula pasty."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties

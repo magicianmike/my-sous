@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 import { motion, palettes, prints, scales } from "../src/design/tokens";
 
 const SECTIONS = [

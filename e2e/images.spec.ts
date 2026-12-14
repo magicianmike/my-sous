@@ -1,4 +1,5 @@
-import { expect, test, type Locator, type Page } from "@playwright/test";
+import { type Locator, type Page } from "@playwright/test";
+import { expect, test } from "./test";
 
 /** An image's files, as the page asks for them: each format's srcset, and the fallback. */
 async function sources(image: Locator) {

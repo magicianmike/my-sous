@@ -1,4 +1,5 @@
-import { expect, test, type Locator } from "@playwright/test";
+import { type Locator } from "@playwright/test";
+import { expect, test } from "./test";
 
 /** The dish turned over: the one print whose face says it's expanded. Every other back is inert. */
 const turnedOver = (dishes: Locator) => dishes.locator(":scope > li").filter({ has: dishes.page().locator('button[aria-expanded="true"]') });

@@ -5,6 +5,7 @@ import { themeCss } from "@/design/tokens";
 import { KitchenProvider } from "./combination";
 import { CombinationTray } from "./combination-tray";
 import "./globals.css";
+import { HydratedMark } from "./hydrated-mark";
 import { SkipLinks } from "./site-chrome";
 import { SiteHeader } from "./site-header";
 
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <KitchenProvider>
+          <HydratedMark />
           <SkipLinks />
           {/* On a phone, the page scrolls above the basket bar, which keeps a row of its own. */}
           <div className="shell">

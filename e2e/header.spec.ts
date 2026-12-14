@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import { type Page } from "@playwright/test";
+import { expect, test } from "./test";
 
 /** Scrolls whatever scrolls: the page above the basket bar on a phone, the window wider. */
 const scrollBy = (page: Page, y: number) =>

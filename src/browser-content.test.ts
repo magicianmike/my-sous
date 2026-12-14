@@ -56,12 +56,14 @@ it("never reads an Ingredient's essay or a Pairing's citations in the browser, w
   const files = browserFiles();
   expect(files.length).toBeGreaterThan(10);
   // A Recipe's safety guidance cites its sources and is shown in the browser; that's `guidance.citations`.
+  // Comments may name them; only code reads them.
   const failures = files.flatMap((file) =>
     readFileSync(file, "utf8")
       .split("\n")
-      .flatMap((line, i) =>
-        /\bessay\b/.test(line) || /(?<!guidance\.)\bcitations\b/.test(line) ? [`${relative(process.cwd(), file)}:${i + 1}`] : [],
-      ),
+      .flatMap((line, i) => {
+        if (/^\s*(\/\/|\/?\*)/.test(line)) return [];
+        return /\bessay\b/.test(line) || /(?<!guidance\.)\bcitations\b/.test(line) ? [`${relative(process.cwd(), file)}:${i + 1}`] : [];
+      }),
   );
 
   expect(failures).toEqual([]);

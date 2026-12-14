@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import { type Page } from "@playwright/test";
+import { expect, test } from "./test";
 
 test("from Home, a Cook explores a Cuisine, opens an Ingredient and filters its Pairings to it", async ({
   page,

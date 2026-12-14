@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import { type Page } from "@playwright/test";
+import { expect, test } from "./test";
 
 /** An Ingredient's print on its kind's shelf, found by its link. */
 function print(page: Page, name: string) {

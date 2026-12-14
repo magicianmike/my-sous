@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import { type Page } from "@playwright/test";
+import { expect, test } from "./test";
 import { screenShown, trayShown } from "./tray";
 
 /** Widths from the smallest phone to wide desktop; 640×360 is a 1280×720 screen at 200% zoom. */

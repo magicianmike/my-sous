@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import { type Page } from "@playwright/test";
+import { expect, test } from "./test";
 import { animationsSettled } from "./tray";
 
 const sheet = (page: Page) => page.getByRole("dialog", { name: /Your basket/ });

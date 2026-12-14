@@ -1,4 +1,5 @@
-import { expect, test, type Locator } from "@playwright/test";
+import { type Locator } from "@playwright/test";
+import { expect, test } from "./test";
 
 test("Home is a table: the three steps as notes, then one large print with the headline, the search and what a basket makes", async ({
   page,
@@ -104,8 +105,7 @@ test("the top nav reaches Ingredients, Cuisines and Dishes on app screens, marks
   const nav = page.getByRole("navigation", { name: "Main" });
   await expect(nav.getByRole("link", { name: "Cuisines" })).toHaveAttribute("aria-current", "page");
   await expect(nav.getByRole("link", { name: "Ingredients" })).not.toHaveAttribute("aria-current");
-  // The static page's link has no basket until the browser reads the URL and puts in one that does; a click
-  // before then can land on the link as it's replaced, and go nowhere.
+  // The static page's link has no basket; once the browser has read the URL, it does.
   await expect(nav.getByRole("link", { name: "Ingredients" })).toHaveAttribute("href", "/ingredients?with=garlic");
   await nav.getByRole("link", { name: "Ingredients" }).click();
   await expect(page).toHaveURL(/\/ingredients\?with=garlic$/);

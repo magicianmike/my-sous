@@ -1,4 +1,5 @@
-import { expect, test, type Locator, type Page } from "@playwright/test";
+import { type Locator, type Page } from "@playwright/test";
+import { beforeLive, expect, test } from "./test";
 
 /** The page's background, as the browser paints it. */
 const background = (page: Page) => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
@@ -52,7 +53,7 @@ test.describe("with the device set to light", () => {
     // Without the app's scripts (its styles still load), only what the page carries in its head can apply the choice.
     await page.route(/\/_next\/static\/.*\.js$/, (route) => route.abort());
 
-    await page.reload();
+    await beforeLive(page).reload();
 
     expect(await page.evaluate(() => document.documentElement.dataset.theme)).toBe("dark");
     expect(await background(page)).toBe(DARK);

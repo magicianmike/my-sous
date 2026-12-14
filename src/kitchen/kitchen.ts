@@ -411,6 +411,19 @@ function byAttestation<T extends { cuisines: unknown[] }>(tie: (a: T, b: T) => n
   return (a: T, b: T) => b.cuisines.length - a.cuisines.length || tie(a, b);
 }
 
+/**
+ * Content as the browser's Kitchen gets it: without what only pages rendered at build time read, so the app's
+ * script doesn't carry it. Every Pairing's citations (kept as its record, shown nowhere) and every Ingredient's
+ * essay (on its own page) are left empty. src/browser-content.test.ts holds browser code to that.
+ */
+export function browserContent(content: KitchenContent): KitchenContent {
+  return {
+    ...content,
+    ingredients: content.ingredients.map((ingredient) => ({ ...ingredient, essay: "" })),
+    pairings: content.pairings.map((pairing) => ({ ...pairing, citations: [] })),
+  };
+}
+
 /** Builds a Kitchen from content that `loadKitchen` has already validated. Pure: no I/O. */
 export function createKitchen(content: KitchenContent): Kitchen {
   const cuisines = new Map(content.cuisines.map((cuisine) => [cuisine.id, cuisine]));

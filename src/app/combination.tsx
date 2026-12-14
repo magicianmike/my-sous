@@ -38,9 +38,11 @@ const KitchenContext = createContext<KitchenState | null>(null);
  * scripts/build-kitchen-content.ts). It's part of the app's script, fetched once and cached, rather than
  * passed down from the layout, which would write it into every page.
  *
- * Every page pays for all of it, in its script: about 280 KB, 63 KB gzipped, in November 2026. Reconsider if
- * it grows much larger, or if some pages turn out not to need the Kitchen: load it lazily, or send each page
- * only what it uses.
+ * Every page downloads it, in a chunk of its own, so a content round doesn't change the app's other files:
+ * 444 KB, 102 KB gzipped, in December 2026, less the Pairings' citations and Ingredients' essays the browser
+ * never shows (`browserContent`). Building the Kitchen from it takes a couple of milliseconds; the time a page
+ * takes to go live is the first render's, not this. Reconsider past about 250 KB gzipped: send each page only
+ * what it uses, or load the rest lazily.
  */
 // Validated as it was written; read back from JSON, its types are looser than the schema's (strings, not tuples).
 const kitchen = createKitchen(content as unknown as KitchenContent);

@@ -1,4 +1,5 @@
-// Writes the validated content as one JSON file the browser's Kitchen is built from, before `next build`,
+// Writes the validated content, less what only pages rendered at build time read (`browserContent`), as one JSON
+// file the browser's Kitchen is built from, before `next build`,
 // `next dev` and the typecheck. Bundled into the app's script once, rather than passed down from the layout,
 // where it would be written into every page.
 import { mkdir, rm, writeFile } from "node:fs/promises";
@@ -20,7 +21,7 @@ await build({
   packages: "external",
   logLevel: "error",
 });
-const { loadKitchen } = await import(pathToFileURL(loader).href);
+const { browserContent, loadKitchen } = await import(pathToFileURL(loader).href);
 const result = await loadKitchen(join(root, "content"));
 await rm(cache, { recursive: true, force: true });
 
@@ -30,5 +31,5 @@ if (!result.ok) {
 }
 const out = join(root, "src", "generated", "kitchen-content.json");
 await mkdir(join(root, "src", "generated"), { recursive: true });
-await writeFile(out, JSON.stringify(result.kitchen.content));
+await writeFile(out, JSON.stringify(browserContent(result.kitchen.content)));
 console.log(`Kitchen content written, for the browser: ${relative(root, out)}.`);

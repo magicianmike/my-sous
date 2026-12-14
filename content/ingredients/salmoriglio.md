@@ -12,7 +12,7 @@ colour:
   stroke: "#52591a"
   strokeDark: "#d5dc98"
 image:
-  file: salmoriglio.png
+  file: salmoriglio.webp
   alt: A small bowl of salmoriglio, golden olive oil flecked with herbs, with half a lemon.
   provenance:
     made: ai-generated

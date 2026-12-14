@@ -11,7 +11,7 @@ colour:
   stroke: "#6f5230"
   strokeDark: "#e3c9a6"
 image:
-  file: peanuts.png
+  file: peanuts.webp
   alt: A small dish of roasted peanuts, a few chopped beside it.
   provenance:
     made: ai-generated

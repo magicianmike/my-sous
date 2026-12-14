@@ -12,7 +12,7 @@ colour:
   stroke: "#7a3459"
   strokeDark: "#e9b0cd"
 image:
-  file: salsa-criolla.png
+  file: salsa-criolla.webp
   alt: A small bowl of thinly sliced red onion with lime, chile and parsley.
   provenance:
     made: ai-generated

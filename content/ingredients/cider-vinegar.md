@@ -11,7 +11,7 @@ colour:
   stroke: "#6e5220"
   strokeDark: "#e3c993"
 image:
-  file: cider-vinegar.png
+  file: cider-vinegar.webp
   alt: A small glass jug of amber cider vinegar, with a halved apple.
   provenance:
     made: ai-generated

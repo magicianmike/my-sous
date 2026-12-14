@@ -12,7 +12,7 @@ colour:
   stroke: "#8c2f1b"
   strokeDark: "#f3ad98"
 image:
-  file: tomato-sauce.png
+  file: tomato-sauce.webp
   alt: A small saucepan of glossy tomato sauce with a torn basil leaf.
   provenance:
     made: ai-generated

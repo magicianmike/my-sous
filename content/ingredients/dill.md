@@ -11,7 +11,7 @@ colour:
   stroke: "#3d6633"
   strokeDark: "#bcdcb0"
 image:
-  file: dill.png
+  file: dill.webp
   alt: A loose bunch of fresh dill.
   provenance:
     made: ai-generated

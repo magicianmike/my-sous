@@ -11,7 +11,7 @@ colour:
   stroke: "#2f5714"
   strokeDark: "#c3e39a"
 image:
-  file: makrut-lime-leaves.png
+  file: makrut-lime-leaves.webp
   alt: A small pile of glossy, double makrut lime leaves.
   provenance:
     made: ai-generated

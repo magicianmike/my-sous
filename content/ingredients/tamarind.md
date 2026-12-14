@@ -11,7 +11,7 @@ colour:
   stroke: "#6b4425"
   strokeDark: "#dfc2a5"
 image:
-  file: tamarind.png
+  file: tamarind.webp
   alt: Tamarind pods, one cracked open to show its sticky pulp, beside a block of pulp.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#6c5a12"
   strokeDark: "#e9d898"
 image:
-  file: manchego.png
+  file: manchego.webp
   alt: A wedge of Manchego with a few slices cut from it.
   provenance:
     made: ai-generated

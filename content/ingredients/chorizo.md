@@ -26,7 +26,7 @@ safety:
       - title: Cooking your food, Food Standards Agency
         url: https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food
 image:
-  file: chorizo.png
+  file: chorizo.webp
   alt: Links of red Spanish chorizo, one sliced into rounds.
   provenance:
     made: ai-generated

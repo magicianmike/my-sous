@@ -11,7 +11,7 @@ colour:
   stroke: "#73472f"
   strokeDark: "#e6c3ae"
 image:
-  file: onion.png
+  file: onion.webp
   alt: Two yellow onions and a halved one, showing its layers.
   provenance:
     made: ai-generated

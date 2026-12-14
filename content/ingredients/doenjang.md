@@ -11,7 +11,7 @@ colour:
   stroke: "#6e4a22"
   strokeDark: "#e2c29b"
 image:
-  file: doenjang.png
+  file: doenjang.webp
   alt: A small dish of thick, golden-brown soybean paste.
   provenance:
     made: ai-generated

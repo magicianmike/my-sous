@@ -11,7 +11,7 @@ colour:
   stroke: "#68356a"
   strokeDark: "#dcb6dc"
 image:
-  file: shiso.png
+  file: shiso.webp
   alt: A small stack of fresh green shiso leaves.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#8f3b12"
   strokeDark: "#f4b892"
 image:
-  file: do-chua.png
+  file: do-chua.webp
   alt: A jar of pickled daikon and carrot matchsticks.
   provenance:
     made: ai-generated

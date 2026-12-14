@@ -11,7 +11,7 @@ colour:
   stroke: "#55524a"
   strokeDark: "#d8d4c8"
 image:
-  file: coconut-milk.png
+  file: coconut-milk.webp
   alt: A small bowl of creamy coconut milk, with half a coconut beside it.
   provenance:
     made: ai-generated

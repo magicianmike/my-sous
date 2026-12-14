@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 10, cook: 30 }
 image:
-  file: roasted-vegetables.png
+  file: roasted-vegetables.webp
   alt: Roasted cauliflower drizzled with tahini sauce, scattered with chopped parsley and red sumac.
   provenance:
     made: ai-generated

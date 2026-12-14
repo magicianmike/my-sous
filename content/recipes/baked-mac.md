@@ -2,7 +2,7 @@
 serves: 8
 time: { prep: 15, cook: 45 }
 image:
-  file: baked-mac.png
+  file: baked-mac.webp
   alt: Baked mac and cheese with a golden, bubbling cheddar top.
   provenance:
     made: ai-generated

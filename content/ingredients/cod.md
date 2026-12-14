@@ -24,7 +24,7 @@ colour:
   stroke: "#3f5565"
   strokeDark: "#c0d2de"
 image:
-  file: cod.png
+  file: cod.webp
   alt: Two thick raw cod fillets on a plate.
   provenance:
     made: ai-generated

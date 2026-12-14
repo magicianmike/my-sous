@@ -12,7 +12,7 @@ colour:
   stroke: "#41601b"
   strokeDark: "#c2df92"
 image:
-  file: chermoula.png
+  file: chermoula.webp
   alt: A small bowl of coarse green chermoula flecked with red.
   provenance:
     made: ai-generated

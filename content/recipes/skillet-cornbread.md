@@ -2,7 +2,7 @@
 serves: 10
 time: { prep: 5, cook: 15 }
 image:
-  file: skillet-cornbread.png
+  file: skillet-cornbread.webp
   alt: Golden cornbread in a cast iron skillet, one wedge cut.
   provenance:
     made: ai-generated

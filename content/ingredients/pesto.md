@@ -12,7 +12,7 @@ colour:
   stroke: "#355f24"
   strokeDark: "#b4d9a2"
 image:
-  file: pesto.png
+  file: pesto.webp
   alt: A small bowl of bright green pesto, with basil leaves beside it.
   provenance:
     made: ai-generated

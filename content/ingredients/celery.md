@@ -11,7 +11,7 @@ colour:
   stroke: "#506b30"
   strokeDark: "#c9dca6"
 image:
-  file: celery.png
+  file: celery.webp
   alt: A bunch of celery, with a few stalks chopped.
   provenance:
     made: ai-generated

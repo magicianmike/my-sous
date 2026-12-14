@@ -11,7 +11,7 @@ colour:
   stroke: "#6b3d2c"
   strokeDark: "#dfb9a8"
 image:
-  file: star-anise.png
+  file: star-anise.webp
   alt: A few whole star anise pods.
   provenance:
     made: ai-generated

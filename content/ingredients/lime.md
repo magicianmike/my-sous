@@ -11,7 +11,7 @@ colour:
   stroke: "#2f5714"
   strokeDark: "#c3e39a"
 image:
-  file: lime.png
+  file: lime.webp
   alt: A few limes, one halved to show its flesh.
   provenance:
     made: ai-generated

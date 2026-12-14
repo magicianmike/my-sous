@@ -12,7 +12,7 @@ colour:
   stroke: "#29591f"
   strokeDark: "#a8d998"
 image:
-  file: green-chutney.png
+  file: green-chutney.webp
   alt: A small bowl of vivid green chutney, with cilantro and mint leaves beside it.
   provenance:
     made: ai-generated

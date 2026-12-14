@@ -11,7 +11,7 @@ colour:
   stroke: "#6a5429"
   strokeDark: "#dfcb9f"
 image:
-  file: galangal.png
+  file: galangal.webp
   alt: A piece of galangal root with a few thin slices beside it.
   provenance:
     made: ai-generated

@@ -4,7 +4,7 @@
 serves: 2
 time: { prep: 10, cook: 25 }
 image:
-  file: frittata.png
+  file: frittata.webp
   alt: A zucchini frittata cut into wedges on a board, scattered with mint leaves.
   provenance:
     made: ai-generated

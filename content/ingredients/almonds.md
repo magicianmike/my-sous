@@ -11,7 +11,7 @@ colour:
   stroke: "#6a5032"
   strokeDark: "#e0c8a6"
 image:
-  file: almonds.png
+  file: almonds.webp
   alt: A small dish of blanched almonds, some fried golden.
   provenance:
     made: ai-generated

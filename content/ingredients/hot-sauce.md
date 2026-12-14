@@ -11,7 +11,7 @@ colour:
   stroke: "#952a17"
   strokeDark: "#f5a491"
 image:
-  file: hot-sauce.png
+  file: hot-sauce.webp
   alt: A small dish of red hot sauce, with fresh chiles.
   provenance:
     made: ai-generated

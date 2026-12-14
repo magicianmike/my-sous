@@ -11,7 +11,7 @@ colour:
   stroke: "#46601a"
   strokeDark: "#c7e092"
 image:
-  file: lemongrass.png
+  file: lemongrass.webp
   alt: A few stalks of lemongrass, one cut into short lengths.
   provenance:
     made: ai-generated

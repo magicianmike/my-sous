@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 15, cook: 15 }
 image:
-  file: stir-fry.png
+  file: stir-fry.webp
   alt: A pork and green bean stir-fry in a wok, with dried chile and sliced scallions, and a bowl of rice beside it.
   provenance:
     made: ai-generated

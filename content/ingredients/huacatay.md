@@ -11,7 +11,7 @@ colour:
   stroke: "#3d6427"
   strokeDark: "#b5d79c"
 image:
-  file: huacatay.png
+  file: huacatay.webp
   alt: A bunch of huacatay, its leaves made of narrow, serrated leaflets in pairs.
   provenance:
     made: ai-generated

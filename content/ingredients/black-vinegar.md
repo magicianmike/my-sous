@@ -11,7 +11,7 @@ colour:
   stroke: "#57443a"
   strokeDark: "#d8c7bc"
 image:
-  file: black-vinegar.png
+  file: black-vinegar.webp
   alt: A small glass dish of dark, glossy black vinegar.
   provenance:
     made: ai-generated

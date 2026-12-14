@@ -11,7 +11,7 @@ colour:
   stroke: "#6c4b26"
   strokeDark: "#e1c49f"
 image:
-  file: colatura.png
+  file: colatura.webp
   alt: A small glass cruet of deep amber colatura, with a few drops in a spoon.
   provenance:
     made: ai-generated

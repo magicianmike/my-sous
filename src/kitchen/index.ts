@@ -1,9 +1,10 @@
 import { readdir, readFile, stat } from "node:fs/promises";
-import { basename, join } from "node:path";
+import { basename, extname, join } from "node:path";
 import matter from "gray-matter";
 import sharp from "sharp";
 import { parse } from "yaml";
 import { z } from "zod";
+import { MASTER } from "../images/master";
 import { createKitchen, SLOT_REFERENCE, type Kitchen } from "./kitchen";
 import {
   cuisineSchema,
@@ -35,10 +36,12 @@ type RawContent = Omit<KitchenContent, "ingredients" | "recipes"> & {
 };
 
 /**
- * What an image must be to ship: big enough for the widest place it shows at twice the pixel density,
- * and light enough to process. The build makes the smaller files the Cook downloads.
+ * What an image must be to ship: big enough for the widest place it shows at twice the pixel density, and
+ * kept as a master (src/images/master.ts), so the repo stays light. The build makes the files the Cook downloads.
  */
-export const IMAGE_BUDGET = { minShortSide: 768, maxMegabytes: 5 };
+export const IMAGE_BUDGET = { minShortSide: 768, maxLongSide: MASTER.maxSide, maxMegabytes: 1 };
+
+const ADD_IMAGE = "put it in with `npm run image:add`, which converts it";
 
 const SHAPE =
   /^<(path|circle|ellipse|line|polyline|rect)(\s+(d|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height|points)="[-0-9.,\sa-zA-Z]*")*\s*\/>$/;
@@ -163,13 +166,20 @@ async function readContent(contentDir: string, errors: ContentError[]): Promise<
       report(`"images/${image.file}" doesn't exist.`);
       return undefined;
     }
-    const { width = 0, height = 0 } = await sharp(path).metadata();
+    const { width = 0, height = 0, format } = await sharp(path).metadata();
+    // A file named for another format is reported once, with the rest of the folder, below.
+    if (extname(image.file) === MASTER.extension && format !== "webp") {
+      report(`"images/${image.file}" is a ${format} inside, not a WebP; ${ADD_IMAGE}.`);
+    }
     const megabytes = size / 1_000_000;
     if (megabytes > IMAGE_BUDGET.maxMegabytes) {
-      report(`is ${megabytes.toFixed(1)} MB; keep image files under ${IMAGE_BUDGET.maxMegabytes} MB.`);
+      report(`is ${megabytes.toFixed(1)} MB; keep image files under ${IMAGE_BUDGET.maxMegabytes} MB, as \`npm run image:add\` makes them.`);
     }
     if (Math.min(width, height) < IMAGE_BUDGET.minShortSide) {
       report(`is ${width}×${height}; it needs at least ${IMAGE_BUDGET.minShortSide} pixels on its shorter side.`);
+    }
+    if (Math.max(width, height) > IMAGE_BUDGET.maxLongSide) {
+      report(`is ${width}×${height}; keep it to ${IMAGE_BUDGET.maxLongSide} pixels on its longer side, as \`npm run image:add\` makes it.`);
     }
     return { file: image.file, alt: image.alt, width, height, made } satisfies Image;
   }
@@ -206,6 +216,16 @@ async function readContent(contentDir: string, errors: ContentError[]): Promise<
     const recipe = check(recipeSchema, matter(await readFile(file, "utf8")).data, file);
     const formula = basename(name, ".md");
     if (recipe) recipes.push({ formula, file, ...recipe, image: await readImage(`Recipe ${formula}`, recipe.image, file) });
+  }
+
+  // Every image is kept as a master, used or not, so a PNG can't come back into the repo unnoticed.
+  const imagesDir = join(contentDir, "images");
+  const imageFiles = await readdir(imagesDir).catch((error: NodeJS.ErrnoException) => {
+    if (error.code === "ENOENT") return [];
+    throw error;
+  });
+  for (const name of imageFiles.filter((f) => !f.startsWith(".") && extname(f) !== MASTER.extension).sort()) {
+    errors.push({ file: join(imagesDir, name), message: `"images/${name}" isn't a WebP; ${ADD_IMAGE}.` });
   }
 
   return {

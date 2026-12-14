@@ -11,7 +11,7 @@ colour:
   stroke: "#4f5a14"
   strokeDark: "#d6dd96"
 image:
-  file: gremolata.png
+  file: gremolata.webp
   alt: A small mound of gremolata on a board, with a zested lemon.
   provenance:
     made: ai-generated

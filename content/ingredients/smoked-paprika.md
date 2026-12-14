@@ -11,7 +11,7 @@ colour:
   stroke: "#8c2f1c"
   strokeDark: "#f3ab98"
 image:
-  file: smoked-paprika.png
+  file: smoked-paprika.webp
   alt: A small dish of deep red smoked paprika.
   provenance:
     made: ai-generated

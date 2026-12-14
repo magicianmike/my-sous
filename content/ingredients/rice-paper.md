@@ -10,7 +10,7 @@ colour:
   stroke: "#455364"
   strokeDark: "#c4cedb"
 image:
-  file: rice-paper.png
+  file: rice-paper.webp
   alt: A small stack of round rice paper sheets.
   provenance:
     made: ai-generated

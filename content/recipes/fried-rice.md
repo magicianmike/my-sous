@@ -4,7 +4,7 @@
 serves: 2
 time: { prep: 15, cook: 15 }
 image:
-  file: fried-rice.png
+  file: fried-rice.webp
   alt: Pork fried rice with scrambled egg and sliced scallions in a wok.
   provenance:
     made: ai-generated

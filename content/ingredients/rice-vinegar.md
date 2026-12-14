@@ -11,7 +11,7 @@ colour:
   stroke: "#5e5530"
   strokeDark: "#ddd3ae"
 image:
-  file: rice-vinegar.png
+  file: rice-vinegar.webp
   alt: A small glass dish of pale rice vinegar, with a little uncooked rice.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#5e3478"
   strokeDark: "#d6b8ea"
 image:
-  file: eggplant.png
+  file: eggplant.webp
   alt: Two eggplants, one halved to show its pale flesh.
   provenance:
     made: ai-generated

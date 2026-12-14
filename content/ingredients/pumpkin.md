@@ -10,7 +10,7 @@ colour:
   stroke: "#974a14"
   strokeDark: "#f6b886"
 image:
-  file: pumpkin.png
+  file: pumpkin.webp
   alt: A small orange pumpkin, with a wedge cut to show its flesh.
   provenance:
     made: ai-generated

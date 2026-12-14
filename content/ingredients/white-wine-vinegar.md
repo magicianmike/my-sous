@@ -11,7 +11,7 @@ colour:
   stroke: "#5e5530"
   strokeDark: "#ddd3ae"
 image:
-  file: white-wine-vinegar.png
+  file: white-wine-vinegar.webp
   alt: A small glass cruet of pale gold white wine vinegar.
   provenance:
     made: ai-generated

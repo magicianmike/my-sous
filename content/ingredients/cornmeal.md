@@ -10,7 +10,7 @@ colour:
   stroke: "#7a6214"
   strokeDark: "#ecd690"
 image:
-  file: cornmeal.png
+  file: cornmeal.webp
   alt: A small bowl of yellow cornmeal.
   provenance:
     made: ai-generated

@@ -4,11 +4,11 @@
 //   npm run placeholder -- <image name> <ingredient id>...
 //   npm run placeholder -- pan-sauce chicken-thigh garlic lemon basil
 //
-// Writes content/images/<image name>.png; name it in the content with `made: placeholder`.
+// Writes content/images/<image name>.webp, as a master; name it in the content with `made: placeholder`.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import matter from "gray-matter";
-import sharp from "sharp";
+import { MASTER, writeMaster } from "../src/images/master.ts";
 
 const [name, ...ids] = process.argv.slice(2);
 if (!name || ids.length === 0) {
@@ -46,8 +46,6 @@ const svg =
         .map((m, i) => mark(m, (width / marks.length) * (i + 0.5), height / 2, Math.min(360, (width / marks.length) * 0.85)))
         .join("")}`;
 
-const out = join(root, "content", "images", `${name}.png`);
-await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">${svg}</svg>`))
-  .png()
-  .toFile(out);
+const out = join(root, "content", "images", `${name}${MASTER.extension}`);
+await writeMaster(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">${svg}</svg>`), out);
 console.log(`Wrote ${out}`);

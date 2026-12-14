@@ -11,7 +11,7 @@ colour:
   stroke: "#5b4675"
   strokeDark: "#d2c3e6"
 image:
-  file: garlic.png
+  file: garlic.webp
   alt: Two heads of garlic and a few cloves, one peeled.
   provenance:
     made: ai-generated

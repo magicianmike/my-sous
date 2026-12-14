@@ -11,7 +11,7 @@ colour:
   stroke: "#4d5a26"
   strokeDark: "#cfd9a6"
 image:
-  file: capers.png
+  file: capers.webp
   alt: A small dish of capers.
   provenance:
     made: ai-generated

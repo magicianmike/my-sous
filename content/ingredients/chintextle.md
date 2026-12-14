@@ -12,7 +12,7 @@ colour:
   stroke: "#74322a"
   strokeDark: "#e2b2a8"
 image:
-  file: chintextle.png
+  file: chintextle.webp
   alt: A small clay bowl of thick, dark chintextle paste, with dried pasilla chiles beside it.
   provenance:
     made: ai-generated

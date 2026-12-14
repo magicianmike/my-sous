@@ -59,6 +59,11 @@ export function writeContent(fixture: {
   return dir;
 }
 
+/** A plain image of the given size, as a WebP, as content keeps images. */
+export function webp(width: number, height: number): Promise<Buffer> {
+  return sharp({ create: { width, height, channels: 3, background: "#d8c79a" } }).webp().toBuffer();
+}
+
 /** A plain image of the given size, as a PNG. */
 export function png(width: number, height: number): Promise<Buffer> {
   return sharp({ create: { width, height, channels: 3, background: "#d8c79a" } }).png().toBuffer();

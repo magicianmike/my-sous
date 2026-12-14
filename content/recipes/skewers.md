@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 15, cook: 12 }
 image:
-  file: skewers.png
+  file: skewers.webp
   alt: Two skewers of saffron-yellow grilled chicken, dusted with sumac, with a bowl of rice.
   provenance:
     made: ai-generated

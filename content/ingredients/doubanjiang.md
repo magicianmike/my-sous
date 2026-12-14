@@ -11,7 +11,7 @@ colour:
   stroke: "#8c2a17"
   strokeDark: "#f3a896"
 image:
-  file: doubanjiang.png
+  file: doubanjiang.webp
   alt: A small bowl of thick, dark red doubanjiang.
   provenance:
     made: ai-generated

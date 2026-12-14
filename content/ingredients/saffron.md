@@ -11,7 +11,7 @@ colour:
   stroke: "#8f4a10"
   strokeDark: "#f5c08b"
 image:
-  file: saffron.png
+  file: saffron.webp
   alt: A pinch of deep red saffron threads in a tiny dish.
   provenance:
     made: ai-generated

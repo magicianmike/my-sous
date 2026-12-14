@@ -26,7 +26,7 @@ colour:
   stroke: "#7a4b10"
   strokeDark: "#f1c98a"
 image:
-  file: chicken-thigh.png
+  file: chicken-thigh.webp
   alt: Four raw boneless chicken thighs on a plate, two with skin.
   provenance:
     made: ai-generated

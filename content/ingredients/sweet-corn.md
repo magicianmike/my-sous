@@ -11,7 +11,7 @@ colour:
   stroke: "#7c6810"
   strokeDark: "#eedd88"
 image:
-  file: sweet-corn.png
+  file: sweet-corn.webp
   alt: Ears of sweet corn, one with its husk pulled back.
   provenance:
     made: ai-generated

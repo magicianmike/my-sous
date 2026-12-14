@@ -11,7 +11,7 @@ colour:
   stroke: "#744a12"
   strokeDark: "#ebc68b"
 image:
-  file: miso.png
+  file: miso.webp
   alt: Two small bowls of miso, one pale and one dark.
   provenance:
     made: ai-generated

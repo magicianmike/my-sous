@@ -10,7 +10,7 @@ colour:
   stroke: "#6c5225"
   strokeDark: "#e0c79c"
 image:
-  file: couscous.png
+  file: couscous.webp
   alt: A small bowl of fluffy cooked couscous.
   provenance:
     made: ai-generated

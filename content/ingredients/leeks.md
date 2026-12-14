@@ -11,7 +11,7 @@ colour:
   stroke: "#4a6436"
   strokeDark: "#c3d7ad"
 image:
-  file: leeks.png
+  file: leeks.webp
   alt: Two leeks, one halved lengthways to show its layers.
   provenance:
     made: ai-generated

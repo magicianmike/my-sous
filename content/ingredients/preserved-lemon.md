@@ -11,7 +11,7 @@ colour:
   stroke: "#625a1b"
   strokeDark: "#e2d68f"
 image:
-  file: preserved-lemon.png
+  file: preserved-lemon.webp
   alt: A small dish of soft preserved lemon quarters.
   provenance:
     made: ai-generated

@@ -26,7 +26,7 @@ colour:
   stroke: "#7e3029"
   strokeDark: "#edaea6"
 image:
-  file: beef.png
+  file: beef.webp
   alt: A raw beef steak and a few thin slices on a board.
   provenance:
     made: ai-generated

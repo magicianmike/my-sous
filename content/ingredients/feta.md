@@ -11,7 +11,7 @@ colour:
   stroke: "#435564"
   strokeDark: "#c3d3df"
 image:
-  file: feta.png
+  file: feta.webp
   alt: A slab of white feta on a small plate.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#2c5a21"
   strokeDark: "#acd99c"
 image:
-  file: green-beans.png
+  file: green-beans.webp
   alt: A handful of fresh green beans.
   provenance:
     made: ai-generated

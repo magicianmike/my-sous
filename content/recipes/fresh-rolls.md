@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 40, cook: 30 }
 image:
-  file: fresh-rolls.png
+  file: fresh-rolls.webp
   alt: Fresh spring rolls showing shrimp, pork and herbs through the rice paper, with a bowl of peanut dipping sauce.
   provenance:
     made: ai-generated

@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 15, cook: 120 }
 image:
-  file: one-pot-braise.png
+  file: one-pot-braise.webp
   alt: Chunks of braised lamb in a thick tomato sauce, scattered with chopped parsley, in a heavy pot.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#6b3d2c"
   strokeDark: "#dfb9a8"
 image:
-  file: soy-sauce.png
+  file: soy-sauce.webp
   alt: A small dish of glossy soy sauce.
   provenance:
     made: ai-generated

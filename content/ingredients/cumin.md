@@ -11,7 +11,7 @@ colour:
   stroke: "#6d4a17"
   strokeDark: "#e6c58f"
 image:
-  file: cumin.png
+  file: cumin.webp
   alt: Whole cumin seeds in a small bowl, with a little ground cumin.
   provenance:
     made: ai-generated

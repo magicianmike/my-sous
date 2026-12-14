@@ -11,7 +11,7 @@ colour:
   stroke: "#6e4d1a"
   strokeDark: "#e8cc95"
 image:
-  file: ginger.png
+  file: ginger.webp
   alt: A knob of fresh ginger, cut to show its flesh, with a few slices.
   provenance:
     made: ai-generated

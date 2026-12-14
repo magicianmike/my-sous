@@ -12,7 +12,7 @@ colour:
   stroke: "#8e3517"
   strokeDark: "#f4b093"
 image:
-  file: romesco.png
+  file: romesco.webp
   alt: A small bowl of thick red romesco, with almonds and hazelnuts.
   provenance:
     made: ai-generated

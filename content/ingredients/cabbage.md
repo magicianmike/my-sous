@@ -11,7 +11,7 @@ colour:
   stroke: "#4d6b40"
   strokeDark: "#c6dbb6"
 image:
-  file: cabbage.png
+  file: cabbage.webp
   alt: A head of green cabbage, with a wedge cut out.
   provenance:
     made: ai-generated

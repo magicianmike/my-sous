@@ -22,7 +22,7 @@ colour:
   stroke: "#6a4a6b"
   strokeDark: "#dcc2dd"
 image:
-  file: squid.png
+  file: squid.webp
   alt: A whole cleaned squid on a plate, with a few rings and its tentacles.
   provenance:
     made: ai-generated

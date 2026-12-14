@@ -11,7 +11,7 @@ colour:
   stroke: "#94501a"
   strokeDark: "#f6c08e"
 image:
-  file: aji-amarillo.png
+  file: aji-amarillo.webp
   alt: Fresh orange ají amarillo chiles, one sliced open.
   provenance:
     made: ai-generated

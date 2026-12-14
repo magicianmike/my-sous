@@ -12,7 +12,7 @@ colour:
   stroke: "#8e3220"
   strokeDark: "#f4ae99"
 image:
-  file: shichimi.png
+  file: shichimi.webp
   alt: A small dish of shichimi togarashi, red and flecked with sesame and peel.
   provenance:
     made: ai-generated

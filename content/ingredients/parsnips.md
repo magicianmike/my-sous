@@ -10,7 +10,7 @@ colour:
   stroke: "#6a5f2c"
   strokeDark: "#e2d7a6"
 image:
-  file: parsnips.png
+  file: parsnips.webp
   alt: Cream-coloured parsnips, with a few rounds sliced.
   provenance:
     made: ai-generated

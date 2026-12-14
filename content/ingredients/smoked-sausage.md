@@ -26,7 +26,7 @@ safety:
       - title: Cooking your food, Food Standards Agency
         url: https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food
 image:
-  file: smoked-sausage.png
+  file: smoked-sausage.webp
   alt: Links of smoked andouille sausage, one sliced into coins.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#66406a"
   strokeDark: "#d8b7da"
 image:
-  file: turnips.png
+  file: turnips.webp
   alt: Fresh turnips with purple shoulders and green tops.
   provenance:
     made: ai-generated

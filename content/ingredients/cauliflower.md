@@ -11,7 +11,7 @@ colour:
   stroke: "#555032"
   strokeDark: "#d9d4b0"
 image:
-  file: cauliflower.png
+  file: cauliflower.webp
   alt: A head of cauliflower and a few florets.
   provenance:
     made: ai-generated

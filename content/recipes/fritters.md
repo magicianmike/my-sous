@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 45, cook: 20 }
 image:
-  file: fritters.png
+  file: fritters.webp
   alt: Golden zucchini fritters with a bowl of tzatziki.
   provenance:
     made: ai-generated

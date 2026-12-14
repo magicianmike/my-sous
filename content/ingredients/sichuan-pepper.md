@@ -11,7 +11,7 @@ colour:
   stroke: "#8a301d"
   strokeDark: "#f3ae9b"
 image:
-  file: sichuan-pepper.png
+  file: sichuan-pepper.webp
   alt: A small bowl of reddish-brown Sichuan peppercorns.
   provenance:
     made: ai-generated

@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 20, cook: 40 }
 image:
-  file: eggs-in-sauce.png
+  file: eggs-in-sauce.webp
   alt: Small meatballs and four poached eggs in a thick tomato sauce, scattered with herbs, with bread beside the pan.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#5e5530"
   strokeDark: "#ddd3ae"
 image:
-  file: bean-sprouts.png
+  file: bean-sprouts.webp
   alt: A small pile of fresh bean sprouts.
   provenance:
     made: ai-generated

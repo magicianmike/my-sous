@@ -10,7 +10,7 @@ colour:
   stroke: "#5f5b3c"
   strokeDark: "#dedac0"
 image:
-  file: buttermilk.png
+  file: buttermilk.webp
   alt: A small jug and a glass of buttermilk.
   provenance:
     made: ai-generated

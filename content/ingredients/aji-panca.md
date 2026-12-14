@@ -11,7 +11,7 @@ colour:
   stroke: "#86292a"
   strokeDark: "#f0a6a4"
 image:
-  file: aji-panca.png
+  file: aji-panca.webp
   alt: Dried dark red ají panca chiles, with a little ground chile.
   provenance:
     made: ai-generated

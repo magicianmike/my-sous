@@ -11,7 +11,7 @@ colour:
   stroke: "#8a2a22"
   strokeDark: "#f2a8a0"
 image:
-  file: paprika.png
+  file: paprika.webp
   alt: A small dish of deep red paprika.
   provenance:
     made: ai-generated

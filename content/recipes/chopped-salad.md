@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 15, cook: 0 }
 image:
-  file: chopped-salad.png
+  file: chopped-salad.webp
   alt: A bowl of finely diced tomato and cucumber salad with onion and parsley.
   provenance:
     made: ai-generated

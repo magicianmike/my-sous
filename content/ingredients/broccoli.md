@@ -10,7 +10,7 @@ colour:
   stroke: "#3b6526"
   strokeDark: "#b3d69a"
 image:
-  file: broccoli.png
+  file: broccoli.webp
   alt: A head of broccoli, with a few florets cut.
   provenance:
     made: ai-generated

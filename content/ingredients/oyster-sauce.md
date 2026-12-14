@@ -11,7 +11,7 @@ colour:
   stroke: "#5e4334"
   strokeDark: "#d9c2b3"
 image:
-  file: oyster-sauce.png
+  file: oyster-sauce.webp
   alt: A small dish of thick, glossy, dark brown oyster sauce.
   provenance:
     made: ai-generated

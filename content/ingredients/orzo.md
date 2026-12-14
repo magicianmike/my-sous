@@ -10,7 +10,7 @@ colour:
   stroke: "#704f17"
   strokeDark: "#e5c68e"
 image:
-  file: orzo.png
+  file: orzo.webp
   alt: A small bowl of dried orzo.
   provenance:
     made: ai-generated

@@ -26,7 +26,7 @@ colour:
   stroke: "#76501a"
   strokeDark: "#eccb98"
 image:
-  file: chicken-breast.png
+  file: chicken-breast.webp
   alt: Two raw chicken breasts on a plate.
   provenance:
     made: ai-generated

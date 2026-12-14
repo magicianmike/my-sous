@@ -5,7 +5,7 @@
 serves: 2
 time: { prep: 15, cook: 35 }
 image:
-  file: grain-bowl.png
+  file: grain-bowl.webp
   alt: Two bowls of bulgur topped with roasted eggplant, browned lamb, mint yogurt and mint leaves.
   provenance:
     made: ai-generated

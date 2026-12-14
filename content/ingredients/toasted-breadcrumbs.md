@@ -11,7 +11,7 @@ colour:
   stroke: "#704f17"
   strokeDark: "#e5c68e"
 image:
-  file: toasted-breadcrumbs.png
+  file: toasted-breadcrumbs.webp
   alt: A small bowl of golden toasted breadcrumbs.
   provenance:
     made: ai-generated

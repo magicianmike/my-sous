@@ -11,7 +11,7 @@ colour:
   stroke: "#7a4520"
   strokeDark: "#ebc19b"
 image:
-  file: ras-el-hanout.png
+  file: ras-el-hanout.webp
   alt: A small dish of reddish-brown ground spice blend.
   provenance:
     made: ai-generated

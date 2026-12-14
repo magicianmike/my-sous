@@ -11,7 +11,7 @@ colour:
   stroke: "#8c2a1e"
   strokeDark: "#f3aa9d"
 image:
-  file: gochujang.png
+  file: gochujang.webp
   alt: A small dish of thick, glossy, deep red gochujang.
   provenance:
     made: ai-generated

@@ -46,6 +46,7 @@ npm run test:components  # every story as a component test, in Chromium
 npm run build        # static export to out/, with Storybook at /storybook; fails on any content error
 npm run test:e2e     # Playwright + axe against out/ (build first)
 npm run images       # served images from content/images (runs before dev and build)
+npm run image:add    # an image into content/images, as a WebP master
 npm run placeholder  # a stand-in image from Ingredients' drawings, until a reviewed one arrives
 ```
 
@@ -65,7 +66,7 @@ npm run placeholder  # a stand-in image from Ingredients' drawings, until a revi
 - `content/formulas.yaml`: Formulas, their Slots (`id`, `role`, `accepts` or staple `ingredients`, `required`) and method steps referring to Slots as `{slotId}`.
 - `content/recipes/<formula id>.md`: a Formula's Recipe; safety-sensitive steps name a Slot's guidance or cite their own.
 - `content/cuisines.yaml`: Cuisines, named regionally. A launch Cuisine needs three Ingredients per Slot type, or a cited `slotExceptions` entry.
-- `content/images/`: AI-generated at authoring time (ADR 0005), each with alt text, provenance and a recorded review.
+- `content/images/`: AI-generated at authoring time (ADR 0005), each with alt text, provenance and a recorded review. Kept as WebP, at most 2400 pixels and 1 MB, put in with `npm run image:add -- <file> <name>`.
 
 The build fails on a malformed file, an unknown reference, a Slot no Ingredient can fill, a Cuisine named at continental level, a Pairing without a linked source, a banned word ("easy", "easily", "simply", "just", "authentic"), or an image that's missing, unreviewed or over budget. See `docs/voice-guide.md` and `docs/image-style-guide.md`.
 

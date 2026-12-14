@@ -11,7 +11,7 @@ colour:
   stroke: "#1f5a2f"
   strokeDark: "#a7dcb2"
 image:
-  file: culantro.png
+  file: culantro.webp
   alt: A small bunch of culantro with long, saw-edged leaves.
   provenance:
     made: ai-generated

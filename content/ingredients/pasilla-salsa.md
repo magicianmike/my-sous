@@ -12,7 +12,7 @@ colour:
   stroke: "#73302a"
   strokeDark: "#e3b1a8"
 image:
-  file: pasilla-salsa.png
+  file: pasilla-salsa.webp
   alt: A small clay bowl of dark pasilla salsa, with dried chiles and roasted garlic beside it.
   provenance:
     made: ai-generated

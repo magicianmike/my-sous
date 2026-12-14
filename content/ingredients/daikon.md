@@ -11,7 +11,7 @@ colour:
   stroke: "#555032"
   strokeDark: "#d9d4b0"
 image:
-  file: daikon.png
+  file: daikon.webp
   alt: A long white daikon radish, with a few slices beside it.
   provenance:
     made: ai-generated

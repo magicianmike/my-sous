@@ -11,7 +11,7 @@ colour:
   stroke: "#463e4e"
   strokeDark: "#cfc6d8"
 image:
-  file: fermented-black-beans.png
+  file: fermented-black-beans.webp
   alt: A small dish of wrinkled, black fermented beans.
   provenance:
     made: ai-generated

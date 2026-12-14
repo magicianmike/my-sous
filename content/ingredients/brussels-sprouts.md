@@ -11,7 +11,7 @@ colour:
   stroke: "#486a26"
   strokeDark: "#bfd89a"
 image:
-  file: brussels-sprouts.png
+  file: brussels-sprouts.webp
   alt: Fresh Brussels sprouts, a few halved.
   provenance:
     made: ai-generated

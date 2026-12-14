@@ -11,7 +11,7 @@ colour:
   stroke: "#33572a"
   strokeDark: "#b1d6a2"
 image:
-  file: epazote.png
+  file: epazote.webp
   alt: A bunch of fresh epazote with long, jagged leaves.
   provenance:
     made: ai-generated

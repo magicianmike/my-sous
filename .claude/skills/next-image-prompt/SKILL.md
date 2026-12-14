@@ -32,18 +32,18 @@ Done when the user has a prompt they can paste unedited.
 
 The image belongs to the last prompt you gave. If you gave none this session, it belongs to the frontier; confirm that with the user before going on.
 
-1. **Measure** it: `sips -g pixelWidth -g pixelHeight -g format <file>` and its size on disk. It needs at least 768 px on its shorter side and must be under 5 MB. If it fails, give the numbers and say how to fix it (ask for 3:2 at the model's largest size), and stop.
+1. **Measure** it: `sips -g pixelWidth -g pixelHeight -g format <file>`. It needs at least 768 px on its shorter side; its size on disk doesn't matter, since step 1 below converts it. If it fails, give the numbers and say how to fix it (ask for 3:2 at the model's largest size), and stop.
 2. **Look** at it with the Read tool, and check it against the style guide's look and its "Never show" list. For a Recipe, also check it against the Recipe as written: every filled Slot and fixed line, the garnish, the portion and the doneness, and nothing the Recipe doesn't list. List what you see as concerns, or say you see none.
 3. **Ask** the user whether it matches. The review is theirs (ADR 0005): your concerns inform it, and their answer decides it.
 
 ### It matches
 
-1. Copy it over `content/images/<id>.png`, converting with `sips -s format png` if it isn't PNG.
+1. Put it in with `npm run image:add -- <file> <id>`, which writes `content/images/<id>.webp` over the placeholder. Never copy the file in as it is: the build refuses anything there that isn't a WebP.
 2. In the owner's frontmatter (`content/ingredients/<id>.md` or `content/recipes/<id>.md`), delete the placeholder comment above `image:` and set:
 
    ```yaml
    image:
-     file: <id>.png
+     file: <id>.webp
      alt: <the issue's alt text, adjusted if the image shows something different>
      provenance:
        made: ai-generated

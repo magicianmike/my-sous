@@ -11,7 +11,7 @@ colour:
   stroke: "#65513e"
   strokeDark: "#d9c4ad"
 image:
-  file: mushrooms.png
+  file: mushrooms.webp
   alt: Brown cremini mushrooms, a few halved.
   provenance:
     made: ai-generated

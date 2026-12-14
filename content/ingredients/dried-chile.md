@@ -11,7 +11,7 @@ colour:
   stroke: "#88281b"
   strokeDark: "#f0a597"
 image:
-  file: dried-chile.png
+  file: dried-chile.webp
   alt: A small pile of whole dried chiles, deep red to near black.
   provenance:
     made: ai-generated

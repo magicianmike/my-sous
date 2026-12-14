@@ -11,7 +11,7 @@ colour:
   stroke: "#992a1c"
   strokeDark: "#f5a596"
 image:
-  file: ketchup.png
+  file: ketchup.webp
   alt: A small bowl of thick red ketchup.
   provenance:
     made: ai-generated

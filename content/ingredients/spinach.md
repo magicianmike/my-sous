@@ -11,7 +11,7 @@ colour:
   stroke: "#2a5a2d"
   strokeDark: "#a9d4aa"
 image:
-  file: spinach.png
+  file: spinach.webp
   alt: A loose pile of fresh spinach leaves.
   provenance:
     made: ai-generated

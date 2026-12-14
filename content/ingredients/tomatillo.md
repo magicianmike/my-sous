@@ -11,7 +11,7 @@ colour:
   stroke: "#46601a"
   strokeDark: "#c7e092"
 image:
-  file: tomatillo.png
+  file: tomatillo.webp
   alt: Green tomatillos, some in their papery husks, one halved.
   provenance:
     made: ai-generated

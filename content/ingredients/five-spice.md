@@ -12,7 +12,7 @@ colour:
   stroke: "#6a432a"
   strokeDark: "#ddc0a9"
 image:
-  file: five-spice.png
+  file: five-spice.webp
   alt: A small bowl of five-spice powder, with star anise, cassia, cloves and fennel seeds beside it.
   provenance:
     made: ai-generated

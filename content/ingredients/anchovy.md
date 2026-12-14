@@ -11,7 +11,7 @@ colour:
   stroke: "#455364"
   strokeDark: "#c4cedb"
 image:
-  file: anchovy.png
+  file: anchovy.webp
   alt: Salted anchovy fillets glistening with oil in a small dish.
   provenance:
     made: ai-generated

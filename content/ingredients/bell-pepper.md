@@ -11,7 +11,7 @@ colour:
   stroke: "#2c5a21"
   strokeDark: "#acd99c"
 image:
-  file: bell-pepper.png
+  file: bell-pepper.webp
   alt: A green and a red bell pepper.
   provenance:
     made: ai-generated

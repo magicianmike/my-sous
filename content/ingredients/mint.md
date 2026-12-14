@@ -11,7 +11,7 @@ colour:
   stroke: "#1b5c40"
   strokeDark: "#9fe0c2"
 image:
-  file: mint.png
+  file: mint.webp
   alt: A bunch of fresh mint.
   provenance:
     made: ai-generated

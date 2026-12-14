@@ -1,0 +1,56 @@
+- ingredients: [cheddar, eggs]
+  cuisines: [southern-us]
+  reasons:
+    - category: texture
+      note: "Eggs and evaporated milk make the custard that sets Southern baked mac and cheese, with no roux."
+      detail: "Let it rest 10 minutes after baking, so it sets but stays creamy."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, paprika]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Paprika, ground mustard and black pepper season the cheesy custard of Southern baked mac and cheese."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, hot-sauce]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "A dash of hot sauce goes into the custard for Southern baked mac and cheese."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, chicken-thigh]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Baked mac and cheese is served with Southern fried chicken."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+    - title: "Southern Buttermilk Fried Chicken, Eden Westbrook, Sweet Tea + Thyme"
+      url: https://www.sweetteaandthyme.com/southern-fried-chicken-buttermilk/
+
+- ingredients: [cheddar, pork]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Baked mac and cheese is served with barbecue ribs."
+  citations:
+    - title: "Southern Baked Mac and Cheese, Kimberly Vargo, Berly's Kitchen"
+      url: https://www.berlyskitchen.com/baked-mac-and-cheese/
+
+- ingredients: [cheddar, potato]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Cheddar is baked melted and bubbly over the tater tots on a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/

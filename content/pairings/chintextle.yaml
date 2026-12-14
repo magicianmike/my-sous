@@ -1,0 +1,28 @@
+- ingredients: [chintextle, eggs]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Chintextle is often eaten at midday with a boiled egg."
+  citations:
+    - title: "Chintextle, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chintextle/
+
+- ingredients: [chintextle, garlic]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "A whole head of garlic is ground into the chile for chintextle."
+  citations:
+    - title: "Oaxaca chile and garlic seasoning paste: Chintestle, Karen Hursh Graber, MexConnect (2014)"
+      url: https://www.mexconnect.com/articles/4104-oaxaca-chile-and-garlic-seasoning-paste-chintestle/
+    - title: "Chintextle, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chintextle/
+
+- ingredients: [chintextle, cumin]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Some cooks add a little cumin to round out chintextle's smoky chile."
+  citations:
+    - title: "Oaxaca chile and garlic seasoning paste: Chintestle, Karen Hursh Graber, MexConnect (2014)"
+      url: https://www.mexconnect.com/articles/4104-oaxaca-chile-and-garlic-seasoning-paste-chintestle/

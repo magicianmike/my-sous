@@ -1,0 +1,47 @@
+- ingredients: [aleppo-pepper, sumac]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Aleppo pepper's mild, fruity heat and sumac's sourness season the same Palestinian chicken marinade."
+  citations:
+    - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+
+- ingredients: [aleppo-pepper, zaatar]
+  cuisines: [levantine]
+  reasons:
+    - category: aromatic bridge
+      note: "Aleppo pepper and za'atar are rubbed onto roast chicken together."
+  citations:
+    - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+
+- ingredients: [aleppo-pepper, garlic]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Garlic and Aleppo pepper season Palestinian marinades for roast chicken."
+  citations:
+    - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+
+- ingredients: [aleppo-pepper, chicken-thigh]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Aleppo pepper seasons Palestinian roast chicken, with sumac and za'atar."
+      detail: "Its heat is mild, so recipes use it by the teaspoon rather than the pinch."
+  citations:
+    - title: "Recipes from The Palestinian Table, Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
+    - title: "The Long Journey of the Aleppo Pepper, Tom Verde, *The New York Times* (republished by WRAL)"
+      url: https://www.wral.com/the-long-journey-of-the-aleppo-pepper/17904371/
+
+- ingredients: [pomegranate-molasses, aleppo-pepper]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Pomegranate molasses and Aleppo pepper season the same Palestinian roast chicken marinade."
+  citations:
+    - title: "Palestinian Table recipes (pomegranate chicken, tomato and za'atar bread salad), Reem Kassis, East Fork"
+      url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis

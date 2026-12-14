@@ -1,0 +1,21 @@
+- ingredients: [kimchi, pork]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Fatty pork is the favourite partner for kimchi in kimchi jjigae."
+      detail: "Cook the two together until the kimchi softens and the pork is cooked through before any liquid goes in; it builds flavour. Then add water, ideally the water used to rinse rice."
+  citations:
+    - title: "Kimchi Jjigae (Kimchi Stew), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kimchi-jjigae-kimchi-stew/
+
+- ingredients: [kimchi, rice-vinegar]
+  cuisines: [korean]
+  reasons:
+    - category: contrast
+      note: "A splash of vinegar stands in for the sourness of kimchi that hasn't fermented long enough."
+      detail: "It isn't as good as kimchi that's turned sour on its own, but it helps. Korean cooks often use brown rice vinegar."
+  citations:
+    - title: "Kimchi Jjigae (Kimchi Stew), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kimchi-jjigae-kimchi-stew/
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/

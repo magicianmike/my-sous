@@ -1,0 +1,8 @@
+- ingredients: [worcestershire-sauce, ketchup]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Ketchup and Worcestershire sauce together season a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/

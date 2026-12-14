@@ -1,0 +1,39 @@
+- ingredients: [lemongrass, makrut-lime-leaves]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With galangal, they're the three herbs that give Thai tom yum its flavour."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [lemongrass, shrimp]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Shrimp are one of the most popular choices for tom yum, simmered in a broth fragrant with lemongrass."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+
+- ingredients: [lemongrass, squid]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Tom yum is also made with mixed seafood, such as squid, in its lemongrass broth."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+
+- ingredients: [lemongrass, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Lemongrass, garlic and shallot flavour Vietnamese grilled pork; in the south it goes into the marinade for bún thịt nướng."
+  citations:
+    - title: "Bun Cha Hanoi, Vicky Pham"
+      url: https://vickypham.com/blog/bun-cha-hanoi/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/

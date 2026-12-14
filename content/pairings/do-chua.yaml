@@ -1,0 +1,19 @@
+- ingredients: [nuoc-cham, do-chua]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Fine shreds of đồ chua go into nước chấm."
+  citations:
+    - title: "Vietnamese Pickled Carrots & Daikon Radish (Đồ Chua), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+
+- ingredients: [do-chua, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: contrast
+      note: "Đồ chua's crunch and sourness cut the richness of Vietnamese grilled pork."
+  citations:
+    - title: "Vietnamese Pickled Carrots & Daikon Radish (Đồ Chua), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+    - title: "Vietnamese Pickled Daikon & Carrots for Bánh Mì (Đồ Chua), Vicky Pham"
+      url: https://vickypham.com/blog/pickled-daikon-carrot-for-banh-mi/

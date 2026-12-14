@@ -1,0 +1,26 @@
+- ingredients: [avgolemono, zucchini]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek stuffed zucchini, simmered with meat and rice, is finished with avgolemono."
+  citations:
+    - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/
+
+- ingredients: [avgolemono, dill]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "A little dill or parsley can go into avgolemono."
+  citations:
+    - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/
+
+- ingredients: [avgolemono, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Avgolemono finishes zucchini stuffed with ground beef and rice."
+  citations:
+    - title: "Greek Stuffed Zucchini Stew (in Egg & Lemon Sauce), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/greek-stuffed-zucchini-stew/

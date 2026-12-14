@@ -1,0 +1,21 @@
+- ingredients: [rice-noodles, tamarind]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Pad Thai's characteristic flavour is tamarind's sourness against palm sugar and fish sauce."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+
+- ingredients: [rice-noodles, shrimp]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Shrimp are a classic in pad Thai: tiny dried ones in Thailand, fresh ones in many Thai restaurants abroad."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/

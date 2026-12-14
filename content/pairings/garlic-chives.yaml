@@ -1,0 +1,20 @@
+- ingredients: [garlic-chives, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Garlic chives are laid into fresh spring rolls last."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+
+- ingredients: [garlic-chives, rice-noodles]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Garlic chives go into pad Thai with the bean sprouts."
+      detail: "They taste different from scallions, so one doesn't stand in for the other."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/

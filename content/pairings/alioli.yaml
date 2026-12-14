@@ -1,0 +1,19 @@
+- ingredients: [potato, alioli]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "A dollop of garlic alioli goes on patatas bravas."
+  citations:
+    - title: "Country-Style Patatas Bravas with Peppers, Onions & Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/country-style-patatas-bravas-with-peppers-onions-aioli/
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+
+- ingredients: [brava-sauce, alioli]
+  cuisines: [spanish]
+  reasons:
+    - category: contrast
+      note: "Barcelona's patatas bravas get both a spicy smoked paprika sauce and a garlic alioli."
+  citations:
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/

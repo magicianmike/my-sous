@@ -1,0 +1,17 @@
+- ingredients: [shichimi, scallion]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Sliced scallion and shichimi often finish bowls of miso soup together."
+  citations:
+    - title: "Tonjiru, Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/tonjiru/
+
+- ingredients: [soy-sauce, scallion]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Cantonese cooks pour hot oil and seasoned soy over steamed fish topped with scallion and ginger."
+  citations:
+    - title: "Steamed Whole Fish, Chinese Style, The Woks of Life"
+      url: https://thewoksoflife.com/steamed-whole-fish/

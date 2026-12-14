@@ -1,0 +1,22 @@
+- ingredients: [colatura, garlic]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Cetara cooks dress spaghetti with colatura, raw garlic and olive oil."
+      detail: "Cook the pasta without salt and dress it off the heat; the colatura brings all the salt."
+  citations:
+    - title: "Spaghetti con la colatura di alici di Cetara: la ricetta dei cetaresi, Luciano Pignataro (from La cucina napoletana di mare, Newton Compton), Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/spaghetti-alla-colatura-di-alici-di-cetara/4908/
+    - title: "Spaghetti con colatura di alici: ricetta perfetta, Dissapore"
+      url: https://www.dissapore.com/ricette/spaghetti-colatura-di-alici-ricetta-perfetta/
+
+- ingredients: [colatura, parsley]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Fresh parsley cuts through colatura's deep, salty savour."
+  citations:
+    - title: "Spaghetti con colatura di alici: ricetta perfetta, Dissapore"
+      url: https://www.dissapore.com/ricette/spaghetti-colatura-di-alici-ricetta-perfetta/
+    - title: "Spaghetti con la colatura di alici di Cetara: la ricetta dei cetaresi, Luciano Pignataro (from La cucina napoletana di mare, Newton Compton), Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/spaghetti-alla-colatura-di-alici-di-cetara/4908/

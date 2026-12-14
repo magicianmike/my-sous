@@ -1,0 +1,39 @@
+- ingredients: [bulgur, parsley]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "In Lebanese tabbouleh a little fine bulgur is tossed with a great deal of parsley."
+  citations:
+    - title: "Tabbouleh, Anissa Helou, Pilot Guides"
+      url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
+
+- ingredients: [bulgur, tomato]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Diced tomato moistens tabbouleh's raw bulgur, and tomato cooks into shulbato."
+  citations:
+    - title: "Tabbouleh, Anissa Helou, Pilot Guides"
+      url: https://www.pilotguides.com/recipes/lebanon-recipes-tabbouleh/
+    - title: "Bulgur, Tomato and Aubergine Pilaf (Shulbato), Sami Tamimi and Tara Wigley (Falastin), The Happy Foodie"
+      url: https://thehappyfoodie.co.uk/recipes/bulgur-tomato-and-aubergine-pilaf-shulbato/
+
+- ingredients: [bulgur, eggplant]
+  cuisines: [levantine]
+  reasons:
+    - category: texture
+      note: "Cubes of eggplant cook down into coarse bulgur in shulbato."
+  citations:
+    - title: "Bulgur, Tomato and Aubergine Pilaf (Shulbato), Sami Tamimi and Tara Wigley (Falastin), The Happy Foodie"
+      url: https://thehappyfoodie.co.uk/recipes/bulgur-tomato-and-aubergine-pilaf-shulbato/
+
+- ingredients: [bulgur, yogurt]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Cool yogurt is spooned over warm bulgur pilafs."
+  citations:
+    - title: "Bulgur, Tomato and Aubergine Pilaf (Shulbato), Sami Tamimi and Tara Wigley (Falastin), The Happy Foodie"
+      url: https://thehappyfoodie.co.uk/recipes/bulgur-tomato-and-aubergine-pilaf-shulbato/
+    - title: "Bulgur Mejadra (Mjaddarat el Burgul), Sami Tamimi and Tara Wigley (Falastin), The Happy Foodie"
+      url: https://thehappyfoodie.co.uk/recipes/bulgur-mejadra-mjaddarat-el-burgul/

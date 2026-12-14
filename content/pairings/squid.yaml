@@ -1,0 +1,17 @@
+- ingredients: [squid, white-wine-vinegar]
+  cuisines: [ligurian]
+  reasons:
+    - category: contrast
+      note: "A splash of white wine vinegar deglazes the pan for Genoese stuffed squid, sharpening its rich filling."
+  citations:
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/
+
+- ingredients: [squid, tomato-sauce]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Genoese stuffed squid finishes cooking in tomato sauce."
+  citations:
+    - title: "Calamari ripieni alla genovese, Renata Briano"
+      url: https://blog.giallozafferano.it/renatabriano/calamari-ripieni-alla-genovese/

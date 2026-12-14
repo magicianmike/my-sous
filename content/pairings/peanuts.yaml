@@ -1,0 +1,22 @@
+- ingredients: [peanuts, rice-noodles]
+  cuisines: [thai, vietnamese]
+  reasons:
+    - category: texture
+      note: "Chopped roasted peanuts are scattered over pad Thai for crunch."
+      detail: "Crushed peanuts also finish a Vietnamese bowl of grilled pork and rice noodles."
+  citations:
+    - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/pad-thai/
+    - title: "Shrimp Pad Thai, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/shrimp-pad-thai/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [scallion, peanuts]
+  cuisines: [vietnamese]
+  reasons:
+    - category: texture
+      note: "Scallions in oil and crushed peanuts finish bún thịt nướng."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/

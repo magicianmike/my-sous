@@ -1,0 +1,51 @@
+- ingredients: [rice, yogurt]
+  cuisines: [punjabi, levantine]
+  reasons:
+    - category: contrast
+      note: "Plain yogurt or raita cools spiced pulao, and yogurt is spooned over Palestinian mejadra."
+  citations:
+    - title: "Matar Pulao (Peas Pulao), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/matar-pulao/
+    - title: "Bulgur Mejadra (Mjaddarat el Burgul), Sami Tamimi and Tara Wigley (Falastin), The Happy Foodie"
+      url: https://thehappyfoodie.co.uk/recipes/bulgur-mejadra-mjaddarat-el-burgul/
+
+- ingredients: [rice, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Mexican cooks fry rice, then season and colour it with ground tomato."
+      detail: "In Greek gemista, raw rice is stuffed into hollowed tomatoes and cooks in their juices in the oven."
+  citations:
+    - title: "Arroz a la mexicana, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/arroz-a-la-mexicana/
+    - title: "Arroz, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/arroz/
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+
+- ingredients: [rice, scallion]
+  cuisines: [cantonese]
+  reasons:
+    - category: aromatic bridge
+      note: "Scallion goes into Cantonese egg fried rice, a fresh, grassy note through the grains."
+  citations:
+    - title: "The Fried Rice My Dad's Made 100,000 Times, Made With Lau"
+      url: https://www.madewithlau.com/recipes/egg-fried-rice
+
+- ingredients: [salsa-criolla, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Salsa criolla goes on top of Peruvian arroz con pollo."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [smoked-sausage, rice]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Gumbo with andouille is served around white rice."
+  citations:
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html

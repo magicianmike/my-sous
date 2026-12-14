@@ -1,0 +1,21 @@
+- ingredients: [five-spice, pork]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Five-spice goes into the marinade for char siu and the rub for siu yuk, two common Cantonese roast meats."
+  citations:
+    - title: "Chinese BBQ Pork (Char Siu), Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/chinese-bbq-pork-cha-siu/
+    - title: "Dad's Char Siu Pork, Made With Lau"
+      url: https://www.madewithlau.com/recipes/char-siu-chinese-bbq-pork
+    - title: "Cantonese Roast Pork Belly (Siu Yuk), The Woks of Life"
+      url: https://thewoksoflife.com/cantonese-roast-pork-belly/
+
+- ingredients: [five-spice, garlic]
+  cuisines: [cantonese]
+  reasons:
+    - category: aromatic bridge
+      note: "Minced garlic sits alongside five-spice in the char siu marinade."
+  citations:
+    - title: "Chinese BBQ Pork (Char Siu), Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/chinese-bbq-pork-cha-siu/

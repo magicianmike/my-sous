@@ -1,0 +1,107 @@
+- ingredients: [sichuan-pepper, dried-chile]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: Together they make mala, the numbing-and-hot taste of much Sichuan cooking.
+      detail: "The pepper's tingle softens the chile's burn and makes it last, so the heat reads as layered rather than harsh. Many cooks fry both in oil at the start, taking care not to scorch them."
+  citations:
+    - title: Sichuan Peppercorns, The Woks of Life
+      url: https://thewoksoflife.com/sichuan-peppercorns/
+    - title: "'The Food of Sichuan': how a British writer brought the flavours of provincial China to the world, The National"
+      url: https://www.thenationalnews.com/lifestyle/food/the-food-of-sichuan-how-a-british-writer-brought-the-flavours-of-provincial-china-to-the-world-1.1028035
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+
+- ingredients: [pork, dried-chile]
+  cuisines: [oaxacan, thai]
+  reasons:
+    - category: tradition
+      note: "Oaxacan cecina is thin-sliced pork coated in a dried-chile paste and grilled."
+      detail: "Thai larb seasons minced pork with dried chile flakes rather than fresh chiles."
+  citations:
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+    - title: "Chileajo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chileajo/
+    - title: "Oaxacan Pork Picadillo, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-pork-picadillo/
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+
+- ingredients: [potato, dried-chile]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Dried chiles fried in the oil season Sichuan hot-and-sour shredded potato."
+  citations:
+    - title: "Sichuan Hot and Sour Shredded Potato (Suanla Tudou Si), Kathy Yuan, The Mala Market"
+      url: https://blog.themalamarket.com/sichuan-hot-and-sour-shredded-potato-suanla-tudou-si/
+    - title: "Spicy and Sour Shredded Potato, Elaine, China Sichuan Food"
+      url: https://www.chinasichuanfood.com/spicy-and-sour-potato/
+
+- ingredients: [green-beans, dried-chile]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Dried chiles fried with the blistered beans give dry-fried green beans their heat."
+  citations:
+    - title: "Sichuan Dry Fried Green Beans, The Woks of Life"
+      url: https://thewoksoflife.com/sichuan-dry-fried-green-beans/
+    - title: "Szechuan Dry Fried Green Beans (Simplified version), Elaine, China Sichuan Food"
+      url: https://www.chinasichuanfood.com/szechuan-green-beans/
+
+- ingredients: [tamarind, dried-chile]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "A little red chile powder sharpens sweet-sour tamarind chutney."
+  citations:
+    - title: "Dahi Bhalla (Dahi Bara), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/dahi-bhalla/
+
+- ingredients: [dried-chile, lime]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "Lime squeezed over chile-marinated Oaxacan cecina, or mixed with salt and chile powder over fruit, cuts the dried chile's heat."
+  citations:
+    - title: "Chile-Marinated Pork, Oaxacan-Style, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+    - title: "Limón, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/limon/
+
+- ingredients: [dried-chile, garlic]
+  cuisines: [southern-italian, sichuan, punjabi]
+  reasons:
+    - category: tradition
+      note: "Warmed together in oil, dried chile and garlic season Neapolitan aglio e olio and puttanesca, Sichuan gong bao and Punjabi tadkas."
+      detail: "Fry dried chiles only until they darken; if they burn, start again."
+  citations:
+    - title: "Spaghetti aglio, olio e peperoncino, Portanapoli"
+      url: https://www.portanapoli.com/Ita/Cucina/spaghetti_aglio_e_olio.html
+    - title: "Spaghetti alla puttanesca, Dissapore"
+      url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
+    - title: "Gong Bao Chicken with Peanuts (Fuchsia Dunlop, Every Grain of Rice), The Splendid Table"
+      url: https://www.splendidtable.org/story/2015/02/13/gong-bao-chicken-with-peanuts
+    - title: "Baingan Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+
+- ingredients: [dried-chile, tomato]
+  cuisines: [southern-italian, punjabi]
+  reasons:
+    - category: contrast
+      note: "Dried chile's heat sharpens tomato in Neapolitan puttanesca and Punjabi karahi."
+  citations:
+    - title: "Spaghetti alla puttanesca, Dissapore"
+      url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+
+- ingredients: [onion, dried-chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "In Oaxaca, some vendors add a sliced pasilla chile to the vinegar for the pickled onion of piedrazo."
+  citations:
+    - title: "Oaxacan Piedrazo Bar Snack or Salad, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-piedrazo-bar-snack-or-salad/

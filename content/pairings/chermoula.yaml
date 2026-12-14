@@ -1,0 +1,44 @@
+- ingredients: [preserved-lemon, chermoula]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Preserved lemon goes into the extended version of chermoula, for a lemony marinade."
+  citations:
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+
+- ingredients: [chermoula, cod]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Fish marinated in chermoula and braised over vegetables is one of the most popular ways to cook fresh fish in Morocco."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [chermoula, eggplant]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Zaalouk, the Moroccan salad of eggplant and tomato, has the same flavours as chermoula."
+  citations:
+    - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+
+- ingredients: [chermoula, potato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "In Moroccan fish tagine, sliced potatoes lie under the fish marinated in chermoula."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [chermoula, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Chermoula kept back from the marinade is spread over the sliced tomatoes of a Moroccan fish tagine."
+  citations:
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/

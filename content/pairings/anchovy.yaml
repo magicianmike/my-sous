@@ -1,0 +1,75 @@
+- ingredients: [anchovy, garlic]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Anchovies are melted into garlicky oil for Pugliese orecchiette with greens and for puttanesca."
+      detail: "Warm them gently and stir until they dissolve; they shouldn't fry."
+  citations:
+    - title: "Sonia Peronaci, Orecchiette con cime di rapa: la ricetta imparata a Bari vecchia"
+      url: https://www.soniaperonaci.it/orecchiette-con-cime-di-rapa/
+    - title: "Dissapore, Spaghetti alla puttanesca (2022)"
+      url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
+
+- ingredients: [anchovy, dried-chile]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Dried chile and melted anchovy season the oil for Neapolitan puttanesca."
+  citations:
+    - title: "Dissapore, Spaghetti alla puttanesca (2022)"
+      url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
+
+- ingredients: [anchovy, tomato]
+  cuisines: [southern-italian, ligurian]
+  reasons:
+    - category: contrast
+      note: "Salty anchovy deepens a quick tomato sauce such as puttanesca."
+      detail: "Not every Neapolitan cook puts anchovy in puttanesca; it's strong, and some leave it out. On sardenaira, the focaccia of Sanremo, salted anchovies took the place of the salted sardines it's named for, over tomato and garlic."
+  citations:
+    - title: "Dissapore, Spaghetti alla puttanesca (2022)"
+      url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
+    - title: "Portanapoli, Spaghetti alla puttanesca: storia e leggenda della ricetta"
+      url: https://www.portanapoli.com/Ita/Cucina/ga_puttanesca.html
+    - title: "Sardenaira: la ricetta. A Sanremo la focaccia del ponente ligure, Mentelocale"
+      url: https://www.mentelocale.it/imperia/118719-sardenaira-la-ricetta-a-sanremo-la-focaccia-del-ponente-ligure.htm
+    - title: "Sardenaira, la ricetta originale di Sanremo, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/sardenaira-ricetta-originale/
+    - title: "Italian flavors: Salted anchovies from the Ligurian sea, We the Italians"
+      url: https://wetheitalians.com/news/italian-flavors-salted-anchovies-from-the-ligurian-sea
+
+- ingredients: [anchovy, parsley]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Fresh parsley lifts the deep saltiness of anchovy at the end of a Neapolitan puttanesca."
+  citations:
+    - title: "Portanapoli, Spaghetti alla puttanesca: storia e leggenda della ricetta"
+      url: https://www.portanapoli.com/Ita/Cucina/ga_puttanesca.html
+    - title: "Dissapore, Spaghetti alla puttanesca (2022)"
+      url: https://www.dissapore.com/ricette/spaghetti-puttanescae-perche-si-chiamano-cosi/
+
+- ingredients: [anchovy, cauliflower]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Salted anchovies season the mild boiled cauliflower of Neapolitan insalata di rinforzo."
+  citations:
+    - title: "Portanapoli, Insalata di rinforzo – Ricetta e significato"
+      url: https://www.portanapoli.com/Ita/Cucina/insalata_di_rinforzo.html
+
+- ingredients: [anchovy, gremolata]
+  reasons:
+    - category: tradition
+      note: "Some Milanese cooks chop a salted anchovy into gremolata."
+  citations:
+    - title: "Massimo D'Alma, Ossobuco alla milanese: la ricetta scientifica spiegata in 5 punti, Scatti di Gusto"
+      url: https://www.scattidigusto.it/ossobuco-milanese-ricetta-scientifica
+
+- ingredients: [toasted-breadcrumbs, anchovy]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Crisp crumbs top pasta made with anchovy melted into oil, as in pasta con le sarde."
+  citations:
+    - title: "Come fare la pasta con le sarde: la ricetta originale, Sonia Peronaci"
+      url: https://www.soniaperonaci.it/pasta-con-le-sarde/

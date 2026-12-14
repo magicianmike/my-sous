@@ -1,0 +1,18 @@
+- ingredients: [dried-lime, lamb]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Dried limes simmer with lamb in ghormeh sabzi, the herb stew often called Iran's national dish."
+      detail: "Add them only in the second half of the cooking time; cooked too long, they can turn the stew bitter."
+  citations:
+    - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+      url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+
+- ingredients: [dried-lime, parsley]
+  cuisines: [persian]
+  reasons:
+    - category: contrast
+      note: "Ghormeh sabzi sets slowly fried parsley and other green herbs against the sourness of dried lime."
+  citations:
+    - title: "Ghormeh Sabzi (Persian Herb Stew), Roxana Begum, The Delicious Crescent"
+      url: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/

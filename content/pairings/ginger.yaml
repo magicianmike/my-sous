@@ -1,0 +1,136 @@
+- ingredients: [ginger, scallion]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: Minced together with oil and salt, they make the ginger-scallion sauce served with poached chicken in Cantonese cooking.
+      detail: "Many cooks mix the raw ginger and scallion with oil, which is the older way; others pour sizzling oil over them, which softens their raw edge."
+  citations:
+    - title: Cantonese Raw Ginger Scallion Oil, The Woks of Life
+      url: https://thewoksoflife.com/raw-ginger-scallion-oil/
+    - title: Ginger Scallion Oil with Chilies, The Woks of Life
+      url: https://thewoksoflife.com/ginger-scallion-oil-with-chilies/
+    - title: Cantonese Poached Chicken (Bai Qie Ji), The Woks of Life
+      url: https://thewoksoflife.com/cantonese-poached-chicken-w-ginger-scallion-oil-bai-qie-ji/
+
+- ingredients: [miso, ginger]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: Ginger added at the end of a miso soup brings a fresh, peppery bite to its mellow savouriness.
+  citations:
+    - title: Tonjiru, Just One Cookbook
+      url: https://www.justonecookbook.com/tonjiru/
+
+- ingredients: [pork, ginger]
+  cuisines: [japanese, korean]
+  reasons:
+    - category: tradition
+      note: In shogayaki, a common Japanese home dish, thin slices of pork are pan-fried in a ginger and soy sauce.
+      detail: "Ginger's warmth cuts through the pork's fat. Grate it fresh, and add the sauce once the pork has browned. Korean cooks put plenty of ginger and garlic in the gochujang marinade for jeyuk bokkeum; many say they tame pork's smell."
+  citations:
+    - title: Ginger Pork (Shogayaki), Just One Cookbook
+      url: https://www.justonecookbook.com/ginger-pork-shogayaki/
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+
+- ingredients: [rice-vinegar, ginger]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: Gari, the pickled ginger served with sushi, is young ginger pickled in sweetened rice vinegar.
+      detail: "Young ginger is thin-skinned and mild enough to slice paper-thin; the pickle is eaten between bites to refresh the palate."
+  citations:
+    - title: Pickled Ginger (Gari), Just One Cookbook
+      url: https://www.justonecookbook.com/pickled-ginger/
+
+- ingredients: [lamb, ginger]
+  cuisines: [punjabi, moroccan]
+  reasons:
+    - category: contrast
+      note: "Ginger's fresh heat cuts the richness of mutton karahi, cooked in and scattered over in fine strips."
+      detail: "Ginger seasons Moroccan mrouzia generously, with ras el hanout, saffron and cinnamon."
+  citations:
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [onion, ginger]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Onion and ginger, usually with garlic, are a common base for Punjabi dishes."
+  citations:
+    - title: "Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie"
+      url: https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+    - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+
+- ingredients: [yogurt, ginger]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Ginger and garlic season the yogurt marinade for tandoori chicken."
+  citations:
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+
+- ingredients: [ginger, tomato]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Ginger cooks down with tomato in karahi and baingan bharta."
+  citations:
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+
+- ingredients: [ponzu, ginger]
+  cuisines: [japanese]
+  reasons:
+    - category: aromatic bridge
+      note: "Grated ginger in ponzu adds a fresh bite alongside the citrus."
+  citations:
+    - title: "若鶏の水炊き (Fukuoka mizutaki), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/wakadori_no_mizutaki_fukuoka.html
+
+- ingredients: [soy-sauce, ginger]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Ginger and soy make the sauce for shogayaki, a common Japanese home dish of pan-fried pork."
+  citations:
+    - title: "Ginger Pork (Shogayaki), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/ginger-pork-shogayaki/
+
+- ingredients: [ginger, saffron]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Saffron and ginger are among the spices of every Moroccan m'qualli, and of mrouzia."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [star-anise, ginger]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Ginger, charred or roasted, simmers with star anise in phở broth."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Chicken Phở (Phở Gà), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/chicken-pho-recipe/
+
+- ingredients: [pumpkin, ginger]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Ginger, cumin, turmeric, cardamom and coriander warm pumpkin soup."
+  citations:
+    - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/pumpkin-soup-recipe/

@@ -1,0 +1,95 @@
+- ingredients: [black-pepper, lamb]
+  cuisines: [punjabi, persian]
+  reasons:
+    - category: tradition
+      note: "Freshly ground black pepper finishes mutton karahi, with butter and lemon."
+      detail: "Grind whole peppercorns for the finish rather than using pre-ground pepper. Black pepper, turmeric and sumac season Persian kabob koobideh, of lamb and beef."
+  citations:
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Kabob Koobideh, Homa, Persian Mama"
+      url: https://persianmama.com/kabob-koobideh-grilled-minced-meat-kabobs/
+
+- ingredients: [black-pepper, chicken-thigh]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Ground black pepper goes into the yogurt marinade for tandoori chicken."
+  citations:
+    - title: "Tandoori Chicken, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/tandoori-chicken/
+
+- ingredients: [black-pepper, cod]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Black pepper seasons Punjabi fish curry made with cod."
+  citations:
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+
+- ingredients: [black-pepper, potato]
+  cuisines: [levantine, punjabi]
+  reasons:
+    - category: tradition
+      note: "Black pepper seasons Lebanese batata harra and Punjabi aloo tikki."
+  citations:
+    - title: "Batata Harra (Lebanese Fried Potato Chunks), Mariam Nabbout, The Matbakh"
+      url: https://thematbakh.com/batata-harra-lebanese-spicy-potatoes-with-cilantro/
+    - title: "Crispy Aloo Tikki, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/aloo-tikki/
+
+- ingredients: [black-pepper, garam-masala]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Black pepper is one of garam masala's essentials and gives the blend its sharpness."
+  citations:
+    - title: "Garam Masala Recipe, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/garam-masala-recipe/
+
+- ingredients: [black-pepper, pork]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Black pepper is ground with guajillo chile into the marinade for Oaxacan cecina."
+  citations:
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+    - title: "Rick Bayless, Chile-Marinated Pork, Oaxacan-Style"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+
+- ingredients: [black-pepper, dried-chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Black pepper and dried chiles are ground together for Oaxacan adobos."
+  citations:
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+    - title: "Rick Bayless, Chile-Marinated Pork, Oaxacan-Style"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+
+- ingredients: [black-pepper, garlic]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Garlic and black pepper go into the Oaxacan cecina marinade."
+  citations:
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+    - title: "Rick Bayless, Chile-Marinated Pork, Oaxacan-Style"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+
+- ingredients: [cider-vinegar, black-pepper]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Black pepper is ground with the vinegar and dried chiles in Oaxacan adobos."
+  citations:
+    - title: "Chile-Marinated Pork, Oaxacan-Style, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/chile-marinated-pork-oaxacan-style/
+    - title: "Oaxacan-Style Lamb Pit Barbeque (Barbacoa de Borrego, Estilo Oaxaqueño), Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-style-lamb-pit-barbeque/
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/

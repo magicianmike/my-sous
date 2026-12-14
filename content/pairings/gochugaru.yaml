@@ -1,0 +1,22 @@
+- ingredients: [gochujang, gochugaru]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Many Korean dishes use both: the paste for sweet, savoury depth and the flakes for more heat without more salt."
+      detail: "Jeyuk bokkeum usually takes both; leave out the gochugaru for a milder dish, or add more for a hotter one."
+  citations:
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+
+- ingredients: [kimchi, gochugaru]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Gochugaru is the chile most closely tied to kimchi, which takes its colour and heat from the coarse flakes."
+  citations:
+    - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
+      url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+    - title: "Kkaennip Kimchi (Perilla Kimchi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/kkaennip-kimchi-perilla-kimchi/

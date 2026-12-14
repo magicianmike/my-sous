@@ -1,0 +1,85 @@
+- ingredients: [potato, sichuan-pepper]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Whole Sichuan pepper bloomed in the oil perfumes stir-fried potato slivers."
+  citations:
+    - title: "Sichuan Hot and Sour Shredded Potato (Suanla Tudou Si), Kathy Yuan, The Mala Market"
+      url: https://blog.themalamarket.com/sichuan-hot-and-sour-shredded-potato-suanla-tudou-si/
+    - title: "Spicy and Sour Shredded Potato, Elaine, China Sichuan Food"
+      url: https://www.chinasichuanfood.com/spicy-and-sour-potato/
+
+- ingredients: [zaatar, potato]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Za'atar is sprinkled over a Palestinian potato, onion and chile shakshuka."
+  citations:
+    - title: "Za'atar and sumac recipes from The Arabesque Table, Reem Kassis, Refinery29"
+      url: https://www.refinery29.com/en-gb/reem-kassis-the-arabesque-table-zaatar-recipes
+
+- ingredients: [tamarind, potato]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Sweet-sour tamarind chutney is a usual topping for potato chaat such as aloo tikki."
+  citations:
+    - title: "Crispy Aloo Tikki, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/aloo-tikki/
+
+- ingredients: [potato, tomato]
+  cuisines: [southern-italian, moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "Potato gnocchi are baked with tomato and mozzarella alla sorrentina, and Neapolitan pasta e patate cooks potatoes with tomato."
+      detail: "In a Moroccan fish tagine, sliced tomatoes are laid over sliced potatoes, under the fish. Potato wedges bake between the stuffed tomatoes of Greek gemista, in their juices."
+  citations:
+    - title: "Portanapoli, Ricetta gnocchi di patate"
+      url: https://www.portanapoli.com/Ita/Cucina/ricetta_gnocchi_patate.html
+    - title: "Chiara Cajelli, Pasta e patate, Dissapore (2019)"
+      url: https://www.dissapore.com/ricette/pasta-e-patate/
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+    - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+
+- ingredients: [potato, soy-sauce]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Gamja jorim simmers potatoes in a slightly sweet soy sauce until it reduces to a glaze."
+      detail: "Waxy potatoes such as Yukon Gold hold their shape better; rinse and soak starchy ones after cutting. They keep soaking up the sauce after cooking."
+  citations:
+    - title: "Gamja Jorim (Korean Braised Potatoes), Korean Bapsang"
+      url: https://www.koreanbapsang.com/gamja-jorim-braised-potatoes/
+
+- ingredients: [potato, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Potatoes tossed in garlic and smoked paprika warmed in olive oil are classic patatas bravas, and sweet smoked paprika flavours patatas a la riojana."
+  citations:
+    - title: "Classic Patatas Bravas with Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-patatas-bravas/
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+    - title: "Spanish Chorizo & Potato Stew (Patatas a la Riojana), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
+
+- ingredients: [romesco, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Sliced potatoes baked under romesco and grated cheese are a dish from Catalunya."
+  citations:
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [rutabaga, potato]
+  cuisines: [midwestern]
+  reasons:
+    - category: texture
+      note: "Rutabaga gives a pasty's softer potato filling a textural contrast."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties

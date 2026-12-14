@@ -1,0 +1,28 @@
+- ingredients: [capers, olives]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Capers aren't in the classic horiatiki, but many cooks add them with the olives."
+  citations:
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [capers, feta]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Capers, olives and feta go into Greek salads together; they bring enough salt between them."
+  citations:
+    - title: "Classic Greek Pasta Salad, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/greek-pasta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [capers, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "A few capers sharpen a Greek tomato salad."
+  citations:
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/

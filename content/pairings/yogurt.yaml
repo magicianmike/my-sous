@@ -1,0 +1,17 @@
+- ingredients: [zucchini, yogurt]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Stuffed zucchini are simmered in garlicky yogurt in Lebanese kousa bil laban."
+  citations:
+    - title: "Kousa Bil Laban (Lebanese Stuffed Zucchini in Yogurt), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/blog/kousa-bil-laban/
+
+- ingredients: [zaatar, yogurt]
+  cuisines: [levantine]
+  reasons:
+    - category: contrast
+      note: "Za'atar is mixed into labneh, strained yogurt, whose creaminess carries the herb."
+  citations:
+    - title: "Za'atar and sumac recipes from The Arabesque Table, Reem Kassis, Refinery29"
+      url: https://www.refinery29.com/en-gb/reem-kassis-the-arabesque-table-zaatar-recipes

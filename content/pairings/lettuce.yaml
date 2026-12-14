@@ -1,0 +1,50 @@
+- ingredients: [rice-paper, lettuce]
+  cuisines: [vietnamese]
+  reasons:
+    - category: texture
+      note: "Soft leaf lettuce goes into fresh spring rolls; crisp leaves tear the wrapper."
+  citations:
+    - title: "Vietnamese Fresh Spring Rolls (Goi Cuon), Sophie Pham, Delightful Plate"
+      url: https://delightfulplate.com/vietnamese-fresh-spring-rolls-goi-cuon/
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [lettuce, mint]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Green leaf lettuce and mint are the most common greens in Vietnamese fresh spring rolls."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [lettuce, perilla]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Lettuce, perilla and mint go under the grilled pork in bún thịt nướng."
+  citations:
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [red-wine-vinegar, lettuce]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Red wine vinegar or lemon juice, with olive oil, dresses Greek lettuce salad."
+  citations:
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [lettuce, scallion]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Spring onion is essential to Greek lettuce salad; don't use ordinary onion instead."
+  citations:
+    - title: "Classic Greek Green Salad with Feta – Maroulosalata, Elena Paravantes, OliveTomato"
+      url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
+    - title: "Maroulosalata (Greek Lettuce Salad), Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/maroulosalata-greek-lettuce-salad/

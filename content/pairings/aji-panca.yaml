@@ -1,0 +1,39 @@
+- ingredients: [aji-panca, garlic]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ground ají panca and garlic paste, with vinegar and soy sauce, marinate Peruvian roast chicken overnight."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-panca, soy-sauce]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Soy sauce and ají panca go into the marinade for pollo a la brasa."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+
+- ingredients: [aji-panca, cumin]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Cumin goes with ají panca in the marinade for pollo a la brasa, and in arroz con pollo."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [aji-panca, chicken-thigh]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ají panca marinates Peruvian roast chicken, and more of it turns arroz con pollo red."
+  citations:
+    - title: "Pollo a la Brasa (Peruvian Roast Chicken), Eat Peru"
+      url: https://www.eatperu.com/pollo-a-la-brasa/
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/

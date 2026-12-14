@@ -1,0 +1,40 @@
+- ingredients: [ras-el-hanout, almonds]
+  cuisines: [moroccan]
+  reasons:
+    - category: texture
+      note: "Fried almonds are scattered over mrouzia, spiced with ras el hanout, for crunch."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [almonds, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: texture
+      note: "Fried almonds are the crunchy garnish for mrouzia, the sweet Moroccan lamb tagine."
+      detail: "Fry them slowly in oil that's warm, not hot."
+  citations:
+    - title: "Mrouzia – Moroccan Lamb Confit with Raisins, Almonds and Honey, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/
+
+- ingredients: [romesco, almonds]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Toasted almonds, with hazelnuts, thicken romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/
+
+- ingredients: [almonds, hazelnuts]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Almonds and hazelnuts are toasted together in a dry pan for romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Spanish Pasta with Romesco Sauce (Macarrones con Salsa Romesco), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/one-pan-spanish-pasta-with-romesco-sauce-recipe/

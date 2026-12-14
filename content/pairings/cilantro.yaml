@@ -1,0 +1,174 @@
+- ingredients: [lime, cilantro]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: Usually added together at the end, as in many Mexican salsas and ceviches, to brighten a dish.
+      detail: "Both are usually added raw, off the heat. Many Mexican salsas take a squeeze of lime only sometimes, so taste first. In Thai tom yum, both go in after the heat is off, so they taste fresher."
+  citations:
+    - title: Salsa mexicana, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
+      url: https://laroussecocina.mx/palabra/salsa-mexicana/
+    - title: Cilantro, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina
+      url: https://laroussecocina.mx/palabra/cilantro/
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+
+- ingredients: [mint, cilantro]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Mint and cilantro are blended together into the green raita served with kebabs and biryani."
+  citations:
+    - title: "Mint Raita, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
+
+- ingredients: [eggplant, cilantro]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Fresh cilantro finishes baingan bharta, a bright note over the smoky eggplant."
+  citations:
+    - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
+      url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
+    - title: "Baingan Bharta, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/baingan-bharta/
+
+- ingredients: [yogurt, cilantro]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Cilantro is blended into yogurt for green raita."
+  citations:
+    - title: "Mint Raita, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/cilantro-mint-raita-dahi-pudina-chutney/
+
+- ingredients: [ginger, cilantro]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Fine strips of ginger and fresh cilantro are a common finish for Punjabi and Pakistani curries."
+  citations:
+    - title: "Mutton Karahi (Goat/Lamb Karahi), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/mutton-karahi-goat-lamb-karahi/
+    - title: "Punjabi Aloo Gobi, Maunika Gowardhan"
+      url: https://maunikagowardhan.co.uk/cook-in-a-curry/punjabi-aloo-gobi/
+
+- ingredients: [tomatillo, cilantro]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Chopped cilantro is stirred into Oaxacan tomatillo salsa."
+  citations:
+    - title: "Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+    - title: "Roasted Tomatillo Salsa, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/roasted-tomatillo-salsa-2/
+
+- ingredients: [pork, cilantro]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "The pork version of Oaxacan mole amarillo usually includes cilantro."
+  citations:
+    - title: "Mole amarillo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-amarillo/
+
+- ingredients: [onion, cilantro]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Chopped onion and cilantro are stirred together into Oaxacan salsa verde."
+  citations:
+    - title: "Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+    - title: "Salsa mexicana, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-mexicana/
+
+- ingredients: [garam-masala, cilantro]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Garam masala and fresh cilantro are often added together at the end of a curry, warm spice against a green, fresh herb."
+  citations:
+    - title: "Garam Masala Recipe, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/garam-masala-recipe/
+    - title: "50+ Traditional Punjabi Recipes, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/punjabi-recipes/
+
+- ingredients: [potato, cilantro]
+  cuisines: [levantine, punjabi]
+  reasons:
+    - category: contrast
+      note: "Fresh cilantro is tossed through Lebanese batata harra and mixed into Punjabi aloo tikki."
+  citations:
+    - title: "Batata Harra (Lebanese Fried Potato Chunks), Mariam Nabbout, The Matbakh"
+      url: https://thematbakh.com/batata-harra-lebanese-spicy-potatoes-with-cilantro/
+    - title: "Crispy Aloo Tikki, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/aloo-tikki/
+
+- ingredients: [cod, cilantro]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Fresh cilantro finishes Punjabi fish curry."
+  citations:
+    - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+
+- ingredients: [salsa-verde, cilantro]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Oaxacan cooks stir chopped cilantro into ground green salsa."
+  citations:
+    - title: "Salsa verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-verde/
+
+- ingredients: [dill, cilantro]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Dill, cilantro, parsley and garlic chives are the traditional herbs of sabzi polo, Persian herbed rice."
+  citations:
+    - title: "Sabzi Polo ba Mahi, Homa, Persian Mama"
+      url: https://persianmama.com/sabzi-polo-ba-mahi/
+
+- ingredients: [cilantro, lemongrass]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Cilantro is more than a garnish in tom yum: it's a necessary flavour against the lemongrass and galangal."
+  citations:
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [cilantro, parsley]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Moroccan cooks often use cilantro and parsley together, in chermoula and in kefta."
+      detail: "In chermoula, families use anywhere from four parts cilantro to one of parsley, to four to three."
+  citations:
+    - title: "Chermoula Recipe – Moroccan Marinade of Herbs and Spices, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chermoula-recipe/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [cilantro, cucumber]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Cilantro and cucumber add freshness to bánh mì."
+  citations:
+    - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
+      url: https://vickypham.com/blog/banh-mi/
+
+- ingredients: [cilantro, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Generous amounts of cilantro turn Peruvian arroz con pollo green."
+  citations:
+    - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
+      url: https://www.eatperu.com/arroz-con-pollo/
+    - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
+      url: https://www.eatperu.com/peruvian-herbs/

@@ -1,0 +1,10 @@
+- ingredients: [paprika, tomato]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Paprika seasons and colours the tomato sauce of Moroccan kefta tagine."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka

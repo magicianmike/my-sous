@@ -1,0 +1,19 @@
+- ingredients: [hoisin, peanuts]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Hoisin and peanut butter, warmed with garlic, make the dipping sauce for spring rolls, topped with ground peanuts."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+
+- ingredients: [hoisin, rice-paper]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "A hoisin and peanut sauce is a traditional dip for Vietnamese fresh spring rolls."
+  citations:
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/

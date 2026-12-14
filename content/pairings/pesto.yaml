@@ -1,0 +1,9 @@
+- ingredients: [pesto, potato]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "In Liguria, potatoes are often boiled with the pasta that pesto dresses, as for trenette or trofie."
+      detail: "Cut them small so they cook in the pasta's time. Some cooks leave them out for a lighter dish with a cleaner taste."
+  citations:
+    - title: "Trenette al pesto, la ricetta originale con patate e fagiolini, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/trenette-al-pesto/

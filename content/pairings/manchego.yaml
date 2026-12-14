@@ -1,0 +1,19 @@
+- ingredients: [romesco, manchego]
+  cuisines: [spanish]
+  reasons:
+    - category: contrast
+      note: "Fried Manchego is served with a bowl of romesco as a tapa, and Manchego is grated over potatoes baked with romesco."
+  citations:
+    - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/
+
+- ingredients: [manchego, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Grated Manchego is baked golden over potatoes and romesco."
+  citations:
+    - title: "Cheesy Spanish Potatoes with Romesco Sauce, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/cheesy-spanish-potatoes-with-romesco-sauce-recipe/

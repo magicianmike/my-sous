@@ -24,7 +24,7 @@ A kitchen assistant for what goes with what, and why. A Cook puts up to six Ingr
 - **Design tokens** (`src/design/tokens.ts`) generate the CSS custom properties for light and dark. Stylesheets may use only tokens.
 
 ```
-content/        Ingredients (.md + .svg), pairings, formulas, cuisines (.yaml), recipes, images
+content/        Ingredients (.md + .svg), pairings (one file per Ingredient), formulas, cuisines (.yaml), recipes, images
 src/kitchen/    the Kitchen: schema, loading, validation, fills, ranking
 src/app/        routes: /, /ingredients, /cuisines, /formulas, /suggestions, /case-study, /design
 src/components/ presentational components, props only
@@ -62,7 +62,7 @@ npm run placeholder  # a stand-in image from Ingredients' drawings, until a revi
 ## Content
 
 - `content/ingredients/<id>.md`: front matter `name`, `category`, `tip`, `colour` (`wash`, `washDark`, `stroke`, `strokeDark`), optional `cuisines`, `slotTypes`, `typicallyIncludes`, `culturalContext`, `safety`; the body is the Ingredient's essay. `<id>.svg` is its single-line drawing on a 48-unit grid.
-- `content/pairings.yaml`: each pair once, with Pairing Reasons (`category`, `note`, optional `detail`), at least one citation (`title`, `url`) and optional `cuisines`.
+- `content/pairings/<id>.yaml`: each pair once, in the file of its first Ingredient by id (`[tomato, basil]` is in `basil.yaml`), in either order; the Kitchen shows it from both Ingredients. Each has Pairing Reasons (`category`: contrast, aromatic bridge, texture or tradition; a one-line `note`; optional `detail`), at least one citation (`title`, `url`) and optional `cuisines` it's attested in. Research notes are in `docs/research/`. An Ingredient's Pairings are listed by how many Cuisines attest them, then by name.
 - `content/formulas.yaml`: Formulas, their Slots (`id`, `role`, `accepts` or staple `ingredients`, `required`) and method steps referring to Slots as `{slotId}`.
 - `content/recipes/<formula id>.md`: a Formula's Recipe; safety-sensitive steps name a Slot's guidance or cite their own.
 - `content/cuisines.yaml`: Cuisines, named regionally. A launch Cuisine needs three Ingredients per Slot type, or a cited `slotExceptions` entry.

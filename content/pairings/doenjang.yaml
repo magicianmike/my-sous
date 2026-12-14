@@ -1,0 +1,38 @@
+- ingredients: [doenjang, zucchini]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Zucchini is a usual vegetable in doenjang jjigae, simmering in the stew until tender."
+      detail: "Add it once the paste has dissolved and give it about five minutes before the tofu goes in. Korean cooks often use aehobak, a paler, thinner-skinned zucchini, but any zucchini works."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+    - title: "Hobak Bokkeum (Stir-fried Zucchini), Korean Bapsang"
+      url: https://www.koreanbapsang.com/hobak-bokkeum-stir-fried-zucchini/
+
+- ingredients: [doenjang, garlic]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Garlic goes into doenjang jjigae, but late; many cooks find that added too early it turns the stew bitter."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [shrimp, doenjang]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Shrimp and other seafood turn doenjang jjigae into haemul doenjang jjigae."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/
+
+- ingredients: [squid, doenjang]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Squid is one of the seafoods in haemul doenjang jjigae, the soybean paste stew made with seafood."
+  citations:
+    - title: "Doenjang Jjigae – Korean Soybean Paste Stew, JinJoo Lee, Kimchimari"
+      url: https://kimchimari.com/doenjang-jjigae-korean-soybean-paste-stew/

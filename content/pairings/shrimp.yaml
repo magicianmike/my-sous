@@ -1,0 +1,18 @@
+- ingredients: [shrimp, smoked-paprika]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Hot smoked paprika gives Spanish garlic shrimp their kick."
+      detail: "Chile or chile flakes can stand in, but the smoked paprika is what makes them Spanish."
+  citations:
+    - title: "The Best Spicy Garlic Shrimp (Gambas al Ajillo Picantes), Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-best-spicy-garlic-shrimp-recipe/
+
+- ingredients: [smoked-sausage, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Smoked andouille and shrimp go into Louisiana gumbo."
+  citations:
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html

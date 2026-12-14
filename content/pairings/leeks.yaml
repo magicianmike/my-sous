@@ -1,0 +1,30 @@
+- ingredients: [leeks, potato]
+  cuisines: []
+  reasons:
+    - category: texture
+      note: "Leeks and potatoes, simmered and blended, make potato leek soup, the French potage parmentier."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/
+    - title: "Potato Leek Soup, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/potato-leek-soup.html
+
+- ingredients: [leeks, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Fresh thyme sprigs simmer with leeks and potatoes in potato leek soup."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/
+    - title: "Potato Leek Soup, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/potato-leek-soup.html
+
+- ingredients: [leeks, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "A little fresh lemon juice brightens creamy potato leek soup."
+  citations:
+    - title: "Potato Leek Soup, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/potato-leek-soup/

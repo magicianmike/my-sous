@@ -1,0 +1,35 @@
+- ingredients: [beets, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Roasted beets are dressed with fresh lemon or orange juice."
+  citations:
+    - title: "Roasted Beets, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-beets/
+
+- ingredients: [beets, feta]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Crumbled feta or goat cheese goes over roasted beets."
+  citations:
+    - title: "Roasted Beets, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-beets/
+
+- ingredients: [beets, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Chopped fresh thyme, parsley or chives finish roasted beets."
+  citations:
+    - title: "Roasted Beets, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-beets/
+
+- ingredients: [beets, parsnips]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Beets and parsnips roast together with rosemary, sage and thyme as roasted root vegetables."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/

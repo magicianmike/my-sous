@@ -1,0 +1,19 @@
+- ingredients: [preserved-lemon, olives]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Preserved lemon and olives finish Moroccan chicken and fish tagines, added at the end or laid on top."
+  citations:
+    - title: "Classic Moroccan Chicken with Preserved Lemon, Olives, and Daghmira, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-chicken-with-preserved-lemon-olives-daghmira/
+    - title: "Classic Moroccan Fish Tagine with Chermoula and Vegetables, Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
+
+- ingredients: [olives, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Kalamata or green olives go into horiatiki with tomatoes and feta."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/

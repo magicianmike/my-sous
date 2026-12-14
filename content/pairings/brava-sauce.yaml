@@ -1,0 +1,10 @@
+- ingredients: [potato, brava-sauce]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Brava sauce over fried or roasted potatoes, with alioli, makes patatas bravas, Spain's most popular tapa."
+  citations:
+    - title: "The Famous Patatas Bravas from Barcelona, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/the-famous-patatas-bravas-from-barcelona-spain-classic-tapas-recipe/
+    - title: "Classic Patatas Bravas with Aioli, Albert Bevia, Spain on a Fork"
+      url: https://spainonafork.com/classic-patatas-bravas/

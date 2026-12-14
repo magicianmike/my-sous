@@ -1,0 +1,28 @@
+- ingredients: [green-chutney, potato]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Sharp herb chutney lifts crisp potato aloo tikki."
+  citations:
+    - title: "Crispy Aloo Tikki, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/aloo-tikki/
+
+- ingredients: [green-chutney, yogurt]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "On dahi bhalla, green chutney's raw heat meets cool sweetened yogurt."
+  citations:
+    - title: "Dahi Bhalla (Dahi Bara), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/dahi-bhalla/
+
+- ingredients: [green-chutney, tamarind]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Fresh herb chutney and sweet-sour tamarind chutney are usually served together on chaat."
+  citations:
+    - title: "Dahi Bhalla (Dahi Bara), Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/dahi-bhalla/
+    - title: "Crispy Aloo Tikki, Izzah Cheema, Tea for Turmeric"
+      url: https://www.teaforturmeric.com/aloo-tikki/

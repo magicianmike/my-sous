@@ -1,0 +1,29 @@
+- ingredients: [celery, onion]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Onion, celery and green bell pepper are the holy trinity of Cajun and Creole cooking, the base of gumbo."
+      detail: "Many Louisiana cooks use a little more onion than celery and pepper."
+  citations:
+    - title: "The Holy Trinity of Cajun Cooking, Explore Louisiana"
+      url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+    - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
+      url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [smoked-sausage, celery]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "The holy trinity is often softened in the drippings from browning smoked or andouille sausage."
+  citations:
+    - title: "The Holy Trinity of Cajun Cooking, Explore Louisiana"
+      url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
+
+- ingredients: [celery, mushrooms]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Celery, carrots, onion and mushrooms go into Minnesota chicken wild rice soup."
+  citations:
+    - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/

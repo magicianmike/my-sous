@@ -16,6 +16,7 @@ import {
   type Image,
   type IngredientContent,
   type KitchenContent,
+  type PairingContent,
   type RecipeContent,
   acceptedSlotTypes,
   fitsSlot,
@@ -29,9 +30,10 @@ export type ContentError = { file: string; message: string };
 
 export type LoadResult = { ok: true; kitchen: Kitchen } | { ok: false; errors: ContentError[] };
 
-/** Content as read, before its references are checked; Ingredients and Recipes keep their file for errors. */
-type RawContent = Omit<KitchenContent, "ingredients" | "recipes"> & {
+/** Content as read, before its references are checked; Ingredients, Pairings and Recipes keep their file for errors. */
+type RawContent = Omit<KitchenContent, "ingredients" | "pairings" | "recipes"> & {
   ingredients: (IngredientContent & { file: string })[];
+  pairings: (PairingContent & { file: string })[];
   recipes: (RecipeContent & { file: string })[];
 };
 
@@ -80,8 +82,8 @@ function isSimpleDrawing(drawing: string): boolean {
 
 /**
  * Reads and validates the curated content in `contentDir`: every Cuisine in `cuisines.yaml`,
- * one Markdown file per Ingredient under `ingredients/` (frontmatter plus an essay), and every
- * Pairing, stored once, in `pairings.yaml`, every Formula in `formulas.yaml`, and any Recipes
+ * one Markdown file per Ingredient under `ingredients/` (frontmatter plus an essay), every Pairing,
+ * stored once, under `pairings/` in the file of its first Ingredient by id, every Formula in `formulas.yaml`, and any Recipes
  * under `recipes/`, one Markdown file of frontmatter each, named for its Formula.
  */
 export async function loadKitchen(contentDir: string): Promise<LoadResult> {
@@ -93,8 +95,9 @@ export async function loadKitchen(contentDir: string): Promise<LoadResult> {
   }
   if (errors.length > 0) return { ok: false, errors };
   const ingredients = content.ingredients.map(({ file: _file, ...ingredient }) => ingredient);
+  const pairings = content.pairings.map(({ file: _file, ...pairing }) => pairing);
   const recipes = content.recipes.map(({ file: _file, ...recipe }) => recipe);
-  return { ok: true, kitchen: createKitchen({ ...content, ingredients, recipes }) };
+  return { ok: true, kitchen: createKitchen({ ...content, ingredients, pairings, recipes }) };
 }
 
 async function readContent(contentDir: string, errors: ContentError[]): Promise<RawContent> {
@@ -104,6 +107,14 @@ async function readContent(contentDir: string, errors: ContentError[]): Promise<
     for (const issue of result.error.issues) {
       errors.push({ file, message: `${issue.path.join(".")}: ${issue.message}` });
     }
+  }
+
+  /** A folder's files, or none when content has no such folder. */
+  async function filesIn(dir: string): Promise<string[]> {
+    return readdir(dir).catch((error: NodeJS.ErrnoException) => {
+      if (error.code === "ENOENT") return [];
+      throw error;
+    });
   }
 
   async function readYamlList<T>(name: string, schema: z.ZodType<T>): Promise<T[]> {
@@ -207,11 +218,7 @@ async function readContent(contentDir: string, errors: ContentError[]): Promise<
   const recipes: RawContent["recipes"] = [];
   const recipesDir = join(contentDir, "recipes");
   // Recipes are optional, so content can have no folder for them.
-  const recipeFiles = await readdir(recipesDir).catch((error: NodeJS.ErrnoException) => {
-    if (error.code === "ENOENT") return [];
-    throw error;
-  });
-  for (const name of recipeFiles.filter((f) => f.endsWith(".md")).sort()) {
+  for (const name of (await filesIn(recipesDir)).filter((f) => f.endsWith(".md")).sort()) {
     const file = join(recipesDir, name);
     const recipe = check(recipeSchema, matter(await readFile(file, "utf8")).data, file);
     const formula = basename(name, ".md");
@@ -220,18 +227,26 @@ async function readContent(contentDir: string, errors: ContentError[]): Promise<
 
   // Every image is kept as a master, used or not, so a PNG can't come back into the repo unnoticed.
   const imagesDir = join(contentDir, "images");
-  const imageFiles = await readdir(imagesDir).catch((error: NodeJS.ErrnoException) => {
-    if (error.code === "ENOENT") return [];
-    throw error;
-  });
-  for (const name of imageFiles.filter((f) => !f.startsWith(".") && extname(f) !== MASTER.extension).sort()) {
+  for (const name of (await filesIn(imagesDir)).filter((f) => !f.startsWith(".") && extname(f) !== MASTER.extension).sort()) {
     errors.push({ file: join(imagesDir, name), message: `"images/${name}" isn't a WebP; ${ADD_IMAGE}.` });
+  }
+
+  // Each Pairing is stored once, in the file of its first Ingredient by id; checkReferences holds it to that.
+  const pairings: RawContent["pairings"] = [];
+  const pairingsDir = join(contentDir, "pairings");
+  for (const name of (await filesIn(pairingsDir)).filter((f) => !f.startsWith(".")).sort()) {
+    const file = join(pairingsDir, name);
+    if (extname(name) !== ".yaml") {
+      errors.push({ file, message: `"pairings/${name}" isn't a .yaml file; store Pairings in pairings/<ingredient id>.yaml.` });
+      continue;
+    }
+    for (const pairing of await readYamlList(join("pairings", name), pairingSchema)) pairings.push({ file, ...pairing });
   }
 
   return {
     cuisines: await readYamlList("cuisines.yaml", cuisineSchema),
     ingredients,
-    pairings: await readYamlList("pairings.yaml", pairingSchema),
+    pairings,
     formulas,
     recipes,
   };
@@ -267,16 +282,30 @@ function checkReferences(contentDir: string, content: RawContent, errors: Conten
     }
   }
 
-  const pairingsFile = join(contentDir, "pairings.yaml");
+  const pairingFiles = new Set(content.pairings.map(({ file }) => file));
+  for (const file of pairingFiles) {
+    const id = basename(file, ".yaml");
+    if (!ingredientIds.has(id)) {
+      errors.push({
+        file,
+        message: `"pairings/${id}.yaml" isn't named for an Ingredient; store each Pairing in the file of its first Ingredient by id.`,
+      });
+    }
+  }
   const seen = new Set<string>();
-  for (const { ingredients: [a, b], reasons, cuisines, citations } of content.pairings) {
+  for (const { file, ingredients: [a, b], reasons, cuisines, citations } of content.pairings) {
     const pairing = `Pairing ${a} + ${b}`;
-    const report = (problem: string) =>
-      errors.push({ file: pairingsFile, message: `${pairing} ${problem}` });
+    const report = (problem: string) => errors.push({ file, message: `${pairing} ${problem}` });
 
-    const key = [a, b].sort().join(" + ");
+    const [first, second] = [a, b].sort();
+    const key = `${first} + ${second}`;
     if (seen.has(key)) report("is duplicated; store each Pairing once.");
     seen.add(key);
+    // Its one home, so a Pairing can't be stored twice without both copies sitting in the same file.
+    const storedUnder = basename(file, ".yaml");
+    if (storedUnder !== first && ingredientIds.has(storedUnder)) {
+      report(`is in pairings/${storedUnder}.yaml; store it in pairings/${first}.yaml, the file of its first Ingredient by id.`);
+    }
     for (const id of [a, b].filter((id) => !ingredientIds.has(id))) {
       report(`refers to unknown Ingredient "${id}".`);
     }
@@ -410,9 +439,8 @@ function checkVoice(contentDir: string, content: RawContent, errors: ContentErro
   const cuisinesFile = join(contentDir, "cuisines.yaml");
   for (const cuisine of content.cuisines) check(cuisinesFile, `Cuisine ${cuisine.id}`, cuisine);
   for (const ingredient of content.ingredients) check(ingredient.file, `Ingredient ${ingredient.id}`, ingredient);
-  const pairingsFile = join(contentDir, "pairings.yaml");
-  for (const { ingredients: [a, b], reasons } of content.pairings) {
-    check(pairingsFile, `Pairing ${a} + ${b}`, { reasons });
+  for (const { file, ingredients: [a, b], reasons } of content.pairings) {
+    check(file, `Pairing ${a} + ${b}`, { reasons });
   }
   const formulasFile = join(contentDir, "formulas.yaml");
   for (const formula of content.formulas) check(formulasFile, `Formula ${formula.id}`, formula);

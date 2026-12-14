@@ -1,0 +1,9 @@
+- ingredients: [salmon, rice-vinegar]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: In nanbanzuke, fried salmon goes into a rice-vinegar marinade, which cuts its richness.
+      detail: "Put the salmon into the marinade as soon as it's out of the oil, so it soaks the marinade up; it's usually served chilled."
+  citations:
+    - title: Salmon Nanbanzuke, Just One Cookbook
+      url: https://www.justonecookbook.com/salmon-nanbanzuke/

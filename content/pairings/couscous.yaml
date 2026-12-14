@@ -1,0 +1,17 @@
+- ingredients: [couscous, lamb]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Couscous with seven vegetables is topped with braised beef or lamb and spoonfuls of its broth."
+  citations:
+    - title: "7 Vegetables Couscous, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous
+
+- ingredients: [couscous, zucchini]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Zucchini is among the seven vegetables of Moroccan couscous; it's cooked separately so it doesn't break up."
+  citations:
+    - title: "7 Vegetables Couscous, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous

@@ -1,0 +1,35 @@
+- ingredients: [broccoli, lemon]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Fresh or roasted lemon juice is squeezed over roasted broccoli."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [broccoli, parmesan]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Grated Parmesan and garlic go onto roasting broccoli for its last few minutes."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [broccoli, garlic]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Minced garlic goes onto broccoli near the end of roasting."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/
+
+- ingredients: [broccoli, dried-chile]
+  cuisines: []
+  reasons:
+    - category: contrast
+      note: "Red pepper flakes finish roasted broccoli."
+  citations:
+    - title: "Roasted Broccoli, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-broccoli/

@@ -1,0 +1,22 @@
+- ingredients: [lemongrass, galangal]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With makrut lime leaves, they're the three herbs that give Thai tom yum its flavour."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/
+
+- ingredients: [galangal, makrut-lime-leaves]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "With lemongrass, they're the three herbs that give Thai tom yum its flavour."
+      detail: "Don't use ginger for the galangal; it tastes quite different."
+  citations:
+    - title: "Tom Yum Soup Recipe (Tom Yum Goong), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/tom-yum-soup-recipe/
+    - title: "Hot and Sour Chicken Soup (Tom Yum Gai), Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/tom-yum-chicken-soup/

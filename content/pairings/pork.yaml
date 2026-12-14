@@ -1,0 +1,140 @@
+- ingredients: [pork, shiso]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: Thin pork is often rolled around shiso leaves, whose freshness lifts the rich meat.
+  citations:
+    - title: Ginger Pork Rolls with Eggplant, Just One Cookbook
+      url: https://www.justonecookbook.com/ginger-pork-rolls-with-eggplant/
+
+- ingredients: [pork, rice-vinegar]
+  cuisines: [cantonese]
+  reasons:
+    - category: contrast
+      note: Cantonese sweet and sour pork balances crisp fried pork with a rice-vinegar sauce.
+      detail: "Some Cantonese chefs use only white rice vinegar here, for its low acidity, so the sauce stays bright rather than harsh."
+  citations:
+    - title: Sweet and sour pork, Tony Tan, Gourmet Traveller
+      url: https://www.gourmettraveller.com.au/recipe/mains/sweet-and-sour-pork-14234/
+
+- ingredients: [pork, scallion]
+  cuisines: [sichuan, japanese, oaxacan]
+  reasons:
+    - category: contrast
+      note: "Scallion's sharp, green freshness lifts rich pork: stir-fried with it, scattered over tonjiru, or grilled beside Oaxacan cecina."
+  citations:
+    - title: Twice-Cooked Pork (Fuchsia Dunlop), NPR via VPM
+      url: https://www.vpm.org/npr-news/2008-05-02/twice-cooked-pork
+    - title: Tonjiru, Just One Cookbook
+      url: https://www.justonecookbook.com/tonjiru/
+    - title: "Cecina oaxaqueña, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/cecina-oaxaquena/
+
+- ingredients: [tomatillo, pork]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "In Oaxaca's central valleys, tart tomatillo mole verde is usually cooked with rich pork."
+  citations:
+    - title: "Mole verde, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-verde/
+    - title: "Filete de cerdo en mole verde de Oaxaca, Larousse Cocina"
+      url: https://laroussecocina.mx/receta/filete-de-cerdo-en-mole-verde-de-oaxaca/
+    - title: "Mole verde estilo Oaxaca, Secretaría de Agricultura y Desarrollo Rural"
+      url: https://www.gob.mx/agricultura/articulos/mole-verde-estilo-oaxaca
+
+- ingredients: [pork, tomato]
+  cuisines: [oaxacan, southern-italian]
+  reasons:
+    - category: tradition
+      note: "Oaxacan picadillo and mole coloradito both cook pork in a tomato-based sauce."
+  citations:
+    - title: "Oaxacan Pork Picadillo, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/oaxacan-pork-picadillo/
+    - title: "Mole coloradito, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-coloradito/
+    - title: "Portanapoli, La ricetta del ragù napoletano"
+      url: https://www.portanapoli.com/Ita/Cucina/ricetta_ragu.html
+    - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+
+- ingredients: [shichimi, pork]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "A sprinkle of shichimi gives a citrusy heat to rich pork-and-miso tonjiru."
+  citations:
+    - title: "Tonjiru, Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/tonjiru/
+
+- ingredients: [potato, pork]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Potatoes cook with pork in Oaxacan mole amarillo and are served with it in coloradito."
+  citations:
+    - title: "Mole amarillo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-amarillo/
+    - title: "Mole coloradito, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/mole-coloradito/
+
+- ingredients: [pork, rice]
+  reasons:
+    - category: tradition
+      note: "Small pieces of seared pork are tossed through hot rice for fried rice."
+      detail: "Cook the pork through before it goes back in, and fry the rice until it's steaming hot."
+  citations:
+    - title: "How to Make Fried Rice (a formula), Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/how-to-make-fried-rice-formula/
+    - title: "Chicken Fried Rice, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/classic-chicken-fried-rice/
+
+- ingredients: [shallot, pork]
+  cuisines: [thai, vietnamese]
+  reasons:
+    - category: tradition
+      note: "Thin slices of raw shallot go into Thai larb with the warm minced pork."
+      detail: "In Vietnam, minced shallot and garlic go into the marinade for bún thịt nướng, grilled pork with noodles."
+  citations:
+    - title: "Thai larb recipe (larb moo), Mark Wiens, Eating Thai Food"
+      url: https://www.eatingthaifood.com/thai-larb-recipe/
+    - title: "Bún Thịt Nướng (Vietnamese Grilled Pork & Rice Noodles), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/
+
+- ingredients: [rice-paper, pork]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Thin slices of boiled pork, often belly, go into gỏi cuốn with shrimp."
+  citations:
+    - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+    - title: "Fresh Vietnamese Spring Rolls (Gỏi Cuốn), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-spring-rolls-goi-cuon/
+
+- ingredients: [tzatziki, pork]
+  cuisines: [greek]
+  reasons:
+    - category: contrast
+      note: "Tzatziki goes into pork gyros and beside pork souvlaki."
+  citations:
+    - title: "Tzatziki Recipe – As Made in Greece, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/tzatziki-recipe/
+
+- ingredients: [sweet-potato, pork]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Sweet potato casserole is served with baked ham at Christmas and Easter."
+  citations:
+    - title: "Sweet Potato Casserole with Pecan Topping, Mandy Rivers, South Your Mouth"
+      url: https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
+
+- ingredients: [rutabaga, pork]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Ground pork and beef together fill some Upper Peninsula pasties with the rutabaga."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties

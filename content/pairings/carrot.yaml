@@ -1,0 +1,101 @@
+- ingredients: [preserved-lemon, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: contrast
+      note: "Moroccan carrot salad with chermoula is often garnished with preserved lemon."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [chermoula, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Carrots cooked with chermoula are a common Moroccan salad, often set out with other salads."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [cinnamon, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "In Rabat, sugar and cinnamon are added to cooked carrot salad shortly before it's done."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [paprika, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Sweet paprika seasons Moroccan carrot salad with chermoula."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [carrot, cumin]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Cumin seasons Moroccan carrot salad, cooked with chermoula."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [carrot, garlic]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Garlic is cooked with the carrots for a Moroccan carrot salad."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [carrot, lemon]
+  cuisines: [moroccan]
+  reasons:
+    - category: contrast
+      note: "Lemon juice goes into Moroccan carrot salad once it has cooled."
+  citations:
+    - title: "Moroccan Carrot Salad with Chermoula, Nada Kiffa, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-carrot-salad-with-chermoula/
+
+- ingredients: [couscous, carrot]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Carrots are among the seven vegetables of Morocco's best-known couscous."
+  citations:
+    - title: "7 Vegetables Couscous, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/moroccan-seven-vegetables-couscous
+
+- ingredients: [daikon, carrot]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Daikon and carrot, cut into matchsticks, are pickled together as đồ chua."
+      detail: "In Vietnam it was mostly daikon; carrot was added for colour."
+  citations:
+    - title: "Vietnamese Pickled Daikon & Carrots for Bánh Mì (Đồ Chua), Vicky Pham"
+      url: https://vickypham.com/blog/pickled-daikon-carrot-for-banh-mi/
+    - title: "Vietnamese Pickled Carrots & Daikon Radish (Đồ Chua), Huy Vu, Hungry Huy"
+      url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+
+- ingredients: [mushrooms, carrot]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Mushrooms and carrots are softened together for Minnesota chicken wild rice soup."
+  citations:
+    - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+
+- ingredients: [celery, carrot]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Sliced celery and carrots go into Minnesota chicken wild rice soup in equal measure."
+  citations:
+    - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/

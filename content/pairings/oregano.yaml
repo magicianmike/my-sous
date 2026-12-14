@@ -1,0 +1,21 @@
+- ingredients: [oregano, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Dried oregano seasons horiatiki, the Greek tomato salad."
+  citations:
+    - title: "Traditional Greek Salad (Horiatiki), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/greek-feta-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/
+
+- ingredients: [oregano, red-wine-vinegar]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Dried oregano goes into the olive oil and red wine vinegar that dress Greek salads."
+  citations:
+    - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+    - title: "Best Greek Salad Recipe, Fotini, Real Greek Recipes"
+      url: https://realgreekrecipes.com/best-greek-salad-recipe/

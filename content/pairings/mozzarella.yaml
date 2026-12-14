@@ -1,0 +1,21 @@
+- ingredients: [mozzarella, tomato]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "Caprese salad, typical of Campania, is sliced ripe tomato and fresh mozzarella with basil and olive oil, in the colours of Italy's flag."
+  citations:
+    - title: "Caprese Salad Recipe, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/caprese-salad
+    - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/?p=5052
+
+- ingredients: [mozzarella, oregano]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "A pinch of dried oregano finishes one Campanian caprese; another Italian cook uses oregano or basil, never both."
+  citations:
+    - title: "Caprese Salad Recipe, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/caprese-salad
+    - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/?p=5052

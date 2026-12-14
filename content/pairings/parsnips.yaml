@@ -1,0 +1,26 @@
+- ingredients: [parsnips, sweet-potato]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Parsnips, sweet potato and turnip roast on one sheet, since they take about the same time."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/
+
+- ingredients: [parsnips, turnips]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Parsnips and turnips roast together, tossed in olive oil and herbs."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/
+
+- ingredients: [parsnips, thyme]
+  cuisines: []
+  reasons:
+    - category: tradition
+      note: "Thyme, rosemary and sage are roasted with parsnips and other roots."
+  citations:
+    - title: "Roasted Root Vegetables, Jeanine Donofrio, Love and Lemons"
+      url: https://www.loveandlemons.com/roasted-root-vegetables/

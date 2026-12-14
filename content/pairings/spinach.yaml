@@ -1,0 +1,9 @@
+- ingredients: [spinach, yogurt]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Spinach cooked dry and folded into yogurt is borani esfenaj; every Persian borani is served with yogurt."
+      detail: "Some cooks use two yogurts, a plain one for tang and a strained one for creaminess. Cook the spinach until its liquid has gone, and let it cool before the yogurt goes in."
+  citations:
+    - title: "Borani Esfenaj, Homa, Persian Mama"
+      url: https://persianmama.com/spinach-yogurt-dip-with-walnuts/

@@ -1,0 +1,8 @@
+- ingredients: [orzo, tomato]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Orzo bakes in a tomato broth for giouvetsi; toast it golden first, so it doesn't turn gluey."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/

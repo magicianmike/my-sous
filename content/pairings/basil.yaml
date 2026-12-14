@@ -1,0 +1,93 @@
+- ingredients: [tomato, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: Basil's sweet, peppery aroma often finishes ripe tomatoes in Southern Italian cooking.
+      detail: "Many Neapolitan cooks put half the basil into the sauce and tear the rest over by hand at the end, so its fresh aroma comes through."
+  citations:
+    - title: Spaghetti al pomodoro fresco e basilico, Portanapoli
+      url: https://www.portanapoli.com/Ita/Cucina/spaghetti_pomodoro_fresco.html
+    - title: Pasta alla Norma, la ricetta originale catanese, Rossella Neri, Dissapore
+      url: https://www.dissapore.com/ricette/pasta-alla-norma/
+
+- ingredients: [basil, garlic]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: Pounded together with oil, they form the base of Ligurian pesto.
+      detail: "Raw garlic is sharp, so a little goes a long way: the pesto consortium's recipe uses about one clove for every thirty basil leaves, pounded in a marble mortar."
+  citations:
+    - title: "Pesto genovese: ricetta ufficiale, Consorzio del Pesto Genovese, MangiareinLiguria"
+      url: https://www.mangiareinliguria.it/pesto-genovese/ricetta-pesto-genovese
+
+- ingredients: [zucchini, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Fried zucchini, basil and cheese make spaghetti alla Nerano, from the Sorrento peninsula."
+      detail: "The zucchini are fried first; cheese and pasta water make the sauce creamy without any cream."
+  citations:
+    - title: "La vera storia degli spaghetti alla Nerano, Imma Galluccio, Storie di Napoli"
+      url: https://storienapoli.it/2022/10/01/spaghetti-alla-nerano-maria-grazia/
+    - title: "Spaghetti alla Nerano, storia, ricetta e falsi miti, Andrea Navarro, Napolike"
+      url: https://www.napolike.it/spaghetti-alla-nerano-storia-ricetta-falsi-miti
+
+- ingredients: [eggplant, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Basil is never left out of pasta alla Norma, with its fried eggplant and tomato."
+  citations:
+    - title: "The Essence of Sicily in a Dish: Pasta alla Norma, ITALY Magazine"
+      url: https://www.italymagazine.com/dual-language/essence-sicily-dish-pasta-alla-norma
+    - title: "Pasta alla Norma, la ricetta originale catanese, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/pasta-alla-norma/
+
+- ingredients: [potato, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Basil finishes gnocchi alla sorrentina."
+  citations:
+    - title: "Portanapoli, Ricetta gnocchi di patate"
+      url: https://www.portanapoli.com/Ita/Cucina/ricetta_gnocchi_patate.html
+
+- ingredients: [green-beans, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Basil finishes Sicilian green beans in tomato."
+  citations:
+    - title: "Maria Bonaccorso, Fagiolini al pomodoro, Il Cuore in Pentola (Ricette siciliane)"
+      url: https://www.ilcuoreinpentola.it/ricette/ricette-siciliane/contorni-siciliani/fagiolini-al-pomodoro/
+
+- ingredients: [tomato-sauce, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Basil cooked into the sauce and torn over at the end is a common Southern Italian finish."
+  citations:
+    - title: "Spaghetti al pomodoro fresco e basilico, Portanapoli"
+      url: https://www.portanapoli.com/Ita/Cucina/spaghetti_pomodoro_fresco.html
+    - title: "Pasta alla Norma, la ricetta originale catanese, Dissapore"
+      url: https://www.dissapore.com/ricette/pasta-alla-norma/
+
+- ingredients: [basil, pine-nuts]
+  cuisines: [ligurian]
+  reasons:
+    - category: tradition
+      note: "Pine nuts are pounded with basil, garlic and cheese for pesto genovese."
+  citations:
+    - title: "Trenette al pesto, la ricetta originale con patate e fagiolini, Rossella Neri, Dissapore"
+      url: https://www.dissapore.com/ricette/trenette-al-pesto/
+
+- ingredients: [mozzarella, basil]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Fresh basil leaves are layered with mozzarella and tomato for caprese salad."
+  citations:
+    - title: "Caprese Salad Recipe, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/caprese-salad
+    - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/?p=5052

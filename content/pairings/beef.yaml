@@ -1,0 +1,474 @@
+- ingredients: [ponzu, beef]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "Ponzu's sour citrus balances the richness of thinly sliced beef in shabu-shabu."
+      detail: "The beef is swished briefly through simmering water, then dipped; cooked only until it turns pale, it stays tender."
+  citations:
+    - title: "冷しゃぶ (cold shabu-shabu), Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe233.html
+    - title: "Ponzu Sauce, Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/ponzu/
+    - title: "Ponzu Sauce, Kikkoman glossary"
+      url: https://www.kikkoman.com/en/cookbook/glossary/ponzu.html
+
+- ingredients: [beef, doubanjiang]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Beef is cooked in chile bean paste fried until the oil turns red, as in mapo tofu and water-boiled beef."
+  citations:
+    - title: "Fuchsia Dunlop's mapo tofu, SBS Food"
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+    - title: "Sichuan Boiled Beef (Shuizhu Niurou), Judy Leung, The Woks of Life"
+      url: https://thewoksoflife.com/sichuan-boiled-beef/
+    - title: "Fuchsia Dunlop's Sichuanese Chopped Celery with Beef (adapted from Every Grain of Rice), Luisa Weiss, Goodreads blog"
+      url: https://www.goodreads.com/author_blog_posts/5739656-fuchsia-dunlop-s-sichuanese-chopped-celery-with-beef
+
+- ingredients: [beef, sichuan-pepper]
+  cuisines: [sichuan]
+  reasons:
+    - category: tradition
+      note: "Ground or whole Sichuan pepper gives Sichuan beef dishes their numbing finish."
+  citations:
+    - title: "Fuchsia Dunlop's mapo tofu, SBS Food"
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+    - title: "Sichuan Boiled Beef (Shuizhu Niurou), Judy Leung, The Woks of Life"
+      url: https://thewoksoflife.com/sichuan-boiled-beef/
+
+- ingredients: [beef, potato]
+  cuisines: [japanese, levantine, persian, peruvian, midwestern]
+  reasons:
+    - category: tradition
+      note: "Beef and potato simmer together in Japanese nikujaga, and Palestinian kafta is baked between thin rounds of potato."
+      detail: "Western Japan usually makes it with beef and the east with pork; a waxy potato holds its shape in the broth. Persian khoresh gheymeh, beef and split peas, is topped with potatoes roasted crisp with turmeric. Thick French fries are tossed into lomo saltado, and considered essential to it. Ground beef under a crown of tater tots is Minnesota hotdish."
+  citations:
+    - title: "肉じゃが (nikujaga), Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe112.html
+    - title: "呉の肉じゃが (Kure nikujaga), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_20_hiroshima.html
+    - title: "Nikujaga (Japanese Meat and Potato Stew), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/nikujaga/
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Khoresh Gheymeh – Beef and yellow split pea stew, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [beef, onion]
+  cuisines: [japanese, levantine, southern-italian, korean, cantonese, moroccan, peruvian, midwestern]
+  reasons:
+    - category: tradition
+      note: "Onion sweetens beef: simmered in nikujaga and gyudon, mixed into Levantine kafta and kibbeh, and cooked for hours with it in Neapolitan genovese."
+      detail: "Slice the onion thinly, so it turns tender and sweet in the time the beef takes. Sliced onion is marinated with the beef for Korean bulgogi, and stir-fried with it in Cantonese beef chow fun. Finely chopped or grated onion goes into Moroccan kefta with paprika and cumin. Chunky red onion is stir-fried with the beef in lomo saltado. Onion is softened before the ground beef goes in for a Minnesota hotdish."
+  citations:
+    - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/gyudon/
+    - title: "呉の肉じゃが (Kure nikujaga), Our Regional Cuisines, Ministry of Agriculture, Forestry and Fisheries of Japan"
+      url: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_20_hiroshima.html
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Kibbeh Mishwieh (Grilled Kibbeh), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/blog/kibbeh-mishwieh-grilled-kibbeh/
+    - title: "Portanapoli, La genovese (napoletana) – Storia e ricetta"
+      url: https://www.portanapoli.com/Ita/Cucina/la_genovese.html
+    - title: "Rossella Neri, Pasta alla genovese, la ricetta originale napoletana, Dissapore (2024)"
+      url: https://www.dissapore.com/ricette/pasta-alla-genovese-ricetta-originale/
+    - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
+      url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
+    - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/beef-chow-fun
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, scallion]
+  cuisines: [sichuan, japanese, korean]
+  reasons:
+    - category: tradition
+      note: "Scallion simmers with beef in mapo tofu and is scattered over gyudon."
+      detail: "Scallions are marinated with the beef for Korean bulgogi, often with onion."
+  citations:
+    - title: "Fuchsia Dunlop's mapo tofu, SBS Food"
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+    - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/gyudon/
+    - title: "Sichuan Boiled Beef (Shuizhu Niurou), Judy Leung, The Woks of Life"
+      url: https://thewoksoflife.com/sichuan-boiled-beef/
+    - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
+      url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
+
+- ingredients: [beef, ginger]
+  cuisines: [sichuan, japanese]
+  reasons:
+    - category: aromatic bridge
+      note: "Ginger is fried with chile bean paste and minced beef in Sichuan dishes, and pickled red ginger tops Japanese gyudon."
+  citations:
+    - title: "Fuchsia Dunlop's Sichuanese Chopped Celery with Beef (adapted from Every Grain of Rice), Luisa Weiss, Goodreads blog"
+      url: https://www.goodreads.com/author_blog_posts/5739656-fuchsia-dunlop-s-sichuanese-chopped-celery-with-beef
+    - title: "Fuchsia Dunlop's mapo tofu, SBS Food"
+      url: https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9
+    - title: "Gyudon (Japanese Beef Rice Bowl), Namiko Hirasawa Chen, Just One Cookbook"
+      url: https://www.justonecookbook.com/gyudon/
+
+- ingredients: [black-pepper, beef]
+  cuisines: [levantine, southern-italian, moroccan, greek]
+  reasons:
+    - category: tradition
+      note: "Black pepper seasons the beef in Lebanese kibbeh and in Neapolitan braciole and genovese."
+      detail: "Black pepper is part of the usual Moroccan seasoning for kefta. Pepper seasons Greek keftedes with oregano, parsley and mint."
+  citations:
+    - title: "Kibbeh Mishwieh (Grilled Kibbeh), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/blog/kibbeh-mishwieh-grilled-kibbeh/
+    - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Portanapoli, La genovese (napoletana) – Storia e ricetta"
+      url: https://www.portanapoli.com/Ita/Cucina/la_genovese.html
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+
+- ingredients: [beef, parsley]
+  cuisines: [levantine, southern-italian, moroccan]
+  reasons:
+    - category: contrast
+      note: "Chopped parsley freshens beef, mixed into Palestinian kafta or rolled inside Neapolitan braciole."
+      detail: "Parsley and cilantro season Moroccan kefta, ground beef or lamb shaped into small meatballs."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [beef, green-beans]
+  cuisines: [levantine, oaxacan, midwestern]
+  reasons:
+    - category: tradition
+      note: "Beef and green beans stew together in Palestinian fasolia and in Oaxacan chichilo."
+      detail: "Green beans and corn go into the beef filling of a Minnesota hotdish."
+  citations:
+    - title: "Fasolia (green bean stew), Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/fasolia-green-bean-stew/
+    - title: "Fasolia (Syrian Green Beans with Beef and Tomato), Omayah Cooks (supporting only)"
+      url: https://www.omayahcooks.com/blog/2019/1/30/fosolia-syrian-braised-green-beans-with-lamb
+    - title: "Chichilo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chichilo/
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, garlic]
+  cuisines: [levantine, peruvian]
+  reasons:
+    - category: tradition
+      note: "Garlic seasons beef kafta, and the tahini sauce poured over it."
+      detail: "Garlic goes into lomo saltado with the onion and ají amarillo."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [beef, tomato]
+  cuisines: [southern-italian, oaxacan, peruvian]
+  reasons:
+    - category: tradition
+      note: "A large piece of beef simmers for hours in Neapolitan ragù, and beef cooks with tomato in Oaxacan chichilo."
+      detail: "Tomato goes in near the end of lomo saltado, for only half a minute."
+  citations:
+    - title: "Raffaele Bracale, Il vero ragù napoletano secondo la tradizione, Luciano Pignataro Wine Blog"
+      url: https://www.lucianopignataro.it/a/il-vero-ragu-napoletano-secondo-la-tradizione/5668/
+    - title: "Chichilo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chichilo/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [beef, dried-chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Oaxacan chichilo is beef in a sauce of dark dried chiles, and grilled tasajo is eaten on tlayudas with chile salsa."
+  citations:
+    - title: "Chichilo, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chichilo/
+    - title: "Rick Bayless, Tlayuda Oaxaqueña"
+      url: https://www.rickbayless.com/recipe/tlayuda-oaxaquena/
+
+- ingredients: [beef, gremolata]
+  reasons:
+    - category: contrast
+      note: "A fresh, sharp gremolata of parsley, lemon zest and garlic cuts through rich braised beef."
+  citations:
+    - title: "America's Test Kitchen, Adobo-Inspired Short Ribs with Black Pepper Gremolata"
+      url: https://www.americastestkitchen.com/recipes/15356-adobo-inspired-short-ribs-with-black-pepper-gremolata
+
+- ingredients: [bulgur, beef]
+  cuisines: [levantine]
+  reasons:
+    - category: texture
+      note: "Fine bulgur kneaded with lean beef or goat makes the shell of Lebanese kibbeh."
+  citations:
+    - title: "Kibbeh Mishwieh (Grilled Kibbeh), Hadia Zebib, Hadia's Lebanese Cuisine"
+      url: https://hadiaslebanesecuisine.com/blog/kibbeh-mishwieh-grilled-kibbeh/
+
+- ingredients: [tahini, beef]
+  cuisines: [levantine]
+  reasons:
+    - category: tradition
+      note: "Palestinian kafta of beef or lamb is baked under tahini sauce."
+  citations:
+    - title: "Palestinian Kafta with Tahini Sauce, Wafa Shami, Palestine in a Dish"
+      url: https://palestineinadish.com/recipes/kiftah-bi-tahini-sauce/
+
+- ingredients: [pasilla-salsa, beef]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Smoky pasilla salsa is served with grilled meats such as tasajo on tlayudas."
+  citations:
+    - title: "Salsa de chile pasilla oaxaqueño, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/salsa-de-chile-pasilla-oaxaqueno/
+    - title: "Tlayuda Oaxaqueña, Rick Bayless"
+      url: https://www.rickbayless.com/recipe/tlayuda-oaxaquena/
+
+- ingredients: [chintextle, beef]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Smoky chile paste goes with tasajo, Oaxaca's thin-cut salted beef."
+  citations:
+    - title: "Chintextle, Diccionario enciclopédico de la Gastronomía Mexicana, Larousse Cocina"
+      url: https://laroussecocina.mx/palabra/chintextle/
+    - title: "¿Qué es el tasajo, el ingrediente principal de las tlayudas de Oaxaca?, El Universal Oaxaca"
+      url: https://oaxaca.eluniversal.com.mx/mas-de-oaxaca/que-es-el-tasajo-el-ingrediente-principal-de-las-tlayudas-de-oaxaca/
+
+- ingredients: [beef, soy-sauce]
+  cuisines: [korean, peruvian]
+  reasons:
+    - category: tradition
+      note: "Korean bulgogi is traditionally marinated in a soy sauce-based sauce with sugar, garlic and sesame oil."
+      detail: "Many cooks add grated Asian pear, to sweeten and tenderise the meat. Marinate it for 30 minutes to an hour, or overnight. In Peru, soy sauce, brought by Cantonese immigrants, seasons lomo saltado."
+  citations:
+    - title: "Bulgogi (Korean BBQ Beef), Korean Bapsang"
+      url: https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
+    - title: "Jeyuk Bokkeum (Spicy Pork Bulgogi), Korean Bapsang"
+      url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [oyster-sauce, beef]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Oyster sauce goes into both the marinade and the sauce for Cantonese beef chow fun."
+      detail: "A teaspoon or two in a marinade for stir-fried meat is common; it adds savouriness and a gloss without tasting of oysters."
+  citations:
+    - title: "Beef Chow Fun, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/beef-chow-fun
+    - title: "Oyster Sauce, Chinese Ingredients Glossary, The Woks of Life"
+      url: https://thewoksoflife.com/oyster-sauce/
+
+- ingredients: [dried-lime, beef]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Dried limes sour khoresh gheymeh, a Persian stew of beef and yellow split peas."
+      detail: "Pierce them and add them for the last part of the simmering, and lift them out before serving."
+  citations:
+    - title: "Khoresh Gheymeh – Beef and yellow split pea stew, Omid Roustaei, The Caspian Chef"
+      url: https://thecaspianchef.com/2019/07/meat-and-yellow-split-pea-stew-with-roasted-potatoes/
+    - title: "Khoresh Gheymeh (Persian Split Pea Stew), Nicole Enayati, Jewish Food Society"
+      url: https://www.jewishfoodsociety.org/recipes/khoresh-gheymeh
+
+- ingredients: [olives, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Green olives are sometimes added to Moroccan kefta tagine."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+
+- ingredients: [cinnamon, beef]
+  cuisines: [moroccan, vietnamese, greek]
+  reasons:
+    - category: tradition
+      note: "A little cinnamon is an optional addition to Moroccan kefta."
+      detail: "Cinnamon is one of the spices of Vietnamese beef phở, and a cinnamon stick simmers in Greek giouvetsi."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [paprika, beef]
+  cuisines: [moroccan]
+  reasons:
+    - category: tradition
+      note: "Paprika and cumin season Moroccan kefta."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Kefta Meatballs and Eggs Tagine, Nargisse Benkabbou, My Moroccan Food"
+      url: https://www.mymoroccanfood.com/home/kefta-meatballs-and-eggs-tagine-shakshuka
+
+- ingredients: [cumin, beef]
+  cuisines: [moroccan, peruvian]
+  reasons:
+    - category: tradition
+      note: "Cumin, with paprika, seasons Moroccan kefta."
+      detail: "Cumin, vinegar and soy sauce marinate the beef for lomo saltado."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [cilantro, beef]
+  cuisines: [moroccan, peruvian]
+  reasons:
+    - category: tradition
+      note: "Cilantro and parsley are mixed into Moroccan kefta."
+      detail: "Lomo saltado is served with white rice and a few cilantro leaves."
+  citations:
+    - title: "Moroccan Kefta Tagine with Tomato Sauce (Kefta Mkaouara), Christine Benlafquih, Taste of Maroc"
+      url: https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
+      url: https://www.eatperu.com/peruvian-herbs/
+
+- ingredients: [star-anise, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Star anise gives beef phở its light liquorice note."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [culantro, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Culantro, the sawtooth herb, is served on the side of beef phở."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [hoisin, beef]
+  cuisines: [vietnamese]
+  reasons:
+    - category: tradition
+      note: "Many people add a squirt of hoisin to beef phở at the table."
+  citations:
+    - title: "Vietnamese Beef Noodle Soup (Phở Bò), Vicky Pham"
+      url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
+
+- ingredients: [oregano, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Oregano, parsley and spearmint flavour Greek keftedes."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+
+- ingredients: [red-wine-vinegar, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "A little red wine vinegar goes into Greek keftedes with garlic and red onion."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+
+- ingredients: [tzatziki, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Greek keftedes are commonly served with tzatziki and pita as part of a meze."
+  citations:
+    - title: "Greek Meatballs (Keftedes), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/keftedes-greek-meatballs/
+    - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/
+
+- ingredients: [orzo, beef]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Giouvetsi is also made with beef or veal, stewed first, then baked with orzo."
+  citations:
+    - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
+      url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+
+- ingredients: [beef, rice]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Lomo saltado is served with white rice on the side; Chinese settlers popularised rice in Peru."
+  citations:
+    - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
+      url: https://www.eatperu.com/lomo-saltado-recipe/
+
+- ingredients: [beef, sweet-corn]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Ground beef, sweet corn and green beans fill a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+    - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
+      url: https://tastecooking.com/never-late-make-first-hotdish/
+
+- ingredients: [beef, cheddar]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Shredded cheddar melts over the beef and tater tots of a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, worcestershire-sauce]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "A tablespoon of Worcestershire sauce seasons the beef filling of a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [beef, ketchup]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "A little ketchup goes into the beef filling of a Minnesota hotdish."
+  citations:
+    - title: "Minnesota Tater Tot Hotdish, Megan Porta, Pip and Ebby"
+      url: https://pipandebby.com/pip-ebby/tater-tot-hotdish/
+
+- ingredients: [rutabaga, beef]
+  cuisines: [midwestern]
+  reasons:
+    - category: tradition
+      note: "Upper Peninsula pasties are filled with raw beef, pork, potato, rutabaga and onion, which bake together into their own gravy."
+  citations:
+    - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
+      url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties

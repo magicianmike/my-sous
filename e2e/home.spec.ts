@@ -75,6 +75,7 @@ test("from Home, a Cook browses ingredients, fills the basket and sees what to m
   await expect(page).toHaveURL(/with=lemon$/);
   await page.getByRole("tab", { name: "by tradition" }).click();
   await page.getByRole("button", { name: "Add Garlic to your basket" }).first().click();
+  await expect(page).toHaveURL(/with=lemon,garlic$/);
   await page.getByRole("link", { name: "See what to make" }).first().click();
 
   await expect(page).toHaveURL(/\/suggestions\?with=lemon,garlic$/);

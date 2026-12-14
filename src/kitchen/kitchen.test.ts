@@ -462,6 +462,16 @@ describe("loadKitchen", () => {
       ],
     };
 
+    it("answers the same basket with the same Suggestions, worked out once, and a basket in another order afresh", async () => {
+      const kitchen = await expectKitchen(writeContent(fixture));
+      const basket = kitchen.combination(["garlic", "lemon"]).ingredients;
+
+      const [first] = kitchen.suggest(basket);
+      expect(kitchen.suggest([...basket])[0]).toBe(first);
+      // The basket's order decides the fills, so it's part of what's kept.
+      expect(kitchen.suggest([...basket].reverse())[0]).not.toBe(first);
+    });
+
     function fills(suggestion: Suggestion) {
       return [
         suggestion.formula.id,

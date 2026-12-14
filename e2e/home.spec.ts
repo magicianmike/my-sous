@@ -104,6 +104,9 @@ test("the top nav reaches Ingredients, Cuisines and Dishes on app screens, marks
   const nav = page.getByRole("navigation", { name: "Main" });
   await expect(nav.getByRole("link", { name: "Cuisines" })).toHaveAttribute("aria-current", "page");
   await expect(nav.getByRole("link", { name: "Ingredients" })).not.toHaveAttribute("aria-current");
+  // The static page's link has no basket until the browser reads the URL and puts in one that does; a click
+  // before then can land on the link as it's replaced, and go nowhere.
+  await expect(nav.getByRole("link", { name: "Ingredients" })).toHaveAttribute("href", "/ingredients?with=garlic");
   await nav.getByRole("link", { name: "Ingredients" }).click();
   await expect(page).toHaveURL(/\/ingredients\?with=garlic$/);
   await expect(nav.getByRole("link", { name: "Ingredients" })).toHaveAttribute("aria-current", "page");

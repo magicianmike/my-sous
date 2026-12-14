@@ -11,7 +11,7 @@ colour:
   stroke: "#33602f"
   strokeDark: "#b8d8ad"
 image:
-  file: chard.png
+  file: chard.webp
   alt: A few large chard leaves on thick white stems.
   provenance:
     made: ai-generated

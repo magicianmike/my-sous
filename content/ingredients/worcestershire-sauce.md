@@ -11,7 +11,7 @@ colour:
   stroke: "#6a3d24"
   strokeDark: "#ddb8a0"
 image:
-  file: worcestershire-sauce.png
+  file: worcestershire-sauce.webp
   alt: A small dish of thin, dark Worcestershire sauce.
   provenance:
     made: ai-generated

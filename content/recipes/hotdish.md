@@ -2,7 +2,7 @@
 serves: 8
 time: { prep: 15, cook: 55 }
 image:
-  file: hotdish.png
+  file: hotdish.webp
   alt: Tater tot hotdish, golden tots over a filling of beef, corn and green beans.
   provenance:
     made: ai-generated

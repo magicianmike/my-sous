@@ -11,7 +11,7 @@ colour:
   stroke: "#4b4842"
   strokeDark: "#cfcbc3"
 image:
-  file: black-pepper.png
+  file: black-pepper.webp
   alt: Whole black peppercorns in a small bowl, with a little cracked pepper beside it.
   provenance:
     made: ai-generated

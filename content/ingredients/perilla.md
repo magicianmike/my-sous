@@ -11,7 +11,7 @@ colour:
   stroke: "#3d5a29"
   strokeDark: "#bcd6a6"
 image:
-  file: perilla.png
+  file: perilla.webp
   alt: A small stack of large, round perilla leaves with toothed edges.
   provenance:
     made: ai-generated

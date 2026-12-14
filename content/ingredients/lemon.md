@@ -11,7 +11,7 @@ colour:
   stroke: "#6b5a0c"
   strokeDark: "#eadb8a"
 image:
-  file: lemon.png
+  file: lemon.webp
   alt: Two whole lemons and a halved one, cut side up, on a linen cloth.
   provenance:
     made: ai-generated

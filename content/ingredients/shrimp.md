@@ -22,7 +22,7 @@ colour:
   stroke: "#93402a"
   strokeDark: "#f5b19e"
 image:
-  file: shrimp.png
+  file: shrimp.webp
   alt: A few raw peeled shrimp in a small dish.
   provenance:
     made: ai-generated

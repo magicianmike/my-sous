@@ -10,7 +10,7 @@ colour:
   stroke: "#5e5530"
   strokeDark: "#ddd3ae"
 image:
-  file: rice-noodles.png
+  file: rice-noodles.webp
   alt: A bundle of dried flat rice noodles.
   provenance:
     made: ai-generated

@@ -36,7 +36,7 @@ An image is a file under `content/images/`, named in its owner's frontmatter (an
 
 ```yaml
 image:
-  file: lemon.png
+  file: lemon.webp
   alt: A halved lemon on a linen cloth, one half cut side up.
   provenance:
     made: ai-generated
@@ -50,7 +50,8 @@ image:
 
 - **Alt text** describes what the image shows, for a Cook who can't see it, in a sentence. It doesn't start with "Image of". Where an image only repeats its heading (a Suggestion card), the page hides it from screen readers itself.
 - **Review.** Record it only after checking the image against this guide and against what it's for. For a Recipe, that means against the cooked dish. If it doesn't match, set `matches: false` and regenerate it; the build refuses it until then.
-- **Size budget.** At least 768 pixels on the shorter side (a free model's 1K output at 3:2 is about 1248×832), and under 5 MB. The build makes the files the Cook downloads (AVIF and WebP, 480 to 1600 pixels wide) with `npm run images`, which runs before `npm run build` and `npm run dev`.
+- **Size budget.** At least 768 pixels on the shorter side (a free model's 1K output at 3:2 is about 1248×832).
+- **Kept as WebP.** Put an image in with `npm run image:add -- <file> <name>`, which writes `content/images/<name>.webp` from a PNG, JPEG or WebP: at most 2400 pixels on its longer side and under 1 MB (`src/images/master.ts`). Git keeps every version of a file, so a 3 MB PNG would stay in the repo for good; the build refuses anything in `content/images/` that isn't a WebP. The build makes the files the Cook downloads (AVIF and WebP, 480 to 1600 pixels wide) with `npm run images`, which runs before `npm run build` and `npm run dev`.
 
 ## Placeholders
 

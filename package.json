@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "images": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/build-images.ts",
+    "image:add": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/add-image.ts",
     "placeholder": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/render-placeholder.ts",
     "logo-assets": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/render-logo-assets.ts",
     "logo:outline": "node --experimental-strip-types --disable-warning=ExperimentalWarning .claude/skills/logo-round/scripts/outline.ts",

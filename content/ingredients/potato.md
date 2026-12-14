@@ -11,7 +11,7 @@ colour:
   stroke: "#6a5429"
   strokeDark: "#dfcb9f"
 image:
-  file: potato.png
+  file: potato.webp
   alt: A few potatoes, one halved.
   provenance:
     made: ai-generated

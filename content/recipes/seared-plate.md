@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 10, cook: 20 }
 image:
-  file: seared-plate.png
+  file: seared-plate.webp
   alt: Sliced seared steak with charred onion wedges, a bowl of dark pasilla salsa, lime wedges and cilantro.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#73472a"
   strokeDark: "#e4c1a0"
 image:
-  file: pecans.png
+  file: pecans.webp
   alt: A small dish of pecan halves.
   provenance:
     made: ai-generated

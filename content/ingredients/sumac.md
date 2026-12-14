@@ -11,7 +11,7 @@ colour:
   stroke: "#862a37"
   strokeDark: "#f2a9b3"
 image:
-  file: sumac.png
+  file: sumac.webp
   alt: A small bowl of coarse, crimson ground sumac.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ serves: 2
 time: { prep: 10, cook: 30 }
 # The dish as written.
 image:
-  file: pan-sauce.png
+  file: pan-sauce.webp
   alt: Four golden chicken thighs in a glossy lemon and garlic pan sauce, scattered with basil, in a steel skillet.
   provenance:
     made: ai-generated

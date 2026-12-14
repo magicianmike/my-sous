@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 10, cook: 20 }
 image:
-  file: curry.png
+  file: curry.webp
   alt: Green curry with chicken, eggplant and Thai basil, with a bowl of rice beside it.
   provenance:
     made: ai-generated

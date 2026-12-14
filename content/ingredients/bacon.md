@@ -26,7 +26,7 @@ safety:
       - title: Cooking your food, Food Standards Agency
         url: https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food
 image:
-  file: bacon.png
+  file: bacon.webp
   alt: Raw and crisp-fried slices of bacon.
   provenance:
     made: ai-generated

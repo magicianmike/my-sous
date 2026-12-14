@@ -25,7 +25,7 @@ colour:
   stroke: "#55524a"
   strokeDark: "#d8d4c8"
 image:
-  file: rice.png
+  file: rice.webp
   alt: A small bowl of cooked long-grain rice.
   provenance:
     made: ai-generated

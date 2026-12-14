@@ -11,7 +11,7 @@ colour:
   stroke: "#735b22"
   strokeDark: "#e4cd98"
 image:
-  file: rutabaga.png
+  file: rutabaga.webp
   alt: A rutabaga, purple on top, with a few yellow cubes cut.
   provenance:
     made: ai-generated

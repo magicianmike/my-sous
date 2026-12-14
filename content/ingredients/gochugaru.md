@@ -11,7 +11,7 @@ colour:
   stroke: "#923218"
   strokeDark: "#f4b096"
 image:
-  file: gochugaru.png
+  file: gochugaru.webp
   alt: A small dish of coarse, bright red Korean chile flakes.
   provenance:
     made: ai-generated

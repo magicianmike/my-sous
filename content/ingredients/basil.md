@@ -11,7 +11,7 @@ colour:
   stroke: "#2b5a22"
   strokeDark: "#a9d99c"
 image:
-  file: basil.png
+  file: basil.webp
   alt: A bunch of fresh basil with a few loose leaves.
   provenance:
     made: ai-generated

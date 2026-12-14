@@ -11,7 +11,7 @@ colour:
   stroke: "#1f5a2f"
   strokeDark: "#a7dcb2"
 image:
-  file: cilantro.png
+  file: cilantro.webp
   alt: A loose bunch of fresh cilantro, with two sprigs beside it.
   provenance:
     made: ai-generated

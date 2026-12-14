@@ -11,7 +11,7 @@ colour:
   stroke: "#6a5032"
   strokeDark: "#e0c8a6"
 image:
-  file: tahini.png
+  file: tahini.webp
   alt: A small bowl of smooth tahini, a spoon lifting a ribbon of it.
   provenance:
     made: ai-generated

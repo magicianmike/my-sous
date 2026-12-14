@@ -11,7 +11,7 @@ colour:
   stroke: "#6e4a26"
   strokeDark: "#e2c39c"
 image:
-  file: hazelnuts.png
+  file: hazelnuts.webp
   alt: A small dish of toasted hazelnuts.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#33602f"
   strokeDark: "#b8d8ad"
 image:
-  file: lettuce.png
+  file: lettuce.webp
   alt: A fresh head of green leaf lettuce.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#2d5a23"
   strokeDark: "#acd99f"
 image:
-  file: cucumber.png
+  file: cucumber.webp
   alt: Two cucumbers, one cut open.
   provenance:
     made: ai-generated

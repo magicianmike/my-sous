@@ -12,7 +12,7 @@ colour:
   stroke: "#6f5230"
   strokeDark: "#e3c9a6"
 image:
-  file: walnut-sauce.png
+  file: walnut-sauce.webp
   alt: A small bowl of creamy, pale walnut sauce, with walnut halves beside it.
   provenance:
     made: ai-generated

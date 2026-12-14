@@ -11,7 +11,7 @@ colour:
   stroke: "#2d5a23"
   strokeDark: "#acd99f"
 image:
-  file: zucchini.png
+  file: zucchini.webp
   alt: Two zucchini, one partly sliced into rounds.
   provenance:
     made: ai-generated

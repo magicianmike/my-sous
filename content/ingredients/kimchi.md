@@ -11,7 +11,7 @@ colour:
   stroke: "#8a4524"
   strokeDark: "#efb99c"
 image:
-  file: kimchi.png
+  file: kimchi.webp
   alt: A small bowl of napa cabbage kimchi, red with chile.
   provenance:
     made: ai-generated

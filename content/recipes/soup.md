@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 10, cook: 25 }
 image:
-  file: soup.png
+  file: soup.webp
   alt: Soybean-paste stew with zucchini and tofu in an earthenware pot, topped with chile and scallion, with a bowl of rice beside it.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#665a1c"
   strokeDark: "#e6d9a0"
 image:
-  file: parmesan.png
+  file: parmesan.webp
   alt: A wedge of Parmesan with a little grated beside it.
   provenance:
     made: ai-generated

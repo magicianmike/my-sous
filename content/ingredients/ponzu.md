@@ -11,7 +11,7 @@ colour:
   stroke: "#625a1b"
   strokeDark: "#e2d68f"
 image:
-  file: ponzu.png
+  file: ponzu.webp
   alt: A small dish of amber ponzu, with a halved lemon.
   provenance:
     made: ai-generated

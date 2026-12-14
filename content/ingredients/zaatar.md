@@ -12,7 +12,7 @@ colour:
   stroke: "#4d5a26"
   strokeDark: "#cfd9a6"
 image:
-  file: zaatar.png
+  file: zaatar.webp
   alt: A small bowl of za'atar, green herbs with sesame seeds and sumac.
   provenance:
     made: ai-generated

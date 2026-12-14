@@ -11,7 +11,7 @@ colour:
   stroke: "#8f3b12"
   strokeDark: "#f4b892"
 image:
-  file: tomato.png
+  file: tomato.webp
   alt: Ripe tomatoes on the vine, one halved.
   provenance:
     made: ai-generated

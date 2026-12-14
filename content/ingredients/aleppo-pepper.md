@@ -11,7 +11,7 @@ colour:
   stroke: "#8a2a22"
   strokeDark: "#f2a8a0"
 image:
-  file: aleppo-pepper.png
+  file: aleppo-pepper.webp
   alt: A small bowl of coarse, brick-red Aleppo pepper flakes.
   provenance:
     made: ai-generated

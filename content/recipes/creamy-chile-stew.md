@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 60, cook: 45 }
 image:
-  file: creamy-chile-stew.png
+  file: creamy-chile-stew.webp
   alt: Shredded chicken in a creamy yellow sauce over potatoes, with rice, egg and an olive.
   provenance:
     made: ai-generated

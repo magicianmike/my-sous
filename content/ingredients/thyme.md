@@ -11,7 +11,7 @@ colour:
   stroke: "#466a2c"
   strokeDark: "#bdd6a2"
 image:
-  file: thyme.png
+  file: thyme.webp
   alt: A small bunch of fresh thyme sprigs.
   provenance:
     made: ai-generated

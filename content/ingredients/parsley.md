@@ -11,7 +11,7 @@ colour:
   stroke: "#245a20"
   strokeDark: "#a5dc9c"
 image:
-  file: parsley.png
+  file: parsley.webp
   alt: A bunch of fresh flat-leaf parsley.
   provenance:
     made: ai-generated

@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 10, cook: 20 }
 image:
-  file: pasta-with-sauce.png
+  file: pasta-with-sauce.webp
   alt: Twisted trofie tossed with pesto, potato and green beans, topped with basil leaves.
   provenance:
     made: ai-generated

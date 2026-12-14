@@ -11,7 +11,7 @@ colour:
   stroke: "#4d5a26"
   strokeDark: "#cfd9a6"
 image:
-  file: olives.png
+  file: olives.webp
   alt: A small dish of green and purple olives.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#1f5a46"
   strokeDark: "#a3dcc6"
 image:
-  file: garlic-chives.png
+  file: garlic-chives.webp
   alt: A loose bundle of flat garlic chives.
   provenance:
     made: ai-generated

@@ -22,7 +22,7 @@ colour:
   stroke: "#8d3d1c"
   strokeDark: "#f6b493"
 image:
-  file: salmon.png
+  file: salmon.webp
   alt: A raw salmon fillet on a plate.
   provenance:
     made: ai-generated

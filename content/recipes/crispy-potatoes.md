@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 10, cook: 25 }
 image:
-  file: crispy-potatoes.png
+  file: crispy-potatoes.webp
   alt: Golden fried potatoes with red brava sauce, alioli and parsley.
   provenance:
     made: ai-generated

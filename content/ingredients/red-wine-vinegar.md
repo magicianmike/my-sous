@@ -11,7 +11,7 @@ colour:
   stroke: "#82283f"
   strokeDark: "#efacbd"
 image:
-  file: red-wine-vinegar.png
+  file: red-wine-vinegar.webp
   alt: A small dish of deep red wine vinegar.
   provenance:
     made: ai-generated

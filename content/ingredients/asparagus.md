@@ -10,7 +10,7 @@ colour:
   stroke: "#456a24"
   strokeDark: "#bcd898"
 image:
-  file: asparagus.png
+  file: asparagus.webp
   alt: A bunch of green asparagus spears.
   provenance:
     made: ai-generated

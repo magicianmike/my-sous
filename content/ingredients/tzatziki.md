@@ -12,7 +12,7 @@ colour:
   stroke: "#3f5565"
   strokeDark: "#c0d2de"
 image:
-  file: tzatziki.png
+  file: tzatziki.webp
   alt: A small bowl of thick tzatziki with a drizzle of olive oil.
   provenance:
     made: ai-generated

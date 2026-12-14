@@ -11,7 +11,7 @@ colour:
   stroke: "#8f5a12"
   strokeDark: "#f5c98a"
 image:
-  file: cheddar.png
+  file: cheddar.webp
   alt: A block of orange cheddar, with a little grated.
   provenance:
     made: ai-generated

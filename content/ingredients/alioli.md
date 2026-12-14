@@ -18,7 +18,7 @@ safety:
       - title: What You Need to Know About Egg Safety, U.S. Food and Drug Administration
         url: https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety
 image:
-  file: alioli.png
+  file: alioli.webp
   alt: A small bowl of thick, pale alioli, with cloves of garlic.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#1f5a46"
   strokeDark: "#a3dcc6"
 image:
-  file: scallion.png
+  file: scallion.webp
   alt: A bunch of scallions with a few slices beside them.
   provenance:
     made: ai-generated

@@ -10,7 +10,7 @@ colour:
   stroke: "#852a4e"
   strokeDark: "#eca7c2"
 image:
-  file: beets.png
+  file: beets.webp
   alt: Fresh red beets, one halved to show its rings.
   provenance:
     made: ai-generated

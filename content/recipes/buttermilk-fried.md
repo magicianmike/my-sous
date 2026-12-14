@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 30, cook: 45 }
 image:
-  file: buttermilk-fried.png
+  file: buttermilk-fried.webp
   alt: Pieces of golden, craggy buttermilk fried chicken, with a little hot sauce.
   provenance:
     made: ai-generated

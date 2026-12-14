@@ -10,7 +10,7 @@ colour:
   stroke: "#8d5419"
   strokeDark: "#f2c290"
 image:
-  file: butternut-squash.png
+  file: butternut-squash.webp
   alt: A butternut squash, with one half cut to show its orange flesh.
   provenance:
     made: ai-generated

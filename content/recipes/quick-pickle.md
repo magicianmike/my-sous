@@ -4,7 +4,7 @@
 serves: 6
 time: { prep: 10, cook: 5 }
 image:
-  file: quick-pickle.png
+  file: quick-pickle.webp
   alt: A glass jar of pickled red onion with garlic, a bay leaf and dried red chiles, a fork beside it.
   provenance:
     made: ai-generated

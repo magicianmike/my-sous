@@ -11,7 +11,7 @@ colour:
   stroke: "#8e2416"
   strokeDark: "#f5ab9f"
 image:
-  file: chile.png
+  file: chile.webp
   alt: Fresh red and green chiles, one split open to show its seeds.
   provenance:
     made: ai-generated

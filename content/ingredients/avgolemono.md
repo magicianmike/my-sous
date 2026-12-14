@@ -12,7 +12,7 @@ colour:
   stroke: "#6b5a0c"
   strokeDark: "#eadb8a"
 image:
-  file: avgolemono.png
+  file: avgolemono.webp
   alt: A small bowl of pale yellow egg and lemon sauce, with half a lemon.
   provenance:
     made: ai-generated

@@ -24,7 +24,7 @@ colour:
   stroke: "#7d3826"
   strokeDark: "#efb7a5"
 image:
-  file: lamb.png
+  file: lamb.webp
   alt: Three raw lamb loin chops on a plate.
   provenance:
     made: ai-generated

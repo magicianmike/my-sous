@@ -11,7 +11,7 @@ colour:
   stroke: "#2b5a22"
   strokeDark: "#a9d99c"
 image:
-  file: thai-basil.png
+  file: thai-basil.webp
   alt: A loose bunch of Thai basil with purple stems.
   provenance:
     made: ai-generated

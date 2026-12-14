@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 5, cook: 5 }
 image:
-  file: dressed-greens.png
+  file: dressed-greens.webp
   alt: Halved baby bok choy on a plate, with oyster sauce and golden fried garlic spooned over.
   provenance:
     made: ai-generated

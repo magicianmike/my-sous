@@ -11,7 +11,7 @@ colour:
   stroke: "#6a4a6b"
   strokeDark: "#dcc2dd"
 image:
-  file: shallot.png
+  file: shallot.webp
   alt: A few shallots, one halved.
   provenance:
     made: ai-generated

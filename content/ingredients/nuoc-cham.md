@@ -12,7 +12,7 @@ colour:
   stroke: "#7a5c2a"
   strokeDark: "#e8d0a4"
 image:
-  file: nuoc-cham.png
+  file: nuoc-cham.webp
   alt: A small bowl of pale amber dipping sauce with garlic and red chile.
   provenance:
     made: ai-generated

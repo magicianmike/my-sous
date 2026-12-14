@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 30, cook: 80 }
 image:
-  file: stuffed-vegetables.png
+  file: stuffed-vegetables.webp
   alt: Baked stuffed tomatoes and peppers with potato wedges in a baking dish, with a slab of feta.
   provenance:
     made: ai-generated

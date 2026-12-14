@@ -2,7 +2,7 @@
 serves: 2
 time: { prep: 20, cook: 15 }
 image:
-  file: stir-fried-noodles.png
+  file: stir-fried-noodles.webp
   alt: Pad Thai with shrimp, with chopped peanuts, lime wedges and chile flakes on the side.
   provenance:
     made: ai-generated

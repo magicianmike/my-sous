@@ -10,7 +10,7 @@ colour:
   stroke: "#6c5225"
   strokeDark: "#e0c79c"
 image:
-  file: bulgur.png
+  file: bulgur.webp
   alt: A small bowl of dry coarse bulgur.
   provenance:
     made: ai-generated

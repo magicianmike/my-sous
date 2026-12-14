@@ -28,7 +28,7 @@ colour:
   stroke: "#843a30"
   strokeDark: "#f2b7ad"
 image:
-  file: pork.png
+  file: pork.webp
   alt: A raw piece of pork shoulder and a few thin slices on a board.
   provenance:
     made: ai-generated

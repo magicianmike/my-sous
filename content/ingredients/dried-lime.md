@@ -11,7 +11,7 @@ colour:
   stroke: "#625527"
   strokeDark: "#d9cc9e"
 image:
-  file: dried-lime.png
+  file: dried-lime.webp
   alt: A few whole dried limes, one cracked open.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#4a5d3e"
   strokeDark: "#c3d4b6"
 image:
-  file: oregano.png
+  file: oregano.webp
   alt: A bundle of dried oregano with a few crumbled leaves.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#82283f"
   strokeDark: "#efacbd"
 image:
-  file: pomegranate-molasses.png
+  file: pomegranate-molasses.webp
   alt: A small dish of dark, glossy pomegranate molasses, with half a pomegranate.
   provenance:
     made: ai-generated

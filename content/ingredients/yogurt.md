@@ -11,7 +11,7 @@ colour:
   stroke: "#435564"
   strokeDark: "#c3d3df"
 image:
-  file: yogurt.png
+  file: yogurt.webp
   alt: A small bowl of thick plain yogurt.
   provenance:
     made: ai-generated

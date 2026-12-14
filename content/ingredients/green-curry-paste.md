@@ -12,7 +12,7 @@ colour:
   stroke: "#29591f"
   strokeDark: "#a8d998"
 image:
-  file: green-curry-paste.png
+  file: green-curry-paste.webp
   alt: A small mortar of coarse green curry paste, with green chiles beside it.
   provenance:
     made: ai-generated

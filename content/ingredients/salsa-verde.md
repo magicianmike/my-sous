@@ -12,7 +12,7 @@ colour:
   stroke: "#41601b"
   strokeDark: "#c2df92"
 image:
-  file: salsa-verde.png
+  file: salsa-verde.webp
   alt: A small clay bowl of chunky green tomatillo salsa, with tomatillos beside it.
   provenance:
     made: ai-generated

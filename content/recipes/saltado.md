@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 30, cook: 15 }
 image:
-  file: saltado.png
+  file: saltado.webp
   alt: Beef stir-fried with red onion, tomato and fries, with white rice.
   provenance:
     made: ai-generated

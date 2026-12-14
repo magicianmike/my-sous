@@ -12,7 +12,7 @@ colour:
   stroke: "#7a4520"
   strokeDark: "#ebc19b"
 image:
-  file: garam-masala.png
+  file: garam-masala.webp
   alt: A small bowl of garam masala, with its whole spices beside it.
   provenance:
     made: ai-generated

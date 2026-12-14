@@ -11,7 +11,7 @@ colour:
   stroke: "#6e5220"
   strokeDark: "#e3c993"
 image:
-  file: fish-sauce.png
+  file: fish-sauce.webp
   alt: A small dish of clear, amber fish sauce.
   provenance:
     made: ai-generated

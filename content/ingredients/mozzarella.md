@@ -11,7 +11,7 @@ colour:
   stroke: "#5e5a4a"
   strokeDark: "#dcd8c6"
 image:
-  file: mozzarella.png
+  file: mozzarella.webp
   alt: A ball of fresh mozzarella, with a few slices cut.
   provenance:
     made: ai-generated

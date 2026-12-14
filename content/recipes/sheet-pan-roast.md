@@ -4,7 +4,7 @@
 serves: 2
 time: { prep: 15, cook: 30 }
 image:
-  file: sheet-pan-roast.png
+  file: sheet-pan-roast.webp
   alt: Spiced chicken thighs and golden cauliflower on a sheet pan, scattered with cilantro, with lemon wedges.
   provenance:
     made: ai-generated

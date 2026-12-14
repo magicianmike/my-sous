@@ -11,7 +11,7 @@ colour:
   stroke: "#8d3d1c"
   strokeDark: "#f6b493"
 image:
-  file: carrot.png
+  file: carrot.webp
   alt: A few carrots with their green tops.
   provenance:
     made: ai-generated

@@ -11,7 +11,7 @@ colour:
   stroke: "#57443a"
   strokeDark: "#d8c7bc"
 image:
-  file: hoisin.png
+  file: hoisin.webp
   alt: A small dish of thick, dark hoisin sauce.
   provenance:
     made: ai-generated

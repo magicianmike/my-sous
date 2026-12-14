@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 10, cook: 10 }
 image:
-  file: sizzling-garlic.png
+  file: sizzling-garlic.webp
   alt: Garlic shrimp in olive oil with smoked paprika and parsley, with bread.
   provenance:
     made: ai-generated

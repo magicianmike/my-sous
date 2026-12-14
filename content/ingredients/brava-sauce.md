@@ -12,7 +12,7 @@ colour:
   stroke: "#902d18"
   strokeDark: "#f4a994"
 image:
-  file: brava-sauce.png
+  file: brava-sauce.webp
   alt: A small bowl of smooth red brava sauce.
   provenance:
     made: ai-generated

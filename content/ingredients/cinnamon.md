@@ -11,7 +11,7 @@ colour:
   stroke: "#6a432a"
   strokeDark: "#ddc0a9"
 image:
-  file: cinnamon.png
+  file: cinnamon.webp
   alt: A few cinnamon sticks with a pinch of ground cinnamon.
   provenance:
     made: ai-generated

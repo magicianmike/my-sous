@@ -11,7 +11,7 @@ colour:
   stroke: "#4a5d3e"
   strokeDark: "#c3d4b6"
 image:
-  file: marjoram.png
+  file: marjoram.webp
   alt: A loose bunch of fresh marjoram with small oval leaves.
   provenance:
     made: ai-generated

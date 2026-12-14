@@ -11,7 +11,7 @@ colour:
   stroke: "#2f6328"
   strokeDark: "#b5dcaa"
 image:
-  file: bok-choy.png
+  file: bok-choy.webp
   alt: A few heads of baby bok choy, one halved lengthways.
   provenance:
     made: ai-generated

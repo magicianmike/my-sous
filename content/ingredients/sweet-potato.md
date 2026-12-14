@@ -11,7 +11,7 @@ colour:
   stroke: "#934027"
   strokeDark: "#f4b39d"
 image:
-  file: sweet-potato.png
+  file: sweet-potato.webp
   alt: Sweet potatoes, one halved to show its orange flesh.
   provenance:
     made: ai-generated

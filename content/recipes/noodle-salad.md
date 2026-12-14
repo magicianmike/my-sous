@@ -2,7 +2,7 @@
 serves: 4
 time: { prep: 30, cook: 15 }
 image:
-  file: noodle-salad.png
+  file: noodle-salad.webp
   alt: A bowl of rice noodles with grilled pork, herbs, pickles and peanuts, with a small bowl of dipping sauce.
   provenance:
     made: ai-generated

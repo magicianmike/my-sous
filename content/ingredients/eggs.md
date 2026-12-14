@@ -25,7 +25,7 @@ colour:
   stroke: "#6d5a20"
   strokeDark: "#e9d6a0"
 image:
-  file: eggs.png
+  file: eggs.webp
   alt: Brown eggs in a bowl, one cracked into a second bowl.
   provenance:
     made: ai-generated

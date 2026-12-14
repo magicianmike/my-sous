@@ -11,7 +11,7 @@ colour:
   stroke: "#7a5c2a"
   strokeDark: "#e8d0a4"
 image:
-  file: pine-nuts.png
+  file: pine-nuts.webp
   alt: A small dish of ivory pine nuts.
   provenance:
     made: ai-generated

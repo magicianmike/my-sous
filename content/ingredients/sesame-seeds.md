@@ -11,7 +11,7 @@ colour:
   stroke: "#75592a"
   strokeDark: "#e6cfa3"
 image:
-  file: sesame-seeds.png
+  file: sesame-seeds.webp
   alt: A small dish of pale gold toasted sesame seeds.
   provenance:
     made: ai-generated

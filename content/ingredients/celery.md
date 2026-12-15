@@ -1,7 +1,7 @@
 ---
 name: Celery
 category: produce
-cuisines: [southern-us, midwestern]
+cuisines: [southern-us, midwestern, french]
 slotTypes: [aromatic, vegetable]
 tip: Chop it finely with onion and green pepper, in about equal parts, for the base of a Louisiana gumbo.
 culturalContext: Onion, celery and green bell pepper are the holy trinity of Cajun and Creole cooking in Louisiana, its version of the French mirepoix of onion, carrot and celery.

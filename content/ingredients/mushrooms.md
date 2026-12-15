@@ -1,7 +1,7 @@
 ---
 name: Mushrooms
 category: produce
-cuisines: [midwestern]
+cuisines: [midwestern, french]
 slotTypes: [vegetable]
 tip: "Leave them unstirred for the first few minutes and salt them later: early salt draws out their water, and they steam instead of browning."
 culturalContext: Fresh mushrooms go into Minnesota chicken wild rice soup with celery, carrots and onion.

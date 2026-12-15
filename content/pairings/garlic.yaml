@@ -315,3 +315,14 @@
   citations:
     - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
       url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [garlic, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Onion and garlic make ratatouille's savoury base."
+  citations:
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, James Beard Foundation"
+      url: https://www.jamesbeard.org/recipes/ratatouille

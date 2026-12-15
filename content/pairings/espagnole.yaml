@@ -1,0 +1,17 @@
+- ingredients: [espagnole, lamb]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Espagnole suits beef, lamb, game and braises."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [espagnole, red-wine]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Red wine and shallots turn espagnole into sauce bordelaise, for steak."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

@@ -472,3 +472,67 @@
   citations:
     - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
       url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+
+- ingredients: [red-wine, beef]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Boeuf bourguignon, from Burgundy, braises beef in the region's red wine, usually Pinot Noir."
+  citations:
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+
+- ingredients: [beef, tarragon]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Béarnaise, a tarragon butter sauce, is usually served with steak."
+  citations:
+    - title: "Béarnaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/bearnaise-sauce/
+
+- ingredients: [beef, espagnole]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Espagnole and its sauces are spooned over steaks and other red meats."
+  citations:
+    - title: "The 5 Mother Sauces of French Cuisine, Michelin Guide"
+      url: https://guide.michelin.com/us/en/article/dining-in/mother-sauces-french-cuisine
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [beef, mushrooms]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Mushrooms go into boeuf bourguignon for the last part of the braise."
+  citations:
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [beef, carrot]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Carrots braise with the beef in boeuf bourguignon."
+  citations:
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [beef, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Thyme braises with the beef in boeuf bourguignon."
+  citations:
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/

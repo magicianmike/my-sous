@@ -1,0 +1,19 @@
+- ingredients: [gruyere, dijon-mustard]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "In a croque monsieur, Dijon spread on the Gruyère brings tang to a rich sandwich."
+  citations:
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+
+- ingredients: [dijon-mustard, ham]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "Dijon's tang is at home in a ham and cheese sandwich, as in a croque monsieur."
+  citations:
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+    - title: "Croque Monsieur, Martha Stewart, PBS Food"
+      url: https://www.pbs.org/food/recipes/croque-monsieur

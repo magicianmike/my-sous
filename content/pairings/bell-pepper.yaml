@@ -71,3 +71,25 @@
       url: https://www.explorelouisiana.com/culinary/recipes/behold-holy-trinity-cajun-cooking
     - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
       url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [bell-pepper, eggplant]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Ratatouille stews sweet peppers with eggplant and zucchini."
+  citations:
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, James Beard Foundation"
+      url: https://www.jamesbeard.org/recipes/ratatouille
+
+- ingredients: [bell-pepper, zucchini]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Ratatouille stews sweet peppers with eggplant and zucchini."
+  citations:
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, James Beard Foundation"
+      url: https://www.jamesbeard.org/recipes/ratatouille

@@ -73,3 +73,14 @@
       url: https://www.olivetomato.com/classic-greek-green-salad-with-feta-maroulosalata/
     - title: "Maroulosalata: Greek Lettuce Salad, Dimitra Khan, Dimitras Dishes"
       url: https://www.dimitrasdishes.com/maroulosalata-greek-lettuce-salad/
+
+- ingredients: [lemon, veloute]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "A little lemon brightens velouté, as in sauce allemande."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces

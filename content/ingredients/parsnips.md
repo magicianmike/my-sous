@@ -1,7 +1,7 @@
 ---
 name: Parsnips
 category: produce
-cuisines: []
+cuisines: [french]
 slotTypes: [vegetable]
 tip: Roast them in a single layer with roots that take about as long, so they brown rather than steam.
 colour:

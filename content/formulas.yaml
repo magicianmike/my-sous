@@ -849,3 +849,222 @@
     - Soften {aromatic} in a skillet, brown {protein}, and drain off the fat.
     - Stir in {vegetable}, a can of creamy soup and {sauce}, and spread it in a baking dish.
     - Cover it with {potatoes} as tater tots, scatter over {cheese}, and bake until crisp and bubbling.
+- id: bechamel
+  name: Béchamel
+  description: Milk thickened with a pale roux of butter and flour and seasoned with nutmeg; one of the five mother sauces of French cooking.
+  slots:
+    - id: butter
+      role: butter for the roux
+      ingredients: [butter]
+    - id: milk
+      role: milk
+      ingredients: [milk]
+    - id: aromatic
+      role: a spice for the milk
+      accepts: aromatic
+      required: false
+  method:
+    - Warm {milk} until it steams.
+    - Melt {butter}, stir in the same weight of flour, and cook it for a few minutes without letting it colour.
+    - Whisk in the warm milk a little at a time, then simmer it, stirring, until it's thick and smooth and tastes of no raw flour.
+    - Season it with salt, white pepper and {aromatic}.
+- id: veloute
+  name: Velouté
+  description: A light stock, usually chicken, thickened with a pale roux and simmered until silky; one of the five mother sauces of French cooking.
+  slots:
+    - id: butter
+      role: butter for the roux
+      ingredients: [butter]
+    - id: stock
+      role: a light stock
+      ingredients: [chicken-stock]
+    - id: mushrooms
+      role: mushrooms for depth
+      ingredients: [mushrooms]
+      required: false
+    - id: acid
+      role: something sharp to finish
+      accepts: acid
+      required: false
+  method:
+    - Melt {butter}, stir in the same weight of flour, and cook it for a few minutes without letting it colour.
+    - Whisk in warm {stock} a little at a time, add {mushrooms}, and bring it to a simmer.
+    - Simmer it gently for about 30 minutes, skimming, then strain it.
+    - Season it, and finish it with a squeeze of {acid}.
+- id: espagnole
+  name: Espagnole
+  description: Brown stock thickened with a dark roux and simmered for hours with mirepoix and tomato; the darkest of the five French mother sauces, and the start of sauces for beef.
+  slots:
+    - id: butter
+      role: butter for the roux
+      ingredients: [butter]
+    - id: stock
+      role: a brown stock
+      ingredients: [beef-stock]
+    - id: mirepoix
+      role: onion, carrot and celery
+      ingredients: [onion, carrot, celery]
+    - id: tomato
+      role: tomato
+      ingredients: [tomato]
+    - id: herbs
+      role: herbs to simmer
+      ingredients: [thyme, bay-leaf]
+      required: false
+  method:
+    - Brown diced {mirepoix} in {butter}, stir in flour, and cook it slowly until the roux is deep brown.
+    - Stir in {tomato}, then whisk in {stock} a little at a time and bring it to a boil.
+    - Add {herbs} and simmer it for about 2 hours, skimming, until it's reduced by about a third.
+    - Strain it, pressing on the vegetables.
+- id: sauce-tomate
+  name: Sauce tomate
+  description: Tomatoes simmered slowly with rendered salt pork, carrot, onion and stock, thickened with a little flour and passed through a sieve; the French mother sauce of tomato.
+  slots:
+    - id: pork
+      role: salt pork or bacon
+      ingredients: [bacon]
+    - id: aromatic
+      role: carrot and onion
+      ingredients: [carrot, onion]
+    - id: tomato
+      role: tomatoes
+      ingredients: [tomato]
+    - id: stock
+      role: a light stock
+      ingredients: [chicken-stock]
+      required: false
+    - id: herbs
+      role: herbs to simmer
+      ingredients: [thyme, bay-leaf]
+      required: false
+  method:
+    - Render {pork} in a little butter, then soften {aromatic} in its fat.
+    - Stir in a spoonful of flour and cook it until it starts to brown.
+    - Add {tomato}, {stock}, {herbs}, a crushed clove of garlic, salt and a pinch of sugar, and simmer it, covered, for about 90 minutes, stirring often.
+    - Pass it through a food mill or a sieve.
+- id: hollandaise
+  name: Hollandaise
+  description: Egg yolks whisked over gentle heat with lemon until warm butter thickens them into a smooth emulsion; the one French mother sauce without a roux.
+  slots:
+    - id: eggs
+      role: egg yolks
+      ingredients: [eggs]
+    - id: butter
+      role: plenty of butter
+      ingredients: [butter]
+    - id: acid
+      role: something sharp
+      accepts: acid
+    - id: heat
+      role: a pinch of heat
+      accepts: heat
+      required: false
+  method:
+    - Melt {butter} until it's hot.
+    - Whisk the yolks of {eggs} with {acid} and a splash of water in a bowl over barely simmering water.
+    - Whisk in the butter a little at a time, until the sauce is thick and smooth and reaches 160°F / 71°C.
+    - Season it with salt and {heat}, and serve it straight away.
+- id: red-wine-braise
+  name: Red wine braise
+  description: Meat browned with bacon and braised for hours in red wine and stock with herbs, then finished with mushrooms and small onions; in Burgundy it's beef, as boeuf bourguignon.
+  slots:
+    - id: protein
+      role: a cut to braise
+      accepts: protein
+    - id: wine
+      role: red wine
+      ingredients: [red-wine]
+    - id: aromatic
+      role: something oniony
+      accepts: aromatic
+    - id: fat
+      role: bacon for lardons
+      ingredients: [bacon]
+      required: false
+    - id: stock
+      role: a stock
+      ingredients: [beef-stock, chicken-stock]
+      required: false
+    - id: herbs
+      role: herbs to braise
+      ingredients: [thyme, bay-leaf]
+      required: false
+    - id: vegetable
+      role: vegetables to finish
+      accepts: vegetable
+      required: false
+  method:
+    - Brown {fat}, then {protein} in batches, and lift them out.
+    - Soften {aromatic} in the fat, stir in a little flour, then pour in {wine} and {stock}.
+    - Return the meat with {herbs}, cover, and braise it gently until it's tender.
+    - Brown {vegetable} and small onions in butter and stir them in for the last half hour.
+- id: onion-soup
+  name: Onion soup
+  description: A great deal of onion cooked slowly in butter until deep golden, simmered in stock with herbs, and served under toast and melted cheese; France's soupe à l'oignon gratinée.
+  slots:
+    - id: onions
+      role: plenty of onions
+      ingredients: [onion]
+    - id: stock
+      role: a stock
+      ingredients: [beef-stock, chicken-stock]
+    - id: herbs
+      role: herbs to simmer
+      ingredients: [thyme, bay-leaf]
+      required: false
+    - id: cheese
+      role: a cheese that melts
+      ingredients: [gruyere, mozzarella]
+  method:
+    - Cook sliced {onions} slowly in plenty of butter until soft, then more briskly until deep golden and sweet.
+    - Deglaze the pot with white wine, stir in a little flour, then add {stock} and {herbs}.
+    - Simmer it for 30 minutes and season it.
+    - Ladle it into bowls under toasted baguette topped with {cheese}, melted under the grill.
+- id: ratatouille
+  name: Ratatouille
+  description: Summer vegetables cooked one by one in olive oil, then stewed together in tomato with onion, garlic and herbs; Provence's vegetable stew.
+  slots:
+    - id: vegetables
+      role: summer vegetables
+      accepts: vegetable
+    - id: tomato
+      role: ripe tomatoes
+      ingredients: [tomato]
+    - id: aromatic
+      role: something oniony
+      accepts: aromatic
+    - id: herb
+      role: a soft herb to finish
+      accepts: soft herb
+      required: false
+  method:
+    - Cook each of {vegetables} in olive oil until tender, one at a time, since each cooks at its own pace, and set them aside.
+    - Soften {aromatic} in more oil.
+    - Add {tomato} and cook it until it breaks down.
+    - Return the vegetables, simmer until thick, and stir in {herb}.
+- id: croque-monsieur
+  name: Croque monsieur
+  description: Ham and Gruyère between slices of bread, spread with mustard and béchamel, topped with more cheese and baked until golden and bubbling; a French bistro lunch.
+  slots:
+    - id: ham
+      role: sliced ham
+      ingredients: [ham]
+    - id: cheese
+      role: a cheese that melts
+      ingredients: [gruyere]
+    - id: sauce
+      role: béchamel
+      ingredients: [bechamel]
+    - id: mustard
+      role: a smear of mustard
+      ingredients: [dijon-mustard]
+      required: false
+    - id: topping
+      role: a hard cheese for the top
+      ingredients: [parmesan]
+      required: false
+  method:
+    - Spread slices of bread with {sauce}.
+    - Lay {cheese} on half of them, spread it with {mustard}, add {ham} and more cheese, and close the sandwiches.
+    - Spread the tops thickly with more {sauce} and scatter over {cheese} and {topping}.
+    - Bake them until golden and bubbling.

@@ -302,3 +302,6 @@
 - id: midwestern
   name: Midwestern
   description: The home cooking of the American Midwest, built on ground beef, sweet corn, potatoes and cheddar, with hotdish, the Upper Midwest's casserole, at potlucks and church suppers.
+- id: french
+  name: French
+  description: The cooking of France, from the classical kitchen's five mother sauces to Burgundy's boeuf bourguignon and Provence's ratatouille.

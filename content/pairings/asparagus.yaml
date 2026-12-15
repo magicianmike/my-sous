@@ -44,3 +44,14 @@
   citations:
     - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
       url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+
+- ingredients: [asparagus, hollandaise]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Steamed asparagus is one of the classic ways to serve hollandaise."
+  citations:
+    - title: "Hollandaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/hollandaise-sauce/
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

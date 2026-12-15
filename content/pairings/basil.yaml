@@ -91,3 +91,14 @@
       url: https://nonnabox.com/caprese-salad
     - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
       url: https://www.recipesfromitaly.com/?p=5052
+
+- ingredients: [basil, thyme]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "In ratatouille, thyme braises with the vegetables and basil gives a fresh finish."
+  citations:
+    - title: "Ratatouille, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/ratatouille/
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/

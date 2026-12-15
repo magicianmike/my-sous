@@ -2,8 +2,8 @@ import { ContentImage } from "@/components/ContentImage";
 import { IngredientMark } from "@/components/IngredientMark";
 import { Polaroid } from "@/components/Polaroid";
 import { Tooltip } from "@/components/Tooltip";
-import { inSentence, joinWithAnd, type Citation, type Recipe, type Suggestion } from "@/kitchen/kitchen";
-import { useKitchen } from "../../combination";
+import { inSentence, joinWithAnd, type Citation, type Ingredient, type Recipe, type Suggestion } from "@/kitchen/kitchen";
+import { CombinationLink, useKitchen } from "../../combination";
 import { IngredientLink } from "../../ingredient-link";
 
 /** A source, linked when it's online. */
@@ -76,6 +76,21 @@ function minutes(total: number): string {
   return rest === 0 ? `${hours} h` : `${hours} h ${rest} min`;
 }
 
+/**
+ * A link to the dish page of the Formula that makes an Ingredient, such as béchamel in a croque monsieur: a
+ * nested Formula. Its words are the link's own, or, as "recipe" alone, named for the dish, so it reads the same
+ * out of its line.
+ */
+export function NestedRecipeLink({ ingredient, children }: { ingredient: Ingredient; children?: React.ReactNode }) {
+  const { kitchen } = useKitchen();
+  const formula = kitchen.formula(ingredient.formula!)!;
+  return (
+    <CombinationLink href={`/formulas/${formula.id}`} aria-label={children ? undefined : `${formula.name} recipe`}>
+      {children ?? "recipe →"}
+    </CombinationLink>
+  );
+}
+
 /** How much of each Ingredient, then the full method, written for what fills the dish now. */
 export function RecipeBody({ recipe }: { recipe: Recipe }) {
   return (
@@ -89,6 +104,11 @@ export function RecipeBody({ recipe }: { recipe: Recipe }) {
             <span>
               {ingredient ? <IngredientLink ingredient={ingredient}>{name}</IngredientLink> : name}
               {note && <span className="muted">, {note}</span>}
+              {ingredient?.formula && (
+                <span className="muted">
+                  , <NestedRecipeLink ingredient={ingredient} />
+                </span>
+              )}
             </span>
           </li>
         ))}

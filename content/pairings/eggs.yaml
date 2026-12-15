@@ -128,3 +128,36 @@
       url: https://www.southyourmouth.com/2012/10/sweet-potato-praline-casserole.html
     - title: "Sweet Potato Casserole with Pecan Streusel, Kimberly Vargo, Berly's Kitchen"
       url: https://www.berlyskitchen.com/sweet-potato-casserole-pecan-streusel/
+
+- ingredients: [eggs, tarragon]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Béarnaise thickens a tarragon and shallot reduction with egg yolks and butter."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "Béarnaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/bearnaise-sauce/
+
+- ingredients: [eggs, hollandaise]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Hollandaise goes over poached eggs in eggs Benedict."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "Hollandaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/hollandaise-sauce/
+
+- ingredients: [eggs, lemon]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "Lemon juice sharpens the egg yolks and butter of hollandaise."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "The 5 Mother Sauces of French Cuisine, Michelin Guide"
+      url: https://guide.michelin.com/us/en/article/dining-in/mother-sauces-french-cuisine

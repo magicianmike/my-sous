@@ -1,0 +1,46 @@
+- ingredients: [chicken-stock, lemon]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "Lemon sharpens a velouté made with chicken stock, as in sauce allemande."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [chicken-stock, mushrooms]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Escoffier's sauce suprême reduces poultry stock with the liquor from cooking mushrooms."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+
+- ingredients: [chicken-stock, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Onion soup can be made with chicken stock as well as beef."
+  citations:
+    - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/french-onion-soup/
+
+- ingredients: [chicken-stock, parsnips]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "One velouté simmers chicken or other white stock with diced onion, celery and parsnip."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [chicken-stock, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "A sachet of bay, thyme, peppercorns and parsley stems flavours velouté as it simmers."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

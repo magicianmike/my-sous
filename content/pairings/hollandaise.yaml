@@ -1,0 +1,19 @@
+- ingredients: [hollandaise, shrimp]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Hollandaise is particularly good with shrimp and other shellfish."
+  citations:
+    - title: "Hollandaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/hollandaise-sauce/
+
+- ingredients: [hollandaise, lemon]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "Lemon juice balances hollandaise's butter."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm

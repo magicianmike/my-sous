@@ -1,0 +1,99 @@
+- ingredients: [milk, bay-leaf]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Bay leaf is one of the aromatics that can flavour the milk for a béchamel."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [chicken-stock, bay-leaf]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "A sachet of bay, thyme, peppercorns and parsley stems flavours velouté as it simmers."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [bay-leaf, beef-stock]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Thyme and bay simmer in the beef stock of onion soup."
+  citations:
+    - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/french-onion-soup/
+
+- ingredients: [red-wine, bay-leaf]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Boeuf bourguignon marinates in red wine with thyme and bay."
+  citations:
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [bay-leaf, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Thyme and bay are the herbs of a French braise, tied with parsley stems into a bundle."
+  citations:
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+
+- ingredients: [bay-leaf, beef]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Bay leaves braise with the beef in boeuf bourguignon."
+  citations:
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+
+- ingredients: [bay-leaf, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Bay leaves simmer in French onion soup."
+  citations:
+    - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/french-onion-soup/
+
+- ingredients: [bay-leaf, tomato]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Escoffier's tomato sauce simmers with a bay leaf and a sprig of thyme."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [bay-leaf, carrot]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Mirepoix, the French base of carrot, onion and celery, takes thyme and half a bay leaf."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+
+- ingredients: [bay-leaf, sauce-tomate]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Bay and thyme simmer in sauce tomate."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

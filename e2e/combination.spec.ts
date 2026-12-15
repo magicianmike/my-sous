@@ -104,7 +104,7 @@ test("Suggestions are ranked by how well their Ingredients pair", async ({ page 
 
 test("a Combination where not everything pairs still gets the dishes it fits", async ({ page }) => {
   await page.goto("/suggestions?with=chicken-thigh,basil,ginger");
-  expect(await topSuggestions(page, 3)).toEqual(["Pan sauce", "Sheet-pan roast", "Fried rice"]);
+  expect(await topSuggestions(page, 3)).toEqual(["Red wine braise", "Pan sauce", "Sheet-pan roast"]);
   await expect(page.getByRole("heading", { name: "Not everything pairs yet" })).toHaveCount(0);
 });
 

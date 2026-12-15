@@ -20,7 +20,7 @@ import { IngredientLink } from "../../ingredient-link";
 import { Leaf } from "../../page-turn";
 import { ReadinessSentence } from "../../readiness";
 import { DishPager } from "./dish-pager";
-import { DishPrint, RecipeBody, RecipeFacts } from "./recipe";
+import { DishPrint, NestedRecipeLink, RecipeBody, RecipeFacts } from "./recipe";
 
 /**
  * The dish as an open cookbook, filled from the current Combination: on the left page its name (`title`,
@@ -342,9 +342,10 @@ function PartLine({
         {fills.length > 0 && (
           <p className="part-line-links">
             {fills.map(({ ingredient }) => (
-              <IngredientLink key={ingredient.id} ingredient={ingredient}>
-                Open {ingredient.name} →
-              </IngredientLink>
+              <Fragment key={ingredient.id}>
+                <IngredientLink ingredient={ingredient}>Open {ingredient.name} →</IngredientLink>
+                {ingredient.formula && <NestedRecipeLink ingredient={ingredient}>Make {ingredient.name} →</NestedRecipeLink>}
+              </Fragment>
             ))}
           </p>
         )}

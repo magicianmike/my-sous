@@ -1,0 +1,72 @@
+- ingredients: [bechamel, gruyere]
+  cuisines: [french]
+  reasons:
+    - category: texture
+      note: "Stirring grated Gruyère into béchamel makes sauce Mornay."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [bechamel, ham]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Béchamel is spread over the ham and cheese of a croque monsieur."
+  citations:
+    - title: "Croque Monsieur, Martha Stewart, PBS Food"
+      url: https://www.pbs.org/food/recipes/croque-monsieur
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+
+- ingredients: [bechamel, nutmeg]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "A dash of nutmeg is the usual seasoning for béchamel."
+  citations:
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+
+- ingredients: [bechamel, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Slow-cooked onions puréed into béchamel make sauce soubise."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [bechamel, parmesan]
+  cuisines: [french]
+  reasons:
+    - category: texture
+      note: "Parmesan or Gruyère stirred into béchamel makes sauce Mornay."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+
+- ingredients: [bechamel, cod]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "In classical cooking, béchamel is served with gently cooked fish, eggs and chicken."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [bechamel, eggs]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "In classical cooking, béchamel is served with gently cooked fish, eggs and chicken."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces

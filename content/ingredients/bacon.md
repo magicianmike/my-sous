@@ -1,7 +1,7 @@
 ---
 name: Bacon
 category: meat
-cuisines: [southern-us, midwestern]
+cuisines: [southern-us, midwestern, french]
 slotTypes: [protein, garnish]
 tip: "Cook it in a cold pan over medium heat so the fat renders slowly, and keep the fat: it seasons cornbread, onions and corn."
 culturalContext: Southern cooks bake cornbread in a cast iron skillet sizzling with bacon grease, and a Minnesota cook caramelises onion and corn in bacon fat for hotdish.

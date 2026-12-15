@@ -72,7 +72,7 @@ const row = (page: Page, name: string) =>
 test("the Cuisines index gives each Cuisine a row: where it is, what it leans on, and its counts", async ({ page }) => {
   await page.setViewportSize({ width: 1024, height: 768 });
   await page.goto("/cuisines");
-  await expect(page.getByRole("list", { name: "Cuisines" }).getByRole("listitem")).toHaveCount(18);
+  await expect(page.getByRole("list", { name: "Cuisines" }).getByRole("listitem")).toHaveCount(19);
   const sichuan = row(page, "Sichuan");
   await expect(sichuan).toContainText(/The cooking of Sichuan province/);
   await expect(sichuan).toContainText("Leans on sichuan pepper, black vinegar and doubanjiang");
@@ -97,8 +97,8 @@ test("no two Cuisines in the index lead with the same photo", async ({ page }) =
   const leads = await page
     .locator(".cuisine-fan > :last-child img")
     .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).src));
-  expect(leads).toHaveLength(18);
-  expect(new Set(leads).size).toBe(18);
+  expect(leads).toHaveLength(19);
+  expect(new Set(leads).size).toBe(19);
 });
 
 test("on a narrow screen, the Cuisines index keeps each name, where it is and its counts", async ({ page }) => {

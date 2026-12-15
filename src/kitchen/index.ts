@@ -348,6 +348,8 @@ function checkReferences(contentDir: string, content: RawContent, errors: Conten
     }
   }
 
+  checkNesting(formulasFile, content, errors);
+
   const ingredientsById = new Map(content.ingredients.map((ingredient) => [ingredient.id, ingredient]));
   for (const { formula: formulaId, file, fills, ingredients, steps } of content.recipes) {
     const report = (problem: string) => errors.push({ file, message: `Recipe ${formulaId} ${problem}` });
@@ -420,6 +422,39 @@ function checkReferences(contentDir: string, content: RawContent, errors: Conten
         );
       }
     });
+  }
+}
+
+/**
+ * Nested Formulas: an Ingredient made by a Formula names one that exists, and no Formula can end up inside
+ * itself, through a part that its own Ingredient, or one made by a Formula it nests, could fill.
+ */
+function checkNesting(formulasFile: string, content: RawContent, errors: ContentError[]) {
+  const formulaIds = new Set(content.formulas.map(({ id }) => id));
+  const made = content.ingredients.filter(({ formula }) => formula !== undefined);
+  for (const { id, file, formula } of made.filter(({ formula }) => !formulaIds.has(formula!))) {
+    errors.push({ file, message: `Ingredient ${id} is made by unknown Formula "${formula}".` });
+  }
+
+  // The Formulas each one nests: those that make an Ingredient that can fill one of its parts.
+  const nests = new Map(
+    content.formulas.map(({ id, slots }) => [
+      id,
+      [...new Set(made.filter((ingredient) => slots.some((slot) => fitsSlot(slot, ingredient))).map(({ formula }) => formula!))],
+    ]),
+  );
+  for (const start of formulaIds) {
+    // Depth first, one path at a time, until a path comes back to where it started.
+    const walk = (path: string[]): string[] | undefined => {
+      for (const next of nests.get(path.at(-1)!) ?? []) {
+        if (next === start) return [...path, next];
+        if (path.includes(next)) continue;
+        const loop = walk([...path, next]);
+        if (loop) return loop;
+      }
+    };
+    const loop = walk([start]);
+    if (loop) errors.push({ file: formulasFile, message: `Formula ${start} nests in itself: ${loop.join(" → ")}.` });
   }
 }
 

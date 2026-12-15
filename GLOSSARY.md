@@ -57,6 +57,10 @@ _Avoid_: Template, pattern
 A named role within a Formula, such as "an acid" or "a soft herb", that Ingredients listing its Slot type can fill. A Slot holds any number of Ingredients, such as garlic and ginger as the aromatic. The Cook sees it called a **part** ("every part a dish needs"); "Slot" stays in code, content and docs.
 _Avoid_: Placeholder, component
 
+**Nested Formula**:
+A Formula that makes an Ingredient another Formula uses, such as béchamel in a croque monsieur. The Ingredient names its Formula, and wherever it fills a Slot, the dish links to that Formula's page. No Formula may nest in itself, directly or through others.
+_Avoid_: Sub-recipe, component recipe
+
 **Suggestion**:
 A Formula recommended for a Combination it fits, with its Slots filled and a stated reason for its rank. A Suggestion is **makeable** (shown as "Ready") when the Combination fills every required Slot.
 _Avoid_: Result, match, recommendation

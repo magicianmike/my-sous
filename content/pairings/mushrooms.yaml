@@ -24,3 +24,23 @@
   citations:
     - title: "Sautéed Mushrooms, Jeanine Donofrio, Love and Lemons"
       url: https://www.loveandlemons.com/sauteed-mushrooms/
+
+- ingredients: [red-wine, mushrooms]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Mushrooms browned in butter finish the red wine braise of boeuf bourguignon."
+  citations:
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [mushrooms, veloute]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Escoffier finishes velouté sauces with the liquor from cooking mushrooms."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm

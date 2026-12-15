@@ -1,7 +1,7 @@
 ---
 name: Thyme
 category: herb
-cuisines: [southern-us]
+cuisines: [southern-us, french]
 slotTypes: [aromatic]
 tip: Strip the leaves from fresh sprigs, or use dried thyme in a seasoned flour; a teaspoon of dried stands in for a few sprigs.
 culturalContext: Dried thyme goes into the seasoned flour for Southern buttermilk fried chicken, and a few sprigs into the buttermilk.

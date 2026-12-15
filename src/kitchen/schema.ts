@@ -90,6 +90,11 @@ export const ingredientSchema = z.object({
   typicallyIncludes: z.array(z.string().min(1)).optional(),
   cuisines: z.array(z.string()).default([]),
   slotTypes: z.array(z.string().min(1)).default([]),
+  /**
+   * For a preparation MySous has a Formula for, such as béchamel: that Formula's id. Wherever the Ingredient
+   * fills a part of another dish, the dish links to it: a nested Formula.
+   */
+  formula: z.string().min(1).optional(),
   tip: z.string().min(1),
   culturalContext: z.string().min(1).optional(),
   essay: z.string().min(1, "the Ingredient needs an essay below its frontmatter"),

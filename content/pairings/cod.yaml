@@ -161,3 +161,32 @@
   citations:
     - title: "Fried Manchego Cheese with Romesco Sauce, Albert Bevia, Spain on a Fork"
       url: https://spainonafork.com/fried-manchego-cheese-with-romesco-sauce/
+
+- ingredients: [cod, veloute]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Velouté goes with poached or steamed fish, and white wine turns it into a sauce for fish."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [cod, hollandaise]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Hollandaise goes with fish and lighter meats."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [cod, sauce-tomate]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Sauce provençale, made from sauce tomate, is served with grilled or pan-seared fish."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

@@ -128,11 +128,13 @@
       url: https://www.teaforturmeric.com/baingan-bharta/
 
 - ingredients: [eggplant, tomato]
-  cuisines: [punjabi, southern-italian, persian, moroccan, greek]
+  cuisines: [punjabi, southern-italian, persian, moroccan, greek, french]
   reasons:
     - category: tradition
       note: "Eggplant cooks down with tomato in Punjabi baingan bharta, and fried eggplant meets tomato sauce in Sicilian pasta alla Norma."
       detail: "In Persian mirza ghasemi, smoky charred eggplant is cooked with fresh tomatoes and eggs. Moroccan zaalouk cooks eggplant down with soft, ripe tomatoes; some cooks use two or three to each eggplant. Eggplant cooks into the rice filling of Greek gemista, stuffed into tomatoes."
+    - category: tradition
+      note: "Ratatouille's vegetables cook down in tomato."
   citations:
     - title: "Dhaba Style Baingan Ka Bharta, Kunal Kapur"
       url: https://www.chefkunalkapur.com/recipe/baingan-bharta/
@@ -148,6 +150,10 @@
       url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
     - title: "Gemista (Greek Stuffed Tomatoes and Peppers with Rice), Eli K. Giannopoulos, My Greek Dish"
       url: https://www.mygreekdish.com/recipe/gemista-stuffed-tomatoes-peppers-and-onions/
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, James Beard Foundation"
+      url: https://www.jamesbeard.org/recipes/ratatouille
 
 - ingredients: [pomegranate-molasses, eggplant]
   cuisines: [levantine]
@@ -215,3 +221,25 @@
   citations:
     - title: "Moroccan Zaalouk Recipe – Eggplant and Tomato Salad or Dip, Christine Benlafquih, Taste of Maroc"
       url: https://tasteofmaroc.com/moroccan-zaalouk-recipe/
+
+- ingredients: [eggplant, zucchini]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Eggplant and zucchini are stewed together in ratatouille, Provence's vegetable stew."
+  citations:
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, James Beard Foundation"
+      url: https://www.jamesbeard.org/recipes/ratatouille
+
+- ingredients: [eggplant, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Fresh thyme braises with the eggplant in ratatouille."
+  citations:
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/ratatouille/

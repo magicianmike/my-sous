@@ -8,3 +8,14 @@
       url: https://eastfork.com/pages/palestinian-table-recipes-reem-kassis
     - title: "Za'atar and sumac recipes from The Arabesque Table, Reem Kassis, Refinery29"
       url: https://www.refinery29.com/en-gb/reem-kassis-the-arabesque-table-zaatar-recipes
+
+- ingredients: [tomato, zucchini]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Ratatouille's vegetables cook down in tomato."
+  citations:
+    - title: "Ratatouille, Jeanine Donofrio and Phoebe Moore, Love and Lemons"
+      url: https://www.loveandlemons.com/ratatouille-recipe/
+    - title: "Ratatouille, James Beard Foundation"
+      url: https://www.jamesbeard.org/recipes/ratatouille

@@ -35,13 +35,19 @@
       url: https://tastecooking.com/never-late-make-first-hotdish/
 
 - ingredients: [bacon, beef]
-  cuisines: [midwestern]
+  cuisines: [midwestern, french]
   reasons:
     - category: tradition
       note: "Bacon and ground beef go into one Minnesota cook's hotdish, which skips the creamy binder for bacon fat."
+    - category: contrast
+      note: "Boeuf bourguignon braises beef with bacon, which seasons the sauce."
   citations:
     - title: "It's Never Too Late to Make Your First Hotdish, Mecca Bos, TASTE"
       url: https://tastecooking.com/never-late-make-first-hotdish/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
 
 - ingredients: [cabbage, bacon]
   cuisines: [southern-us]
@@ -73,3 +79,36 @@
       url: https://www.southyourmouth.com/2021/11/craisin-bacon-shredded-brussels-sprouts.html
     - title: "Roasted Brussels Sprouts, Asparagus and Bacon, Kimberly Vargo, Berly's Kitchen"
       url: https://www.berlyskitchen.com/roasted-asparagus-brussel-sprouts/
+
+- ingredients: [red-wine, bacon]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "Burgundy wine holds up to bacon's forceful flavour in boeuf bourguignon."
+  citations:
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [bacon, sauce-tomate]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Sauce tomate starts with rendered salt pork, and bacon gives it the same depth."
+  citations:
+    - title: "The 5 Mother Sauces of French Cuisine, Michelin Guide"
+      url: https://guide.michelin.com/us/en/article/dining-in/mother-sauces-french-cuisine
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+
+- ingredients: [bacon, mushrooms]
+  cuisines: [french]
+  reasons:
+    - category: texture
+      note: "In boeuf bourguignon, mushrooms soak up the fat the bacon leaves in the pot."
+  citations:
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/

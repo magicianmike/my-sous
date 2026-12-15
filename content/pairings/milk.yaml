@@ -1,0 +1,30 @@
+- ingredients: [milk, nutmeg]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Nutmeg is the usual seasoning for béchamel; a little warms the milk."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+
+- ingredients: [milk, onion]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Escoffier's béchamel cooks the milk with a minced onion."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [milk, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "A small sprig of thyme flavours the milk in Escoffier's béchamel."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm

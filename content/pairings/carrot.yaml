@@ -92,10 +92,47 @@
       url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
 
 - ingredients: [celery, carrot]
-  cuisines: [midwestern]
+  cuisines: [midwestern, french]
   reasons:
     - category: tradition
       note: "Sliced celery and carrots go into Minnesota chicken wild rice soup in equal measure."
+    - category: tradition
+      note: "Carrot and celery, with onion, are mirepoix, the base of French sauces and braises."
   citations:
     - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
       url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [red-wine, carrot]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Carrots marinate with the beef in red wine for boeuf bourguignon."
+  citations:
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [carrot, sauce-tomate]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Sauce tomate is cooked with carrot and onion, as Escoffier wrote it."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [carrot, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Carrot and onion, with celery, are mirepoix, the base of French sauces and braises."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

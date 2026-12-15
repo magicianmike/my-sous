@@ -19,7 +19,7 @@ test("a Cook finds an Ingredient by typing, opens it and turns a Pairing over", 
   await expect(page).toHaveURL(/\/ingredients\/lemon$/);
   await expect(page.getByRole("heading", { level: 1, name: "Lemon" })).toBeVisible();
   const cuisines = page.getByRole("list", { name: "Common in" });
-  await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese", "Persian", "Moroccan", "Greek"]);
+  await expect(cuisines.getByRole("link")).toHaveText(["Southern Italian", "Levantine", "Punjabi", "Japanese", "Persian", "Moroccan", "Greek", "French"]);
   await expect(page.getByText("Zest before you juice")).toBeVisible();
 
   // Turned over, a Pairing says why the two go together, and how.

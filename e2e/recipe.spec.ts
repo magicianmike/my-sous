@@ -250,3 +250,19 @@ test("the next dish turns the page forward, the previous turns it back, and What
   await expect(page).toHaveURL(/\/suggestions/);
   expect((await turns()).filter((type) => type.startsWith("page-turn"))).toEqual([]);
 });
+
+test("a part made by another dish links to that dish, from its line and from the part", async ({ page }) => {
+  await page.goto("/formulas/croque-monsieur");
+  const line = ingredientLines(page).filter({ hasText: "béchamel" });
+  await expect(line).toContainText("1 cup / 250 ml");
+  await line.getByRole("link", { name: "Béchamel recipe" }).click();
+  await expect(page).toHaveURL(/\/formulas\/bechamel/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Béchamel");
+
+  await page.goto("/formulas/croque-monsieur");
+  await part(page, "béchamel").getByRole("button").click();
+  await expect(part(page, "béchamel").getByRole("link", { name: "Make Béchamel →" })).toHaveAttribute("href", /\/formulas\/bechamel/);
+  // A part filled by an Ingredient without a dish of its own has no such link.
+  await part(page, "sliced ham").getByRole("button").click();
+  await expect(part(page, "sliced ham").getByRole("link", { name: /^Make / })).toHaveCount(0);
+});

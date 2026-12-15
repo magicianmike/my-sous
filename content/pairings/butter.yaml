@@ -1,0 +1,74 @@
+- ingredients: [butter, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "French onion soup starts with a great deal of onion cooked slowly in butter until deep golden and sweet."
+  citations:
+    - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/french-onion-soup/
+
+- ingredients: [butter, milk]
+  cuisines: [french]
+  reasons:
+    - category: texture
+      note: "Béchamel is milk thickened with a roux of equal parts butter and flour."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "Croque Monsieur, Martha Stewart, PBS Food"
+      url: https://www.pbs.org/food/recipes/croque-monsieur
+
+- ingredients: [butter, eggs]
+  cuisines: [french]
+  reasons:
+    - category: texture
+      note: "Hollandaise whisks butter into egg yolks until it's a thick, silky emulsion."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "The 5 Mother Sauces of French Cuisine, Michelin Guide"
+      url: https://guide.michelin.com/us/en/article/dining-in/mother-sauces-french-cuisine
+
+- ingredients: [butter, lemon]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "In hollandaise, a little lemon juice keeps all that butter from feeling heavy."
+  citations:
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [butter, mushrooms]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "The mushrooms for boeuf bourguignon are browned in butter before they go into the pot."
+  citations:
+    - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
+      url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+    - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [butter, tarragon]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Béarnaise is a butter sauce flavoured with tarragon."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "Béarnaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/bearnaise-sauce/
+
+- ingredients: [butter, chicken-stock]
+  cuisines: [french]
+  reasons:
+    - category: texture
+      note: "Velouté is chicken stock thickened with a pale roux of butter and flour."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces

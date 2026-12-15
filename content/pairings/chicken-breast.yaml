@@ -77,3 +77,14 @@
   citations:
     - title: "Ají de Gallina: Creamy Chicken Stew from Peru, Eat Peru"
       url: https://www.eatperu.com/aji-de-gallina/
+
+- ingredients: [chicken-breast, veloute]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Velouté, and suprême made from it with cream, is served with poached chicken."
+  citations:
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+    - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
+      url: https://insights.ehl.edu/5-mother-sauces

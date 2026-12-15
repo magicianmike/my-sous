@@ -1,0 +1,10 @@
+- ingredients: [sauce-tomate, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Bay and thyme simmer in sauce tomate."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/

@@ -1,0 +1,39 @@
+- ingredients: [gruyere, ham]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "A croque monsieur is ham and Gruyère, baked under béchamel."
+  citations:
+    - title: "Croque Monsieur, Martha Stewart, PBS Food"
+      url: https://www.pbs.org/food/recipes/croque-monsieur
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+
+- ingredients: [gruyere, onion]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "French onion soup is served under toast and melted Gruyère."
+  citations:
+    - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/french-onion-soup/
+
+- ingredients: [gruyere, parmesan]
+  cuisines: [french]
+  reasons:
+    - category: contrast
+      note: "Parmesan adds saltiness to mild Gruyère, in sauce Mornay and on top of a croque monsieur."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "Croque Monsieur, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/croque-monsieur/
+
+- ingredients: [gruyere, nutmeg]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Nutmeg and Gruyère both go into the béchamel for a croque monsieur."
+  citations:
+    - title: "Croque Monsieur, Martha Stewart, PBS Food"
+      url: https://www.pbs.org/food/recipes/croque-monsieur

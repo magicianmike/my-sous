@@ -1,7 +1,7 @@
 ---
 name: Asparagus
 category: produce
-cuisines: []
+cuisines: [french]
 slotTypes: [vegetable]
 tip: Snap or trim the woody ends, dry the spears well, and add garlic only near the end of roasting so it doesn't burn.
 colour:

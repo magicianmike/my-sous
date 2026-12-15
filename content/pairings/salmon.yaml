@@ -7,3 +7,12 @@
   citations:
     - title: What Is Shiso And How Is It Used?, Just One Cookbook
       url: https://www.justonecookbook.com/shiso-perilla/
+
+- ingredients: [salmon, tarragon]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Béarnaise, a tarragon butter sauce, also goes with pan-seared salmon."
+  citations:
+    - title: "Béarnaise Sauce, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/bearnaise-sauce/

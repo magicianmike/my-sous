@@ -60,12 +60,12 @@ test("with no Combination, What to make shows six open Slots and one way forward
 });
 
 test("What to make lists only the dishes the basket fits", async ({ page }) => {
-  // Chicken thigh and garlic cover at least half of what these nine need, and too little of the rest.
+  // Chicken thigh and garlic cover at least half of what these ten need, and too little of the rest.
   await page.goto("/suggestions?with=chicken-thigh,garlic");
   const links = page.getByRole("main").getByRole("article").getByRole("link");
-  await expect(links).toHaveCount(9);
+  await expect(links).toHaveCount(10);
   const names = await links.allTextContents();
-  expect(names.sort()).toEqual(["Creamy chile stew", "Fried rice", "Hotdish", "One-pot braise", "Pan sauce", "Sheet-pan roast", "Sizzling garlic", "Skewers", "Stir-fry"]);
+  expect(names.sort()).toEqual(["Creamy chile stew", "Fried rice", "Hotdish", "One-pot braise", "Pan sauce", "Red wine braise", "Sheet-pan roast", "Sizzling garlic", "Skewers", "Stir-fry"]);
 });
 
 test("when no dish fits, What to make names the closest and what to add, and adding one brings a dish in", async ({

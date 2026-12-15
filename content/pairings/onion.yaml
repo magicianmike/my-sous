@@ -175,3 +175,23 @@
   citations:
     - title: "Upper Peninsula Pasties, Val Goodrich, Taste of Home"
       url: https://www.tasteofhome.com/recipes/Upper-Peninsula-Pasties
+
+- ingredients: [onion, sauce-tomate]
+  cuisines: [french]
+  reasons:
+    - category: tradition
+      note: "Sauce tomate is cooked with carrot and onion, as Escoffier wrote it."
+  citations:
+    - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
+      url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
+      url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [onion, thyme]
+  cuisines: [french]
+  reasons:
+    - category: aromatic bridge
+      note: "Thyme simmers with the caramelised onions of French onion soup."
+  citations:
+    - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/french-onion-soup/

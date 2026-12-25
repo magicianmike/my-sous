@@ -92,6 +92,31 @@ export function isCooksChoice(source: FillSource): boolean {
   return source === "combination" || source === "added";
 }
 
+/**
+ * What a dish still needs from the basket, part by part: what's suggested in a part the basket leaves
+ * wanting, or, in an empty one, what pairs best. Nothing, once the basket makes it.
+ */
+export function stillNeeded(suggestion: Suggestion): { slot: Slot; ingredient: Ingredient }[] {
+  return suggestion.needs.flatMap(({ slot, fills, choices: [best] }) => {
+    const missing = fills.filter(({ source }) => !isCooksOwn(source)).map(({ ingredient }) => ingredient);
+    const ingredients = missing.length > 0 ? missing : best?.pairsWith.length ? [best.ingredient] : [];
+    return ingredients.map((ingredient) => ({ slot, ingredient }));
+  });
+}
+
+/**
+ * What the basket could take to fill the parts a dish still needs, best first: what it still needs, then
+ * the rest of each needed part's choices, a part at a time, so every part is offered early. Nothing in the
+ * basket already, and nothing once the basket makes the dish.
+ */
+export function fillsNeeded(suggestion: Suggestion): Ingredient[] {
+  const choices = suggestion.needs.map(({ choices }) => choices.map(({ ingredient }) => ingredient));
+  const longest = Math.max(0, ...choices.map(({ length }) => length));
+  const byPart = Array.from({ length: longest }, (_, i) => choices.flatMap((part) => part[i] ?? []));
+  const all = [...stillNeeded(suggestion).map(({ ingredient }) => ingredient), ...byPart.flat()];
+  return [...new Set(all)].filter((ingredient) => !suggestion.combination.includes(ingredient));
+}
+
 /** One Ingredient in a Slot of a Suggestion: where it came from, and why it's there. */
 export type SlotFill = {
   ingredient: Ingredient;

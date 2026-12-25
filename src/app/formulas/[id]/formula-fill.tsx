@@ -10,6 +10,7 @@ import {
   inSentence,
   isCooksOwn,
   joinWithAnd,
+  stillNeeded,
   type FilledSlot,
   type FillSource,
   type Ingredient,
@@ -204,11 +205,7 @@ function SlotEditor({
  * wanting, or, in an empty one, what pairs best. Nothing, once the basket makes it.
  */
 function StillNeeded({ suggestion, onAdd }: { suggestion: Suggestion; onAdd: (slotId: string, ingredient: Ingredient) => void }) {
-  const wanted = suggestion.needs.flatMap(({ slot, fills, choices: [best] }) => {
-    const missing = fills.filter(({ source }) => !isCooksOwn(source)).map(({ ingredient }) => ingredient);
-    const ingredients = missing.length > 0 ? missing : best?.pairsWith.length ? [best.ingredient] : [];
-    return ingredients.map((ingredient) => ({ slot, ingredient }));
-  });
+  const wanted = stillNeeded(suggestion);
   if (wanted.length === 0) return null;
   return (
     <div className="still-needed">

@@ -26,7 +26,7 @@ export default async function FormulaPage({ params }: Props) {
   return (
     <PageTurn spread>
       <div className="dish-page">
-        <DishBasket />
+        <DishBasket formulaId={formula.id} />
         <FormulaFill
           formulaId={formula.id}
           title={

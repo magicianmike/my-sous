@@ -7,7 +7,7 @@ import { IngredientPicker } from "@/components/IngredientPicker";
 import { IngredientPrintPicker } from "@/components/IngredientPrintPicker";
 import { StarterBaskets } from "@/components/StarterBaskets";
 import { INGREDIENT_CATEGORY_HEADINGS } from "@/kitchen/categories";
-import { COMBINATION_LIMIT, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
+import { COMBINATION_LIMIT, fillsNeeded, type Ingredient, type Kitchen } from "@/kitchen/kitchen";
 import { CombinationLink, useCombination, useKitchen, withSearchParams } from "./combination";
 import { IngredientLink } from "./ingredient-link";
 import { notInMySous } from "./ingredient-search";
@@ -19,6 +19,9 @@ export const STARTER_BASKETS = [
   ["tomato", "basil", "garlic", "chile"],
   ["lamb", "mint", "yogurt", "cumin"],
 ];
+
+/** What the place for one more calls its choices over a dish the basket doesn't make yet. */
+export const FILLS_THIS_DISH = "Fills what this dish needs";
 
 /** The Ingredients with the most Pairings, most first: where an empty basket might start. */
 export function mostPaired(kitchen: Kitchen, count: number): Ingredient[] {
@@ -32,9 +35,18 @@ export function mostPaired(kitchen: Kitchen, count: number): Ingredient[] {
 
 /**
  * The basket, from the URL, as polaroids on a table: each turns over to say more, and the place for one more
- * turns over to add one, so the Cook never leaves the basket to fill it.
+ * turns over to add one, so the Cook never leaves the basket to fill it. Over a dish (`formulaId`), what to add
+ * leads with what fills the parts that dish still needs.
  */
-export function KitchenBasketTable({ fit, onRemove }: { fit: React.ComponentProps<typeof BasketTable>["fit"]; onRemove: (ingredient: Ingredient) => void }) {
+export function KitchenBasketTable({
+  fit,
+  onRemove,
+  formulaId,
+}: {
+  fit: React.ComponentProps<typeof BasketTable>["fit"];
+  onRemove: (ingredient: Ingredient) => void;
+  formulaId?: string;
+}) {
   const { combination, add } = useCombination();
   const [turned, setTurned] = useState<string | null>(null);
   return (
@@ -64,6 +76,7 @@ export function KitchenBasketTable({ fit, onRemove }: { fit: React.ComponentProp
         <AddPicker
           layout={layout}
           basket={combination.ingredients}
+          formulaId={formulaId}
           onAdd={(ingredient) => {
             add(ingredient);
             setTurned(null);
@@ -75,16 +88,22 @@ export function KitchenBasketTable({ fit, onRemove }: { fit: React.ComponentProp
   );
 }
 
-/** What pairs with the basket, or, once something's typed, what matches; with nothing in, what pairs most. */
+/**
+ * What pairs with the basket, or, once something's typed, what matches; with nothing in, what pairs most.
+ * Over a dish that the basket doesn't make yet, what fills the parts it still needs comes before all of these.
+ */
 function AddPicker({
   layout,
   basket,
+  formulaId,
   onAdd,
   onCancel,
 }: {
   /** On the back of the place for one more, or, where that's too small, in a popover hung from it, as a grid of prints. */
   layout: "card" | "popover";
   basket: Ingredient[];
+  /** The dish the basket is shown over, if any. */
+  formulaId?: string;
   onAdd: (ingredient: Ingredient) => void;
   onCancel: () => void;
 }) {
@@ -92,12 +111,25 @@ function AddPicker({
   const [query, setQuery] = useState("");
   const inBasket = new Set(basket.map(({ id }) => id));
   const typed = query.trim();
+  const forDish = formulaId && !typed ? fillsNeeded(kitchen.suggestion(formulaId, basket)!) : [];
   const choices = (
-    typed ? kitchen.search(typed) : basket.length === 0 ? mostPaired(kitchen, 8) : kitchen.couldAdd(basket).map(({ ingredient }) => ingredient)
+    typed
+      ? kitchen.search(typed)
+      : forDish.length > 0
+        ? forDish
+        : basket.length === 0
+          ? mostPaired(kitchen, 8)
+          : kitchen.couldAdd(basket).map(({ ingredient }) => ingredient)
   )
     .filter(({ id }) => !inBasket.has(id))
     .slice(0, 8);
-  const label = typed ? "Matches" : basket.length > 0 ? "Pairs well with your basket" : "Pairs with the most";
+  const label = typed
+    ? "Matches"
+    : forDish.length > 0
+      ? FILLS_THIS_DISH
+      : basket.length > 0
+        ? "Pairs well with your basket"
+        : "Pairs with the most";
   const none = typed ? notInMySous(typed) : "Type to find one.";
   const renderBrowse = (className: string) => (
     <CombinationLink href="/ingredients" className={className}>

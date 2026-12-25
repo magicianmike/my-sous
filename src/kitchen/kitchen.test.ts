@@ -2,7 +2,7 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { stringify } from "yaml";
-import { loadKitchen, type Kitchen, type Suggestion } from "./index";
+import { fillsNeeded, loadKitchen, stillNeeded, type Kitchen, type Suggestion } from "./index";
 import { defaultCitation, defaultColour, defaultDrawing, expectErrors, expectKitchen, reason, writeContent } from "./test-content";
 
 /** The Cook swaps one Ingredient for another as they do on the page: tick the new one, untick the old. */
@@ -524,6 +524,24 @@ describe("loadKitchen", () => {
       expect(panSauce.slots.find(({ slot }) => slot.id === "acid")!.fills).toMatchObject([{ source: "pairing" }]);
       expect(panSauce.makeable).toBe(false);
       expect(panSauce.needs.map(({ slot }) => slot.id)).toEqual(["acid"]);
+    });
+
+    it("offers what fills the parts a dish still needs, what it still needs first, and nothing once it's makeable", async () => {
+      const kitchen = await expectKitchen(
+        writeContent({
+          ...fixture,
+          pairings: [{ ingredients: ["lemon", "thyme"], reasons: [reason("A note.")] }],
+        }),
+      );
+      const ids = (ingredients: { id: string }[]) => ingredients.map(({ id }) => id);
+
+      // Thyme pairs into the salad's first herb; nothing pairs into the second, so basil is offered after it.
+      const herbSalad = kitchen.suggestion("herb-salad", kitchen.combination(["lemon"]).ingredients)!;
+      expect(stillNeeded(herbSalad).map(({ slot, ingredient }) => [slot.id, ingredient.id])).toEqual([["first-herb", "thyme"]]);
+      expect(ids(fillsNeeded(herbSalad))).toEqual(["thyme", "basil"]);
+      // Nothing already in the basket is offered.
+      expect(ids(fillsNeeded(kitchen.suggestion("herb-salad", kitchen.combination(["lemon", "basil"]).ingredients)!))).toEqual(["thyme"]);
+      expect(fillsNeeded(kitchen.suggestion("pan-sauce", kitchen.combination(["garlic", "lemon"]).ingredients)!)).toEqual([]);
     });
 
     it("gives the same Suggestions every time for the same Combination", async () => {

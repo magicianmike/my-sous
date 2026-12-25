@@ -284,6 +284,24 @@ test("what a dish still needs is one tap away, under whether the basket makes it
   await expect(slotItem(page, "an acid").getByRole("heading", { name: "an acid" })).toBeFocused();
 });
 
+test("over a dish, the basket's place for one more offers first what fills the parts the dish still needs", async ({ page }) => {
+  await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
+  const basket = page.getByRole("main").getByRole("region", { name: /Your basket/ });
+  const place = basket.getByRole("button", { name: /Room for one more/ });
+  await place.click();
+  const popover = page.locator(`#${await place.getAttribute("aria-controls")}`);
+  const fills = popover.getByRole("list", { name: "Fills what this dish needs" }).getByRole("button");
+  // What the dish still needs comes first, as "To make it, add" has it.
+  await expect(fills.first()).toHaveText(/Lemon/);
+  await fills.first().click();
+  await expect(page).toHaveURL(/with=chicken-thigh,garlic,lemon$/);
+  await expect(page.locator(".formula-readiness")).toContainText("Ready with your basket.");
+
+  // Once the basket makes the dish, it offers what pairs with the basket again.
+  await place.click();
+  await expect(popover.getByRole("list", { name: "Pairs well with your basket" })).toBeVisible();
+});
+
 test("an emptied part offers what pairs best back, one tap away", async ({ page }) => {
   await page.goto("/formulas/pan-sauce?with=chicken-thigh,garlic");
   const aromatic = slotItem(page, "an aromatic");

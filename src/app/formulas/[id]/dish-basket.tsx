@@ -14,10 +14,10 @@ import { PanIcon } from "../../combination-tray";
 /**
  * The basket across the top of a dish's page, in place of the tray, as What to make has it beside the board:
  * on linen, its heading and the way back to What to make, then its Ingredients in a row, each turning over
- * to say more, and a place to add one more.
+ * to say more, and a place to add one more, which offers first what fills the parts the dish still needs.
  */
 export const DishBasket = withSearchParams(
-  function DishBasket() {
+  function DishBasket({ formulaId }: { formulaId: string }) {
     const { combination, remove } = useCombination();
     const heading = useRef<HTMLHeadingElement>(null);
     return (
@@ -49,6 +49,7 @@ export const DishBasket = withSearchParams(
         )}
         <KitchenBasketTable
           fit="row"
+          formulaId={formulaId}
           onRemove={(ingredient) => {
             remove(ingredient);
             heading.current?.focus();

@@ -38,3 +38,38 @@
   citations:
     - title: "Arroz con Pollo Peruano: Peruvian Rice with Chicken, Eat Peru"
       url: https://www.eatperu.com/arroz-con-pollo/
+
+- ingredients: [lime, sea-bass]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "Ceviche is very fresh raw fish tossed with lime juice, which firms its surface."
+  citations:
+    - title: "Receta de ceviche, Darwin Robles, Infobae"
+      url: https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+    - title: "Ceviche Tradicional con Leche de Tigre, CIA Foodies (The Culinary Institute of America)"
+      url: https://www.ciafoodies.com/ceviche-tradicional-con-leche-de-tigre-peruvian-ceviche-with-leche-de-tigre/
+    - title: "Ceviche, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/ceviche/
+
+- ingredients: [lime, sweet-potato]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Sweet potato served with ceviche brings sweetness against the lime's acidity and the chile's heat."
+  citations:
+    - title: "Receta de ceviche, Darwin Robles, Infobae"
+      url: https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+    - title: "Ceviche, Nagi Maehashi, RecipeTin Eats"
+      url: https://www.recipetineats.com/ceviche/
+
+- ingredients: [lime, sweet-corn]
+  cuisines: [peruvian]
+  reasons:
+    - category: contrast
+      note: "Soft boiled corn beside ceviche contrasts with the sharp lime."
+  citations:
+    - title: "Receta de ceviche, Darwin Robles, Infobae"
+      url: https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+    - title: "Ceviche Tradicional con Leche de Tigre, CIA Foodies (The Culinary Institute of America)"
+      url: https://www.ciafoodies.com/ceviche-tradicional-con-leche-de-tigre-peruvian-ceviche-with-leche-de-tigre/

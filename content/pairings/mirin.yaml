@@ -1,0 +1,21 @@
+- ingredients: [mirin, soy-sauce]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "Mirin's sweetness rounds out soy sauce's salt, often in equal parts, and its sugars give the glaze its shine."
+  citations:
+    - title: "Mirin / Japanese Sweet Rice Wine, Kikkoman glossary"
+      url: https://www.kikkoman.com/en/cookbook/glossary/mirin.html
+    - title: "Teriyaki Chicken, Yumiko, RecipeTin Japan"
+      url: https://japan.recipetineats.com/teriyaki-chicken/
+    - title: "Chicken Teriyaki (Grilled), Marc Matsumoto, Norecipes"
+      url: https://norecipes.com/chicken-teriyaki-recipe/
+
+- ingredients: [mirin, salmon]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Salmon is glazed with soy sauce and mirin for teriyaki, as chicken is."
+  citations:
+    - title: "Mirin / Japanese Sweet Rice Wine, Kikkoman glossary"
+      url: https://www.kikkoman.com/en/cookbook/glossary/mirin.html

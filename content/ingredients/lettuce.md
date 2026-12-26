@@ -1,7 +1,7 @@
 ---
 name: Lettuce
 category: produce
-cuisines: [vietnamese, greek]
+cuisines: [vietnamese, greek, thai]
 slotTypes: [vegetable]
 tip: Use a soft leaf lettuce for rolling, since crisp leaves tear the wrapper; for a salad, slice romaine thinly.
 culturalContext: Soft leaf lettuce goes into Vietnamese spring rolls and under grilled pork and noodles. In Greece, thinly sliced romaine with spring onion and dill makes maroulosalata, often served beside lamb.

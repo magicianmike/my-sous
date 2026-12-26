@@ -112,3 +112,14 @@
   citations:
     - title: "Beef Bourguignon (Beef Burgundy), Nagi Maehashi, RecipeTin Eats"
       url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
+
+- ingredients: [bacon, grits]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Crisp bacon is cooked first for shrimp and grits, and its fat starts the sauce."
+  citations:
+    - title: "Shrimp and Grits, Stacey Little, Southern Bite"
+      url: https://southernbite.com/shrimp-and-grits/
+    - title: "Shrimp and Grits, Anson Mills"
+      url: https://ansonmills.com/recipes/459

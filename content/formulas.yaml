@@ -1068,3 +1068,383 @@
     - Lay {cheese} on half of them, spread it with {mustard}, add {ham} and more cheese, and close the sandwiches.
     - Spread the tops thickly with more {sauce} and scatter over {cheese} and {topping}.
     - Bake them until golden and bubbling.
+- id: bibimbap
+  name: Bibimbap
+  description: Warm rice under small heaps of vegetables and meat, each seasoned and cooked on its own, topped with an egg and mixed at the table with a gochujang sauce; a Korean rice bowl.
+  slots:
+    - id: rice
+      role: warm rice
+      ingredients: [rice]
+    - id: vegetables
+      role: vegetables, each cooked on its own
+      accepts: vegetable
+    - id: sauce
+      role: gochujang
+      ingredients: [gochujang]
+    - id: protein
+      role: something to stir-fry
+      accepts: protein
+      required: false
+    - id: egg
+      role: an egg on top
+      ingredients: [eggs]
+      required: false
+    - id: garnish
+      role: something to scatter
+      accepts: garnish
+      required: false
+  method:
+    - Blanch, salt or sauté each of {vegetables} on its own, and season each lightly with garlic, sesame oil and salt.
+    - Marinate {protein} in soy sauce, sugar, garlic and sesame oil, then stir-fry it over high heat until cooked through.
+    - Stir {sauce} with a little sugar, sesame oil and water.
+    - Spoon {rice} into bowls, arrange the vegetables and meat over it in small heaps, top with a fried {egg} and {garnish}, and mix it at the table with the sauce.
+- id: steamed-fish
+  name: Steamed fish
+  description: A whole fish or a thick fillet steamed over boiling water until it flakes, then covered with scallion and finished with sizzling hot oil and soy sauce; a Cantonese family dinner and banquet dish.
+  slots:
+    - id: fish
+      role: a delicate white fish
+      ingredients: [sea-bass, cod]
+    - id: aromatic
+      role: ginger and scallion
+      ingredients: [ginger, scallion]
+    - id: sauce
+      role: soy sauce
+      ingredients: [soy-sauce]
+    - id: heat
+      role: some heat
+      ingredients: [dried-chile, chile]
+      required: false
+    - id: herb
+      role: a soft herb to finish
+      ingredients: [cilantro]
+      required: false
+  method:
+    - Lay {fish} on a heatproof plate, scatter over shredded {aromatic}, and steam it over boiling water until the flesh is opaque and flakes, 145°F / 63°C.
+    - Pour off the liquid on the plate and lay fresh strips of scallion and {heat} over the fish.
+    - Heat a few spoonfuls of neutral oil until it shimmers and pour it over, so the scallion sizzles.
+    - Spoon {sauce}, loosened with a little hot water and sugar, around the fish, and finish with {herb}.
+- id: larb
+  name: Larb
+  description: Minced meat cooked fast with a splash of water, then dressed warm with fish sauce and lime, toasted rice, shallot, chile and plenty of fresh herbs; a Thai meat salad eaten with sticky rice and crisp lettuce.
+  slots:
+    - id: protein
+      role: meat to mince
+      ingredients: [chicken-thigh, chicken-breast, pork, beef]
+    - id: sauce
+      role: fish sauce
+      ingredients: [fish-sauce]
+    - id: acid
+      role: lime
+      ingredients: [lime]
+    - id: herbs
+      role: soft herbs, plenty
+      accepts: soft herb
+    - id: aromatic
+      role: something oniony
+      ingredients: [shallot, scallion]
+      required: false
+    - id: heat
+      role: dried chile
+      ingredients: [dried-chile]
+      required: false
+    - id: lettuce
+      role: lettuce to wrap
+      ingredients: [lettuce]
+      required: false
+  method:
+    - Chop {protein} finely, or buy it minced.
+    - Cook it in a hot pan with a splash of water, stirring to break it up, until cooked through (poultry to 165°F / 74°C; minced pork and beef to 160°F / 71°C).
+    - Off the heat, season it with {sauce} and {acid}, a spoonful of each at a time, tasting as you go.
+    - Stir in {aromatic}, {herbs}, toasted rice powder and {heat}, and serve it warm with {lettuce} and sticky rice.
+- id: aloo-gobi
+  name: Aloo gobi
+  description: Potato and cauliflower cooked covered in their own steam with onion, ginger, garlic and spices until tender and dry; a Punjabi sabzi, usually eaten with roti or naan.
+  slots:
+    - id: vegetables
+      role: potato and cauliflower
+      ingredients: [potato, cauliflower]
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: tomato
+      role: tomato, if you use it
+      ingredients: [tomato]
+      required: false
+    - id: heat
+      role: some heat
+      accepts: heat
+      required: false
+    - id: spice
+      role: a spice blend to finish
+      ingredients: [garam-masala]
+      required: false
+    - id: acid
+      role: a squeeze of citrus
+      ingredients: [lemon, lime]
+      required: false
+    - id: herb
+      role: a soft herb to finish
+      ingredients: [cilantro]
+      required: false
+  method:
+    - Fry cumin seeds in oil until they sizzle, then cook {aromatic} until the onion is golden.
+    - Stir in ground coriander and turmeric with {tomato}, and cook until it's soft and the oil separates.
+    - Add {vegetables} and {heat}, fry them for a few minutes, then cover and cook over low heat without water, stirring once or twice, until tender and dry.
+    - Finish with {spice}, {acid} and {herb}.
+- id: dal-tadka
+  name: Dal tadka
+  description: Lentils simmered soft and cooked with onion, tomato and spices, then finished with a tadka, cumin, garlic and dried chile fried in hot ghee and poured over.
+  slots:
+    - id: lentils
+      role: lentils
+      ingredients: [lentils]
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: tomato
+      role: tomatoes
+      ingredients: [tomato]
+    - id: tadka
+      role: spices to fry in ghee
+      ingredients: [cumin, garlic, dried-chile]
+    - id: spice
+      role: a spice blend
+      ingredients: [garam-masala]
+      required: false
+    - id: herb
+      role: a soft herb to finish
+      ingredients: [cilantro]
+      required: false
+    - id: acid
+      role: lemon to serve
+      ingredients: [lemon]
+      required: false
+  method:
+    - Rinse {lentils} well and simmer them in water until soft, then mash them lightly.
+    - Fry {aromatic} until golden, stir in turmeric, chilli powder and {spice}, then {tomato} with salt, and cook until soft.
+    - Stir it into the lentils and simmer them together for 6 to 7 minutes.
+    - Fry {tadka} in ghee until fragrant, without letting the garlic brown, pour it over the dal, and serve it with {herb} and {acid}.
+- id: teriyaki
+  name: Teriyaki
+  description: Chicken or fish seared until golden, then glazed in the pan as soy sauce, sake, mirin and sugar reduce to a shine; teri is the shine and yaki the grilling.
+  slots:
+    - id: protein
+      role: something to glaze
+      ingredients: [chicken-thigh, chicken-breast, salmon]
+    - id: sauce
+      role: soy sauce
+      ingredients: [soy-sauce]
+    - id: mirin
+      role: mirin
+      ingredients: [mirin]
+    - id: vegetable
+      role: something crisp alongside
+      ingredients: [cabbage, carrot, bell-pepper]
+      required: false
+    - id: garnish
+      role: something to scatter
+      ingredients: [sesame-seeds, scallion, ginger]
+      required: false
+  method:
+    - Stir {sauce}, sake, {mirin} and sugar together until the sugar dissolves.
+    - Cook {protein}, skin side down, in a dry pan over medium heat until golden, turn it, and blot off the fat.
+    - When it's nearly cooked through (poultry to 165°F / 74°C; fish to 145°F / 63°C), pour in the sauce, cover for 30 seconds, then uncover and reduce it, turning, until glossy.
+    - Slice it and serve it with {vegetable}, {garnish} and rice.
+- id: eggplant-parmigiana
+  name: Eggplant parmigiana
+  description: Slices of fried eggplant layered with tomato sauce, mozzarella, Parmesan and basil and baked until bubbling; parmigiana di melanzane, common across southern Italy.
+  slots:
+    - id: eggplant
+      role: eggplant
+      ingredients: [eggplant]
+    - id: sauce
+      role: tomato sauce
+      ingredients: [tomato-sauce]
+    - id: cheese
+      role: a cheese that melts
+      ingredients: [mozzarella]
+    - id: grating
+      role: a hard cheese to grate
+      ingredients: [parmesan]
+    - id: herb
+      role: basil
+      ingredients: [basil]
+      required: false
+  method:
+    - Slice {eggplant} thinly, dry it well, dust it with flour and fry it in hot oil in batches until golden.
+    - Layer the slices in a baking dish with {sauce}, {cheese}, {grating} and {herb}.
+    - Finish with sauce and Parmesan, and bake it at 350°F / 180°C for about 30 minutes, until bubbling.
+    - Rest it for 10 minutes before you cut it.
+- id: moussaka
+  name: Moussaka
+  description: Layers of fried eggplant and roasted potato with a meat sauce scented with cinnamon, under a thick béchamel enriched with egg and cheese, and baked until golden; one of the most popular dishes in Greece.
+  slots:
+    - id: vegetables
+      role: eggplant and potato
+      ingredients: [eggplant, potato]
+    - id: protein
+      role: minced meat
+      ingredients: [beef]
+    - id: tomato
+      role: tomatoes
+      ingredients: [tomato]
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: sauce
+      role: béchamel
+      ingredients: [bechamel]
+    - id: cheese
+      role: a hard cheese to grate
+      ingredients: [parmesan]
+  method:
+    - Roast sliced potatoes from {vegetables} in a hot oven, and fry the eggplant in hot oil, until both are golden and tender.
+    - Brown {protein} with {aromatic}, add {tomato}, and simmer it until very thick.
+    - Make {sauce}, then whisk in eggs, warmed first with a little of the hot sauce, and some of {cheese}.
+    - Layer the potatoes, cheese and eggplant, then the meat sauce, more eggplant and the béchamel, and bake it at 400°F / 200°C until golden; rest it before you slice it.
+- id: fesenjan
+  name: Fesenjan
+  description: Chicken simmered slowly with fried onion in a thick sauce of ground walnuts and pomegranate, tangy with a hint of sweetness, and served over rice; a Persian khoresh.
+  slots:
+    - id: protein
+      role: chicken
+      ingredients: [chicken-thigh, chicken-breast]
+    - id: nuts
+      role: walnuts
+      ingredients: [walnuts]
+    - id: sour
+      role: pomegranate
+      ingredients: [pomegranate-molasses]
+    - id: aromatic
+      role: onion to fry
+      ingredients: [onion]
+    - id: rice
+      role: rice to serve
+      ingredients: [rice]
+      required: false
+  method:
+    - Grind {nuts} to a paste, adding a little cold water until it turns beige.
+    - Fry sliced {aromatic} until golden brown, then add {protein} to the pot with the onion over it.
+    - Spoon over the walnut paste and {sour}, bring it to a boil, then cover and simmer it gently for about 1½ hours, stirring every 15 minutes so it doesn't stick, until thick and the chicken is tender.
+    - Serve it over {rice}, scattered with pomegranate seeds.
+- id: tortilla-espanola
+  name: Tortilla española
+  description: Thin slices of potato and onion cooked slowly in plenty of olive oil until soft, soaked in beaten egg, then set in a pan and turned over on a plate; Spain's potato omelette, served in wedges hot or at room temperature.
+  slots:
+    - id: potato
+      role: potatoes
+      ingredients: [potato]
+    - id: eggs
+      role: eggs
+      ingredients: [eggs]
+    - id: aromatic
+      role: onion
+      ingredients: [onion]
+      required: false
+    - id: side
+      role: something alongside
+      ingredients: [tomato, olives, manchego]
+      required: false
+  method:
+    - Slice {potato} and {aromatic} thinly and cook them gently in enough olive oil to cover until tender but not browned, then drain them, keeping the oil.
+    - Beat {eggs} with salt and pepper, stir in the warm potato and leave it to soak for 10 minutes.
+    - Pour it into a hot pan with a little of the oil, flatten it, and cook it over medium-low heat until the bottom is golden and the top barely runny.
+    - Slide it onto a plate, turn it back into the pan, and cook it until set in the middle, 160°F / 71°C. Serve it in wedges with {side}.
+- id: ceviche
+  name: Ceviche
+  description: Very fresh raw fish cut into cubes, salted and tossed with lime juice, chile and thinly sliced red onion at the last minute; in Peru it's eaten with sweet potato and corn.
+  slots:
+    - id: fish
+      role: white fish sold for eating raw
+      ingredients: [sea-bass]
+    - id: acid
+      role: lime
+      ingredients: [lime]
+    - id: heat
+      role: a fresh chile
+      ingredients: [chile]
+    - id: aromatic
+      role: red onion
+      ingredients: [onion]
+    - id: herb
+      role: cilantro
+      ingredients: [cilantro]
+      required: false
+    - id: sides
+      role: something sweet alongside
+      ingredients: [sweet-potato, sweet-corn]
+      required: false
+  method:
+    - Cut {fish} into cubes and keep it cold.
+    - Season it with salt, and toss it with {heat} and some of {herb}.
+    - At the last minute, pour over freshly squeezed {acid}, toss it gently, and add thinly sliced {aromatic} and the rest of the herb.
+    - Serve it straight away, with {sides}.
+- id: enfrijoladas
+  name: Enfrijoladas
+  description: Corn tortillas softened in hot oil, dipped in a black bean sauce scented with avocado leaf and chile, folded and topped with fresh cheese and onion; a breakfast staple in Oaxaca.
+  slots:
+    - id: tortillas
+      role: corn tortillas
+      ingredients: [corn-tortillas]
+    - id: beans
+      role: black beans
+      ingredients: [black-beans]
+    - id: aromatic
+      role: onion and garlic
+      ingredients: [onion, garlic]
+      required: false
+    - id: heat
+      role: a dried chile
+      ingredients: [dried-chile]
+      required: false
+    - id: herb
+      role: epazote
+      ingredients: [epazote]
+      required: false
+    - id: cheese
+      role: a melting cheese
+      ingredients: [mozzarella]
+      required: false
+    - id: egg
+      role: an egg on top
+      ingredients: [eggs]
+      required: false
+  method:
+    - Simmer {beans} with {aromatic} and avocado leaves until soft, then stir in {herb}.
+    - Blend them with toasted {heat} and some of their broth until smooth, and cook it in a little oil until it simmers and is as thick as heavy cream.
+    - Fry {tortillas} one at a time in hot oil until soft, then dip each in the hot sauce and fold it.
+    - Spoon over more sauce and top with {cheese} and sliced onion, or a fried {egg}.
+- id: shrimp-and-grits
+  name: Shrimp and grits
+  description: Grits cooked slowly until silky and finished with butter, under shrimp seared with bacon and scallion in a quick sauce of stock, lemon and hot sauce; common from Charleston to Savannah.
+  slots:
+    - id: grits
+      role: grits
+      ingredients: [grits]
+    - id: shrimp
+      role: shrimp
+      ingredients: [shrimp]
+    - id: aromatic
+      role: an aromatic
+      accepts: aromatic
+    - id: acid
+      role: lemon
+      ingredients: [lemon]
+    - id: fat
+      role: bacon
+      ingredients: [bacon]
+      required: false
+    - id: stock
+      role: a stock
+      ingredients: [chicken-stock]
+      required: false
+    - id: heat
+      role: some heat
+      ingredients: [hot-sauce, dried-chile]
+      required: false
+  method:
+    - Whisk {grits} slowly into boiling salted water, then simmer them, loosely covered and stirring often, until silky, and stir in butter.
+    - Cook {fat} until crisp, lift it out, and soften {aromatic} in a little of its fat.
+    - Sear {shrimp} until pink and opaque, 145°F / 63°C, and lift them out.
+    - Stir in {stock} whisked with a little flour, simmer it until it thickens, add {acid} and {heat}, return the shrimp, and spoon it over the grits with the bacon.

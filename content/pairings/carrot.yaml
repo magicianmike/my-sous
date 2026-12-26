@@ -83,13 +83,15 @@
       url: https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
 
 - ingredients: [mushrooms, carrot]
-  cuisines: [midwestern]
+  cuisines: [midwestern, korean]
   reasons:
     - category: tradition
       note: "Mushrooms and carrots are softened together for Minnesota chicken wild rice soup."
   citations:
     - title: "Minnesota Chicken Wild Rice Soup, Megan Porta, Pip and Ebby"
       url: https://pipandebby.com/pip-ebby/slow-cooker-chicken-wild-rice-soup/
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/
 
 - ingredients: [celery, carrot]
   cuisines: [midwestern, french]

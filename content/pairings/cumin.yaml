@@ -134,3 +134,12 @@
   citations:
     - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
       url: https://www.loveandlemons.com/pumpkin-soup-recipe/
+
+- ingredients: [cumin, lentils]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Cumin seeds fried in ghee and poured over cooked lentils, the tadka, perfume the whole pot."
+  citations:
+    - title: "Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes"
+      url: https://www.indianhealthyrecipes.com/dal-tadka/

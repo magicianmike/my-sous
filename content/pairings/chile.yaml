@@ -154,3 +154,14 @@
       url: https://rachelcooksthai.com/easy-chicken-satay/
     - title: "All About the Banh Mi (Vietnamese Sandwich), Vicky Pham"
       url: https://vickypham.com/blog/banh-mi/
+
+- ingredients: [chile, sea-bass]
+  cuisines: [peruvian]
+  reasons:
+    - category: tradition
+      note: "A fresh chile such as ají limo is tossed with the fish for ceviche."
+  citations:
+    - title: "Receta de ceviche, Darwin Robles, Infobae"
+      url: https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+    - title: "Ceviche Tradicional con Leche de Tigre, CIA Foodies (The Culinary Institute of America)"
+      url: https://www.ciafoodies.com/ceviche-tradicional-con-leche-de-tigre-peruvian-ceviche-with-leche-de-tigre/

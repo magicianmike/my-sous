@@ -190,6 +190,12 @@
   citations:
     - title: "Pasta alla Norma, la ricetta originale catanese, Dissapore"
       url: https://www.dissapore.com/ricette/pasta-alla-norma/
+    - title: "Parmigiana di Melanzane, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/eggplant-parmigiana/
+    - title: "Eggplant Parmigiana, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/eggplant-parmigiana/
+    - title: "Parmigiana di melanzane, GialloZafferano"
+      url: https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
 
 - ingredients: [thai-basil, eggplant]
   cuisines: [thai]
@@ -243,3 +249,38 @@
       url: https://www.loveandlemons.com/ratatouille-recipe/
     - title: "Ratatouille, Nagi Maehashi, RecipeTin Eats"
       url: https://www.recipetineats.com/ratatouille/
+
+- ingredients: [eggplant, mozzarella]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Fried eggplant layered with mozzarella and tomato sauce is parmigiana di melanzane, as it's made in Campania."
+  citations:
+    - title: "Parmigiana di Melanzane, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/eggplant-parmigiana/
+    - title: "Eggplant Parmigiana, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/eggplant-parmigiana/
+    - title: "Parmigiana di melanzane, GialloZafferano"
+      url: https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
+
+- ingredients: [eggplant, parmesan]
+  cuisines: [southern-italian]
+  reasons:
+    - category: tradition
+      note: "Parmesan grated between the layers of a parmigiana salts the fried eggplant and browns on top."
+  citations:
+    - title: "Parmigiana di Melanzane, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/eggplant-parmigiana/
+    - title: "Eggplant Parmigiana, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/eggplant-parmigiana/
+    - title: "Parmigiana di melanzane, GialloZafferano"
+      url: https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
+
+- ingredients: [eggplant, potato]
+  cuisines: [greek]
+  reasons:
+    - category: texture
+      note: "In moussaka, a layer of roasted potato gives the soft fried eggplant above it something firm to rest on."
+  citations:
+    - title: "Greek Classic Moussaka, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/moussaka/

@@ -1,0 +1,10 @@
+- ingredients: [grits, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Shrimp in a quick pan sauce over silky grits is common from Charleston to Savannah."
+  citations:
+    - title: "Shrimp and Grits, Anson Mills"
+      url: https://ansonmills.com/recipes/459
+    - title: "Shrimp and Grits, Stacey Little, Southern Bite"
+      url: https://southernbite.com/shrimp-and-grits/

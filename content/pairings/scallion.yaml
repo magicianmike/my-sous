@@ -8,10 +8,34 @@
       url: https://www.justonecookbook.com/tonjiru/
 
 - ingredients: [soy-sauce, scallion]
-  cuisines: [cantonese]
+  cuisines: [cantonese, japanese]
   reasons:
     - category: tradition
       note: "Cantonese cooks pour hot oil and seasoned soy over steamed fish topped with scallion and ginger."
   citations:
     - title: "Steamed Whole Fish, Chinese Style, The Woks of Life"
       url: https://thewoksoflife.com/steamed-whole-fish/
+    - title: "Chicken Teriyaki (Grilled), Marc Matsumoto, Norecipes"
+      url: https://norecipes.com/chicken-teriyaki-recipe/
+
+- ingredients: [scallion, sea-bass]
+  cuisines: [cantonese]
+  reasons:
+    - category: tradition
+      note: "Scallion laid over steamed fish and sizzled with hot oil is how many Cantonese cooks finish the dish."
+  citations:
+    - title: "Steamed Fish, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-fish
+    - title: "Steamed Fish with Black Bean Sauce, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/steamed-fish/
+
+- ingredients: [scallion, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Green onion is softened in the bacon fat for the shrimp's sauce and scattered over to finish."
+  citations:
+    - title: "Shrimp and Grits, Stacey Little, Southern Bite"
+      url: https://southernbite.com/shrimp-and-grits/
+    - title: "Shrimp and Grits, Anson Mills"
+      url: https://ansonmills.com/recipes/459

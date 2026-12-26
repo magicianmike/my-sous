@@ -172,3 +172,25 @@
       url: https://www.eatperu.com/arroz-con-pollo/
     - title: "Peruvian Herbs: Food, Medicine and Culture All in One, Eat Peru"
       url: https://www.eatperu.com/peruvian-herbs/
+
+- ingredients: [cilantro, sea-bass]
+  cuisines: [cantonese, peruvian]
+  reasons:
+    - category: tradition
+      note: "Cilantro sprigs finish Cantonese steamed fish, with the scallion and hot oil."
+  citations:
+    - title: "Steamed Fish, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-fish
+    - title: "Receta de ceviche, Darwin Robles, Infobae"
+      url: https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+    - title: "Ceviche Tradicional con Leche de Tigre, CIA Foodies (The Culinary Institute of America)"
+      url: https://www.ciafoodies.com/ceviche-tradicional-con-leche-de-tigre-peruvian-ceviche-with-leche-de-tigre/
+
+- ingredients: [cilantro, lentils]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Chopped cilantro finishes dal tadka."
+  citations:
+    - title: "Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes"
+      url: https://www.indianhealthyrecipes.com/dal-tadka/

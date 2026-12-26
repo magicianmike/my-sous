@@ -1,7 +1,7 @@
 ---
 name: Bean sprouts
 category: produce
-cuisines: [vietnamese]
+cuisines: [vietnamese, korean]
 slotTypes: [vegetable, garnish]
 tip: Blanch them for a few seconds, or drop them into hot soup at the table, so they warm through and stay crunchy.
 culturalContext: A handful of bean sprouts goes into a bowl of phở with Thai basil and chile, and some cooks tuck them into fresh spring rolls.

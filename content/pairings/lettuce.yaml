@@ -10,13 +10,15 @@
       url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
 
 - ingredients: [lettuce, mint]
-  cuisines: [vietnamese]
+  cuisines: [vietnamese, thai]
   reasons:
     - category: tradition
       note: "Green leaf lettuce and mint are the most common greens in Vietnamese fresh spring rolls."
   citations:
     - title: "Vietnamese Spring Rolls (Gỏi Cuốn) with Peanut Dipping Sauce, Huy Vu, Hungry Huy"
       url: https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/
+    - title: "Larb Lettuce Cups, Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/larb/
 
 - ingredients: [lettuce, perilla]
   cuisines: [vietnamese]

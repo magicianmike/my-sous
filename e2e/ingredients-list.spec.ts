@@ -108,11 +108,11 @@ test("typing in the Ingredients page's search narrows the list below it, with a 
   await filter(page).fill("ba");
   const main = page.getByRole("main");
   await expect(page.getByRole("listbox")).toHaveCount(0);
-  await expect(main.locator(".ingredient-shelf-section h2")).toHaveText(["Herbs", "Produce", "Meat", "Condiments"]);
+  await expect(main.locator(".ingredient-shelf-section h2")).toHaveText(["Herbs", "Produce", "Meat", "Fish and seafood", "Condiments"]);
   // The kinds, where there are any (a phone has the search alone), narrow with the shelves.
-  if (!isMobile) await expect(main.getByRole("navigation", { name: "Kinds" }).getByRole("link")).toHaveText(["Herbs", "Produce", "Meat", "Condiments"]);
-  await expect(main.locator(".ingredient-shelf").getByRole("link")).toHaveText(["Basil", "Bay leaf", "Thai basil", "Cabbage", "Rutabaga", "Bacon", "Doubanjiang"]);
-  await expect(page.getByText("7 ingredients match.")).toBeVisible();
+  if (!isMobile) await expect(main.getByRole("navigation", { name: "Kinds" }).getByRole("link")).toHaveText(["Herbs", "Produce", "Meat", "Fish and seafood", "Condiments"]);
+  await expect(main.locator(".ingredient-shelf").getByRole("link")).toHaveText(["Basil", "Bay leaf", "Thai basil", "Cabbage", "Rutabaga", "Bacon", "Sea bass", "Doubanjiang"]);
+  await expect(page.getByText("8 ingredients match.")).toBeVisible();
 });
 
 test("a name the Ingredients page doesn't have says so, and clearing shows every Ingredient", async ({ page }) => {

@@ -1,0 +1,155 @@
+# Research for round 10: dishes
+
+Thirteen dishes for Cuisines MySous already has, most built from Ingredients it already has. No new Cuisines.
+
+- **Dishes:** Bibimbap (Korean), Steamed fish (Cantonese), Larb (Thai), Aloo gobi and Dal tadka (Punjabi), Teriyaki (Japanese), Eggplant parmigiana (Southern Italian), Moussaka (Greek, nesting Béchamel), Fesenjan (Persian), Tortilla española (Spanish), Ceviche (Peruvian), Enfrijoladas (Oaxacan) and Shrimp and grits (Southern US).
+- **New Ingredients**, each needed by a dish: lentils (dal), mirin (teriyaki), walnuts (fesenjan), black beans and corn tortillas (enfrijoladas), grits (shrimp and grits) and sea bass (ceviche, steamed fish).
+
+## Method
+
+- Every URL cited here was fetched and read during this research. Quotes are verbatim, as the fetch tool returned them. "(paraphrase)" marks text that isn't, and "(translation)" marks a translation of a Spanish or Italian quote.
+- Left out, or narrowed: lamb in moussaka (the one moussaka page that loaded uses beef only); a ginger-scallion version from The Woks of Life (only its black bean page was read); ají limo (no Ingredient for it, so ceviche takes a fresh chile).
+- Refused or gone: Maangchi (403), Hot Thai Kitchen (402), Just One Cookbook (403, every page), My Greek Dish moussaka (404), The Caspian Chef fesenjan (404), Spain on a Fork, RecipeTin Eats' tortilla, spain.info (404), The Mediterranean Dish (403), NPR (timed out), Eat Peru and Peru Delights (404), Mexico in My Kitchen (403), Rick Bayless's enfrijoladas (404), South Your Mouth's shrimp and grits (404). ImportFood's larb link led to a mango page.
+- Eggs in bibimbap and the tortilla are held to the existing egg guidance; raw fish in ceviche to the FDA's.
+- No *Flavour Thesaurus*, *Flavor Bible* or compound data (ADR 0001).
+
+## Sources
+
+- **[KB-bibimbap]** Bibimbap, Korean Bapsang. https://www.koreanbapsang.com/bibimbap/
+  - Serves 4. Short grain rice; beef marinated in soy sauce, sugar, sesame oil, rice wine, garlic and scallion; bean sprouts, spinach, cucumbers, mushrooms, carrots; gochujang sauce with sugar, sesame oil and water; eggs optional (paraphrase).
+  - "Bibimbap (비빔밥) is a large bowl of rice topped with an array of individually prepared vegetables and meat and served with a gochujang (고추장) sauce."
+  - "The most famous bibimbap, however, comes from Jeonju, the capital city of North Jeolla Province."
+  - "The mixing usually happens at the table by the diner."
+  - "At home, we often make this dish using the side dishes left over from previous meals."
+  - "Season individual toppings lightly, as everything will be mixed with a gochujang sauce."
+  - "Blanch the spinach in salted boiling water only until wilted, about 40 seconds."
+  - "An egg can be sunny-side up, or fully cooked."
+- **[MWL-fish]** Steamed Fish, Daddy Lau, Made With Lau. https://www.madewithlau.com/recipes/steamed-fish
+  - 1 lb tilapia, ginger, green onion, optional dried mandarin peel and dried chili, cilantro; a sauce of ground bean sauce, light soy, white pepper, salt, sugar, cornstarch and oil; steamed about 12 minutes, then hot corn oil poured over (paraphrase).
+  - "The essential dish for your classic Cantonese dinner!"
+  - "it's a required dish at traditional Chinese banquets, holidays, and celebrations (especially for Lunar New Year!)"
+  - "The water needs to be boiling before we start steaming."
+  - "If it's overcooked, the meat will be too tough. The skin may also break."
+  - "A neutral oil is best! We used refined olive oil in our sauce and corn oil as our hot finishing oil."
+- **[WOL-fish]** Steamed Fish with Black Bean Sauce, Bill Leung, The Woks of Life. https://thewoksoflife.com/steamed-fish/
+  - "In general, Chinese like a more delicate white fish for steaming."
+  - Fillets 3 to 7 minutes, whole fish 6 to 10 (paraphrase). "Adjust the heat so the water is a steady simmer, not a rolling boil." "Once the timer goes off, use an instant read thermometer to check the fish has reached 140°F/60°C." (carryover to 145°F / 63°C, paraphrase)
+  - "Top with the remaining scallions and serve immediately!"
+- **[RCT-larb]** Larb Lettuce Cups, Rachel, Rachel Cooks Thai. https://rachelcooksthai.com/larb/
+  - Ground chicken, water, shallot, mint, cilantro, fish sauce, lime juice, toasted rice, chili flakes, butter lettuce (paraphrase).
+  - "Add 2 Tablespoons of water (it should sizzle immediately)"
+  - "Prepare your toasted rice by heating uncooked sticky rice on medium heat until it turns golden brown."
+  - "Add the fish sauce and lime juice to the cooked chicken, starting with 1 Tablespoon of each and adjusting as needed according to your tastes."
+  - "The crispiness of the lettuce leaf balances the soft texture of the ground meat; the coolness of the lettuce counteracts the heat of the roasted chili flakes."
+  - "This is, after all, how it is generally eaten in Thailand." (of sticky rice)
+- **[TFT-aloo]** Cauliflower and Potato Curry (Aloo Gobi), Izzah Cheema, Tea for Turmeric. https://www.teaforturmeric.com/aloo-gobi/
+  - Cumin seeds, onion, garlic, ginger, tomatoes, coriander, cumin, turmeric, red chili, black pepper, cauliflower, potatoes, green chili, garam masala, lemon or lime juice, cilantro; covered on low-medium about 25 minutes (paraphrase).
+  - "Aloo Gobi can be traced back to Punjab (a region in North India & Pakistan), and like many Punjabi dishes, it’s frequently found on restaurant menus."
+  - "Cauliflower and potatoes are both flavor-absorbing vegetables (similar to zucchini), so it’s no surprise that they make an amazing curry."
+  - "Adding water can lead to flavorless, soggy vegetables."
+  - "If you add the tomatoes too early, the acid in the tomatoes prevents the onions from browning well"
+  - "Like most curries with drier consistencies, Aloo Gobi is usually served with roti, naan, or other bread."
+- **[IAAP-aloo]** Stovetop: Punjabi Aloo Gobi, Anupy Singla, Indian As Apple Pie. https://www.indianasapplepie.com/blogs/indian-as-apple-pie/aloo-gobi
+  - "Not a curry (gravy), sabzi is a dish in Indian cuisine that is dry with little to no moisture."
+  - "Some recipes do call for tomatoes, but for me, I prefer not to add tomatoes to my dishes"
+  - "Because cauliflower will take less time to cook, make the florets about twice the size of the potato."
+  - "You are basically cooking the veggies in their own natural steam as you draw out the moisture from the vegetables that are cooking."
+- **[SR-dal]** Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes. https://www.indianhealthyrecipes.com/dal-tadka/
+  - Toor dal (or with moong dal or red lentils); cumin, garlic, ginger, onion, green chilli, tomatoes, turmeric, chilli powder, garam masala, kasuri methi, coriander leaves, lemon; tadka of ghee, cumin, dried red chilies, garlic, hing and chilli powder (paraphrase).
+  - "While Dal is an Indian word for lentils, Tadka is a process of frying & blooming spices, herbs and garlic in fats such as ghee or oil."
+  - "Do not brown the garlic as it can taste bitter."
+  - Pot method: soak in hot water at least 30 minutes, then simmer 20 to 30 minutes (paraphrase).
+  - "This dal tadka pairs very well with any kind of roti, chapati, paratha, butter naan or plain steamed rice."
+  - "I prefer using fresh lemon juice while serving."
+- **[RTJ-teriyaki]** Teriyaki Chicken, Yumiko, RecipeTin Japan. https://japan.recipetineats.com/teriyaki-chicken/
+  - Serves 2: 350 g skin-on thigh; 1½ tbsp each soy sauce, sake and mirin, 2 tsp sugar; served on shredded cabbage, carrot and capsicum (paraphrase).
+  - "The Teriyaki Sauce is made with 1 part soy sauce + 1 part cooking sake + 1 part mirin + about ½ part sugar."
+  - "Note that there is no garlic and no ginger in the traditional Teriyaki Sauce."
+  - "Do not add oil to the frying pan when cooking the chicken."
+  - "It is important to remove the excess oil as much as possible. Too much oil from the fat prevents the teriyaki sauce from sticking to the meat."
+  - "If you place sliced Teriyaki Chicken over the rice with extra sauce poured on it, you get a Teriyaki Chicken Don (Teriyaki Chicken on Rice)."
+- **[NR-teriyaki]** Chicken Teriyaki (Grilled), Marc Matsumoto, Norecipes. https://norecipes.com/chicken-teriyaki-recipe/
+  - "Teri refers to the lacquered sheen that teriyaki sauce develops on the surface of the chicken, while yaki means grilled."
+  - "Chicken Teriyaki (鳥照り焼き) is a lunchtime staple in Japan, filling bento boxes being carted off to offices and schools alike."
+  - "Ginger, sesame seeds, green onions, and chili are garnishes that are occasionally added after the chicken has been cooked."
+- **[KIK-mirin]** Mirin / Japanese Sweet Rice Wine, Kikkoman glossary. https://www.kikkoman.com/en/cookbook/glossary/mirin.html
+  - "Mirin (みりん in Japanese) is a Japanese seasoning that imparts sweetness, richness and umami to cuisine."
+  - "Various sugars contained in mirin impart luster and glaze to ingredients."
+  - "Mirin is said to be a seasoning that matches well with soy sauce."
+  - "Mirin's alcohol content is around 14%, but most of that evaporates when heated and cooked."
+  - "Hon mirin was enjoyed as a beverage from around the Sengoku period (about the 16th century) in Japan, but in the late Edo period (19th century), together with the development of food culture, it came to be used as a "seasoning" in grilled, steamed, and simmered dishes."
+- **[RFI-parm]** Parmigiana di Melanzane, Silvana Nava, Recipes from Italy. https://www.recipesfromitaly.com/eggplant-parmigiana/
+  - 2 eggplants, passata, flour, Parmigiano, mozzarella, olive oil, basil, garlic in the sauce; 350°F / 180°C about 30 minutes; rest 10 (paraphrase).
+  - "In Sicily, for example, they use Caciocavallo cheese, in Campania mozzarella cheese or buffalo mozzarella."
+  - "Place them on a plate and sprinkle with a little coarse salt to make them lose their bitter water."
+- **[NB-parm]** Eggplant Parmigiana, Guido Pedrelli, Nonna Box. https://nonnabox.com/eggplant-parmigiana/
+  - "Fry the eggplant in a single layer in batches. The eggplant can not properly brown if you crowd the pan."
+  - "No garlic cloves were used in this recipe for a reason. Traditional eggplant parmesan does not include garlic."
+  - "first seen in the cookbook Cucina Teorico-Pratica by Ippolito Cavalcanti, published in 1837"
+- **[GZ-parm]** Parmigiana di melanzane, GialloZafferano. https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
+  - "Friggete le melanzane in olio già caldo a 170° immergendo pochi pezzi alla volta" (translation: fry in oil already at 170°C, a few pieces at a time).
+  - "Il passaggio di far spurgare le melanzane non è necessario per via delle caratteristiche delle varietà" (translation: salting isn't needed with today's varieties).
+- **[DD-moussaka]** Greek Classic Moussaka, Dimitras Dishes. https://www.dimitrasdishes.com/moussaka/
+  - Eggplants, potatoes roasted at 425°F / 220°C, Parmesan or kefalotyri; béchamel of milk, olive oil, flour, nutmeg, Parmesan, eggs and yolks; meat sauce of onion, garlic, ground beef, crushed tomatoes, bay, cinnamon, oregano; baked at 400°F / 200°C for 45 minutes to 1 hour, rested about 45 minutes (paraphrase).
+  - "Moussaka is classic Greek comfort food. It's one of the most popular dishes in Greece and one of my all-time favorites."
+  - "Traditionally, the meat mixture in Greek moussaka has cinnamon, nutmeg, and sometimes even allspice."
+  - "Make sure your oil is nice and hot so your eggplant doesn't absorb too much."
+  - "Tempering will prevent the eggs from scrambling when added to the cream sauce."
+  - "Serve with a green salad."
+- **[PM-fesenjan]** Khoresh Fesenjan, Homa, Persian Mama. https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/
+  - Fried onions, chicken drumsticks or thighs, 8 oz walnuts, cold water, 1 cup pomegranate concentrate, salt, pepper; 15 minutes on medium-low, then 1 hour 15 on low (paraphrase).
+  - "Khoresh Fesenjan is served over saffron rice and is made using several different methods"
+  - "Some make it with small meatballs, some with turkey, and I make it with chicken."
+  - "The walnuts add a wonderful nutty taste to make all the flavors come together in a rich sauce."
+  - "This is more sour than the concentrate and in case this is your only option at the market, just add 1-2 tsp sugar." (of pomegranate molasses)
+  - "The pomegranate concentrate tends to stick and burn fairly quickly so avoid high heat."
+- **[SK-tortilla]** Tortilla de Patatas (Tortilla Española), Deb Perelman, Smitten Kitchen. https://smittenkitchen.com/2007/09/tortilla-de-patatas/
+  - Yukon gold potatoes, a small onion, 1 cup olive oil, 7 eggs, salt and pepper; potatoes and onion cooked in the oil 15 minutes without browning, drained, soaked in the egg 10 minutes, cooked, flipped, 3 to 4 minutes more (paraphrase).
+  - "If you have 10 minutes, definitely let them soak together for that long; it makes a difference in how well the finally tortilla stays together."
+  - "With your hands in potholders, invert the skillet over the plate, take a deep breath, and flip it back into the skillet."
+  - "This also goes well with a simple tomato salad, green olives, some aged manchego cheese, and/or some jamón serrano."
+  - "I always save my cooking oil from this omelet in a jar in the fridge"
+- **[RTE-ceviche]** Ceviche, Nagi Maehashi, RecipeTin Eats. https://www.recipetineats.com/ceviche/
+  - "The ONLY fish you should use for ceviche is sashimi-grade fish that is suitable for raw consumption."
+  - "In Peru it’s served as a meal with corn on the cob, slices of cooked sweet potato and sometimes with rice."
+  - "Ceviche will be good for 20 minutes or so, then fish will start to overcook and firm up. Do not leave overnight (for food safety reasons)."
+- **[IB-ceviche]** Receta de ceviche, Darwin Robles, Infobae. https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+  - 800 g raw-grade fish (sole, corvina, grouper), 12 to 15 Peruvian limes, a red onion, ají limo, culantro, salt; sweet potato, corn, cancha (paraphrase).
+  - "El camote aporta dulzor y el choclo una textura suave que contrasta con la acidez del limón, el picante del ají y la frescura del pescado." (translation: the sweet potato brings sweetness and the corn a soft texture against the lime's acidity, the chile's heat and the fresh fish.)
+  - "Importante sobre la seguridad alimentaria: el limón no cocina el pescado de forma equivalente al calor ni lo vuelve automáticamente seguro." (translation: lime doesn't cook fish the way heat does, nor make it safe.)
+  - "Evita exprimir los limones con demasiada fuerza hasta triturar la cáscara, porque puede aportar sabores amargos." (translation: don't squeeze so hard you crush the peel; it turns bitter.)
+  - "Corta la cebolla en pluma fina: aporta textura crujiente sin dominar el plato." (translation: thin strips of onion add crunch without taking over.)
+- **[CIA-ceviche]** Ceviche Tradicional con Leche de Tigre, CIA Foodies (The Culinary Institute of America). https://www.ciafoodies.com/ceviche-tradicional-con-leche-de-tigre-peruvian-ceviche-with-leche-de-tigre/
+  - "Toss the fish with the salt for several minutes to release the natural juices from the fish."
+  - "Set the ceviche over an ice bath to maintain freshness and refrigerate."
+  - "2 lb flounder, sea bass, tilapa, or other white fleshed fish (freshest possible)"
+- **[LR-ceviche]** Receta del ceviche peruano carretillero, La República. https://larepublica.pe/recetas/185544-receta-del-ceviche-peruano-carretillero-buenazo-food-peruvian-comida-peruana
+  - "Este es considerado un plato bandera de Perú teniendo así su día nacional el cual se celebra el 28 de junio de todos los años." (translation: a flagship dish of Peru, with a national day each 28 June.)
+- **[FDA-seafood]** Selecting and Serving Fresh and Frozen Seafood Safely, U.S. Food and Drug Administration. https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely
+  - "if you choose to eat raw fish anyway, one rule of thumb is to eat fish that has been previously frozen."
+  - "However, be aware that freezing doesn't kill all harmful germs. That's why the safest route is to cook your seafood."
+  - At-risk groups should avoid "Raw or undercooked fish or shellfish, or food containing raw or undercooked seafood (for example, sashimi) found in some sushi or ceviche."
+- **[GZ-enf]** Enfrijoladas, Fernando Lopez, Guelaguetza. https://www.ilovemole.com/blogs/recipes/enfrijoladas
+  - Dried Oaxacan black beans cooked with onion, garlic and avocado leaves, then epazote and salt; blended with a toasted chile de árbol and broth; 12 corn tortillas fried soft and dipped; Oaxaca cheese or low-moisture mozzarella, queso fresco, onion, parsley (paraphrase).
+  - "Enfrijoladas are a staple breakfast dish in Oaxaca."
+  - "(The consistency should be similar to heavy cream; stir in water or additional reserved cooking broth, 1/4 cup at a time, if needed to loosen.)"
+  - "You can make the beans ahead of time. They keep great in the fridge for up to three days."
+- **[SP-enf]** Mañana 5 en Oaxaca: Enfrijoladas, Slow Plates. https://slowplates.blogspot.com/2015/07/manana-5-enfrijoladas.html
+  - "Enfrijoladas are corn tortillas that are fried, folded into quarters, and then briefly cooked in a black bean sauce before being served for breakfast with an egg."
+  - "If they were made for la comida (big mid-day meal), they would be served with cecina de puerco (cured pork) instead."
+- **[RB-beans]** Oaxacan Black Beans with Avocado Leaf, Rick Bayless. https://rickbayless.com/recipe/oaxacan-black-beans-with-avocado-leaf
+  - "In Mexico, fresh as well as dried leaves are available, though, as with bay leaves, dried ones have excellent flavor."
+  - "These beans are wonderful (and common in Oaxaca) spread on crisp tostadas or Oaxacan tlayudas topped with fresh cheese (crumbled) or Oaxacan quesillo (pulled into strings) and roasted tomatillo salsa made with serrano chiles or the smoky chile pasilla oaxaqueño."
+- **[MP-enf]** Enfrijoladas Made With Peruano Beans, Mexican Please. https://www.mexicanplease.com/enfrijoladas/
+  - "just keep in mind that canned beans might need a bit more added flavor compared to home-cooked beans."
+  - "If your batch seems thin just let it simmer for 5-10 minutes and it will thicken up."
+- **[SB-sg]** Shrimp and Grits, Stacey Little, Southern Bite. https://southernbite.com/shrimp-and-grits/
+  - Old fashioned grits with cream cheese and butter; bacon, green onions, garlic, shrimp, flour, chicken or seafood broth, lemon, hot sauce (paraphrase).
+  - "It's inspired by the iconic Crook's Corner shrimp and grits from Chapel Hill, North Carolina."
+  - "Grits should be silky, not gritty. Creamy, not runny."
+  - "Don't overcook the shrimp. They go from tender to rubbery real fast."
+- **[AM-sg]** Shrimp and Grits, Anson Mills. https://ansonmills.com/recipes/459
+  - Shrimp, a stock of their shells with onion, celery, garlic, thyme, bay and lemon zest; bacon or country ham, shallots, red pepper flakes, butter and flour; coarse white grits; scallion (paraphrase).
+  - "The renaissance of regional Southern fare some two decades ago landed shrimp and grits on every menu from Charleston to Savannah"
+  - "Classic shrimp and grits, shown here with Anson Mills Coarse White Grits, should ring with the flavor of shrimp."
+  - "Frankly wrong are ingredients like bell peppers and sausage—save them for the jambalaya."

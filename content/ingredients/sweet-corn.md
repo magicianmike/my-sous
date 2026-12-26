@@ -1,7 +1,7 @@
 ---
 name: Sweet corn
 category: produce
-cuisines: [midwestern]
+cuisines: [midwestern, peruvian]
 slotTypes: [vegetable]
 tip: Cut the kernels straight off the cob into a wide bowl; out of season, frozen corn works in a casserole.
 culturalContext: Sweet corn and green beans go into a Minnesota tater tot hotdish with the ground beef, and a Minnesota cook caramelises fresh corn in bacon fat for hers.

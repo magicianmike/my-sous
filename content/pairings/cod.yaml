@@ -60,7 +60,7 @@
       url: https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/
 
 - ingredients: [cod, ginger]
-  cuisines: [punjabi]
+  cuisines: [punjabi, cantonese]
   reasons:
     - category: aromatic bridge
       note: "Ginger-garlic paste seasons Amritsari fish, and ginger cooks into Punjabi fish curry."
@@ -69,6 +69,8 @@
       url: https://www.chefkunalkapur.com/recipe/amritsari-fish-fry/
     - title: "Fish Curry (Fish Masala), Izzah Cheema, Tea for Turmeric"
       url: https://www.teaforturmeric.com/fish-curry-fish-masala/
+    - title: "Steamed Fish, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-fish
 
 - ingredients: [cod, tomato]
   cuisines: [punjabi, southern-italian]

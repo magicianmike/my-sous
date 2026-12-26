@@ -1,0 +1,8 @@
+- ingredients: [hot-sauce, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "A few dashes of hot sauce give shrimp and grits a little kick."
+  citations:
+    - title: "Shrimp and Grits, Stacey Little, Southern Bite"
+      url: https://southernbite.com/shrimp-and-grits/

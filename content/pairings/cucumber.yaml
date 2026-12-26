@@ -100,3 +100,12 @@
       url: https://realgreekrecipes.com/tzatziki-recipe/
     - title: "Greek Tzatziki Sauce (Yogurt & Cucumber Dip), Dimitra Khan, Dimitras Dishes"
       url: https://www.dimitrasdishes.com/greek-tzatziki-sauce-yogurt-cucumber-dip/
+
+- ingredients: [cucumber, sesame-seeds]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Salted cucumber, squeezed dry and dressed with sesame oil and seeds, is one of bibimbap's toppings."
+  citations:
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/

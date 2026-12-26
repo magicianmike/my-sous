@@ -9,3 +9,21 @@
       url: https://www.koreanbapsang.com/dweji-bulgogi-korean-spicy-pork-bbq/
     - title: "Korean Pantry Staples – Seasoning Ingredients, Korean Bapsang"
       url: https://www.koreanbapsang.com/korean-pantry-seasoning-ingredients/
+
+- ingredients: [gochujang, rice]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Bibimbap is rice under seasoned vegetables and meat, mixed at the table with a gochujang sauce."
+  citations:
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/
+
+- ingredients: [gochujang, spinach]
+  cuisines: [korean]
+  reasons:
+    - category: contrast
+      note: "Spinach seasoned only lightly lets the salty, spicy, slightly sweet gochujang season the bowl."
+  citations:
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/

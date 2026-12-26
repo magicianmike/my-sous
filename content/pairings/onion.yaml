@@ -106,6 +106,8 @@
       url: https://spainonafork.com/classic-spanish-chorizo-potato-stew-recipe/
     - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
       url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Tortilla de Patatas (Tortilla Española), Deb Perelman, Smitten Kitchen"
+      url: https://smittenkitchen.com/2007/09/tortilla-de-patatas/
 
 - ingredients: [salsa-verde, onion]
   cuisines: [oaxacan]
@@ -195,3 +197,23 @@
   citations:
     - title: "French Onion Soup, Nagi Maehashi, RecipeTin Eats"
       url: https://www.recipetineats.com/french-onion-soup/
+
+- ingredients: [onion, walnuts]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Onion fried golden is layered over the chicken under the walnut paste in fesenjan."
+  citations:
+    - title: "Khoresh Fesenjan, Homa, Persian Mama"
+      url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/
+
+- ingredients: [onion, sea-bass]
+  cuisines: [peruvian]
+  reasons:
+    - category: texture
+      note: "Red onion cut in fine strips gives ceviche crunch without taking over."
+  citations:
+    - title: "Receta de ceviche, Darwin Robles, Infobae"
+      url: https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/
+    - title: "Ceviche Tradicional con Leche de Tigre, CIA Foodies (The Culinary Institute of America)"
+      url: https://www.ciafoodies.com/ceviche-tradicional-con-leche-de-tigre-peruvian-ceviche-with-leche-de-tigre/

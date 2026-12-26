@@ -1,7 +1,7 @@
 ---
 name: Sesame seeds
 category: nut
-cuisines: [korean]
+cuisines: [korean, japanese]
 slotTypes: [garnish]
 tip: Sprinkle them over at the end, with the sesame oil, so they stay crisp.
 culturalContext: In Korean home cooking, sesame seeds and sesame oil season namul, the dressed vegetable side dishes such as spinach and zucchini, and finish braises such as gamja jorim; they're in the classic bulgogi marinade too.

@@ -19,3 +19,14 @@
       url: https://nonnabox.com/caprese-salad
     - title: "Classic Italian Caprese Salad, Silvana Nava, Recipes from Italy"
       url: https://www.recipesfromitaly.com/?p=5052
+
+- ingredients: [mozzarella, parmesan]
+  cuisines: [southern-italian]
+  reasons:
+    - category: contrast
+      note: "In parmigiana, mild mozzarella melts into the layers while Parmesan adds salt and browns the top."
+  citations:
+    - title: "Eggplant Parmigiana, Guido Pedrelli, Nonna Box"
+      url: https://nonnabox.com/eggplant-parmigiana/
+    - title: "Parmigiana di Melanzane, Silvana Nava, Recipes from Italy"
+      url: https://www.recipesfromitaly.com/eggplant-parmigiana/

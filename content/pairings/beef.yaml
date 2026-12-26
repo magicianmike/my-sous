@@ -182,7 +182,7 @@
       url: https://www.eatperu.com/lomo-saltado-recipe/
 
 - ingredients: [beef, tomato]
-  cuisines: [southern-italian, oaxacan, peruvian]
+  cuisines: [southern-italian, oaxacan, peruvian, greek]
   reasons:
     - category: tradition
       note: "A large piece of beef simmers for hours in Neapolitan ragù, and beef cooks with tomato in Oaxacan chichilo."
@@ -194,6 +194,8 @@
       url: https://laroussecocina.mx/palabra/chichilo/
     - title: "Lomo Saltado: Beef Stir-Fry, Peruvian Style, Eat Peru"
       url: https://www.eatperu.com/lomo-saltado-recipe/
+    - title: "Greek Classic Moussaka, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/moussaka/
 
 - ingredients: [beef, dried-chile]
   cuisines: [oaxacan]
@@ -314,6 +316,8 @@
       url: https://vickypham.com/blog/vietnamese-beef-noodle-soup-pho-bo/
     - title: "Giouvetsi (Greek Beef Stew with Orzo Pasta), Eli K. Giannopoulos, My Greek Dish"
       url: https://www.mygreekdish.com/recipe/giouvetsi-beef-stew-with-orzo-pasta/
+    - title: "Greek Classic Moussaka, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/moussaka/
 
 - ingredients: [paprika, beef]
   cuisines: [moroccan]
@@ -536,3 +540,12 @@
       url: https://www.recipetineats.com/beef-bourguignon-beef-burgundy/
     - title: "Boeuf Bourguignon, Tasting Table Test Kitchen"
       url: https://www.tastingtable.com/686771/boeuf-bourguignon-beef-stew-french-wine-bacon-one-pot/
+
+- ingredients: [beef, gochujang]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Beef marinated in soy, sugar and sesame oil is the usual meat in bibimbap, mixed with gochujang sauce."
+  citations:
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/

@@ -116,3 +116,21 @@
       url: https://www.recipetineats.com/hollandaise-sauce/
     - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
       url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [dried-chile, lettuce]
+  cuisines: [thai]
+  reasons:
+    - category: contrast
+      note: "Cool, crisp lettuce counters the heat of roasted chile flakes in larb."
+  citations:
+    - title: "Larb Lettuce Cups, Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/larb/
+
+- ingredients: [dried-chile, lentils]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Whole dried red chiles are fried in the tadka that tops dal."
+  citations:
+    - title: "Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes"
+      url: https://www.indianhealthyrecipes.com/dal-tadka/

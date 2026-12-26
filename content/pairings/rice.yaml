@@ -49,3 +49,12 @@
   citations:
     - title: "Gumbo with Andouille Sausage & Shrimp, Jennifer Segal, Once Upon a Chef"
       url: https://www.onceuponachef.com/recipes/gumbo.html
+
+- ingredients: [rice, walnuts]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Fesenjan, a khoresh, is served over rice."
+  citations:
+    - title: "Khoresh Fesenjan, Homa, Persian Mama"
+      url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/

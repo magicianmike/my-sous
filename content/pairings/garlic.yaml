@@ -326,3 +326,12 @@
       url: https://www.loveandlemons.com/ratatouille-recipe/
     - title: "Ratatouille, James Beard Foundation"
       url: https://www.jamesbeard.org/recipes/ratatouille
+
+- ingredients: [garlic, lentils]
+  cuisines: [punjabi]
+  reasons:
+    - category: aromatic bridge
+      note: "Garlic fried in ghee until fragrant, never brown, goes over dal tadka at the end."
+  citations:
+    - title: "Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes"
+      url: https://www.indianhealthyrecipes.com/dal-tadka/

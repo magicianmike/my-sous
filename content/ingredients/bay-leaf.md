@@ -1,7 +1,7 @@
 ---
 name: Bay leaf
 category: herb
-cuisines: [french]
+cuisines: [french, greek]
 slotTypes: [aromatic]
 tip: Add bay early, so it simmers, and take it out before you serve.
 culturalContext: Bay and thyme are the herbs of French braises, stocks and sauces, tied with parsley stems into a bundle for boeuf bourguignon.

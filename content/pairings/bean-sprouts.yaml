@@ -26,3 +26,12 @@
   citations:
     - title: "Thai Stir Fried Noodles (Pad Thai), Rachel, Rachel Cooks Thai"
       url: https://rachelcooksthai.com/pad-thai/
+
+- ingredients: [bean-sprouts, spinach]
+  cuisines: [korean]
+  reasons:
+    - category: tradition
+      note: "Blanched bean sprouts and spinach, each dressed with garlic and sesame, sit side by side in bibimbap."
+  citations:
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/

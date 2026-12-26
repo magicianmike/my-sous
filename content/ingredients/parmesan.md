@@ -1,7 +1,7 @@
 ---
 name: Parmesan
 category: dairy
-cuisines: [peruvian, french]
+cuisines: [peruvian, french, southern-italian, greek]
 slotTypes: [garnish]
 tip: Stir it in at the end, as you take the pan off the heat, so it melts without turning stringy.
 culturalContext: Peruvian ají de gallina stirs grated Parmesan and evaporated milk into its sauce at the end.

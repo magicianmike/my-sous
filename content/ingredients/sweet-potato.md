@@ -1,7 +1,7 @@
 ---
 name: Sweet potato
 category: produce
-cuisines: [southern-us]
+cuisines: [southern-us, peruvian]
 slotTypes: [vegetable]
 tip: Bake them whole rather than boiling them, so the flesh stays sweet and doesn't take on water.
 culturalContext: Sweet potato casserole with a pecan topping is a Southern Thanksgiving side, and goes with baked ham at Christmas and Easter.

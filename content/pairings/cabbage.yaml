@@ -15,3 +15,12 @@
   citations:
     - title: "Southern Fried Cabbage, Kimberly Vargo, Berly's Kitchen"
       url: https://www.berlyskitchen.com/three-step-fried-cabbage-recipe/
+
+- ingredients: [cabbage, chicken-thigh]
+  cuisines: [japanese]
+  reasons:
+    - category: contrast
+      note: "Finely shredded raw cabbage under sliced teriyaki chicken is crisp and cool against the sweet, glossy glaze."
+  citations:
+    - title: "Teriyaki Chicken, Yumiko, RecipeTin Japan"
+      url: https://japan.recipetineats.com/teriyaki-chicken/

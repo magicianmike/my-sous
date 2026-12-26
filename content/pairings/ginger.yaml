@@ -134,3 +134,14 @@
   citations:
     - title: "Pumpkin Soup, Jeanine Donofrio, Love and Lemons"
       url: https://www.loveandlemons.com/pumpkin-soup-recipe/
+
+- ingredients: [ginger, sea-bass]
+  cuisines: [cantonese]
+  reasons:
+    - category: aromatic bridge
+      note: "Ginger shredded over a delicate white fish as it steams tempers any fishiness and perfumes the flesh."
+  citations:
+    - title: "Steamed Fish, Daddy Lau, Made With Lau"
+      url: https://www.madewithlau.com/recipes/steamed-fish
+    - title: "Steamed Fish with Black Bean Sauce, Bill Leung, The Woks of Life"
+      url: https://thewoksoflife.com/steamed-fish/

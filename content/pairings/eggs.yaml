@@ -161,3 +161,21 @@
       url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
     - title: "The 5 Mother Sauces of French Cuisine, Michelin Guide"
       url: https://guide.michelin.com/us/en/article/dining-in/mother-sauces-french-cuisine
+
+- ingredients: [eggs, gochujang]
+  cuisines: [korean]
+  reasons:
+    - category: contrast
+      note: "A fried egg's yolk softens the heat of gochujang as the bowl is mixed."
+  citations:
+    - title: "Bibimbap, Korean Bapsang"
+      url: https://www.koreanbapsang.com/bibimbap/
+
+- ingredients: [eggs, potato]
+  cuisines: [spanish]
+  reasons:
+    - category: tradition
+      note: "Potato cooked soft in olive oil and soaked in beaten egg sets into a tortilla española."
+  citations:
+    - title: "Tortilla de Patatas (Tortilla Española), Deb Perelman, Smitten Kitchen"
+      url: https://smittenkitchen.com/2007/09/tortilla-de-patatas/

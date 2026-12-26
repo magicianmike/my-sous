@@ -1,7 +1,7 @@
 ---
 name: Chicken stock
 category: condiment
-cuisines: [french]
+cuisines: [french, southern-us]
 tip: Use a low-salt stock for anything you'll reduce, since reducing concentrates the salt, and season at the end.
 culturalContext: "In French cooking, chicken stock is a white stock: thickened with a pale roux, it becomes velouté, and it can stand in for beef stock in onion soup."
 colour:

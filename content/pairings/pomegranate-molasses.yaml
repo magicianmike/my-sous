@@ -8,3 +8,12 @@
       url: https://hadiaslebanesecuisine.com/newsite/recipe-items/fattoush/
     - title: "Fattoush Salad, Wafa Shami, Palestine in a Dish"
       url: https://palestineinadish.com/recipes/fattoush-salad-a-fantastic-meal-on-its-own/
+
+- ingredients: [pomegranate-molasses, walnuts]
+  cuisines: [persian]
+  reasons:
+    - category: contrast
+      note: "Rich walnuts soften the sourness of pomegranate in fesenjan, so the sauce is tangy with a hint of sweet."
+  citations:
+    - title: "Khoresh Fesenjan, Homa, Persian Mama"
+      url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/

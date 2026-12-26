@@ -2,7 +2,7 @@
 name: Béchamel
 category: blend
 typicallyIncludes: [butter, flour, milk, nutmeg]
-cuisines: [french]
+cuisines: [french, greek]
 slotTypes: [sauce]
 formula: bechamel
 tip: Warm the milk first, then whisk it into the roux a little at a time, so the sauce stays smooth.

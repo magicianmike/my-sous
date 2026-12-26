@@ -1,0 +1,61 @@
+- ingredients: [black-beans, corn-tortillas]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Enfrijoladas are corn tortillas fried soft and dipped in black bean sauce, a staple breakfast in Oaxaca."
+  citations:
+    - title: "Enfrijoladas, Fernando Lopez, Guelaguetza"
+      url: https://www.ilovemole.com/blogs/recipes/enfrijoladas
+    - title: "Mañana 5 en Oaxaca: Enfrijoladas, Slow Plates"
+      url: https://slowplates.blogspot.com/2015/07/manana-5-enfrijoladas.html
+
+- ingredients: [black-beans, dried-chile]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "A toasted chile de árbol blended into the bean sauce gives mild black beans some heat."
+  citations:
+    - title: "Enfrijoladas, Fernando Lopez, Guelaguetza"
+      url: https://www.ilovemole.com/blogs/recipes/enfrijoladas
+    - title: "Oaxacan Black Beans with Avocado Leaf, Rick Bayless"
+      url: https://rickbayless.com/recipe/oaxacan-black-beans-with-avocado-leaf
+
+- ingredients: [black-beans, epazote]
+  cuisines: [oaxacan]
+  reasons:
+    - category: aromatic bridge
+      note: "Epazote stirred into black beans as they finish cooking adds its sharp, herbal aroma."
+  citations:
+    - title: "Enfrijoladas, Fernando Lopez, Guelaguetza"
+      url: https://www.ilovemole.com/blogs/recipes/enfrijoladas
+
+- ingredients: [black-beans, eggs]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Enfrijoladas are often served for breakfast with an egg."
+  citations:
+    - title: "Mañana 5 en Oaxaca: Enfrijoladas, Slow Plates"
+      url: https://slowplates.blogspot.com/2015/07/manana-5-enfrijoladas.html
+
+- ingredients: [black-beans, mozzarella]
+  cuisines: [oaxacan]
+  reasons:
+    - category: contrast
+      note: "Stringy fresh cheese over earthy black bean sauce, as on enfrijoladas, adds creaminess and salt."
+  citations:
+    - title: "Enfrijoladas, Fernando Lopez, Guelaguetza"
+      url: https://www.ilovemole.com/blogs/recipes/enfrijoladas
+    - title: "Oaxacan Black Beans with Avocado Leaf, Rick Bayless"
+      url: https://rickbayless.com/recipe/oaxacan-black-beans-with-avocado-leaf
+
+- ingredients: [black-beans, onion]
+  cuisines: [oaxacan]
+  reasons:
+    - category: tradition
+      note: "Black beans for enfrijoladas are simmered with onion and garlic, and sliced raw onion finishes the plate."
+  citations:
+    - title: "Enfrijoladas, Fernando Lopez, Guelaguetza"
+      url: https://www.ilovemole.com/blogs/recipes/enfrijoladas
+    - title: "Oaxacan Black Beans with Avocado Leaf, Rick Bayless"
+      url: https://rickbayless.com/recipe/oaxacan-black-beans-with-avocado-leaf

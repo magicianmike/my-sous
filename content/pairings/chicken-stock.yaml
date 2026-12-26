@@ -44,3 +44,14 @@
   citations:
     - title: "How to Make the 5 Mother Sauces, Escoffier School of Culinary Arts"
       url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
+
+- ingredients: [chicken-stock, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: tradition
+      note: "Shrimp and grits' sauce is chicken or shrimp stock thickened with a little flour."
+  citations:
+    - title: "Shrimp and Grits, Stacey Little, Southern Bite"
+      url: https://southernbite.com/shrimp-and-grits/
+    - title: "Shrimp and Grits, Anson Mills"
+      url: https://ansonmills.com/recipes/459

@@ -84,3 +84,21 @@
       url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
     - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
       url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [lemon, lentils]
+  cuisines: [punjabi]
+  reasons:
+    - category: contrast
+      note: "Lemon squeezed over dal at the table sharpens the soft, rich lentils."
+  citations:
+    - title: "Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes"
+      url: https://www.indianhealthyrecipes.com/dal-tadka/
+
+- ingredients: [lemon, shrimp]
+  cuisines: [southern-us]
+  reasons:
+    - category: contrast
+      note: "Lemon juice in the pan sauce cuts the richness of bacon fat and butter around the shrimp."
+  citations:
+    - title: "Shrimp and Grits, Stacey Little, Southern Bite"
+      url: https://southernbite.com/shrimp-and-grits/

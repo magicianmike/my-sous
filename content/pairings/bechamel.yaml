@@ -43,7 +43,7 @@
       url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
 
 - ingredients: [bechamel, parmesan]
-  cuisines: [french]
+  cuisines: [french, greek]
   reasons:
     - category: texture
       note: "Parmesan or Gruyère stirred into béchamel makes sauce Mornay."
@@ -52,6 +52,8 @@
       url: https://www.escoffier.edu/blog/recipes/how-to-make-the-five-mother-sauces/
     - title: "A Guide to Modern Cookery, A. Escoffier (1907), Project Gutenberg"
       url: https://www.gutenberg.org/files/71395/71395-h/71395-h.htm
+    - title: "Greek Classic Moussaka, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/moussaka/
 
 - ingredients: [bechamel, cod]
   cuisines: [french]
@@ -70,3 +72,12 @@
   citations:
     - title: "The 5 Mother Sauces of Classical Cuisine, Michel De Matteis, EHL"
       url: https://insights.ehl.edu/5-mother-sauces
+
+- ingredients: [bechamel, eggplant]
+  cuisines: [greek]
+  reasons:
+    - category: tradition
+      note: "Moussaka layers fried eggplant and meat sauce under a thick béchamel, baked until golden."
+  citations:
+    - title: "Greek Classic Moussaka, Dimitras Dishes"
+      url: https://www.dimitrasdishes.com/moussaka/

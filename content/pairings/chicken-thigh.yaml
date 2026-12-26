@@ -411,3 +411,32 @@
   citations:
     - title: "Southern Turnip Greens, Stacey Little, Southern Bite"
       url: https://southernbite.com/southern-turnip-greens/
+
+- ingredients: [chicken-thigh, mint]
+  cuisines: [thai]
+  reasons:
+    - category: tradition
+      note: "Minced chicken dressed with lime, fish sauce and plenty of mint is larb gai."
+  citations:
+    - title: "Larb Lettuce Cups, Rachel, Rachel Cooks Thai"
+      url: https://rachelcooksthai.com/larb/
+
+- ingredients: [chicken-thigh, mirin]
+  cuisines: [japanese]
+  reasons:
+    - category: tradition
+      note: "Teriyaki chicken is thigh glazed in the pan with soy sauce, sake, mirin and sugar."
+  citations:
+    - title: "Teriyaki Chicken, Yumiko, RecipeTin Japan"
+      url: https://japan.recipetineats.com/teriyaki-chicken/
+    - title: "Chicken Teriyaki (Grilled), Marc Matsumoto, Norecipes"
+      url: https://norecipes.com/chicken-teriyaki-recipe/
+
+- ingredients: [chicken-thigh, walnuts]
+  cuisines: [persian]
+  reasons:
+    - category: tradition
+      note: "Fesenjan simmers chicken slowly in a sauce of ground walnuts and pomegranate."
+  citations:
+    - title: "Khoresh Fesenjan, Homa, Persian Mama"
+      url: https://persianmama.com/chicken-in-walnut-pomegranate-sauce-khoresht-fesenjan/

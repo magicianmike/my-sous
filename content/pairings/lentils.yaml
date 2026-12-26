@@ -1,0 +1,8 @@
+- ingredients: [lentils, tomato]
+  cuisines: [punjabi]
+  reasons:
+    - category: tradition
+      note: "Dal tadka simmers soft lentils with onion and tomato cooked down with spices."
+  citations:
+    - title: "Dal Tadka Recipe, Swasthi Shreekanth, Swasthi's Recipes"
+      url: https://www.indianhealthyrecipes.com/dal-tadka/

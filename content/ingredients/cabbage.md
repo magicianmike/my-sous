@@ -1,7 +1,7 @@
 ---
 name: Cabbage
 category: produce
-cuisines: [southern-us]
+cuisines: [southern-us, japanese]
 slotTypes: [vegetable]
 tip: Sauté it in a little fat, then cover the pan so the water it gives off steams it tender.
 culturalContext: Southern cooks sauté cabbage in bacon grease, then cover it to cook down slowly, the same way they cook collard and turnip greens.
